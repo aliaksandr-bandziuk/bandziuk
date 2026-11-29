@@ -232,7 +232,7 @@ const ru: GeoTexts = {
       { q: "стоматолог в субботу Мокотув", marks: ["named", "named", "named", "none"] },
     ],
     named: "названа",
-    cited: "сайт в источниках",
+    cited: "источник",
     legendNamed: "компания есть в ответе",
     legendCited: "её страница — источник",
   },

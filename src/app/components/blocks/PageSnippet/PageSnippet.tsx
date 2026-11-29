@@ -4,8 +4,9 @@ import GrowOnView from "./GrowOnView";
 import { Brand } from "./brands";
 import { SNIPPET_TEXTS, type SnippetKind, type DockIcon, type PayLogo } from "./texts";
 import { SEO_TEXTS, TRAFFIC_PATH, type SeoKind } from "./texts-seo";
+import { GEO_TEXTS, type GeoKind, type AssistantIcon } from "./texts-geo";
 
-type Props = { kind: SnippetKind | SeoKind | string; lang: string };
+type Props = { kind: SnippetKind | SeoKind | GeoKind | string; lang: string };
 
 // A fragment of the work itself, placed inside a chapter of a long service
 // text (contentBlock → pageSnippet, 2026-11). Mockups: cro-proto/text2.html
@@ -16,7 +17,8 @@ type Props = { kind: SnippetKind | SeoKind | string; lang: string };
 const PageSnippet = ({ kind, lang }: Props) => {
   const t = SNIPPET_TEXTS[lang];
   const seo = SEO_TEXTS[lang];
-  if (!t || !seo) return null;
+  const geo = GEO_TEXTS[lang];
+  if (!t || !seo || !geo) return null;
 
   switch (kind) {
     case "funnel": {
@@ -461,6 +463,168 @@ const PageSnippet = ({ kind, lang }: Props) => {
       );
     }
 
+    // ── GEO / AI cluster (2026-11-29) ──
+    case "sourcesBars": {
+      const b = geo.sourcesBars;
+      const max = Math.max(...b.rows.map((r) => r.value));
+      return (
+        <Frame title={b.title} tag={b.tag}>
+          <GrowOnView className={styles.sbars} pendingClass={styles.growPending} shownClass={styles.growShown}>
+            {b.rows.map((row, i) => (
+              <div key={row.label} className={styles.sbar} style={{ "--i": i } as React.CSSProperties}>
+                <span className={styles.sbarLabel}>
+                  <AssistantGlyph icon={row.icon} />
+                  {row.label}
+                </span>
+                <span className={styles.frowTrack}>
+                  <span
+                    className={row.highlight ? styles.frowBar : `${styles.frowBar} ${styles.sbarDim}`}
+                    style={{ width: `${Math.max(4, (row.value / max) * 100)}%` }}
+                  />
+                </span>
+                <span className={styles.sbarValue}>{row.shown}</span>
+              </div>
+            ))}
+          </GrowOnView>
+          <p className={styles.sbarNote}>
+            {b.note[0]}
+            <a href={b.href}>{b.note[1]}</a>
+            {b.note[2]}
+          </p>
+        </Frame>
+      );
+    }
+
+    case "aiAnswer": {
+      const a = geo.aiAnswer;
+      return (
+        <Frame title={a.title} tag={a.tag}>
+          <div className={styles.answer} aria-hidden="true">
+            <div className={styles.askRow}>
+              <span>{a.question}</span>
+            </div>
+            <div className={styles.reply}>
+              <span className={styles.replyAvatar}>
+                <Brand name="openai" color="#ffffff" size={16} />
+              </span>
+              <div>
+                <p>
+                  {a.intro} <mark>{a.quote}</mark>
+                </p>
+                <div className={styles.cites}>
+                  {a.sources.map((src) => (
+                    <span key={src.label} className={src.kind === "own" ? `${styles.cite} ${styles.citeOwn}` : styles.cite}>
+                      {src.kind === "maps" ? (
+                        <Brand name="googleMaps" color="#ffffff" size={14} />
+                      ) : (
+                        <i className={src.kind === "reviews" ? styles.citeReviews : undefined}>{src.kind === "own" ? "S" : "R"}</i>
+                      )}
+                      {src.label}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </Frame>
+      );
+    }
+
+    case "robotsFile": {
+      const f = geo.robotsFile;
+      const cls: Record<string, string | undefined> = {
+        comment: styles.rfComment,
+        agent: styles.rfAgent,
+        allow: styles.rfAllow,
+        deny: styles.rfDeny,
+        sitemap: styles.rfAgent,
+      };
+      return (
+        <Frame title={f.title} tag={f.file} tagCode>
+          <div className={styles.rfile}>
+            {f.lines.map(([kindOfLine, line], i) => (
+              <div key={i} className={styles.rline}>
+                <i aria-hidden="true">{i + 1}</i>
+                <span className={cls[kindOfLine]}>{line}</span>
+              </div>
+            ))}
+          </div>
+        </Frame>
+      );
+    }
+
+    case "modelMatrix": {
+      const m = geo.modelMatrix;
+      const mark = (v: "named" | "cited" | "none", k: number) =>
+        v === "named" ? (
+          <span key={k} className={`${styles.mk} ${styles.mkYes}`}>{m.named}</span>
+        ) : v === "cited" ? (
+          <span key={k} className={`${styles.mk} ${styles.mkSrc}`}>{m.cited}</span>
+        ) : (
+          <span key={k} className={`${styles.mk} ${styles.mkNo}`}>—</span>
+        );
+      return (
+        <Frame title={m.title} tag={m.tag}>
+          <div className={styles.table}>
+            <div className={`${styles.mrow} ${styles.thead}`}>
+              <span>{m.question}</span>
+              {m.models.map((md) => (
+                <span key={md.label} className={styles.mmodel}>
+                  <AssistantGlyph icon={md.icon} />
+                  {md.label}
+                </span>
+              ))}
+            </div>
+            {m.rows.map((row) => (
+              <div key={row.q} className={styles.mrow}>
+                <span>{row.q}</span>
+                {row.marks.map((v, k) => (
+                  <span key={k} className={styles.mcell}>
+                    <span className={styles.mcellModel}>{m.models[k].label}</span>
+                    {mark(v, k)}
+                  </span>
+                ))}
+              </div>
+            ))}
+          </div>
+          <div className={styles.mlegend}>
+            <span>
+              <span className={`${styles.mk} ${styles.mkYes}`}>{m.named}</span> {m.legendNamed}
+            </span>
+            <span>
+              <span className={`${styles.mk} ${styles.mkSrc}`}>{m.cited}</span> {m.legendCited}
+            </span>
+          </div>
+        </Frame>
+      );
+    }
+
+    case "entityFacts": {
+      const e = geo.entityFacts;
+      return (
+        <Frame title={e.title} tag={e.tag}>
+          <div className={styles.table}>
+            <div className={`${styles.erow} ${styles.thead}`}>
+              {e.head.map((h) => (
+                <span key={h}>{h}</span>
+              ))}
+            </div>
+            {e.rows.map((row) => (
+              <div key={row.fact} className={styles.erow}>
+                <b>{row.fact}</b>
+                <span>{row.site}</span>
+                <span>{row.profile}</span>
+                <span className={styles.ebad}>{row.directory}</span>
+              </div>
+            ))}
+          </div>
+          <p className={styles.efoot}>
+            {e.footBefore} <b>{e.footFixed}</b> {e.footAfter}
+          </p>
+        </Frame>
+      );
+    }
+
     default:
       return null;
   }
@@ -475,6 +639,13 @@ function DockGlyph({ icon }: { icon: DockIcon }) {
       <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" />
     </svg>
   );
+}
+
+function AssistantGlyph({ icon }: { icon: AssistantIcon }) {
+  if (icon === "perplexity") return <Brand name="perplexity" color="#20B8CD" size={16} />;
+  if (icon === "gemini") return <Brand name="gemini" color="#8E75B2" size={16} />;
+  if (icon === "google") return <Brand name="google" color="#ffffff" size={16} />;
+  return <Brand name="openai" color="#ffffff" size={16} />;
 }
 
 function PayMark({ logo }: { logo: PayLogo }) {

@@ -703,6 +703,47 @@
   }
 }
 
+// The example business's colours, one tone per kind of trade (heroSite.tone).
+// Warm is the default (food); the others keep the same layout.
+.work {
+  --st-bg: #f3ede4;
+  --st-ink: #2a1d14;
+  --st-muted: #6b5646;
+  --st-accent: #b8572b;
+  --st-soft: #e8dccb;
+  --st-line: rgba(42, 29, 20, 0.14);
+  --st-p1: #6d4a33;
+  --st-p2: #3b271b;
+  --st-o1: #c88d5e;
+  --st-o2: #f0e1cc;
+  --st-o3: #7a4a2c;
+
+  &[data-tone="rose"] {
+    --st-bg: #f8eef0; --st-ink: #3a1f2b; --st-muted: #7a5a66; --st-accent: #b44a6e; --st-soft: #f0dde2;
+    --st-line: rgba(58, 31, 43, 0.14); --st-p1: #8a4a62; --st-p2: #3f2030; --st-o1: #e3a2b6; --st-o2: #fbe6ec; --st-o3: #a55a77;
+  }
+  &[data-tone="navy"] {
+    --st-bg: #eef1f6; --st-ink: #14213a; --st-muted: #55617a; --st-accent: #1f3d7a; --st-soft: #dde3ee;
+    --st-line: rgba(20, 33, 58, 0.14); --st-p1: #2a3b5c; --st-p2: #121b2e; --st-o1: #8ea3c8; --st-o2: #e8edf6; --st-o3: #3c5385;
+  }
+  &[data-tone="teal"] {
+    --st-bg: #eef6f6; --st-ink: #10302f; --st-muted: #4f6e6c; --st-accent: #13807a; --st-soft: #d9ecea;
+    --st-line: rgba(16, 48, 47, 0.14); --st-p1: #2f6f6a; --st-p2: #123a37; --st-o1: #8fd0c8; --st-o2: #eaf7f5; --st-o3: #2c8b83;
+  }
+  &[data-tone="steel"] {
+    --st-bg: #eef0f2; --st-ink: #1b1f24; --st-muted: #5b636d; --st-accent: #d4561c; --st-soft: #dfe3e7;
+    --st-line: rgba(27, 31, 36, 0.14); --st-p1: #3c444e; --st-p2: #1a1e23; --st-o1: #9aa5b1; --st-o2: #e9edf1; --st-o3: #4a5562;
+  }
+  &[data-tone="green"] {
+    --st-bg: #eff4ec; --st-ink: #1d2b18; --st-muted: #5a6b52; --st-accent: #3f7a2e; --st-soft: #dfe9d8;
+    --st-line: rgba(29, 43, 24, 0.14); --st-p1: #4e6b3c; --st-p2: #22301a; --st-o1: #a9c98f; --st-o2: #eef6e8; --st-o3: #5d8a45;
+  }
+  &[data-tone="sand"] {
+    --st-bg: #f5f1ea; --st-ink: #23201b; --st-muted: #6e675c; --st-accent: #8a6a3a; --st-soft: #ebe4d8;
+    --st-line: rgba(35, 32, 27, 0.14); --st-p1: #5f7f8f; --st-p2: #2a3b45; --st-o1: #e8d6b4; --st-o2: #f7f1e6; --st-o3: #4d6a78;
+  }
+}
+
 // ── Site: browser ──
 .siteBrowser {
   position: absolute;
@@ -753,8 +794,8 @@
 }
 
 .sitePage {
-  background: #f3ede4;
-  color: #2a1d14;
+  background: var(--st-bg);
+  color: var(--st-ink);
 }
 
 .siteNav {
@@ -776,13 +817,13 @@
   font-weight: 600;
   line-height: 1;
   white-space: nowrap;
-  color: #2a1d14;
+  color: var(--st-ink);
 
   i {
     width: 18px;
     height: 18px;
     border-radius: 50%;
-    background: #b8572b;
+    background: var(--st-accent);
   }
 }
 
@@ -791,14 +832,14 @@
   align-items: center;
   gap: 14px;
   white-space: nowrap;
-  color: #5b4636;
+  color: var(--st-muted);
 
   b {
     padding: 8px 11px;
     border-radius: 7px;
-    background: #2a1d14;
+    background: var(--st-ink);
     font-weight: 500;
-    color: #f3ede4;
+    color: var(--st-bg);
   }
 }
 
@@ -825,7 +866,7 @@
   margin-bottom: 12px;
   font-size: 12px;
   line-height: 1.5;
-  color: #6b5646;
+  color: var(--st-muted);
 }
 
 .siteBtns,
@@ -836,7 +877,7 @@
   span {
     padding: 9px 11px;
     border-radius: 7px;
-    background: #b8572b;
+    background: var(--st-accent);
     font-size: 11px;
     font-weight: 500;
     line-height: 1;
@@ -846,8 +887,8 @@
 
   span + span {
     background: transparent;
-    box-shadow: inset 0 0 0 1px rgba(42, 29, 20, 0.3);
-    color: #2a1d14;
+    box-shadow: inset 0 0 0 1px var(--st-line);
+    color: var(--st-ink);
   }
 }
 
@@ -857,10 +898,10 @@
   height: 180px;
   border-radius: 12px;
   background:
-    radial-gradient(circle at 50% 108%, #c88d5e 0 28%, transparent 29%),
-    radial-gradient(circle at 50% 72%, #f0e1cc 0 13%, transparent 13.5%),
-    radial-gradient(circle at 50% 74%, #7a4a2c 0 17%, transparent 17.5%),
-    linear-gradient(160deg, #6d4a33, #3b271b 70%);
+    radial-gradient(circle at 50% 108%, var(--st-o1) 0 28%, transparent 29%),
+    radial-gradient(circle at 50% 72%, var(--st-o2) 0 13%, transparent 13.5%),
+    radial-gradient(circle at 50% 74%, var(--st-o3) 0 17%, transparent 17.5%),
+    linear-gradient(160deg, var(--st-p1), var(--st-p2) 70%);
 }
 
 .siteBanner {
@@ -870,7 +911,7 @@
   margin: 0 200px 20px 20px;
   padding: 10px 12px;
   border-radius: 10px;
-  background: #e8dccb;
+  background: var(--st-soft);
   font-size: 12px;
   font-weight: 500;
   line-height: 1.3;
@@ -880,13 +921,13 @@
     width: 26px;
     height: 26px;
     border-radius: 7px;
-    background: linear-gradient(140deg, #8e3d5a, #c46a7d);
+    background: linear-gradient(140deg, var(--st-o3), var(--st-o1));
   }
 
   small {
     display: block;
     font-weight: 400;
-    color: #6b5646;
+    color: var(--st-muted);
   }
 }
 
@@ -912,8 +953,8 @@
 .sitePhoneIn {
   overflow: hidden;
   border-radius: 23px;
-  background: #f3ede4;
-  color: #2a1d14;
+  background: var(--st-bg);
+  color: var(--st-ink);
 }
 
 .sitePhoneBar {
@@ -953,7 +994,7 @@
 .sitePhoneLine {
   margin-bottom: 10px;
   font-size: 10px;
-  color: #6b5646;
+  color: var(--st-muted);
 }
 
 .sitePhoneBtns {
@@ -969,7 +1010,7 @@
   }
 
   span + span {
-    background: #e8dccb;
+    background: var(--st-soft);
     box-shadow: none;
   }
 }
@@ -979,11 +1020,11 @@
   justify-content: space-between;
   gap: 8px;
   padding: 6px 0;
-  box-shadow: inset 0 -1px 0 rgba(42, 29, 20, 0.1);
+  box-shadow: inset 0 -1px 0 var(--st-line);
   font-size: 10px;
 
   small {
-    color: #8a7462;
+    color: var(--st-muted);
   }
 }
 

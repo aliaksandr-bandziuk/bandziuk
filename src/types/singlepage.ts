@@ -139,6 +139,10 @@ export type HeroScreen = {
 /** Industry landing hero (2026-11-29), heroVisual = "site": the example
  * business's own site in a browser and on a phone. Fictional, on .example. */
 export type HeroSite = {
+  /** Colours of the example business: warm (food), rose (beauty, flowers),
+   * navy (law, finance, property), teal (health), steel (trades, auto),
+   * green (garden, outdoors), sand (stays, travel). */
+  tone?: "warm" | "rose" | "navy" | "teal" | "steel" | "green" | "sand";
   brand?: string;
   domain?: string;
   nav?: string[];

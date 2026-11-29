@@ -213,7 +213,7 @@ const LandingHero: FC<Props> = ({
           // Industry landing (2026-11-29, mockup cro-proto/text7.html): the
           // example business's own site, in a browser and on a phone. No
           // labels: the screens show what the page promises.
-          <div className={styles.work} aria-hidden="true">
+          <div className={styles.work} data-tone={site.tone || "warm"} aria-hidden="true">
             <div className={styles.siteBrowser}>
               <div className={styles.siteBar}>
                 <span className={styles.siteDots}>

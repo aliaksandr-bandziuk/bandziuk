@@ -181,6 +181,23 @@ const singlepage = {
       type: "object",
       hidden: ({ document }) => (document as any)?.heroVisual !== "site",
       fields: [
+        defineField({
+          name: "tone",
+          title: "Colours of the example business",
+          type: "string",
+          options: {
+            list: [
+              { title: "Warm (food, cafes, bakeries)", value: "warm" },
+              { title: "Rose (beauty, flowers)", value: "rose" },
+              { title: "Navy (law, finance, property)", value: "navy" },
+              { title: "Teal (health, clinics)", value: "teal" },
+              { title: "Steel (trades, auto)", value: "steel" },
+              { title: "Green (garden, outdoors)", value: "green" },
+              { title: "Sand (hotels, travel)", value: "sand" },
+            ],
+          },
+          initialValue: "warm",
+        }),
         defineField({ name: "brand", title: "Business name", type: "string" }),
         defineField({ name: "domain", title: "Domain (.example)", type: "string" }),
         defineField({ name: "nav", title: "Menu items (up to 3)", type: "array", of: [{ type: "string" }], validation: (Rule) => Rule.max(3) }),

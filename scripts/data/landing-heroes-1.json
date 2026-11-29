@@ -1,0 +1,1476 @@
+[
+ {
+  "lang": "en",
+  "slug": "cafe-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Grain & Co. Coffee",
+    "domain": "graincoffee.example",
+    "nav": [
+     "Menu",
+     "Visit",
+     "Order pickup"
+    ],
+    "navCta": "Book a table",
+    "title": "Specialty coffee and brunch on Elm Street",
+    "subline": "Small-batch roaster, brunch until 3. Open today 7 a.m.–7 p.m.",
+    "phoneLine": "Open today 7 a.m.–7 p.m.",
+    "primary": "See the menu",
+    "secondary": "Get directions",
+    "banner": "Pumpkin spice latte is back",
+    "bannerNote": "Fall menu, until November 30",
+    "rows": [
+     "Flat white | S · M · L",
+     "Cold brew | M · L"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Morning Bell Coffee",
+    "domain": "morningbell.example",
+    "nav": [
+     "Menu",
+     "Visit",
+     "Order ahead"
+    ],
+    "navCta": "Order pickup",
+    "title": "Coffee, pastries and pickup on Main Street",
+    "subline": "Open now until 6 p.m. Order ahead and skip the line.",
+    "phoneLine": "Open now · until 6 p.m.",
+    "primary": "Order ahead",
+    "secondary": "Directions",
+    "banner": "Menu with sizes and milk options",
+    "bannerNote": "Prices updated today",
+    "rows": [
+     "Latte | 8 · 12 · 16 oz",
+     "Croissant | baked at 7 a.m."
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kawiarni",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Kawiarnia Ziarno",
+    "domain": "ziarno.example",
+    "nav": [
+     "Menu",
+     "Kontakt",
+     "Zamów"
+    ],
+    "navCta": "Zamów na wynos",
+    "title": "Kawa i ciasta na Mokotowie",
+    "subline": "Otwarte dziś do 19:00. Zamów online i odbierz bez kolejki.",
+    "phoneLine": "Otwarte dziś do 19:00",
+    "primary": "Zamów i odbierz",
+    "secondary": "Jak dojechać",
+    "banner": "Menu i ceny",
+    "bannerNote": "Aktualne na dziś",
+    "rows": [
+     "Latte | S · M · L",
+     "Sernik | od rana"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-kafe",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Кофейня «Зерно»",
+    "domain": "zerno-coffee.example",
+    "nav": [
+     "Меню",
+     "Контакты",
+     "Навынос"
+    ],
+    "navCta": "Заказать навынос",
+    "title": "Кофе и выпечка в центре Алматы",
+    "subline": "Открыто до 20:00. Меню на казахском, русском и английском.",
+    "phoneLine": "Открыто до 20:00",
+    "primary": "Навынос",
+    "secondary": "Маршрут",
+    "banner": "Меню · KZ · RU · EN",
+    "bannerNote": "Цены обновлены сегодня",
+    "rows": [
+     "Латте | S · M · L",
+     "Круассан | с 8:00"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "coffee near me",
+    "brand": "Grain & Co. Coffee",
+    "category": "Coffee shop",
+    "status": "Open · Closes 7 p.m. · Brunch until 3",
+    "actions": [
+     "Directions",
+     "Menu",
+     "Order pickup"
+    ],
+    "other": "Corner Street Cafe",
+    "otherCategory": "Cafe",
+    "question": "A quiet cafe nearby to work on a laptop?",
+    "intro": "Try Grain & Co. Coffee on Elm Street:",
+    "quote": "“laptop-friendly tables by the window, outlets at every seat, open 7 a.m.–7 p.m.”",
+    "source": "graincoffee.example › work"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kawiarni",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "kawiarnia blisko mnie",
+    "brand": "Kawiarnia Ziarno",
+    "category": "Kawiarnia",
+    "status": "Otwarte · do 19:00 · śniadania do 13:00",
+    "actions": [
+     "Trasa",
+     "Menu",
+     "Kawa na wynos"
+    ],
+    "other": "Kawiarnia pod Lipą",
+    "otherCategory": "Kawiarnia",
+    "question": "Spokojna kawiarnia do pracy z laptopem na Mokotowie?",
+    "intro": "Sprawdź Kawiarnię Ziarno przy Puławskiej:",
+    "quote": "„stoliki przy oknie, gniazdko przy każdym miejscu, otwarte od 7:00 do 19:00”",
+    "source": "ziarno.example › praca-z-laptopem"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-kafe",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "кофейня рядом",
+    "brand": "Кофейня «Зерно»",
+    "category": "Кофейня",
+    "status": "Открыто · с 7:30 · завтраки весь день",
+    "actions": [
+     "Маршрут",
+     "Меню",
+     "WhatsApp"
+    ],
+    "other": "Кафе «Маяк»",
+    "otherCategory": "Кафе",
+    "question": "Где в Батуми спокойно поработать с ноутбуком?",
+    "intro": "Попробуйте кофейню «Зерно» на Руставели:",
+    "quote": "«столы у окна, розетка у каждого места, завтраки весь день, открыто с 7:30»",
+    "source": "zerno-coffee.example › rabota"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "restaurant-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Olive & Ember",
+    "domain": "oliveandember.example",
+    "nav": [
+     "Menu",
+     "Private dining",
+     "Visit"
+    ],
+    "navCta": "Book a table",
+    "title": "Wood-fired Mediterranean kitchen",
+    "subline": "Open today until 11 p.m. Seasonal menu and natural wines.",
+    "phoneLine": "Open today until 11 p.m.",
+    "primary": "Book a table",
+    "secondary": "See the menu",
+    "banner": "Tonight: grilled sea bass",
+    "bannerNote": "Chef’s special until sold out",
+    "rows": [
+     "Mezze for two | to share",
+     "Lamb kofta | from the grill"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "dizain-saita-restorana",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Ресторан «Олива»",
+    "domain": "oliva-rest.example",
+    "nav": [
+     "Меню",
+     "Банкеты",
+     "Контакты"
+    ],
+    "navCta": "Забронировать",
+    "title": "Средиземноморская кухня на открытом огне",
+    "subline": "Открыто сегодня до 23:00. Сезонное меню и вина.",
+    "phoneLine": "Открыто сегодня до 23:00",
+    "primary": "Забронировать",
+    "secondary": "Меню",
+    "banner": "Сегодня: сибас на гриле",
+    "bannerNote": "Блюдо шефа, пока не закончится",
+    "rows": [
+     "Мезе на двоих | на компанию",
+     "Люля-кебаб | с гриля"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "restaurant-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "mediterranean restaurant near me",
+    "brand": "Olive & Ember",
+    "category": "Mediterranean restaurant",
+    "status": "Open · Closes 11 p.m.",
+    "actions": [
+     "Book a table",
+     "Menu",
+     "Directions"
+    ],
+    "other": "Trattoria Sole",
+    "otherCategory": "Italian restaurant",
+    "question": "Where can I get wood-fired fish downtown tonight?",
+    "intro": "Olive & Ember has it on the menu:",
+    "quote": "“whole sea bass from the wood-fired grill, served until 11 p.m., book a table online”",
+    "source": "oliveandember.example › menu"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-restauracji",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "restauracja śródziemnomorska w pobliżu",
+    "brand": "Restauracja Oliwka",
+    "category": "Restauracja śródziemnomorska",
+    "status": "Otwarte · do 23:00",
+    "actions": [
+     "Rezerwacja",
+     "Menu",
+     "Trasa"
+    ],
+    "other": "Bistro Słoneczne",
+    "otherCategory": "Bistro",
+    "question": "Gdzie zjeść rybę z grilla w centrum dziś wieczorem?",
+    "intro": "Restauracja Oliwka ma ją w menu:",
+    "quote": "„dorada z grilla opalanego drewnem, podajemy do 23:00, stolik zarezerwujesz online”",
+    "source": "oliwka.example › menu"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-saita-restorana",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ресторан средиземноморской кухни рядом",
+    "brand": "Ресторан «Олива»",
+    "category": "Средиземноморская кухня",
+    "status": "Открыто · до 23:00",
+    "actions": [
+     "Забронировать",
+     "Меню",
+     "Маршрут"
+    ],
+    "other": "Бистро «Солнце»",
+    "otherCategory": "Бистро",
+    "question": "Где сегодня вечером поесть рыбу на гриле?",
+    "intro": "В ресторане «Олива» она есть в меню:",
+    "quote": "«дорадо с гриля на дровах, подаём до 23:00, столик можно забронировать онлайн»",
+    "source": "oliva-rest.example › menu"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "bakery-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Rise Bakehouse",
+    "domain": "risebakehouse.example",
+    "nav": [
+     "Breads",
+     "Cakes",
+     "Visit"
+    ],
+    "navCta": "Order a cake",
+    "title": "Sourdough, pastries and custom cakes",
+    "subline": "Open today 7 a.m.–2 p.m. Allergens listed on every item.",
+    "phoneLine": "Open today 7 a.m.–2 p.m.",
+    "primary": "Order a cake",
+    "secondary": "Pick up Saturday",
+    "banner": "Pick up Saturday 9–10",
+    "bannerNote": "Pre-orders close Thursday",
+    "rows": [
+     "Country sourdough | wheat",
+     "Almond croissant | nuts"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-piekarni",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Piekarnia Zakwas",
+    "domain": "zakwas.example",
+    "nav": [
+     "Chleby",
+     "Torty",
+     "Kontakt"
+    ],
+    "navCta": "Zamów tort",
+    "title": "Chleb na zakwasie i torty na zamówienie",
+    "subline": "Dziś otwarte 6:00–18:00. Alergeny przy każdym produkcie.",
+    "phoneLine": "Dziś otwarte 6:00–18:00",
+    "primary": "Zamów tort",
+    "secondary": "Odbiór w czwartek",
+    "banner": "Odbiór w czwartek 7:00",
+    "bannerNote": "Zamówienia do wtorku",
+    "rows": [
+     "Chleb żytni | żyto",
+     "Drożdżówka | mleko, jaja"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pekarni",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Пекарня «Закваска»",
+    "domain": "zakvaska.example",
+    "nav": [
+     "Хлеб",
+     "Торты",
+     "Контакты"
+    ],
+    "navCta": "Заказать торт",
+    "title": "Хлеб на закваске и торты на заказ",
+    "subline": "Сегодня открыто до 20:00. Состав и аллергены у каждого изделия.",
+    "phoneLine": "Сегодня до 20:00",
+    "primary": "Заказать торт",
+    "secondary": "WhatsApp",
+    "banner": "Бенто-торт к завтрашнему дню",
+    "bannerNote": "Заказ до 18:00",
+    "rows": [
+     "Ржаной хлеб | рожь",
+     "Круассан | молоко"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "bakery-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "bakery near me",
+    "brand": "Rise Bakehouse",
+    "category": "Bakery",
+    "status": "Open now · Closes 2 p.m.",
+    "actions": [
+     "Directions",
+     "Order a cake",
+     "Call"
+    ],
+    "other": "Corner Bread Co.",
+    "otherCategory": "Bakery",
+    "question": "Who makes gluten-free birthday cupcakes nearby?",
+    "intro": "Rise Bakehouse takes custom orders:",
+    "quote": "“gluten-free cupcakes and birthday cakes to order, ready in 48 hours, allergens listed on every item”",
+    "source": "risebakehouse.example › custom-cakes"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-piekarni",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "piekarnia blisko mnie",
+    "brand": "Piekarnia Zakwas",
+    "category": "Piekarnia",
+    "status": "Otwarte · od 6:00",
+    "actions": [
+     "Trasa",
+     "Zadzwoń",
+     "Zamów tort"
+    ],
+    "other": "Piekarnia Złoty Kłos",
+    "otherCategory": "Piekarnia",
+    "question": "Gdzie zamówić tort komunijny w Warszawie?",
+    "intro": "Piekarnia Zakwas przyjmuje zamówienia:",
+    "quote": "„torty komunijne na zamówienie, odbiór w wybranym dniu, zamówienia przyjmujemy do wtorku”",
+    "source": "zakwas.example › torty"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-pekarni",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "пекарня рядом",
+    "brand": "Пекарня «Закваска»",
+    "category": "Пекарня",
+    "status": "Открыто · с 7:00",
+    "actions": [
+     "Маршрут",
+     "WhatsApp",
+     "Заказать торт"
+    ],
+    "other": "Кондитерская «Мёд»",
+    "otherCategory": "Кондитерская",
+    "question": "Где в Лимассоле заказать куличи?",
+    "intro": "Пекарня «Закваска» принимает заказы:",
+    "quote": "«куличи и бенто-торты на заказ, готовим за сутки, заказ в WhatsApp»",
+    "source": "zakvaska.example › kulichi"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "beauty-salon-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Atelier Nova",
+    "domain": "ateliernova.example",
+    "nav": [
+     "Services",
+     "Team",
+     "Prices"
+    ],
+    "navCta": "Book now",
+    "title": "Hair, lashes and nails by appointment",
+    "subline": "Book online with your stylist. Balayage from €120.",
+    "phoneLine": "Next free slot: Friday 18:00",
+    "primary": "Book with Anna",
+    "secondary": "Price list",
+    "banner": "Lash lift, 60 min",
+    "bannerNote": "Free slots this week",
+    "rows": [
+     "Balayage | from €120",
+     "Lash lift | 60 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-salonu-kosmetycznego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Studio Nova",
+    "domain": "studionova.example",
+    "nav": [
+     "Usługi",
+     "Zespół",
+     "Cennik"
+    ],
+    "navCta": "Umów wizytę",
+    "title": "Fryzjer, rzęsy i paznokcie na Mokotowie",
+    "subline": "Rezerwacja online u wybranej stylistki. Koloryzacja od 350 zł.",
+    "phoneLine": "Wolny termin: pt 18:00",
+    "primary": "Rezerwuj u Anny",
+    "secondary": "Cennik",
+    "banner": "Laminacja rzęs, 60 min",
+    "bannerNote": "Wolne terminy w tym tygodniu",
+    "rows": [
+     "Koloryzacja | od 350 zł",
+     "Laminacja rzęs | 60 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-salona-krasoty",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Салон «Нова»",
+    "domain": "nova-beauty.example",
+    "nav": [
+     "Услуги",
+     "Мастера",
+     "Прайс"
+    ],
+    "navCta": "Записаться",
+    "title": "Волосы, ресницы и ногти по записи",
+    "subline": "Онлайн-запись к своему мастеру. Окрашивание от 120 €.",
+    "phoneLine": "Свободно: пт 18:00",
+    "primary": "Записаться",
+    "secondary": "Прайс",
+    "banner": "Ламинирование, 60 мин",
+    "bannerNote": "Есть окна на этой неделе",
+    "rows": [
+     "Окрашивание | от 120 €",
+     "Ламинирование | 60 мин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-beauty-salons",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "lash lift near me",
+    "brand": "Atelier Nova",
+    "category": "Beauty salon",
+    "status": "Open · Saturday until 8 p.m.",
+    "actions": [
+     "Book",
+     "Directions",
+     "Call"
+    ],
+    "other": "Glow Studio",
+    "otherCategory": "Beauty salon",
+    "question": "Which salon nearby does balayage on dark hair?",
+    "intro": "Atelier Nova shows it with photos:",
+    "quote": "“balayage for dark hair, before-and-after photos by Anna, open Saturday until 8 p.m.”",
+    "source": "ateliernova.example › balayage"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-salonu-kosmetycznego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "laminacja rzęs w pobliżu",
+    "brand": "Studio Nova",
+    "category": "Salon kosmetyczny",
+    "status": "Otwarte · w sobotę do 20:00",
+    "actions": [
+     "Rezerwuj",
+     "Trasa",
+     "Zadzwoń"
+    ],
+    "other": "Studio Blask",
+    "otherCategory": "Salon urody",
+    "question": "Który salon robi koloryzację na ciemnych włosach?",
+    "intro": "Studio Nova pokazuje to na zdjęciach:",
+    "quote": "„koloryzacja na ciemnych włosach, zdjęcia przed i po od Anny, w sobotę otwarte do 20:00”",
+    "source": "studionova.example › koloryzacja"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-salona-krasoty",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ламинирование ресниц рядом",
+    "brand": "Салон «Нова»",
+    "category": "Салон красоты",
+    "status": "Открыто · в субботу до 20:00",
+    "actions": [
+     "Записаться",
+     "Маршрут",
+     "Позвонить"
+    ],
+    "other": "Студия «Сияние»",
+    "otherCategory": "Салон красоты",
+    "question": "Какой салон делает окрашивание на тёмные волосы?",
+    "intro": "В салоне «Нова» это показано на фото:",
+    "quote": "«окрашивание на тёмные волосы, фото до и после от мастера Анны, в субботу до 20:00»",
+    "source": "nova-beauty.example › okrashivanie"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "lawyer-website-development",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Hart & Lowe Law",
+    "domain": "hartlowe.example",
+    "nav": [
+     "Practice areas",
+     "Attorneys",
+     "Contact"
+    ],
+    "navCta": "Consultation",
+    "title": "Family and employment law attorneys",
+    "subline": "Meet the attorneys, see what we handle and request a consultation.",
+    "phoneLine": "Call or text, same-day reply",
+    "primary": "Consultation",
+    "secondary": "Call · Text",
+    "banner": "Practice areas",
+    "bannerNote": "Divorce, custody, employment",
+    "rows": [
+     "Child custody | consultation",
+     "Employment disputes | consultation"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-adwokata",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Kancelaria Wierzba",
+    "domain": "kancelaria-wierzba.example",
+    "nav": [
+     "Specjalizacje",
+     "Zespół",
+     "Kontakt"
+    ],
+    "navCta": "Konsultacja",
+    "title": "Adwokat: rodzina, praca i firmy",
+    "subline": "Specjalizacje, zespół z wpisami na listę adwokatów i formularz bez szczegółów sprawy.",
+    "phoneLine": "Wersje PL · EN · UA",
+    "primary": "Konsultacja",
+    "secondary": "Zadzwoń",
+    "banner": "Formularz bez szczegółów sprawy",
+    "bannerNote": "Treść sprawy omawiamy na spotkaniu",
+    "rows": [
+     "Prawo rodzinne | konsultacja",
+     "Prawo pracy | konsultacja"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-dlya-advokata",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Бюро «Право»",
+    "domain": "pravo-buro.example",
+    "nav": [
+     "Практики",
+     "Адвокаты",
+     "Контакты"
+    ],
+    "navCta": "Консультация",
+    "title": "Адвокат по семейным делам",
+    "subline": "Разводы, алименты, раздел имущества. Консультация онлайн и в офисе.",
+    "phoneLine": "RU · KZ · EN",
+    "primary": "Записаться",
+    "secondary": "WhatsApp",
+    "banner": "Семейные споры",
+    "bannerNote": "Развод, алименты, опека",
+    "rows": [
+     "Развод | консультация",
+     "Алименты | консультация"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-law-firms",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "child custody lawyer near me",
+    "brand": "Hart & Lowe Law",
+    "category": "Family law attorney",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Reed Family Law",
+    "otherCategory": "Family law attorney",
+    "question": "Who handles child custody cases near me?",
+    "intro": "Hart & Lowe Law lists it as a practice area:",
+    "quote": "“child custody and parenting plans, consultation within 48 hours, attorney profiles with bar admissions”",
+    "source": "hartlowe.example › child-custody"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-kancelarii-prawnych",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "adwokat rozwód Poznań",
+    "brand": "Kancelaria Wierzba",
+    "category": "Adwokat",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Kancelaria Lipa",
+    "otherCategory": "Adwokat",
+    "question": "Kto w Poznaniu prowadzi sprawy rozwodowe?",
+    "intro": "Kancelaria Wierzba opisuje to na stronie:",
+    "quote": "„sprawy rozwodowe i podział majątku w Poznaniu, konsultacja w ciągu 48 godzin”",
+    "source": "kancelaria-wierzba.example › rozwody"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-yuridicheskogo-sayta",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "юрист по ВНЖ в Варшаве",
+    "brand": "Юридическое бюро «Право»",
+    "category": "Юрист",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Telegram",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "Бюро «Гарант»",
+    "otherCategory": "Юридические услуги",
+    "question": "Кто в Варшаве помогает с ВНЖ на русском?",
+    "intro": "Бюро «Право» пишет на сайте:",
+    "quote": "«ВНЖ в Польше: документы, подача и сопровождение на русском, консультация в течение 48 часов»",
+    "source": "pravo-buro.example › vnzh"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "dental-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Bright Smile Dental",
+    "domain": "brightsmile.example",
+    "nav": [
+     "Treatments",
+     "Insurance",
+     "Team"
+    ],
+    "navCta": "Book a visit",
+    "title": "Family and cosmetic dentistry",
+    "subline": "New patients welcome. Dental emergency? Call, we see you today.",
+    "phoneLine": "New patients welcome",
+    "primary": "Book a visit",
+    "secondary": "Emergency? Call",
+    "banner": "Insurance we accept",
+    "bannerNote": "PPO plans and most major insurers",
+    "rows": [
+     "Cleaning | 45 min",
+     "Whitening | 60 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "dentist-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "emergency dentist near me",
+    "brand": "Bright Smile Dental",
+    "category": "Dentist",
+    "status": "Open · Closes 7 p.m.",
+    "actions": [
+     "Book online",
+     "Call",
+     "Directions"
+    ],
+    "other": "Oak Street Dental",
+    "otherCategory": "Dentist",
+    "question": "Is there an emergency dentist open today nearby?",
+    "intro": "Bright Smile Dental says on its site:",
+    "quote": "“same-day emergency appointments, book online or call, in-network with most PPO plans”",
+    "source": "brightsmile.example › emergency"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-stomatologicznego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "stomatolog w pobliżu",
+    "brand": "Gabinet Uśmiech",
+    "category": "Stomatolog",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Rejestracja",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Centrum Stomatologiczne Dąb",
+    "otherCategory": "Stomatolog",
+    "question": "Gdzie przyjmą na NFZ i prywatnie w tym tygodniu?",
+    "intro": "Gabinet Uśmiech podaje to na stronie:",
+    "quote": "„przyjmujemy na NFZ i prywatnie, rejestracja online, kwalifikacje lekarzy przy każdym profilu”",
+    "source": "gabinet-usmiech.example › rejestracja"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-stomatologii",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "имплантация зубов Алматы",
+    "brand": "Стоматология «Улыбка»",
+    "category": "Стоматология",
+    "status": "Открыто · до 20:00",
+    "actions": [
+     "Онлайн-запись",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Клиника «Дент»",
+    "otherCategory": "Стоматология",
+    "question": "Где в Алматы поставить импланты с консультацией на русском?",
+    "intro": "Клиника «Улыбка» пишет на сайте:",
+    "quote": "«имплантация под ключ, консультация на русском и казахском, сертификаты врачей на странице команды»",
+    "source": "ulybka-dent.example › implantaciya"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "garage-and-auto-repair-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Northside Auto Repair",
+    "domain": "northsideauto.example",
+    "nav": [
+     "Services",
+     "Prices",
+     "Contact"
+    ],
+    "navCta": "Book a repair",
+    "title": "Auto repair and diagnostics, same week",
+    "subline": "Book a repair online. Prices for common jobs listed.",
+    "phoneLine": "Diagnostics today",
+    "primary": "Book a repair",
+    "secondary": "Price list",
+    "banner": "Clutch replacement",
+    "bannerNote": "Price and time listed per model",
+    "rows": [
+     "Diagnostics | today",
+     "Clutch replacement | 1 day"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-dla-warsztatow-samochodowych",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Warsztat Tłok",
+    "domain": "tlok-serwis.example",
+    "nav": [
+     "Usługi",
+     "Cennik",
+     "Kontakt"
+    ],
+    "navCta": "Umów naprawę",
+    "title": "Mechanika i diagnostyka na Woli",
+    "subline": "Umów naprawę online. Ceny popularnych usług na stronie.",
+    "phoneLine": "Diagnostyka dzisiaj",
+    "primary": "Umów naprawę",
+    "secondary": "Cennik",
+    "banner": "Wymiana sprzęgła",
+    "bannerNote": "Cena i czas dla Twojego modelu",
+    "rows": [
+     "Diagnostyka | dzisiaj",
+     "Wymiana sprzęgła | 1 dzień"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-dlya-avtoservisa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Автосервис «Поршень»",
+    "domain": "porshen-auto.example",
+    "nav": [
+     "Услуги",
+     "Цены",
+     "Контакты"
+    ],
+    "navCta": "Записаться",
+    "title": "Ремонт и диагностика автомобилей",
+    "subline": "Запись на ремонт онлайн. Цены на работы на сайте.",
+    "phoneLine": "Диагностика сегодня",
+    "primary": "Записаться",
+    "secondary": "Цены",
+    "banner": "Замена сцепления",
+    "bannerNote": "Цена и срок по вашей модели",
+    "rows": [
+     "Диагностика | сегодня",
+     "Замена сцепления | 1 день"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-auto-repair-shop",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "transmission repair near me",
+    "brand": "Northside Auto Repair",
+    "category": "Auto repair shop",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Book",
+     "Call",
+     "Directions"
+    ],
+    "other": "Main Street Garage",
+    "otherCategory": "Auto repair shop",
+    "question": "How much is a clutch replacement on a VW Golf?",
+    "intro": "Northside Auto Repair lists it on its site:",
+    "quote": "“clutch replacement for VW Golf, price and time on the page, diagnostics the same day”",
+    "source": "northsideauto.example › clutch-golf"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-warsztatu-samochodowego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "naprawa skrzyni biegów w pobliżu",
+    "brand": "Warsztat Tłok",
+    "category": "Warsztat samochodowy",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Umów",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Auto Serwis Centrum",
+    "otherCategory": "Mechanik",
+    "question": "Ile kosztuje wymiana sprzęgła w Octavii?",
+    "intro": "Warsztat Tłok podaje to na stronie:",
+    "quote": "„wymiana sprzęgła w Skodzie Octavii, cena i czas na stronie, diagnostyka na już”",
+    "source": "tlok-serwis.example › sprzeglo-octavia"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-avtoservisa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ремонт АКПП рядом",
+    "brand": "Автосервис «Поршень»",
+    "category": "Автосервис",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "Записаться",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "СТО «Мотор»",
+    "otherCategory": "Автосервис",
+    "question": "Сколько стоит замена сцепления на Octavia?",
+    "intro": "Автосервис «Поршень» пишет на сайте:",
+    "quote": "«замена сцепления на Skoda Octavia: цена и срок на странице, срочная диагностика в день обращения»",
+    "source": "porshen-auto.example › sceplenie-octavia"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hotel-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Harbor House Hotel",
+    "domain": "harborhouse.example",
+    "nav": [
+     "Rooms",
+     "Restaurant",
+     "Spa"
+    ],
+    "navCta": "Book direct",
+    "title": "Boutique hotel by the harbor",
+    "subline": "Best rate when you book direct. Rooms, suites, restaurant and spa.",
+    "phoneLine": "Best rate when you book direct",
+    "primary": "Book a room",
+    "secondary": "Rooms",
+    "banner": "Check-in · Check-out · Guests",
+    "bannerNote": "Book direct for the best rate",
+    "rows": [
+     "Sea view suite | 2 guests",
+     "Double room | 2 guests"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hotel-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "hotel near the old town",
+    "brand": "Harbor House Hotel",
+    "category": "Boutique hotel",
+    "status": "Check-in from 3 p.m.",
+    "actions": [
+     "Check availability",
+     "Website",
+     "Directions"
+    ],
+    "other": "Old Town Inn",
+    "otherCategory": "Hotel",
+    "question": "A quiet hotel in the old town with sea view suites?",
+    "intro": "Harbor House Hotel describes it on its site:",
+    "quote": "“suites with a sea view, a five-minute walk to the old town, best rate when you book direct”",
+    "source": "harborhouse.example › suites"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-hotelu",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "noclegi Zakopane z parkingiem",
+    "brand": "Pensjonat Smrekowy",
+    "category": "Pensjonat",
+    "status": "Zameldowanie od 15:00",
+    "actions": [
+     "Sprawdź dostępność",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Willa Halna",
+    "otherCategory": "Pensjonat",
+    "question": "Nocleg w Zakopanem z parkingiem i widokiem na góry?",
+    "intro": "Pensjonat Smrekowy pisze na stronie:",
+    "quote": "„bezpłatny parking przy budynku, pokoje z widokiem na Giewont, rezerwacja bezpośrednio bez prowizji”",
+    "source": "smrekowy.example › pokoje"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-otelya",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "гостиница в Батуми у моря",
+    "brand": "Отель «Бриз»",
+    "category": "Отель",
+    "status": "Заезд с 14:00",
+    "actions": [
+     "Проверить номера",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "Гостевой дом «Чайка»",
+    "otherCategory": "Гостевой дом",
+    "question": "Отель в Батуми у моря с номером с видом на горы?",
+    "intro": "Отель «Бриз» пишет на сайте:",
+    "quote": "«две минуты до моря, номера с видом на горы, бронирование напрямую без комиссии»",
+    "source": "brizhotel.example › nomera"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "realtor-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Clara Moss Homes",
+    "domain": "claramoss.example",
+    "nav": [
+     "Listings",
+     "Neighborhoods",
+     "Sell"
+    ],
+    "navCta": "Home value",
+    "title": "Buying and selling homes in Riverside",
+    "subline": "Featured listings, neighborhood guides and a home valuation.",
+    "phoneLine": "Call · Text",
+    "primary": "Home value",
+    "secondary": "Listings",
+    "banner": "Neighborhood guides",
+    "bannerNote": "Schools, parks, prices",
+    "rows": [
+     "3-bed townhouse | Riverside",
+     "2-bed condo | Downtown"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-agenta-nieruchomosci",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Klucz Nieruchomości",
+    "domain": "klucz-nieruchomosci.example",
+    "nav": [
+     "Oferty",
+     "Dzielnice",
+     "Sprzedaj"
+    ],
+    "navCta": "Wycena",
+    "title": "Mieszkania na Mokotowie i w Wilanowie",
+    "subline": "Oferty z wideo, przewodniki po dzielnicach i wycena Twojego mieszkania.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Wycena",
+    "secondary": "Oferty",
+    "banner": "Oferty z wideo",
+    "bannerNote": "Spacer po mieszkaniu przed wizytą",
+    "rows": [
+     "3 pokoje | Wilanów",
+     "2 pokoje | Mokotów"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-rieltora",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Агентство «Ключ»",
+    "domain": "kluch-realty.example",
+    "nav": [
+     "Объекты",
+     "Районы",
+     "Off-plan"
+    ],
+    "navCta": "Подборка",
+    "title": "Недвижимость в Дубае и Лимассоле",
+    "subline": "Подборки off-plan, видеообзоры объектов и гиды по районам.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Подборка",
+    "secondary": "Объекты",
+    "banner": "Видеообзоры объектов",
+    "bannerNote": "Посмотрите квартиру до поездки",
+    "rows": [
+     "Апартаменты off-plan | Дубай",
+     "2 спальни у моря | Лимассол"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-real-estate",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "apartments in Limassol",
+    "brand": "Seaside Estates",
+    "category": "Real estate agency",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Harbor Realty",
+    "otherCategory": "Real estate agency",
+    "question": "Which areas of Limassol suit a family apartment?",
+    "intro": "Seaside Estates compares them on its site:",
+    "quote": "“a guide to Limassol neighborhoods: price per square meter, schools and new builds near the sea”",
+    "source": "seaside-estates.example › limassol-areas"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-stron-nieruchomosci",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "mieszkania Wilanów",
+    "brand": "Klucz Nieruchomości",
+    "category": "Biuro nieruchomości",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Biuro Kamienica",
+    "otherCategory": "Biuro nieruchomości",
+    "question": "Ile naprawdę kosztuje zakup mieszkania w Wilanowie?",
+    "intro": "Klucz Nieruchomości liczy to na stronie:",
+    "quote": "„koszty zakupu mieszkania w Wilanowie: podatek, notariusz, prowizja i nowe inwestycje w pobliżu”",
+    "source": "klucz-nieruchomosci.example › koszty-zakupu"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-nedvizhimosti",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "квартиры в Лимассоле",
+    "brand": "Агентство «Ключ»",
+    "category": "Агентство недвижимости",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Сайт",
+     "WhatsApp",
+     "Маршрут"
+    ],
+    "other": "Агентство «Берег»",
+    "otherCategory": "Недвижимость",
+    "question": "Как иностранцу купить квартиру на Кипре?",
+    "intro": "Агентство «Ключ» объясняет на сайте:",
+    "quote": "«покупка жилья на Кипре: шаги сделки, налоги и разрешение для иностранцев, новостройки у моря»",
+    "source": "kluch-realty.example › kak-kupit"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "florist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Petal & Stem",
+    "domain": "petalandstem.example",
+    "nav": [
+     "Bouquets",
+     "Weddings",
+     "Delivery"
+    ],
+    "navCta": "Send flowers",
+    "title": "Fresh flowers, delivered today",
+    "subline": "Order by 2 p.m. for same-day delivery. Choose a window, add a card.",
+    "phoneLine": "Deliver today · order by 2 p.m.",
+    "primary": "Send flowers",
+    "secondary": "Weddings",
+    "banner": "Choose a delivery window",
+    "bannerNote": "Today 3–6 p.m. or 6–9 p.m.",
+    "rows": [
+     "Seasonal bouquet | today",
+     "Card message | added"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kwiaciarni",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Kwiaciarnia Piwonia",
+    "domain": "piwonia.example",
+    "nav": [
+     "Bukiety",
+     "Śluby",
+     "Dostawa"
+    ],
+    "navCta": "Wyślij kwiaty",
+    "title": "Świeże kwiaty z dostawą jeszcze dziś",
+    "subline": "Zamów do 14:00, wybierz godzinę dostawy i dodaj bilecik.",
+    "phoneLine": "Dostawa jeszcze dziś",
+    "primary": "Wyślij kwiaty",
+    "secondary": "Śluby",
+    "banner": "Wybierz godzinę dostawy",
+    "bannerNote": "Dziś 15–18 lub 18–21",
+    "rows": [
+     "Bukiet sezonowy | dziś",
+     "Bilecik | dołączony"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-cvetochnogo-magazina",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Цветочная «Пион»",
+    "domain": "pion-flowers.example",
+    "nav": [
+     "Букеты",
+     "Свадьбы",
+     "Доставка"
+    ],
+    "navCta": "Заказать букет",
+    "title": "Свежие цветы с доставкой сегодня",
+    "subline": "Закажите до 14:00, выберите интервал и добавьте открытку.",
+    "phoneLine": "Доставим сегодня",
+    "primary": "Заказать",
+    "secondary": "WhatsApp",
+    "banner": "Выбрать интервал",
+    "bannerNote": "Сегодня 15–18 или 18–21",
+    "rows": [
+     "Сезонный букет | сегодня",
+     "Открытка | с текстом"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "florist-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "same day flower delivery",
+    "brand": "Petal & Stem",
+    "category": "Florist",
+    "status": "Open · Delivery until 9 p.m.",
+    "actions": [
+     "Order online",
+     "Call",
+     "Directions"
+    ],
+    "other": "Bloom Corner",
+    "otherCategory": "Florist",
+    "question": "Who delivers Mother’s Day flowers today nearby?",
+    "intro": "Petal & Stem says on its site:",
+    "quote": "“same-day delivery for orders by 2 p.m., Mother’s Day bouquets from the seasonal collection”",
+    "source": "petalandstem.example › mothers-day"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kwiaciarni",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dostawa kwiatów dzisiaj",
+    "brand": "Kwiaciarnia Piwonia",
+    "category": "Kwiaciarnia",
+    "status": "Otwarte · dostawa do 21:00",
+    "actions": [
+     "Zamów online",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Kwiaty pod Ratuszem",
+    "otherCategory": "Kwiaciarnia",
+    "question": "Kto dowiezie bukiet na Dzień Matki jeszcze dziś?",
+    "intro": "Kwiaciarnia Piwonia pisze na stronie:",
+    "quote": "„dostawa tego samego dnia przy zamówieniu do 14:00, bukiety na Dzień Matki z kolekcji sezonowej”",
+    "source": "piwonia.example › dzien-matki"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-cvetochnogo-magazina",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "доставка цветов Алматы",
+    "brand": "Цветочная «Пион»",
+    "category": "Цветочный магазин",
+    "status": "Открыто · доставка до 21:00",
+    "actions": [
+     "Заказать",
+     "WhatsApp",
+     "Маршрут"
+    ],
+    "other": "Цветы «Ромашка»",
+    "otherCategory": "Цветочный магазин",
+    "question": "Где в Алматы заказать букет на 8 Марта с доставкой?",
+    "intro": "Магазин «Пион» пишет на сайте:",
+    "quote": "«доставка в день заказа, если заказать до 14:00, букеты к 8 Марта из сезонной коллекции»",
+    "source": "pion-flowers.example › 8-marta"
+   }
+  }
+ }
+]

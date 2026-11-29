@@ -64,7 +64,7 @@ const TERM_MAX_CHARS = 60;
 const PRICE_ITEM = /^(.+?)\s+[—–-]\s+(.+?):\s+(.+?)\.?$/;
 const CURRENCY = /(zł|PLN|€|EUR|\$|USD|₽)/;
 
-function plainText(node: any): string {
+export function plainText(node: any): string {
   return Array.isArray(node?.children)
     ? node.children.filter((c: any) => typeof c.text === "string").map((c: any) => c.text).join("")
     : "";
@@ -105,7 +105,7 @@ function asPriceRow(node: any): PriceRow | null {
 
 // Prepare one chapter's body: price lists become a "chapterPrices" node,
 // list items get their term bolded, a short first paragraph is marked as lead.
-function prepare(body: any[]): any[] {
+export function prepare(body: any[]): any[] {
   const out: any[] = [];
   let i = 0;
   let leadDone = false;
@@ -141,7 +141,7 @@ function prepare(body: any[]): any[] {
   return out;
 }
 
-function componentsFor(lang: string): PortableTextComponents {
+export function componentsFor(lang: string): PortableTextComponents {
   return {
     ...RichText,
     types: {

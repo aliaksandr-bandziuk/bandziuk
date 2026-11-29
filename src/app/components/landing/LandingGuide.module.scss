@@ -1,0 +1,166 @@
+// Industry landing guide (2026-11-29). Mockup: cro-proto/text7.html #guide.
+// The chapter body inside reuses ChaptersTextContent's renderers (lists,
+// price rows, snippets); this file only sets the article column and the rail.
+.guide {
+  padding: 72px 0;
+  background: var(--bg-surface);
+
+  @media screen and (min-width: 768px) {
+    padding: 120px 0;
+  }
+}
+
+// A second text block on the page (no price card): the page ground, so it does
+// not merge with the main guide's surface band.
+.plain {
+  background: none;
+}
+
+.grid {
+  display: grid;
+
+  @media screen and (min-width: 1024px) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+.text {
+  min-width: 0;
+
+  @media screen and (min-width: 1024px) {
+    grid-column: 1 / span 7;
+  }
+}
+
+.chapter {
+  & + & {
+    margin-top: 72px;
+
+    @media screen and (min-width: 768px) {
+      margin-top: 88px;
+    }
+  }
+
+  // A long read at 7/12 runs a little smaller than the service chapters.
+  // The first paragraph of a chapter (marked "lead" by prepare()) stays
+  // larger and white: the sentence an assistant would quote.
+  p:not([class*="lead"]) {
+    @media screen and (min-width: 768px) {
+      font-size: 17.5px;
+      line-height: 1.75;
+    }
+  }
+
+  p[class*="lead"] {
+    @media screen and (min-width: 768px) {
+      font-size: 20px;
+      line-height: 1.6;
+    }
+  }
+
+  li {
+    @media screen and (min-width: 768px) {
+      font-size: 17px;
+      line-height: 1.65;
+    }
+  }
+
+  a {
+    color: var(--text-primary);
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 138, 60, 0.6);
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.2s ease;
+
+    &:hover {
+      text-decoration-color: var(--accent);
+    }
+  }
+}
+
+.h2 {
+  margin: 0 0 22px;
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 1.4rem + 1vw, 34px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.rail {
+  display: none;
+
+  @media screen and (min-width: 1024px) {
+    display: block;
+    grid-column: 9 / span 4;
+  }
+}
+
+.card {
+  position: sticky;
+  top: 110px;
+  padding: 28px;
+  border-radius: 20px;
+  background: var(--bg-base);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.055),
+    0 28px 64px -32px rgba(0, 0, 0, 0.9);
+}
+
+.cardTitle {
+  margin: 0 0 18px;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.prices {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 22px;
+
+  div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 14px;
+    line-height: 1.35;
+    color: var(--text-secondary);
+  }
+
+  b {
+    flex: none;
+    font-family: var(--font-heading);
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    color: var(--text-primary);
+  }
+
+  .priceHl b {
+    color: var(--accent);
+  }
+}
+
+.note {
+  margin: 0 0 20px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.buttons {
+  display: grid;
+  gap: 10px;
+
+  > * {
+    width: 100%;
+    justify-content: center;
+  }
+}

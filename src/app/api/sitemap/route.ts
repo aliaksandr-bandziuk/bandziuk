@@ -46,6 +46,14 @@ type SitemapPage = {
  * прочитана один раз и больше не перечитывалась (в Search Console: last read
  * 14.09.2025, discovered 27 при 415 URL в файле).
  */
+/**
+ * When the current page design went live (service pages: chapters and
+ * snippets, 27–29.11.2026; industry landings: their own composition,
+ * 29.11.2026). Raise it with the next redesign that changes pages without
+ * touching their documents; never set it in the future.
+ */
+const REDESIGN_LIVE = "2026-11-29T00:00:00Z";
+
 async function buildLastmodMap(): Promise<{ map: Map<string, string>; newest: string }> {
   type Row = {
     lang?: string;
@@ -53,6 +61,7 @@ async function buildLastmodMap(): Promise<{ map: Map<string, string>; newest: st
     slugPl?: string;
     slugRu?: string;
     updated: string;
+    redesigned?: boolean;
   };
   const rows: Row[] = await client.fetch(
     groq`*[_type in ["singlepage", "blog", "portfolio"] && noIndex != true]{
@@ -60,7 +69,8 @@ async function buildLastmodMap(): Promise<{ map: Map<string, string>; newest: st
       "slugEn": slug.en.current,
       "slugPl": slug.pl.current,
       "slugRu": slug.ru.current,
-      "updated": _updatedAt
+      "updated": _updatedAt,
+      "redesigned": _type == "singlepage" && (pageType == "service" || heroLayout == "landing")
     }`,
     {},
     { next: { revalidate: 60 } },
@@ -70,6 +80,10 @@ async function buildLastmodMap(): Promise<{ map: Map<string, string>; newest: st
   let newest = "";
   for (const r of rows) {
     if (!r.updated) continue;
+    // A redesign is a change to the page even when its document was not
+    // edited: the page's date never goes below the date the new design went
+    // live, so search engines re-read it.
+    if (r.redesigned && r.updated < REDESIGN_LIVE) r.updated = REDESIGN_LIVE;
     if (r.updated > newest) newest = r.updated;
     const slug =
       r.lang === "pl" ? r.slugPl : r.lang === "ru" ? r.slugRu : r.slugEn;

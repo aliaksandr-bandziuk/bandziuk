@@ -582,3 +582,74 @@
     padding: 0;
   }
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Industry landing (variant "landing", 2026-11-29, mockup cro-proto/text7.html
+// #get): what the package includes as two columns of rows closed by a
+// hairline, the icon bare in the accent colour. No cards (the service pages
+// use tiles), no eyebrow, no prices here.
+// ─────────────────────────────────────────────────────────────────────────────
+.landing {
+  .title {
+    max-width: 24ch;
+    font-size: clamp(30px, 2rem + 1.2vw, 44px);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin-bottom: 24px;
+
+    @media screen and (min-width: 768px) {
+      margin-bottom: 56px;
+    }
+  }
+
+  .list {
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+
+    @media screen and (min-width: 768px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 72px;
+    }
+  }
+
+  .item,
+  .item:last-child {
+    gap: 16px;
+    margin: 0;
+    padding: 22px 0;
+    border: 0;
+    box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+
+    @media screen and (min-width: 768px) {
+      padding: 26px 0;
+    }
+  }
+
+  .icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 0;
+    background: none;
+    justify-content: flex-start;
+  }
+
+  .itemTitle {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.3;
+
+    @media screen and (min-width: 768px) {
+      font-size: 20px;
+    }
+  }
+
+  .itemLine {
+    font-size: 15px;
+
+    @media screen and (min-width: 768px) {
+      font-size: 15.5px;
+    }
+  }
+}

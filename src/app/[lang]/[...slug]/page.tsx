@@ -83,6 +83,10 @@ import QuoteFormBlock from "@/app/components/blocks/QuoteFormBlock/QuoteFormBloc
 import GuideTextContent from "@/app/components/blocks/GuideTextContent/GuideTextContent";
 import ChaptersTextContent from "@/app/components/blocks/ChaptersTextContent/ChaptersTextContent";
 import LandingHero from "@/app/components/blocks/LandingHero/LandingHero";
+import LandingGlance, { type LandingAuthor, type LandingPrice } from "@/app/components/landing/LandingGlance";
+import LandingGuide from "@/app/components/landing/LandingGuide";
+import LandingFaq from "@/app/components/landing/LandingFaq";
+import LandingRelated, { type RelatedLink } from "@/app/components/landing/LandingRelated";
 
 type Props = {
   params: Promise<{
@@ -290,6 +294,86 @@ const SinglePage = async (props: Props) => {
     slug.length > 1 ? await getPageTitlesByLang(lang) : undefined;
 
   const allBlocks = page.contentBlocks || [];
+
+  // Industry landings (pageType "page" with the landing hero, 2026-11-29) get
+  // their own composition: hero → short answer → package → portfolio → quote →
+  // guide as a long read with a pinned price card → FAQ → related services.
+  // Mockup: cro-proto/text7.html. Service pages and other pages are untouched.
+  const landing = page.pageType === "page" && page.heroLayout === "landing";
+  const h2Of = (b: any) =>
+    (b?.content || []).filter((n: any) => n?._type === "block" && n.style === "h2").length;
+  const guideBlock: any = landing
+    ? (allBlocks.find((b: any) => b._type === "textContent" && b.layout === "guide") ??
+      allBlocks
+        .filter((b: any) => b._type === "textContent" && h2Of(b) >= 2)
+        .sort((x: any, y: any) => h2Of(y) - h2Of(x))[0])
+    : undefined;
+  const guideContent: any[] = Array.isArray(guideBlock?.content) ? guideBlock.content : [];
+  const firstH2At = guideContent.findIndex((n: any) => n?._type === "block" && n.style === "h2");
+  const guideIntro = firstH2At > 0 ? guideContent.slice(0, firstH2At) : [];
+  const guideRest = firstH2At > 0 ? guideContent.slice(firstH2At) : guideContent;
+  // Website and design landings show the work right after the short answer:
+  // people searching "cafe website design" judge by examples first, the price
+  // is already on screen two. SEO landings keep the package first — their
+  // portfolio shows sites, not rankings (owner, 2026-11-29).
+  const seoLanding =
+    landing && (page.heroVisual === "serp" || /seo|pozycjon|продвиж/i.test(`${page.title} ${fullPath}`));
+  const landingBlocks: typeof allBlocks = (() => {
+    if (!landing || seoLanding) return allBlocks;
+    const pi = allBlocks.findIndex((b: any) => b._type === "portfolioPickBlock");
+    const oi = allBlocks.findIndex((b: any) => b._type === "offerListBlock");
+    if (pi < 0 || oi < 0 || pi < oi) return allBlocks;
+    const out = allBlocks.filter((_, i) => i !== pi);
+    out.splice(oi, 0, allBlocks[pi]);
+    return out;
+  })();
+  const faqIndex = landingBlocks.findIndex((b: any) => b._type === "faqBlock");
+  const landingPrices: LandingPrice[] =
+    ((allBlocks.find((b: any) => b._type === "offerListBlock") as any)?.prices ?? []) as LandingPrice[];
+  const landingAuthor: LandingAuthor = landing
+    ? await client.fetch(
+        groq`coalesce(*[_type == "author" && language == $lang][0], *[_type == "author"][0]){ name, role, photo }`,
+        { lang },
+      )
+    : null;
+  // Related services: the internal pages the landing's own text links to, in
+  // the order they appear, up to four, with their title and a short line.
+  let landingRelated: RelatedLink[] = [];
+  if (landing) {
+    const own = `/${lang === "en" ? "" : `${lang}/`}${fullPath}`;
+    const hrefs: string[] = [];
+    for (const b of allBlocks as any[]) {
+      if (b._type !== "textContent") continue;
+      for (const n of b.content || []) {
+        for (const m of n?.markDefs || []) {
+          const h = typeof m?.href === "string" ? m.href.split("#")[0].replace(/\/$/, "") : "";
+          if (h.startsWith("/") && h !== own && !hrefs.includes(h)) hrefs.push(h);
+        }
+      }
+    }
+    const slugs = hrefs.map((h) => h.split("/").pop() as string).filter(Boolean);
+    if (slugs.length) {
+      const docs: { title?: string; slug?: string; excerpt?: string }[] = await client.fetch(
+        groq`*[_type == "singlepage" && language == $lang && slug[$lang].current in $slugs && !(_id in path("drafts.**"))]{ title, "slug": slug[$lang].current, excerpt }`,
+        { lang, slugs },
+      );
+      // The card's line: the excerpt's first clause (up to a colon or a dash),
+      // else its first sentence when short; never a cut-off with an ellipsis.
+      const shortLine = (t?: string) => {
+        const first = ((t || "").split(/(?<=[.!?])\s/)[0] || "").trim();
+        const clause = first.split(/:\s|\s[—–]\s/)[0].replace(/[.!?]$/, "");
+        if (clause.length <= 100) return clause;
+        return first.length <= 110 ? first.replace(/[.!?]$/, "") : "";
+      };
+      landingRelated = hrefs
+        .map((h): RelatedLink | null => {
+          const d = docs.find((x) => x.slug === h.split("/").pop());
+          return d?.title ? { href: h, title: d.title, text: shortLine(d.excerpt) } : null;
+        })
+        .filter((x): x is RelatedLink => x !== null)
+        .slice(0, 4);
+    }
+  }
   const sdBlocks = allBlocks.filter(
     (
       b,
@@ -368,6 +452,14 @@ const SinglePage = async (props: Props) => {
     switch (block._type) {
       case "textContent": {
         const text = block as TextContent;
+        if (landing && guideBlock && block._key === guideBlock._key) {
+          return <LandingGuide key={block._key} lang={lang} title={page.title} content={guideRest} prices={landingPrices} />;
+        }
+        // Other texts with headings on a landing read the same way, without
+        // a second price card.
+        if (landing && h2Of(block) >= 1) {
+          return <LandingGuide key={block._key} lang={lang} title={page.title} content={text.content as any[]} prices={[]} withRail={false} />;
+        }
         // Service pages (stage 2, 2026-11-28): every text with an H2 reads as
         // chapters — heading pinned on the left, text on the right, snippets
         // inside — unless the block is set to "default", so a page never mixes
@@ -401,7 +493,7 @@ const SinglePage = async (props: Props) => {
         return <TextContentComponent key={block._key} block={text} />;
       }
       case "offerListBlock":
-        return <OfferListBlock key={block._key} block={block} />;
+        return <OfferListBlock key={block._key} block={block} variant={landing ? "landing" : undefined} />;
       case "portfolioPickBlock":
         return <PortfolioPickBlock key={block._key} block={block} lang={lang} />;
       case "pricePickerBlock":
@@ -553,6 +645,14 @@ const SinglePage = async (props: Props) => {
       // внутри renderContentBlock
       case "faqBlock": {
         const fb = block as FaqBlock;
+        if (landing) {
+          return (
+            <React.Fragment key={fb._key}>
+              <LandingFaq lang={lang} title={fb.title} faq={fb.faq} />
+              <LandingRelated lang={lang} title={page.title} links={landingRelated} />
+            </React.Fragment>
+          );
+        }
 
         // Собираем структуру, которую ждёт FaqHomepage
         const faqSection: FaqSection = {
@@ -616,7 +716,7 @@ const SinglePage = async (props: Props) => {
     <>
       <Header params={params} translations={translations} />
       <StructuredData {...structuredDataProps} />
-      <main className="singlepage" data-page-type={page.pageType}>
+      <main className="singlepage" data-page-type={landing ? "landing" : page.pageType}>
         {isLandingHero && (
           <LandingHero
             title={page.title}
@@ -630,7 +730,18 @@ const SinglePage = async (props: Props) => {
             visual={page.heroVisual}
             answer={page.heroAnswer}
             screen={page.heroScreen}
+            site={page.heroSite}
+            serp={page.heroSerp}
             photo={page.heroPhoto}
+          />
+        )}
+        {landing && (
+          <LandingGlance
+            lang={lang}
+            title={page.title}
+            intro={guideIntro}
+            prices={landingPrices}
+            author={landingAuthor}
           />
         )}
         {hasHero && (
@@ -653,7 +764,7 @@ const SinglePage = async (props: Props) => {
             variant={page.parentPage ? "compact" : "default"}
           />
         )}
-        {allBlocks.map((block, index) => {
+        {(landing ? landingBlocks : allBlocks).map((block, index) => {
           // "Proof" sections get a surface band so long pages read as
           // chapters — same treatment landingCtaBlock already has.
           // A block may override the band for its type. The default rhythm
@@ -665,7 +776,27 @@ const SinglePage = async (props: Props) => {
           // starting a new one, so the two do not get a full section gap
           // between them.
           const tightTop = (block as { tightTop?: boolean }).tightTop === true;
-          const isBanded = banded === undefined ? WRAPPER_BANDED_TYPES.has(block._type) : banded;
+          // Landings: the guide and the FAQ (with related services) draw their
+          // own sections; the rest alternate grounds as in the mockup.
+          // The closing «Order … what to send me» text after the FAQ is dropped
+          // on landings: the site-wide contact section with its form follows.
+          if (landing && index > faqIndex && faqIndex >= 0 && block._type === "textContent" && h2Of(block) <= 1) {
+            return null;
+          }
+          const ownsSection =
+            landing &&
+            ((guideBlock && block._key === guideBlock._key) ||
+              block._type === "faqBlock" ||
+              (block._type === "textContent" && h2Of(block) >= 1));
+          if (ownsSection) return renderContentBlock(block);
+          // Grounds alternate after the short answer (surface): portfolio or
+          // package second on the page ground, then the other on the surface.
+          const landingBand: Record<string, boolean> = seoLanding
+            ? { offerListBlock: false, portfolioPickBlock: true, quoteFormBlock: false }
+            : { portfolioPickBlock: false, offerListBlock: true, quoteFormBlock: false };
+          const isBanded = landing && block._type in landingBand
+            ? landingBand[block._type]
+            : banded === undefined ? WRAPPER_BANDED_TYPES.has(block._type) : banded;
           const isSelfBanded = SELF_BANDED_TYPES.has(block._type);
           const isFirstSelfBanded =
             index === 0 && firstBlockIsSelfBanded && isSelfBanded;

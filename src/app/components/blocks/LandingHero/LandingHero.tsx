@@ -6,7 +6,7 @@ import Breadcrumbs from "../../layout/Breadcrumbs/Breadcrumbs";
 import Image from "next/image";
 import { urlFor } from "@/sanity/sanity.client";
 import type { ImageAlt } from "@/types/common";
-import type { HeroAnswer, HeroScreen } from "@/types/singlepage";
+import type { HeroAnswer, HeroScreen, HeroSite, HeroSerp } from "@/types/singlepage";
 import { Fragment } from "react";
 
 type Props = {
@@ -21,7 +21,11 @@ type Props = {
   /** Up to 4 numbered labels beside the phone sketch (desktop only). */
   phonePoints?: string[] | null;
   /** Right side on desktop: the phone sketch (default), a photo, or an assistant's answer. */
-  visual?: "phone" | "photo" | "answer" | "screen" | null;
+  visual?: "phone" | "photo" | "answer" | "screen" | "site" | "serp" | null;
+  /** Used when visual = "site" (industry landings). */
+  site?: HeroSite | null;
+  /** Used when visual = "serp" (industry SEO landings). */
+  serp?: HeroSerp | null;
   /** Used when visual = "screen": the example first screen inside the phone. */
   screen?: HeroScreen | null;
   /** Used when visual = "answer". */
@@ -58,6 +62,8 @@ const LandingHero: FC<Props> = ({
   photo,
   answer,
   screen,
+  site,
+  serp,
 }) => {
   // GROQ returns null (not undefined) for fields a document does not have, so
   // destructuring defaults would not apply — normalise here.
@@ -66,6 +72,8 @@ const LandingHero: FC<Props> = ({
   const showPhoto = (visual ?? "phone") === "photo" && Boolean(photo?.asset);
   const showAnswer = visual === "answer" && Boolean(answer?.answer);
   const showScreen = visual === "screen" && Boolean(screen?.title);
+  const showSite = visual === "site" && Boolean(site?.title);
+  const showSerp = visual === "serp" && Boolean(serp?.query);
   // *asterisks* in the answer mark the decisive words.
   const marked = (text: string) =>
     text.split(/(\*[^*]+\*)/g).map((part, i) =>
@@ -201,7 +209,154 @@ const LandingHero: FC<Props> = ({
           </div>
         )}
 
-        {!showPhoto && !showAnswer && !showScreen && points.length > 0 && (
+        {showSite && site && (
+          // Industry landing (2026-11-29, mockup cro-proto/text7.html): the
+          // example business's own site, in a browser and on a phone. No
+          // labels: the screens show what the page promises.
+          <div className={styles.work} aria-hidden="true">
+            <div className={styles.siteBrowser}>
+              <div className={styles.siteBar}>
+                <span className={styles.siteDots}>
+                  <i />
+                  <i />
+                  <i />
+                </span>
+                <span className={styles.siteUrl}>{site.domain}</span>
+              </div>
+              <div className={styles.sitePage}>
+                <div className={styles.siteNav}>
+                  <span className={styles.siteMark}>
+                    <i />
+                    {site.brand}
+                  </span>
+                  <span className={styles.siteLinks}>
+                    {(site.nav ?? []).map((n) => (
+                      <span key={n}>{n}</span>
+                    ))}
+                    {site.navCta && <b>{site.navCta}</b>}
+                  </span>
+                </div>
+                <div className={styles.siteHero}>
+                  <div>
+                    <span className={styles.siteTitle}>{site.title}</span>
+                    {site.subline && <span className={styles.siteSub}>{site.subline}</span>}
+                    <span className={styles.siteBtns}>
+                      {site.primary && <span>{site.primary}</span>}
+                      {site.secondary && <span>{site.secondary}</span>}
+                    </span>
+                  </div>
+                  <span className={styles.sitePhoto} />
+                </div>
+                {site.banner && (
+                  <div className={styles.siteBanner}>
+                    <i />
+                    <span>
+                      {site.banner}
+                      {site.bannerNote && <small>{site.bannerNote}</small>}
+                    </span>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className={styles.sitePhone}>
+              <div className={styles.sitePhoneIn}>
+                <div className={styles.sitePhoneBar}>
+                  <span>9:41</span>
+                  <span>5G</span>
+                </div>
+                <div className={styles.sitePhoneNav}>
+                  <span className={styles.siteMark}>
+                    <i />
+                    {site.brand}
+                  </span>
+                  <span>≡</span>
+                </div>
+                <span className={styles.sitePhoto} />
+                <div className={styles.sitePhoneBody}>
+                  <span className={styles.sitePhoneTitle}>{site.title}</span>
+                  {site.phoneLine && <span className={styles.sitePhoneLine}>{site.phoneLine}</span>}
+                  <span className={styles.sitePhoneBtns}>
+                    {site.primary && <span>{site.primary}</span>}
+                    {site.secondary && <span>{site.secondary}</span>}
+                  </span>
+                  {(site.rows ?? []).map((r) => {
+                    const [name, detail] = r.split("|").map((x) => x.trim());
+                    return (
+                      <span key={r} className={styles.sitePhoneRow}>
+                        <span>{name}</span>
+                        {detail && <small>{detail}</small>}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {showSerp && serp && (
+          // Industry SEO landing (2026-11-29, mockup cro-proto/text7-seo.html):
+          // the results for the query with the example business first, and an
+          // assistant quoting one plain sentence from its site.
+          <div className={`${styles.work} ${styles.workSerp}`} aria-hidden="true">
+            <div className={styles.serpPhone}>
+              <div className={styles.serpIn}>
+                <div className={styles.serpQuery}>
+                  <span>{serp.query}</span>
+                  <span>⌕</span>
+                </div>
+                <div className={styles.serpMap}>
+                  <i className={styles.serpPinYou} />
+                  <i />
+                  <i />
+                </div>
+                <div className={styles.serpList}>
+                  <div className={styles.serpYou}>
+                    <b>{serp.brand}</b>
+                    {serp.category && (
+                      <span>
+                        <em>★★★★★</em> · {serp.category}
+                      </span>
+                    )}
+                    {serp.status && <span className={styles.serpOpen}>{serp.status}</span>}
+                    {(serp.actions ?? []).length > 0 && (
+                      <span className={styles.serpActs}>
+                        {(serp.actions ?? []).map((a) => (
+                          <span key={a}>{a}</span>
+                        ))}
+                      </span>
+                    )}
+                  </div>
+                  {serp.other && (
+                    <div>
+                      <b>{serp.other}</b>
+                      {serp.otherCategory && (
+                        <span>
+                          <em>★★★★☆</em> · {serp.otherCategory}
+                        </span>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+            {serp.quote && (
+              <div className={styles.serpAi}>
+                {serp.question && <span className={styles.serpAsk}>{serp.question}</span>}
+                <p>
+                  {serp.intro} <mark>{serp.quote}</mark>
+                </p>
+                {serp.source && (
+                  <span className={styles.serpSrc}>
+                    <span>{serp.source}</span>
+                  </span>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
+        {!showPhoto && !showAnswer && !showScreen && !showSite && !showSerp && points.length > 0 && (
           <div className={styles.visual} aria-hidden="true">
             <div className={styles.phone}>
               <span className={styles.lineTitle} />

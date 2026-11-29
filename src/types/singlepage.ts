@@ -74,9 +74,12 @@ export type Singlepage = {
   heroChips?: string[];
   heroPhonePoints?: string[];
   /** Landing hero, right side on desktop: phone sketch (default) or a photo. */
-  heroVisual?: "phone" | "photo" | "answer" | "screen";
+  heroVisual?: "phone" | "photo" | "answer" | "screen" | "site" | "serp";
   heroAnswer?: HeroAnswer | null;
   heroScreen?: HeroScreen | null;
+  heroSite?: HeroSite | null;
+  heroSerp?: HeroSerp | null;
+  _updatedAt?: string;
   noIndex?: boolean;
   heroPhoto?: ImageAlt;
   contentBlocks: Array<
@@ -131,6 +134,41 @@ export type HeroScreen = {
   chips?: string[];
   fields?: string[];
   toast?: string;
+};
+
+/** Industry landing hero (2026-11-29), heroVisual = "site": the example
+ * business's own site in a browser and on a phone. Fictional, on .example. */
+export type HeroSite = {
+  brand?: string;
+  domain?: string;
+  nav?: string[];
+  navCta?: string;
+  title?: string;
+  subline?: string;
+  phoneLine?: string;
+  primary?: string;
+  secondary?: string;
+  banner?: string;
+  bannerNote?: string;
+  /** "Name | detail", up to 2, under the buttons on the phone. */
+  rows?: string[];
+};
+
+/** Industry SEO landing hero (2026-11-29), heroVisual = "serp": the search
+ * results on a phone with the example business first, and an assistant's
+ * answer quoting its site. Fictional, on .example. */
+export type HeroSerp = {
+  query?: string;
+  brand?: string;
+  category?: string;
+  status?: string;
+  actions?: string[];
+  other?: string;
+  otherCategory?: string;
+  question?: string;
+  intro?: string;
+  quote?: string;
+  source?: string;
 };
 
 /** The landing hero's right side when heroVisual = "answer". */

@@ -85,3 +85,26 @@
     }
   }
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Industry landings (main[data-page-type="landing"], 2026-11-29). Mockup:
+// cro-proto/text7.html. One subject per screen: generous, equal padding on
+// every section, grounds alternating (set per block in page.tsx); the guide,
+// FAQ and related services draw their own sections with the same padding.
+// ─────────────────────────────────────────────────────────────────────────────
+:global(main[data-page-type="landing"]) {
+  .sectionRhythm {
+    padding-top: 72px;
+    padding-bottom: 72px;
+
+    @media screen and (min-width: 768px) {
+      padding-top: 120px;
+      padding-bottom: 120px;
+    }
+  }
+
+  .noPaddingY {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}

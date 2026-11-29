@@ -10,7 +10,7 @@ import { trackEvent } from "@/utils/analytics";
 // Do not invent a different one; update here if the owner's number changes.
 export const WHATSAPP_URL = "https://wa.me/48786517446";
 
-export type WhatsAppPlacement = "hero" | "cta_band" | "floating" | "contacts";
+export type WhatsAppPlacement = "hero" | "cta_band" | "floating" | "contacts" | "landing_rail";
 
 type Props = {
   lang: string;

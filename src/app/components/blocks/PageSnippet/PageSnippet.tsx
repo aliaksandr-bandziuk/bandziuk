@@ -5,8 +5,9 @@ import { Brand } from "./brands";
 import { SNIPPET_TEXTS, type SnippetKind, type DockIcon, type PayLogo } from "./texts";
 import { SEO_TEXTS, TRAFFIC_PATH, type SeoKind } from "./texts-seo";
 import { GEO_TEXTS, type GeoKind, type AssistantIcon } from "./texts-geo";
+import { DEV_TEXTS, WF_BEFORE, WF_AFTER, SITE, type DevKind, type WfRow, type WfType } from "./texts-dev";
 
-type Props = { kind: SnippetKind | SeoKind | GeoKind | string; lang: string };
+type Props = { kind: SnippetKind | SeoKind | GeoKind | DevKind | string; lang: string };
 
 // A fragment of the work itself, placed inside a chapter of a long service
 // text (contentBlock → pageSnippet, 2026-11). Mockups: cro-proto/text2.html
@@ -18,7 +19,8 @@ const PageSnippet = ({ kind, lang }: Props) => {
   const t = SNIPPET_TEXTS[lang];
   const seo = SEO_TEXTS[lang];
   const geo = GEO_TEXTS[lang];
-  if (!t || !seo || !geo) return null;
+  const dev = DEV_TEXTS[lang];
+  if (!t || !seo || !geo || !dev) return null;
 
   switch (kind) {
     case "funnel": {
@@ -625,10 +627,221 @@ const PageSnippet = ({ kind, lang }: Props) => {
       );
     }
 
+    // ── Web development cluster (2026-11-29) ──
+    case "lighthouseScores": {
+      const l = dev.lighthouseScores;
+      return (
+        <Frame title={l.title} tag={l.tag}>
+          <div className={styles.lh}>
+            {l.scores.map((sc) => (
+              <div key={sc.label} className={styles.lhItem}>
+                <ScoreRing value={sc.value} />
+                <span>{sc.label}</span>
+              </div>
+            ))}
+          </div>
+          <p className={styles.lhNote}>
+            {l.note[0]}
+            <a href={l.href}>{l.note[1]}</a>
+            {l.note[2]}
+          </p>
+        </Frame>
+      );
+    }
+
+    case "jsWaterfall": {
+      const w = dev.jsWaterfall;
+      const group = (label: [string, string], data: { rows: WfRow[]; usableAt: number }) => (
+        <div className={styles.wfGroup}>
+          <p className={styles.wfHead}>
+            <span>{label[0]}</span>
+            <b>{label[1]}</b>
+          </p>
+          {data.rows.map((row) => (
+            <div key={row.file} className={styles.wfRow}>
+              <span className={styles.wfFile}>{row.file}</span>
+              <span className={styles.wfTrack}>
+                <i className={styles[`wf_${row.type}`]} style={{ left: `${row.start}%`, width: `${row.width}%` }} />
+              </span>
+            </div>
+          ))}
+          <div className={styles.wfMarkRow}>
+            <span />
+            <span className={styles.wfTrack}>
+              <em className={data.usableAt > 80 ? styles.wfMarkEnd : undefined} style={{ left: `${data.usableAt}%` }}>
+                {w.usable}
+              </em>
+            </span>
+          </div>
+        </div>
+      );
+      return (
+        <Frame title={w.title} tag={w.tag}>
+          <div className={styles.wf} aria-hidden="true">
+            {group(w.before, WF_BEFORE)}
+            {group(w.after, WF_AFTER)}
+            <div className={styles.wfLegend}>
+              {(Object.keys(w.legend) as WfType[]).map((k) => (
+                <span key={k}>
+                  <i className={styles[`wf_${k}`]} />
+                  {w.legend[k]}
+                </span>
+              ))}
+            </div>
+          </div>
+        </Frame>
+      );
+    }
+
+    case "langSwitch": {
+      const g = dev.langSwitch;
+      const current = g.options.find((o) => o.current) ?? g.options[0];
+      return (
+        <Frame title={g.title} tag={g.tag}>
+          <div className={styles.ls} aria-hidden="true">
+            <div className={styles.lsBrowser}>
+              <div className={styles.lsBar}>
+                <span className={styles.lsDots}>
+                  <i />
+                  <i />
+                  <i />
+                </span>
+                <span className={styles.lsUrl}>
+                  {SITE}
+                  {current.path}
+                </span>
+              </div>
+              <div className={styles.lsBody}>
+                <div className={styles.lsPage}>
+                  <b>{g.heading}</b>
+                  <span>{g.sub}</span>
+                </div>
+                <div className={styles.lsMenu}>
+                  {g.options.map((o) => (
+                    <div key={o.code} className={o.current ? styles.lsCurrent : undefined}>
+                      {o.label}
+                      <small>{o.path}</small>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+            <div className={styles.lsCode}>
+              {g.options.map((o) => (
+                <div key={o.code}>
+                  <span className={styles.lsTag}>&lt;link</span> <span className={styles.lsAttr}>rel</span>=
+                  <span className={styles.lsVal}>&quot;alternate&quot;</span> <span className={styles.lsAttr}>hreflang</span>=
+                  <span className={styles.lsVal}>&quot;{o.code}&quot;</span> <span className={styles.lsAttr}>href</span>=
+                  <span className={styles.lsVal}>
+                    &quot;https://{SITE}
+                    {o.path}&quot;
+                  </span>
+                  <span className={styles.lsTag}>&gt;</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </Frame>
+      );
+    }
+
+    case "cmsEditor": {
+      const c = dev.cmsEditor;
+      const f = c.fields;
+      return (
+        <Frame title={c.title} tag={c.tag}>
+          <div className={styles.cms} aria-hidden="true">
+            <div className={styles.cmsNav}>
+              {c.nav.map((n, i) => (
+                <span key={n} className={i === c.navActive ? styles.cmsNavOn : undefined}>
+                  {n}
+                </span>
+              ))}
+            </div>
+            <div className={styles.cmsDoc}>
+              <div className={styles.cmsHead}>
+                <b>{c.doc}</b>
+                <span className={styles.cmsPublish}>{c.publish}</span>
+              </div>
+              <div className={`${styles.cmsField} ${styles.cmsEditing}`}>
+                <span>{f.heading[0]}</span>
+                <div>{f.heading[1]}</div>
+              </div>
+              <div className={styles.cmsField}>
+                <span>{f.price[0]}</span>
+                <div>{f.price[1]}</div>
+              </div>
+              <div className={styles.cmsField}>
+                <span>{f.steps[0]}</span>
+                <div className={styles.cmsChips}>
+                  {f.steps[1].map((s) => (
+                    <i key={s}>{s}</i>
+                  ))}
+                </div>
+              </div>
+              <div className={styles.cmsField}>
+                <span>{f.description[0]}</span>
+                <div>{f.description[1]}</div>
+              </div>
+            </div>
+          </div>
+        </Frame>
+      );
+    }
+
+    case "redirectMap": {
+      const r = dev.redirectMap;
+      return (
+        <Frame title={r.title} tag={r.tag}>
+          <div className={styles.table}>
+            <div className={`${styles.rmRow} ${styles.thead}`}>
+              <span>{r.head[0]}</span>
+              <span />
+              <span>{r.head[1]}</span>
+              <span>{r.head[2]}</span>
+            </div>
+            {r.rows.map(([from, to]) => (
+              <div key={from} className={styles.rmRow}>
+                <span className={styles.rmFrom}>{from}</span>
+                <span className={styles.rmArrow} aria-hidden="true">
+                  →
+                </span>
+                <span className={styles.rmTo}>{to}</span>
+                <span className={styles.rmCode}>301</span>
+              </div>
+            ))}
+          </div>
+          <p className={styles.efoot}>{r.foot}</p>
+        </Frame>
+      );
+    }
+
     default:
       return null;
   }
 };
+
+function ScoreRing({ value }: { value: number }) {
+  const r = 40;
+  const c = 2 * Math.PI * r;
+  const good = value >= 90;
+  return (
+    <svg className={good ? styles.ringGood : styles.ringMid} viewBox="0 0 92 92" aria-label={String(value)}>
+      <circle cx="46" cy="46" r={r} className={styles.ringBg} />
+      <circle
+        cx="46"
+        cy="46"
+        r={r}
+        className={styles.ringArc}
+        strokeDasharray={`${((c * value) / 100).toFixed(1)} ${c.toFixed(1)}`}
+        transform="rotate(-90 46 46)"
+      />
+      <text x="46" y="54" textAnchor="middle">
+        {value}
+      </text>
+    </svg>
+  );
+}
 
 function DockGlyph({ icon }: { icon: DockIcon }) {
   if (icon === "whatsapp") return <Brand name="whatsapp" color="#25D366" size={14} />;

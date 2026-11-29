@@ -1341,3 +1341,28 @@
     color: #8ab4f8;
   }
 }
+
+// Phones: the chart shrinks to under half its size, so its label moves out of
+// the SVG into text above it.
+.markerHtml {
+  display: none;
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+
+  b {
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  @media screen and (max-width: 559px) {
+    display: block;
+  }
+}
+
+.markerLabel {
+  @media screen and (max-width: 559px) {
+    display: none;
+  }
+}

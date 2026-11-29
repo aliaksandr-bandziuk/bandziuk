@@ -379,6 +379,10 @@ const PageSnippet = ({ kind, lang }: Props) => {
       return (
         <Frame title={d.title} tag={d.tag}>
           <div className={styles.chart}>
+            {/* Phones: the label as text above the chart, where it stays readable */}
+            <p className={styles.markerHtml}>
+              <b>{d.markerTitle}</b> {d.markerNote}
+            </p>
             <svg viewBox="0 0 760 270" role="img" aria-label={`${d.title}. ${d.markerTitle}. ${d.markerNote}`}>
               <line x1="20" y1="240" x2="740" y2="240" className={styles.axis} />
               <line x1="20" y1="170" x2="740" y2="170" className={styles.grid} />
@@ -386,13 +390,15 @@ const PageSnippet = ({ kind, lang }: Props) => {
               <path d={TRAFFIC_PATH} className={styles.line} />
               <line x1="520" y1="40" x2="520" y2="240" className={styles.marker} />
               <circle cx="520" cy="150" r="5" className={styles.markerDot} />
-              <rect x="530" y="34" rx="7" width="210" height="46" className={styles.markerBox} />
-              <text x="542" y="53" className={styles.markerTitle}>
-                {d.markerTitle}
-              </text>
-              <text x="542" y="70" className={styles.markerNote}>
-                {d.markerNote}
-              </text>
+              <g className={styles.markerLabel}>
+                <rect x="530" y="34" rx="7" width="210" height="46" className={styles.markerBox} />
+                <text x="542" y="53" className={styles.markerTitle}>
+                  {d.markerTitle}
+                </text>
+                <text x="542" y="70" className={styles.markerNote}>
+                  {d.markerNote}
+                </text>
+              </g>
               {d.months.map((m, i) => (
                 <text key={m} x={20 + i * 120} y="262" className={styles.month}>
                   {m}

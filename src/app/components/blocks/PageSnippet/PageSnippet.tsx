@@ -3,8 +3,9 @@ import styles from "./PageSnippet.module.scss";
 import GrowOnView from "./GrowOnView";
 import { Brand } from "./brands";
 import { SNIPPET_TEXTS, type SnippetKind, type DockIcon, type PayLogo } from "./texts";
+import { SEO_TEXTS, TRAFFIC_PATH, type SeoKind } from "./texts-seo";
 
-type Props = { kind: SnippetKind | string; lang: string };
+type Props = { kind: SnippetKind | SeoKind | string; lang: string };
 
 // A fragment of the work itself, placed inside a chapter of a long service
 // text (contentBlock → pageSnippet, 2026-11). Mockups: cro-proto/text2.html
@@ -14,7 +15,8 @@ type Props = { kind: SnippetKind | string; lang: string };
 // nothing rather than Polish on an English page.
 const PageSnippet = ({ kind, lang }: Props) => {
   const t = SNIPPET_TEXTS[lang];
-  if (!t) return null;
+  const seo = SEO_TEXTS[lang];
+  if (!t || !seo) return null;
 
   switch (kind) {
     case "funnel": {
@@ -272,6 +274,182 @@ const PageSnippet = ({ kind, lang }: Props) => {
                 <b>{g.on}</b>
               </div>
             )}
+          </div>
+        </Frame>
+      );
+    }
+
+    // ── SEO cluster (2026-11-28) ──
+    case "queryMap": {
+      const q = seo.queryMap;
+      return (
+        <Frame title={q.title} tag={q.tag}>
+          <div className={styles.table}>
+            <div className={`${styles.qrow} ${styles.thead}`}>
+              {q.head.map((h) => (
+                <span key={h}>{h}</span>
+              ))}
+            </div>
+            {q.rows.map((row) => (
+              <div key={row.page} className={styles.qrow}>
+                <div className={styles.queries}>
+                  {row.queries.map((x) => (
+                    <span key={x}>{x}</span>
+                  ))}
+                </div>
+                <span className={`${styles.intent} ${row.tone === "buy" ? styles.intentBuy : row.tone === "local" ? styles.intentLocal : ""}`}>
+                  {row.intent}
+                </span>
+                <span className={styles.qpage}>
+                  {row.page}
+                  {row.note && <small>{row.note}</small>}
+                </span>
+              </div>
+            ))}
+          </div>
+        </Frame>
+      );
+    }
+
+    case "serpPreview": {
+      const sp = seo.serpPreview;
+      const result = (title: string, desc: string, before: boolean) => (
+        <div className={before ? `${styles.serp} ${styles.serpBefore}` : styles.serp}>
+          <div className={styles.serpSite}>
+            <span className={styles.serpFav}>{sp.site.charAt(0)}</span>
+            <div>
+              <div className={styles.serpName}>{sp.site}</div>
+              <div className={styles.serpUrl}>{sp.url}</div>
+            </div>
+          </div>
+          <div className={styles.serpTitle}>{title}</div>
+          <div className={styles.serpDesc}>{desc}</div>
+        </div>
+      );
+      return (
+        <Frame title={sp.title}>
+          <div className={styles.serps} aria-hidden="true">
+            <div>
+              <p className={styles.serpLabel}>{sp.before}</p>
+              {result(sp.beforeTitle, sp.beforeDesc, true)}
+            </div>
+            <div>
+              <p className={`${styles.serpLabel} ${styles.serpLabelAfter}`}>{sp.after}</p>
+              {result(sp.afterTitle, sp.afterDesc, false)}
+            </div>
+          </div>
+        </Frame>
+      );
+    }
+
+    case "gscIndexing": {
+      const g = seo.gscIndexing;
+      return (
+        <Frame title={g.title} tag={g.tag}>
+          <div className={styles.gscLegend}>
+            <span>
+              <i />
+              {g.legend[0]}
+            </span>
+            <span>
+              <i className={styles.gscOk} />
+              {g.legend[1]}
+            </span>
+          </div>
+          <div className={styles.table}>
+            <div className={`${styles.grow} ${styles.thead}`}>
+              {g.head.map((h) => (
+                <span key={h}>{h}</span>
+              ))}
+            </div>
+            {g.rows.map((row) => (
+              <div key={row.reason} className={styles.grow}>
+                <span>{row.reason}</span>
+                <span className={styles.gsrc}>{row.source}</span>
+                <span className={styles.gfix}>{row.rule}</span>
+              </div>
+            ))}
+          </div>
+        </Frame>
+      );
+    }
+
+    case "trafficDrop": {
+      const d = seo.trafficDrop;
+      return (
+        <Frame title={d.title} tag={d.tag}>
+          <div className={styles.chart}>
+            <svg viewBox="0 0 760 270" role="img" aria-label={`${d.title}. ${d.markerTitle}. ${d.markerNote}`}>
+              <line x1="20" y1="240" x2="740" y2="240" className={styles.axis} />
+              <line x1="20" y1="170" x2="740" y2="170" className={styles.grid} />
+              <line x1="20" y1="100" x2="740" y2="100" className={styles.grid} />
+              <path d={TRAFFIC_PATH} className={styles.line} />
+              <line x1="520" y1="40" x2="520" y2="240" className={styles.marker} />
+              <circle cx="520" cy="150" r="5" className={styles.markerDot} />
+              <rect x="530" y="34" rx="7" width="210" height="46" className={styles.markerBox} />
+              <text x="542" y="53" className={styles.markerTitle}>
+                {d.markerTitle}
+              </text>
+              <text x="542" y="70" className={styles.markerNote}>
+                {d.markerNote}
+              </text>
+              {d.months.map((m, i) => (
+                <text key={m} x={20 + i * 120} y="262" className={styles.month}>
+                  {m}
+                </text>
+              ))}
+            </svg>
+            <div className={styles.chartLegend}>
+              <span>
+                <i />
+                {d.legendLine}
+              </span>
+              <span>
+                <i className={styles.chartLegendMark} />
+                {d.legendMarker}
+              </span>
+            </div>
+          </div>
+        </Frame>
+      );
+    }
+
+    case "mapsCard": {
+      const m = seo.mapsCard;
+      const pins = [
+        { left: "22%", top: "26%" },
+        { left: "55%", top: "44%" },
+        { left: "34%", top: "70%" },
+      ];
+      return (
+        <Frame title={m.title} tag={m.tag}>
+          <div className={styles.maps} aria-hidden="true">
+            <div className={styles.map}>
+              {m.listings.map((l, i) => (
+                <span key={l.name} className={l.you ? `${styles.pin} ${styles.pinYou}` : styles.pin} style={pins[i % pins.length]}>
+                  <b>{String.fromCharCode(65 + i)}</b>
+                </span>
+              ))}
+            </div>
+            <div className={styles.listings}>
+              {m.listings.map((l) => (
+                <div key={l.name} className={l.you ? `${styles.biz} ${styles.bizYou}` : styles.biz}>
+                  <h4>{l.name}</h4>
+                  <span className={styles.bizMeta}>
+                    <span className={styles.stars}>{"★".repeat(l.stars) + "☆".repeat(5 - l.stars)}</span> · {l.meta}
+                  </span>
+                  <span className={styles.bizMeta}>
+                    <span className={l.open ? styles.bizOpen : undefined}>{l.status.split(" · ")[0]}</span>
+                    {l.status.includes(" · ") && ` · ${l.status.split(" · ").slice(1).join(" · ")}`}
+                  </span>
+                  <div className={styles.bizActs}>
+                    {l.actions.map((a) => (
+                      <span key={a}>{a}</span>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </Frame>
       );

@@ -1,0 +1,1592 @@
+[
+ {
+  "lang": "en",
+  "slug": "catering-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Table & Thyme Catering",
+    "domain": "tableandthyme.example",
+    "nav": [
+     "Events",
+     "Office lunch",
+     "Menus"
+    ],
+    "navCta": "Get a quote",
+    "title": "Catering for weddings, events and offices",
+    "subline": "Menus by event type, office lunches for tomorrow, deposit paid online.",
+    "phoneLine": "Office lunch for tomorrow",
+    "primary": "Request a quote",
+    "secondary": "Menus",
+    "banner": "Pay the deposit online",
+    "bannerNote": "Your date is held once it is paid",
+    "rows": [
+     "Wedding buffet | by guests",
+     "Office lunch box | next day"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-cateringowej",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Catering Tymianek",
+    "domain": "tymianek.example",
+    "nav": [
+     "Przyjęcia",
+     "Lunch do biura",
+     "Menu"
+    ],
+    "navCta": "Wycena",
+    "title": "Catering na wesela, komunie i do biura",
+    "subline": "Menu według okazji, lunch do biura na jutro, zaliczka BLIK-iem.",
+    "phoneLine": "Lunch do biura na jutro",
+    "primary": "Wycena przyjęcia",
+    "secondary": "Menu",
+    "banner": "Zaliczka BLIK-iem",
+    "bannerNote": "Termin rezerwujemy po wpłacie",
+    "rows": [
+     "Menu weselne | wg liczby gości",
+     "Lunch do biura | na jutro"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-keiteringa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Кейтеринг «Тимьян»",
+    "domain": "timyan-catering.example",
+    "nav": [
+     "Мероприятия",
+     "Обеды в офис",
+     "Меню"
+    ],
+    "navCta": "Расчёт",
+    "title": "Кейтеринг для мероприятий и офисов в Варшаве",
+    "subline": "Меню фуршета и банкета, обеды в офис на завтра, расчёт за день.",
+    "phoneLine": "Обеды в офис на завтра",
+    "primary": "Рассчитать",
+    "secondary": "Меню",
+    "banner": "Меню фуршета и банкета",
+    "bannerNote": "По числу гостей и формату",
+    "rows": [
+     "Фуршет | по числу гостей",
+     "Обед в офис | на завтра"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "catering-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "corporate catering near me",
+    "brand": "Table & Thyme Catering",
+    "category": "Caterer",
+    "status": "Open · Quotes within a day",
+    "actions": [
+     "Request a quote",
+     "Menus",
+     "Call"
+    ],
+    "other": "Fresh Plate Events",
+    "otherCategory": "Caterer",
+    "question": "Who caters office lunches for 40 people nearby?",
+    "intro": "Table & Thyme Catering shows it on its site:",
+    "quote": "“office lunch boxes for any team size, price per person on the menu page, order by 3 p.m. for tomorrow”",
+    "source": "tableandthyme.example › office-lunch"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-cateringowej",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "catering dla firm Kraków",
+    "brand": "Catering Tymianek",
+    "category": "Catering",
+    "status": "Otwarte · wycena w 1 dzień",
+    "actions": [
+     "Wycena",
+     "Menu",
+     "Zadzwoń"
+    ],
+    "other": "Smaczna Paczka",
+    "otherCategory": "Catering",
+    "question": "Kto robi catering na wesele z ceną za osobę?",
+    "intro": "Catering Tymianek podaje to na stronie:",
+    "quote": "„menu weselne z ceną za osobę, degustacja przed podpisaniem umowy, wycena w ciągu jednego dnia”",
+    "source": "tymianek.example › wesele"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-keiteringa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "кейтеринг на корпоратив Варшава",
+    "brand": "Кейтеринг «Тимьян»",
+    "category": "Кейтеринг",
+    "status": "Открыто · расчёт за день",
+    "actions": [
+     "Расчёт",
+     "Меню",
+     "WhatsApp"
+    ],
+    "other": "Кейтеринг «Шеф»",
+    "otherCategory": "Кейтеринг",
+    "question": "Кто в Варшаве сделает кофе-брейк на конференцию?",
+    "intro": "«Тимьян» пишет на сайте:",
+    "quote": "«кофе-брейки и фуршеты для конференций, цена за персону на странице меню, расчёт в течение дня»",
+    "source": "timyan-catering.example › kofe-breyk"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "carpentry-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Oak & Grain Joinery",
+    "domain": "oakandgrain.example",
+    "nav": [
+     "Kitchens",
+     "Stairs",
+     "Built-ins"
+    ],
+    "navCta": "Send your sizes",
+    "title": "Bespoke kitchens, stairs and built-ins",
+    "subline": "Send photos and sizes, see prices from per job. Booking installs for March.",
+    "phoneLine": "Booking installs for March",
+    "primary": "Send photos",
+    "secondary": "Our work",
+    "banner": "Kitchens · Stairs · Built-ins",
+    "bannerNote": "Prices from, per job",
+    "rows": [
+     "Oak kitchen | made to measure",
+     "Built-in wardrobe | in 4 weeks"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-stolarza",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Stolarnia Dąb",
+    "domain": "stolarnia-dab.example",
+    "nav": [
+     "Kuchnie",
+     "Szafy",
+     "Schody"
+    ],
+    "navCta": "Wyślij wymiary",
+    "title": "Kuchnie, szafy i schody na wymiar",
+    "subline": "Wyślij wymiary i rzut, zobacz ceny „od” za metr. Wolne terminy: luty.",
+    "phoneLine": "Wolne terminy: luty",
+    "primary": "Wyślij wymiary",
+    "secondary": "Realizacje",
+    "banner": "Kuchnie · Szafy · Schody",
+    "bannerNote": "Ceny „od” za metr",
+    "rows": [
+     "Kuchnia dębowa | na wymiar",
+     "Szafa wnękowa | w 4 tygodnie"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stolyarnoi-masterskoi",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Мастерская «Дуб»",
+    "domain": "masterskaya-dub.example",
+    "nav": [
+     "Кухни",
+     "Шкафы",
+     "Лестницы"
+    ],
+    "navCta": "Прислать размеры",
+    "title": "Кухни, шкафы и лестницы на заказ",
+    "subline": "Пришлите размеры и проект, цены «от» за погонный метр. Монтаж в Варшаве.",
+    "phoneLine": "Монтаж в Варшаве",
+    "primary": "Прислать размеры",
+    "secondary": "Работы",
+    "banner": "Кухни · Шкафы · Лестницы",
+    "bannerNote": "Цены «от» за погонный метр",
+    "rows": [
+     "Кухня из дуба | по размерам",
+     "Встроенный шкаф | за 4 недели"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "carpet-cleaning-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "carpet cleaning near me",
+    "brand": "FreshFiber Carpet Care",
+    "category": "Carpet cleaning service",
+    "status": "Open · Booking this week",
+    "actions": [
+     "Book a time",
+     "Call",
+     "Website"
+    ],
+    "other": "Spotless Rug Co.",
+    "otherCategory": "Carpet cleaner",
+    "question": "Who removes pet odor from carpets nearby?",
+    "intro": "FreshFiber Carpet Care explains it on its site:",
+    "quote": "“pet odor treatment with enzyme cleaning, price per room listed, book a time online”",
+    "source": "freshfiber.example › pet-odor"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-prania-dywanow",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "pranie kanapy Kraków",
+    "brand": "Pralnia Puch",
+    "category": "Pranie tapicerki",
+    "status": "Otwarte · odbiór w 2 dni",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Czysty Dywan",
+    "otherCategory": "Pralnia dywanów",
+    "question": "Kto w Krakowie odbierze dywan do prania?",
+    "intro": "Pralnia Puch pisze na stronie:",
+    "quote": "„odbiór i dowóz dywanu w Krakowie, cennik za m² na stronie, pranie kanapy u klienta”",
+    "source": "puch-pralnia.example › odbior"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-himchistki-kovrov",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "стирка ковров Варшава",
+    "brand": "Химчистка «Пух»",
+    "category": "Химчистка ковров",
+    "status": "Открыто · вывоз за 2 дня",
+    "actions": [
+     "WhatsApp",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "Химчистка «Блеск»",
+    "otherCategory": "Химчистка",
+    "question": "Где в Варшаве постирать ковёр с вывозом?",
+    "intro": "Химчистка «Пух» пишет на сайте:",
+    "quote": "«вывоз и доставка ковров по Варшаве, цена за м² на странице, заказ в WhatsApp»",
+    "source": "puh-cleaning.example › vyvoz"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "car-dealer-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Ridgeline Motors",
+    "domain": "ridgelinemotors.example",
+    "nav": [
+     "Inventory",
+     "Finance",
+     "Trade-in"
+    ],
+    "navCta": "Value your trade",
+    "title": "Used cars, trucks and SUVs",
+    "subline": "Search the inventory, get pre-qualified and value your trade online.",
+    "phoneLine": "Text us about any car",
+    "primary": "Get pre-qualified",
+    "secondary": "Inventory",
+    "banner": "2019 RAV4 XLE · 41k miles",
+    "bannerNote": "Text us about this car",
+    "rows": [
+     "2021 F-150 XLT | 38k miles",
+     "2019 RAV4 XLE | 41k miles"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-komisu-samochodowego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Auto Komis Grań",
+    "domain": "komis-gran.example",
+    "nav": [
+     "Samochody",
+     "Leasing",
+     "Wycena"
+    ],
+    "navCta": "Wyceń auto",
+    "title": "Samochody używane z fakturą VAT",
+    "subline": "Przeglądaj oferty, zapytaj o leasing i wyceń swoje auto online.",
+    "phoneLine": "Napisz na WhatsApp",
+    "primary": "Zapytaj o leasing",
+    "secondary": "Oferty",
+    "banner": "Skoda Superb 2020 · FV 23%",
+    "bannerNote": "Zapytaj o ten samochód",
+    "rows": [
+     "Skoda Superb 2020 | FV 23%",
+     "Audi A4 2019 | 142 tys. km"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-avtosalona",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Автосалон «Хребет»",
+    "domain": "hrebet-auto.example",
+    "nav": [
+     "Автомобили",
+     "Кредит",
+     "Трейд-ин"
+    ],
+    "navCta": "Оценить авто",
+    "title": "Автомобили с пробегом и в пути",
+    "subline": "Каталог, заявка на кредит и оценка вашей машины онлайн.",
+    "phoneLine": "Написать в WhatsApp",
+    "primary": "Заявка на кредит",
+    "secondary": "Каталог",
+    "banner": "Hyundai Tucson 2022 · в пути",
+    "bannerNote": "Спросить про этот автомобиль",
+    "rows": [
+     "Hyundai Tucson 2022 | в пути",
+     "Toyota Camry 2021 | с пробегом"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "car-dealer-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "used trucks in Tulsa",
+    "brand": "Ridgeline Motors",
+    "category": "Used car dealer",
+    "status": "Open · Closes 8 p.m.",
+    "actions": [
+     "Inventory",
+     "Call",
+     "Directions"
+    ],
+    "other": "Route 66 Auto",
+    "otherCategory": "Used car dealer",
+    "question": "Where can I find a used F-150 with low miles in Tulsa?",
+    "intro": "Ridgeline Motors lists one on its site:",
+    "quote": "“2021 F-150 XLT, 38k miles, photos, history report and financing options on the page”",
+    "source": "ridgelinemotors.example › f-150"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-samochodowego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "komis samochodowy Radom",
+    "brand": "Auto Komis Grań",
+    "category": "Komis samochodowy",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Oferty",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Auto Centrum Radom",
+    "otherCategory": "Komis samochodowy",
+    "question": "Gdzie w Radomiu kupić Audi A4 z fakturą?",
+    "intro": "Auto Komis Grań ma je na stronie:",
+    "quote": "„Audi A4 2019, 142 tys. km, zdjęcia, historia serwisowa i możliwość leasingu w jednym miejscu”",
+    "source": "komis-gran.example › audi-a4"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-avtosalona",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "автосалон в Варшаве",
+    "brand": "Автосалон «Хребет»",
+    "category": "Автосалон",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "Каталог",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Автосалон «Трасса»",
+    "otherCategory": "Автосалон",
+    "question": "Где в Варшаве купить Toyota Camry с пробегом?",
+    "intro": "«Хребет» показывает её на сайте:",
+    "quote": "«Toyota Camry 2021, фото, история обслуживания и условия кредита на одной странице»",
+    "source": "hrebet-auto.example › camry"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "car-rental-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "car rental near the airport",
+    "brand": "Runway Car Rental",
+    "category": "Car rental agency",
+    "status": "Open 24 hours",
+    "actions": [
+     "Book direct",
+     "Call",
+     "Directions"
+    ],
+    "other": "AirDrive Rentals",
+    "otherCategory": "Car rental agency",
+    "question": "Can I rent a 7-seat automatic SUV at the airport?",
+    "intro": "Runway Car Rental explains it on its site:",
+    "quote": "“7-seat automatic SUVs at the airport, deposit and insurance explained before you book”",
+    "source": "runwayrental.example › suv"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-wypozyczalni-samochodow",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wynajem auta Modlin",
+    "brand": "Wypożyczalnia Pas",
+    "category": "Wypożyczalnia samochodów",
+    "status": "Otwarte całą dobę",
+    "actions": [
+     "Rezerwuj",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Auto Lotnisko",
+    "otherCategory": "Wypożyczalnia samochodów",
+    "question": "Gdzie wynająć busa 9-osobowego na weekend?",
+    "intro": "Wypożyczalnia Pas pisze na stronie:",
+    "quote": "„bus 9-osobowy na weekend, kaucja i ubezpieczenie opisane przed rezerwacją, odbiór na lotnisku Modlin”",
+    "source": "pas-rent.example › bus"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-prokata-avtomobiley",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "аренда авто аэропорт Варшава",
+    "brand": "Прокат «Полоса»",
+    "category": "Прокат автомобилей",
+    "status": "Открыто круглосуточно",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Прокат «Аэро»",
+    "otherCategory": "Прокат автомобилей",
+    "question": "Можно ли в Варшаве арендовать машину без депозита?",
+    "intro": "Прокат «Полоса» объясняет на сайте:",
+    "quote": "«условия аренды без депозита, страховка и залог описаны до бронирования, выдача в аэропорту»",
+    "source": "polosa-rent.example › bez-depozita"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hair-salon-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Mane Street Salon",
+    "domain": "manestreet.example",
+    "nav": [
+     "Services",
+     "Stylists",
+     "Prices"
+    ],
+    "navCta": "Book now",
+    "title": "Cuts, color and blonding",
+    "subline": "Book your stylist online. Prices by hair length. Walk-ins until 6 p.m.",
+    "phoneLine": "Walk-ins until 6 p.m.",
+    "primary": "Book a stylist",
+    "secondary": "Prices",
+    "banner": "Prices by hair length",
+    "bannerNote": "Short, medium, long",
+    "rows": [
+     "Cut and style | by length",
+     "Blonding | consultation first"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-salonu-fryzjerskiego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Salon Grzywka",
+    "domain": "grzywka.example",
+    "nav": [
+     "Usługi",
+     "Fryzjerzy",
+     "Cennik"
+    ],
+    "navCta": "Umów się",
+    "title": "Strzyżenie, koloryzacja i barber",
+    "subline": "Umów się online. Cennik dla włosów krótkich i długich. Barber bez zapisów.",
+    "phoneLine": "Barber bez zapisów",
+    "primary": "Umów wizytę",
+    "secondary": "Cennik",
+    "banner": "Cennik według długości",
+    "bannerNote": "Włosy krótkie, średnie, długie",
+    "rows": [
+     "Strzyżenie | wg długości",
+     "Koloryzacja | konsultacja"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-parikmaherskoy-i-barbershopa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Салон «Чёлка»",
+    "domain": "chyolka.example",
+    "nav": [
+     "Услуги",
+     "Мастера",
+     "Цены"
+    ],
+    "navCta": "Записаться",
+    "title": "Стрижки, окрашивание и барбер",
+    "subline": "Запись к мастеру онлайн. Цены по длине волос. Барбер без записи.",
+    "phoneLine": "Барбер без записи",
+    "primary": "Записаться",
+    "secondary": "Цены",
+    "banner": "Цены по длине волос",
+    "bannerNote": "Короткие, средние, длинные",
+    "rows": [
+     "Стрижка | по длине",
+     "Окрашивание | консультация"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "gym-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "gym near me",
+    "brand": "Ironside Gym",
+    "category": "Gym",
+    "status": "Open 24 hours",
+    "actions": [
+     "Directions",
+     "Call",
+     "Website"
+    ],
+    "other": "Peak Fitness",
+    "otherCategory": "Gym",
+    "question": "Is there a beginner boxing class nearby this week?",
+    "intro": "Ironside Gym lists it on its site:",
+    "quote": "“beginner boxing on Tuesdays and Thursdays at 7 p.m., 7-day trial pass at the front desk”",
+    "source": "ironsidegym.example › boxing"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-silowni",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "siłownia Ursus 24h",
+    "brand": "Siłownia Kuźnia",
+    "category": "Siłownia",
+    "status": "Otwarte całą dobę",
+    "actions": [
+     "Trasa",
+     "Zadzwoń",
+     "Witryna"
+    ],
+    "other": "Fit Strefa",
+    "otherCategory": "Siłownia",
+    "question": "Czy siłownia na Ursusie honoruje MultiSport?",
+    "intro": "Siłownia Kuźnia odpowiada na stronie:",
+    "quote": "„honorujemy MultiSport, otwarte 24h, zajęcia zdrowy kręgosłup we wtorki o 18:00”",
+    "source": "kuznia-gym.example › karty"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-fitnes-kluba",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "тренажёрный зал Мокотув",
+    "brand": "Фитнес-клуб «Кузня»",
+    "category": "Фитнес-клуб",
+    "status": "Открыто · до 23:00",
+    "actions": [
+     "WhatsApp",
+     "Маршрут",
+     "Сайт"
+    ],
+    "other": "Клуб «Вершина»",
+    "otherCategory": "Фитнес-клуб",
+    "question": "Где в Варшаве пилатес с тренером на русском?",
+    "intro": "Клуб «Кузня» пишет на сайте:",
+    "quote": "«пилатес на русском по средам и субботам, пробная тренировка по записи в WhatsApp»",
+    "source": "kuznia-fit.example › pilates"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "fitness-studio-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Pulse Studio",
+    "domain": "pulsestudio.example",
+    "nav": [
+     "Classes",
+     "Coaches",
+     "Pricing"
+    ],
+    "navCta": "Free trial",
+    "title": "Strength, HIIT and pilates classes",
+    "subline": "See today’s classes, claim a free trial and join online.",
+    "phoneLine": "Today 6 p.m. · HIIT",
+    "primary": "Claim a free trial",
+    "secondary": "Today’s classes",
+    "banner": "Today’s classes",
+    "bannerNote": "6 p.m. HIIT · 7 p.m. pilates",
+    "rows": [
+     "HIIT | 6 p.m. · 4 spots",
+     "Pilates | 7 p.m. · 2 spots"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-studia-fitness",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Studio Puls",
+    "domain": "studio-puls.example",
+    "nav": [
+     "Grafik",
+     "Trenerzy",
+     "Karnety"
+    ],
+    "navCta": "Trening próbny",
+    "title": "Pilates, trening siłowy i stretching",
+    "subline": "Grafik na dziś, karnet online i zasady kart sportowych.",
+    "phoneLine": "Dziś 18:00 · pilates",
+    "primary": "Kup karnet",
+    "secondary": "Grafik",
+    "banner": "Karty sportowe — zasady",
+    "bannerNote": "MultiSport i inne karty",
+    "rows": [
+     "Pilates | 18:00 · 3 miejsca",
+     "Stretching | 19:00 · 5 miejsc"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fitnes-studii",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Студия «Пульс»",
+    "domain": "puls-studio.example",
+    "nav": [
+     "Расписание",
+     "Тренеры",
+     "Абонементы"
+    ],
+    "navCta": "Пробная",
+    "title": "Пилатес, силовые и растяжка в Варшаве",
+    "subline": "Расписание на сегодня, абонементы и цены, пробная через WhatsApp.",
+    "phoneLine": "Русский · English",
+    "primary": "Пробная",
+    "secondary": "Расписание",
+    "banner": "Расписание на сегодня",
+    "bannerNote": "18:00 пилатес · 19:00 растяжка",
+    "rows": [
+     "Пилатес | 18:00 · 3 места",
+     "Растяжка | 19:00 · 5 мест"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "med-spa-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Lumen Aesthetics",
+    "domain": "lumenaesthetics.example",
+    "nav": [
+     "Treatments",
+     "Membership",
+     "Team"
+    ],
+    "navCta": "Book a consultation",
+    "title": "Medical aesthetics by licensed providers",
+    "subline": "Treatment menu, membership and before-and-after results.",
+    "phoneLine": "Book a consultation",
+    "primary": "Consultation",
+    "secondary": "Treatments",
+    "banner": "Join the membership",
+    "bannerNote": "Monthly treatments, member pricing",
+    "rows": [
+     "Lip filler | by an NP",
+     "Botox | consultation first"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kliniki-medycyny-estetycznej",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Klinika Lumen",
+    "domain": "klinika-lumen.example",
+    "nav": [
+     "Zabiegi",
+     "Karnety",
+     "Lekarze"
+    ],
+    "navCta": "Konsultacja",
+    "title": "Medycyna estetyczna, zabiegi wykonuje lekarz",
+    "subline": "Zabiegi według problemu, karnety i bony, poznaj naszych lekarzy.",
+    "phoneLine": "Umów konsultację",
+    "primary": "Konsultacja",
+    "secondary": "Zabiegi",
+    "banner": "Karnety i bony",
+    "bannerNote": "Na zabiegi i w prezencie",
+    "rows": [
+     "Wypełnianie ust | lekarz",
+     "Laser frakcyjny | karnet"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-kliniki-kosmetologii",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Клиника «Люмен»",
+    "domain": "lumen-clinic.example",
+    "nav": [
+     "Процедуры",
+     "Абонементы",
+     "Врачи"
+    ],
+    "navCta": "Консультация",
+    "title": "Косметология в Варшаве, процедуры проводит врач",
+    "subline": "Процедуры по проблеме, абонементы, запись через Telegram.",
+    "phoneLine": "Записаться",
+    "primary": "Консультация",
+    "secondary": "Процедуры",
+    "banner": "Абонементы",
+    "bannerNote": "На курс процедур",
+    "rows": [
+     "Биоревитализация | врач",
+     "Лазер | абонемент"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "med-spa-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "botox near me",
+    "brand": "Lumen Aesthetics",
+    "category": "Medical spa",
+    "status": "Open · Closes 7 p.m.",
+    "actions": [
+     "Book",
+     "Call",
+     "Directions"
+    ],
+    "other": "Glow Medspa",
+    "otherCategory": "Medical spa",
+    "question": "Who does lip filler by a nurse practitioner nearby?",
+    "intro": "Lumen Aesthetics names the provider on its site:",
+    "quote": "“lip filler by a nurse practitioner, membership prices listed, book a consultation online”",
+    "source": "lumenaesthetics.example › lip-filler"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kliniki-medycyny-estetycznej",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wypełnianie ust Kraków",
+    "brand": "Klinika Lumen",
+    "category": "Klinika medycyny estetycznej",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Rezerwuj",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Estetika",
+    "otherCategory": "Gabinet kosmetologii",
+    "question": "Gdzie w Krakowie wypełnianie ust wykonuje lekarz?",
+    "intro": "Klinika Lumen podaje to na stronie:",
+    "quote": "„zabieg wykonuje lekarz z prawem wykonywania zawodu, cennik i karnety na stronie”",
+    "source": "klinika-lumen.example › usta"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-kliniki-kosmetologii",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "биоревитализация Варшава",
+    "brand": "Клиника «Люмен»",
+    "category": "Косметология",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Студия «Эстетика»",
+    "otherCategory": "Косметология",
+    "question": "Где в Варшаве биоревитализация у врача-косметолога?",
+    "intro": "Клиника «Люмен» пишет на сайте:",
+    "quote": "«процедуру проводит врач-косметолог с лицензией, абонемент на лазер и запись в WhatsApp»",
+    "source": "lumen-clinic.example › biorevitalizaciya"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "tattoo-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Black Iris Tattoo",
+    "domain": "blackiris.example",
+    "nav": [
+     "Artists",
+     "Styles",
+     "Aftercare"
+    ],
+    "navCta": "Request a tattoo",
+    "title": "Fine line, blackwork and Japanese tattoos",
+    "subline": "Request a tattoo, pay your deposit and see guest artist dates.",
+    "phoneLine": "Guest artist this month",
+    "primary": "Request a tattoo",
+    "secondary": "Artists",
+    "banner": "Guest artist dates",
+    "bannerNote": "Booking opens on the 1st",
+    "rows": [
+     "Fine line | by Mia",
+     "Japanese | by Ken"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-tatuazu",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Studio Czarny Irys",
+    "domain": "czarny-irys.example",
+    "nav": [
+     "Artyści",
+     "Style",
+     "Pielęgnacja"
+    ],
+    "navCta": "Zapytaj o tatuaż",
+    "title": "Fine line, blackwork i realizm",
+    "subline": "Zapytaj o tatuaż, wpłać zadatek BLIK-iem, sprawdź guest spoty.",
+    "phoneLine": "Guest spot w tym miesiącu",
+    "primary": "Zapytaj o tatuaż",
+    "secondary": "Artyści",
+    "banner": "Zadatek BLIK-iem",
+    "bannerNote": "Termin rezerwujemy po wpłacie",
+    "rows": [
+     "Fine line | Ola",
+     "Realizm | Kuba"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-tatu-salona",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Тату-студия «Ирис»",
+    "domain": "iris-tattoo.example",
+    "nav": [
+     "Мастера",
+     "Стили",
+     "Уход"
+    ],
+    "navCta": "Записаться",
+    "title": "Fine line, блэкворк и реализм в Варшаве",
+    "subline": "Запись на тату, предоплата онлайн и даты гест-спотов.",
+    "phoneLine": "Гест-спот в этом месяце",
+    "primary": "Записаться на тату",
+    "secondary": "Мастера",
+    "banner": "Внести предоплату",
+    "bannerNote": "Дата бронируется после оплаты",
+    "rows": [
+     "Fine line | мастер Оля",
+     "Реализм | мастер Кирилл"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "makeup-artist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Sofia Lane Makeup",
+    "domain": "sofialane.example",
+    "nav": [
+     "Bridal",
+     "Prices",
+     "Course"
+    ],
+    "navCta": "Check my date",
+    "title": "Bridal makeup with a trial",
+    "subline": "Bridal makeup and trials, prices and travel fees, an online course.",
+    "phoneLine": "Check my date",
+    "primary": "Check my date",
+    "secondary": "Prices",
+    "banner": "Online makeup course",
+    "bannerNote": "Learn the everyday look",
+    "rows": [
+     "Bridal + trial | one price",
+     "Travel fee | by distance"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-wizazystki",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Zofia Lis Makijaż",
+    "domain": "zofia-lis.example",
+    "nav": [
+     "Ślub",
+     "Cennik",
+     "Kurs"
+    ],
+    "navCta": "Sprawdź termin",
+    "title": "Makijaż ślubny z próbą",
+    "subline": "Makijaż ślubny z próbą, cennik z dojazdem i kurs makijażu online.",
+    "phoneLine": "Sprawdź wolny termin",
+    "primary": "Sprawdź termin",
+    "secondary": "Cennik",
+    "banner": "Kurs makijażu online",
+    "bannerNote": "Makijaż na co dzień",
+    "rows": [
+     "Ślub + próba | jedna cena",
+     "Dojazd | wg odległości"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vizazhista",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Визажист Софья Лис",
+    "domain": "sofia-lis.example",
+    "nav": [
+     "Свадьба",
+     "Цены",
+     "Курс"
+    ],
+    "navCta": "Проверить дату",
+    "title": "Свадебный макияж с пробным в Варшаве",
+    "subline": "Свадебный макияж с пробным, цены и выезд, онлайн-курс.",
+    "phoneLine": "Проверить дату",
+    "primary": "Проверить дату",
+    "secondary": "Цены",
+    "banner": "Онлайн-курс макияжа",
+    "bannerNote": "Макияж на каждый день",
+    "rows": [
+     "Свадьба + пробный | одна цена",
+     "Выезд | по расстоянию"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "interior-designer-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Hollis Interiors",
+    "domain": "hollisinteriors.example",
+    "nav": [
+     "Projects",
+     "Services",
+     "Process"
+    ],
+    "navCta": "Start a project",
+    "title": "Interior design for kitchens and homes",
+    "subline": "Full-service and e-design, how we work and our fees.",
+    "phoneLine": "Start a project",
+    "primary": "Start a project",
+    "secondary": "Projects",
+    "banner": "Project: 1920s Tudor kitchen",
+    "bannerNote": "Full-service, from plan to styling",
+    "rows": [
+     "Full-service | from plan to styling",
+     "E-design | remote"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-projektanta-wnetrz",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Pracownia Hollis",
+    "domain": "pracownia-hollis.example",
+    "nav": [
+     "Realizacje",
+     "Oferta",
+     "Proces"
+    ],
+    "navCta": "Zapytaj o termin",
+    "title": "Projekty wnętrz mieszkań i domów",
+    "subline": "Koncepcja, projekt wykonawczy i projekt online.",
+    "phoneLine": "Zapytaj o termin",
+    "primary": "Zapytaj o termin",
+    "secondary": "Realizacje",
+    "banner": "Mieszkanie 62 m², Wilanów",
+    "bannerNote": "Koncepcja i projekt wykonawczy",
+    "rows": [
+     "Koncepcja | z wizualizacjami",
+     "Projekt online | zdalnie"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dizainera-interera",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Студия «Холлис»",
+    "domain": "hollis-design.example",
+    "nav": [
+     "Проекты",
+     "Услуги",
+     "Этапы"
+    ],
+    "navCta": "Обсудить проект",
+    "title": "Дизайн интерьера квартир и домов",
+    "subline": "Дизайн-проект онлайн, состав проекта и цена за м².",
+    "phoneLine": "Написать в Telegram",
+    "primary": "Обсудить проект",
+    "secondary": "Проекты",
+    "banner": "Квартира 78 м², Варшава",
+    "bannerNote": "Дизайн-проект с визуализациями",
+    "rows": [
+     "Дизайн-проект | с визуализациями",
+     "Онлайн-проект | удалённо"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-interior-designers",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "interior designer in Westport",
+    "brand": "Hollis Interiors",
+    "category": "Interior designer",
+    "status": "Open · By appointment",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Coastal Home Design",
+    "otherCategory": "Interior designer",
+    "question": "Who designs kitchen and dining renovations in Westport?",
+    "intro": "Hollis Interiors shows the projects on its site:",
+    "quote": "“kitchen and dining renovations in Westport, before-and-after photos, full-service or e-design”",
+    "source": "hollisinteriors.example › kitchens"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-projektanta-wnetrz",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "projektant wnętrz Wrocław Krzyki",
+    "brand": "Pracownia Hollis",
+    "category": "Projektant wnętrz",
+    "status": "Otwarte · po umówieniu",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Studio Wnętrz Odra",
+    "otherCategory": "Projektant wnętrz",
+    "question": "Kto zaprojektuje łazienkę w bloku we Wrocławiu?",
+    "intro": "Pracownia Hollis pisze na stronie:",
+    "quote": "„projekt łazienki w bloku: pomiar, koncepcja i projekt wykonawczy, realizacje z Krzyków ze zdjęciami”",
+    "source": "pracownia-hollis.example › lazienki"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-dizainera-interera",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "дизайнер интерьера в Варшаве",
+    "brand": "Студия «Холлис»",
+    "category": "Дизайнер интерьера",
+    "status": "Открыто · по записи",
+    "actions": [
+     "Сайт",
+     "Telegram",
+     "Маршрут"
+    ],
+    "other": "Студия «Пространство»",
+    "otherCategory": "Дизайн интерьера",
+    "question": "Кто в Варшаве сделает дизайн-проект квартиры на русском?",
+    "intro": "Студия «Холлис» пишет на сайте:",
+    "quote": "«дизайн-проект квартиры онлайн и в Варшаве: состав проекта, цена за м², примеры работ»",
+    "source": "hollis-design.example › proekt"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "pest-control-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "ClearHome Pest Control",
+    "domain": "clearhome.example",
+    "nav": [
+     "Pests",
+     "Plans",
+     "About"
+    ],
+    "navCta": "Book online",
+    "title": "Pest control by licensed technicians",
+    "subline": "Tell us what pest you have, sign up for a quarterly plan, book online.",
+    "phoneLine": "Call · Book online",
+    "primary": "Book online",
+    "secondary": "Call",
+    "banner": "What pest do you have?",
+    "bannerNote": "Ants, mice, bed bugs, termites",
+    "rows": [
+     "Quarterly plan | sign up",
+     "Bed bugs | inspection first"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-ddd",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "DDD Czysty Dom",
+    "domain": "czysty-dom.example",
+    "nav": [
+     "Szkodniki",
+     "Umowy",
+     "O firmie"
+    ],
+    "navCta": "Zadzwoń",
+    "title": "Dezynsekcja i deratyzacja z umową",
+    "subline": "Wybierz szkodnika, wyślij zdjęcie owada, umowa dla gastronomii.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Wyślij zdjęcie",
+    "secondary": "Zadzwoń",
+    "banner": "Wybierz szkodnika",
+    "bannerNote": "Pluskwy, karaluchy, myszy",
+    "rows": [
+     "Umowa dla gastronomii | DDD",
+     "Pluskwy | szybki termin"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-sluzhby-dezinsekcii",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Служба «Чистый дом»",
+    "domain": "chisty-dom.example",
+    "nav": [
+     "Вредители",
+     "Договоры",
+     "О нас"
+    ],
+    "navCta": "Вызвать",
+    "title": "Дезинсекция и дератизация в Варшаве",
+    "subline": "Кто у вас: клопы, тараканы? Пришлите фото, договор для кафе.",
+    "phoneLine": "Фото в WhatsApp",
+    "primary": "Прислать фото",
+    "secondary": "Позвонить",
+    "banner": "Кто у вас: клопы, тараканы?",
+    "bannerNote": "Пришлите фото — подскажем",
+    "rows": [
+     "Договор для кафе | ежемесячно",
+     "Повторная обработка | по гарантии"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "pest-control-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "bed bug exterminator near me",
+    "brand": "ClearHome Pest Control",
+    "category": "Pest control service",
+    "status": "Open · Same-week visits",
+    "actions": [
+     "Call",
+     "Book online",
+     "Website"
+    ],
+    "other": "Guardian Pest",
+    "otherCategory": "Pest control service",
+    "question": "Can someone inspect for termites this week?",
+    "intro": "ClearHome Pest Control says on its site:",
+    "quote": "“termite inspection this week by licensed and insured technicians, call or book online”",
+    "source": "clearhome.example › termites"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-ddd",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "pluskwy Kraków szybki termin",
+    "brand": "DDD Czysty Dom",
+    "category": "Usługi DDD",
+    "status": "Otwarte · termin w 48 h",
+    "actions": [
+     "Zadzwoń",
+     "WhatsApp",
+     "Witryna"
+    ],
+    "other": "Deratyzacja Plus",
+    "otherCategory": "Usługi DDD",
+    "question": "Kto robi deratyzację dla wspólnoty mieszkaniowej?",
+    "intro": "DDD Czysty Dom pisze na stronie:",
+    "quote": "„deratyzacja dla wspólnot i umowy DDD dla restauracji, termin zabiegu w ciągu 48 godzin”",
+    "source": "czysty-dom.example › wspolnoty"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-dezinsekcii",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "обработка от клопов Варшава",
+    "brand": "Служба «Чистый дом»",
+    "category": "Дезинсекция",
+    "status": "Открыто · выезд за 48 часов",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "Служба «Барьер»",
+    "otherCategory": "Дезинсекция",
+    "question": "Кто в Варшаве обрабатывает квартиры от клопов?",
+    "intro": "«Чистый дом» пишет на сайте:",
+    "quote": "«обработка от клопов с гарантией повторной обработки, выезд за 48 часов, договор для кафе»",
+    "source": "chisty-dom.example › klopy"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "locksmith-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "locksmith near me",
+    "brand": "KeyRight Locksmith",
+    "category": "Locksmith",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call now",
+     "Website",
+     "Directions"
+    ],
+    "other": "Metro Lock & Key",
+    "otherCategory": "Locksmith",
+    "question": "How much is car key programming on the spot?",
+    "intro": "KeyRight Locksmith explains the price first:",
+    "quote": "“car key programming on the spot, price quoted before we drive out, a real workshop on the map”",
+    "source": "keyright.example › car-keys"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-slusarza",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ślusarz Mokotów 24h",
+    "brand": "Ślusarz Klucz",
+    "category": "Ślusarz",
+    "status": "Otwarte całą dobę",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Zamki Express",
+    "otherCategory": "Ślusarz",
+    "question": "Ile kosztuje otwarcie drzwi na Mokotowie?",
+    "intro": "Ślusarz Klucz podaje cenę przed dojazdem:",
+    "quote": "„otwieranie drzwi i kodowanie kluczyków 24h, cena podana przed dojazdem, warsztat na Mokotowie”",
+    "source": "slusarz-klucz.example › cennik"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-vskrytiya-zamkov",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "вскрытие замков Варшава",
+    "brand": "Мастер «Ключ»",
+    "category": "Вскрытие замков",
+    "status": "Открыто круглосуточно",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Замки 24",
+    "otherCategory": "Слесарь",
+    "question": "Сколько стоит вскрыть дверь в Варшаве ночью?",
+    "intro": "Мастер «Ключ» называет цену до выезда:",
+    "quote": "«вскрытие замков круглосуточно, цена до выезда, чип-ключ для авто делаем на месте»",
+    "source": "master-klyuch.example › ceny"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "garage-door-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "garage door spring repair",
+    "brand": "Summit Garage Doors",
+    "category": "Garage door supplier",
+    "status": "Open · Same-day repairs",
+    "actions": [
+     "Call",
+     "Book a quote",
+     "Website"
+    ],
+    "other": "Overhead Pros",
+    "otherCategory": "Garage door service",
+    "question": "Can a broken garage door spring be fixed today?",
+    "intro": "Summit Garage Doors says on its site:",
+    "quote": "“broken spring replaced the same day, new insulated doors and opener installation, book a quote online”",
+    "source": "summitdoors.example › springs"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-bram-garazowych",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "brama segmentowa z montażem",
+    "brand": "Bramy Szczyt",
+    "category": "Bramy garażowe",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Bramy i Napędy Mazowsze",
+    "otherCategory": "Bramy garażowe",
+    "question": "Ile kosztuje brama segmentowa z montażem i napędem?",
+    "intro": "Bramy Szczyt opisują to na stronie:",
+    "quote": "„brama segmentowa z montażem i napędem, serwis bram, bezpłatny pomiar przed wyceną”",
+    "source": "bramy-szczyt.example › segmentowe"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-avtomaticheskih-vorot",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "откатные ворота под ключ Варшава",
+    "brand": "Ворота «Вершина»",
+    "category": "Автоматические ворота",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "Ворота «Простор»",
+    "otherCategory": "Автоматические ворота",
+    "question": "Можно ли открывать ворота с телефона?",
+    "intro": "«Вершина» пишет на сайте:",
+    "quote": "«откатные ворота под ключ, привод с открытием с телефона, шлагбаумы для ЖК, замер бесплатно»",
+    "source": "vershina-vorota.example › privod"
+   }
+  }
+ }
+]

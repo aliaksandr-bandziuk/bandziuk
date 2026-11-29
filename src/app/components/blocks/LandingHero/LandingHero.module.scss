@@ -810,6 +810,7 @@
 
 .siteMark {
   display: flex;
+  flex: none;
   align-items: center;
   gap: 7px;
   font-family: var(--font-heading);
@@ -827,14 +828,40 @@
   }
 }
 
+// A long business name leaves less room: whole menu items drop out, first
+// one first, and the button always stays. Laid out right to left on one
+// line of fixed height; what wraps to a second line is hidden.
 .siteLinks {
   display: flex;
+  flex: 1;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
+  column-gap: 14px;
+  height: 30px;
+  min-width: 0;
+  overflow: hidden;
   white-space: nowrap;
+
+  span:nth-child(1) {
+    order: 3;
+  }
+
+  span:nth-child(2) {
+    order: 2;
+  }
+
+  span:nth-child(3) {
+    order: 1;
+  }
+
+  b {
+    order: 0;
+  }
   color: var(--st-muted);
 
   b {
+    flex: none;
     padding: 8px 11px;
     border-radius: 7px;
     background: var(--st-ink);

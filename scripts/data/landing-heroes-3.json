@@ -1,0 +1,1583 @@
+[
+ {
+  "lang": "en",
+  "slug": "medical-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Riverbend Family Medicine",
+    "domain": "riverbendmed.example",
+    "nav": [
+     "Services",
+     "Doctors",
+     "Insurance"
+    ],
+    "navCta": "Book an appointment",
+    "title": "Family medicine, accepting new patients",
+    "subline": "Book an appointment online, see the insurance we accept and meet our doctors.",
+    "phoneLine": "Accepting new patients",
+    "primary": "Book a visit",
+    "secondary": "Our doctors",
+    "banner": "Insurance we accept",
+    "bannerNote": "Most major plans, listed by name",
+    "rows": [
+     "Annual physical | 30 min",
+     "Sick visit | same day"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-lekarza",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Przychodnia Zdrowie",
+    "domain": "przychodnia-zdrowie.example",
+    "nav": [
+     "Usługi",
+     "Lekarze",
+     "Cennik"
+    ],
+    "navCta": "Umów wizytę",
+    "title": "Przychodnia rodzinna na Bielanach",
+    "subline": "Umów wizytę online, przyjmujemy na NFZ i prywatnie, cennik wizyt na stronie.",
+    "phoneLine": "NFZ i prywatnie",
+    "primary": "Umów wizytę",
+    "secondary": "Nasi lekarze",
+    "banner": "NFZ i prywatnie",
+    "bannerNote": "Cennik wizyt prywatnych na stronie",
+    "rows": [
+     "Internista | NFZ i prywatnie",
+     "Pediatra | dziś"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-kliniki",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Клиника «Здоровье»",
+    "domain": "klinika-zdorovie.example",
+    "nav": [
+     "Услуги",
+     "Врачи",
+     "Цены"
+    ],
+    "navCta": "Записаться",
+    "title": "Многопрофильная клиника в Варшаве",
+    "subline": "Запись на приём онлайн, врачи с лицензией, приём на русском.",
+    "phoneLine": "Звонок · WhatsApp",
+    "primary": "Записаться",
+    "secondary": "Наши врачи",
+    "banner": "Лицензия клиники",
+    "bannerNote": "Номер лицензии на странице",
+    "rows": [
+     "Терапевт | приём на русском",
+     "Гинеколог | сегодня"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "medical-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dermatologist near me",
+    "brand": "Riverbend Family Medicine",
+    "category": "Medical clinic",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Book online",
+     "Call",
+     "Directions"
+    ],
+    "other": "Lakeside Health",
+    "otherCategory": "Medical clinic",
+    "question": "Is there a board-certified dermatologist who takes my insurance nearby?",
+    "intro": "Riverbend lists it on the doctor’s page:",
+    "quote": "“board-certified dermatologist, accepts most major plans, book online for today”",
+    "source": "riverbendmed.example › dermatology"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-medicinskogo-saita",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "гинеколог Варшава на русском",
+    "brand": "Клиника «Здоровье»",
+    "category": "Медицинский центр",
+    "status": "Открыто · до 20:00",
+    "actions": [
+     "Записаться",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Медцентр «Вита»",
+    "otherCategory": "Медицинский центр",
+    "question": "Где в Варшаве гинеколог с приёмом на русском?",
+    "intro": "Клиника «Здоровье» пишет на сайте:",
+    "quote": "«приём гинеколога на русском языке, цены на сайте, онлайн-запись на ближайший день»",
+    "source": "klinika-zdorovie.example › ginekolog"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-cardiologists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "echocardiogram near me",
+    "brand": "HeartLine Cardiology",
+    "category": "Cardiologist",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Book a test",
+     "Call",
+     "Website"
+    ],
+    "other": "Valley Heart Center",
+    "otherCategory": "Cardiologist",
+    "question": "Where can I get a Holter monitor test tomorrow?",
+    "intro": "HeartLine Cardiology lists it with the price:",
+    "quote": "“Holter monitoring the next day, echocardiogram €90, second opinion online”",
+    "source": "heartline.example › holter"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kardiologa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "echo serca Warszawa",
+    "brand": "Gabinet Kardiologiczny Rytm",
+    "category": "Kardiolog",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Zapisz się",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Centrum Serca",
+    "otherCategory": "Kardiolog",
+    "question": "Gdzie zrobić Holtera na jutro?",
+    "intro": "Gabinet Rytm podaje to na stronie:",
+    "quote": "„Holter z terminem na jutro, echo serca 350 zł, druga opinia online”",
+    "source": "gabinet-rytm.example › holter"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kardiologa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ЭхоКГ Варшава",
+    "brand": "Кардиоцентр «Ритм»",
+    "category": "Кардиолог",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Записаться",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Центр «Сердце»",
+    "otherCategory": "Кардиолог",
+    "question": "Где в Варшаве поставить холтер на завтра?",
+    "intro": "Кардиоцентр «Ритм» пишет на сайте:",
+    "quote": "«холтер на следующий день, ЭхоКГ 90 €, второе мнение онлайн»",
+    "source": "kardio-ritm.example › holter"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "chiropractor-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Alignment Chiropractic",
+    "domain": "alignmentchiro.example",
+    "nav": [
+     "Care",
+     "Doctors",
+     "First visit"
+    ],
+    "navCta": "Book a first visit",
+    "title": "Chiropractic care for back and neck pain",
+    "subline": "Book a first visit, see what to expect and meet the doctors.",
+    "phoneLine": "Call · Text",
+    "primary": "Book a first visit",
+    "secondary": "What to expect",
+    "banner": "What to expect at the first visit",
+    "bannerNote": "History, exam, care plan",
+    "rows": [
+     "First visit | 60 min",
+     "Follow-up | 30 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-fizjoterapeuty",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Fizjo Oś",
+    "domain": "fizjo-os.example",
+    "nav": [
+     "Terapia",
+     "Zespół",
+     "Cennik"
+    ],
+    "navCta": "Umów wizytę",
+    "title": "Fizjoterapia i terapia manualna",
+    "subline": "Umów pierwszą wizytę, zobacz cennik i pakiety.",
+    "phoneLine": "Zadzwoń",
+    "primary": "Umów wizytę",
+    "secondary": "Cennik",
+    "banner": "Cennik i pakiety",
+    "bannerNote": "Pakiet 5 wizyt",
+    "rows": [
+     "Pierwsza wizyta | 60 min",
+     "Terapia manualna | 45 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-osteopata",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Остеопат Анна Ось",
+    "domain": "osteo-os.example",
+    "nav": [
+     "Приём",
+     "Обучение",
+     "Цены"
+    ],
+    "navCta": "Записаться",
+    "title": "Остеопатия для взрослых и детей в Варшаве",
+    "subline": "Как проходит сеанс, дипломы и обучение, запись в WhatsApp.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Записаться",
+    "secondary": "Как проходит",
+    "banner": "Дипломы и обучение",
+    "bannerNote": "Сертификаты на странице",
+    "rows": [
+     "Первый приём | 60 мин",
+     "Повторный | 45 мин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-chiropractors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "chiropractor for sciatica",
+    "brand": "Alignment Chiropractic",
+    "category": "Chiropractor",
+    "status": "Open Saturday · 9 a.m.–1 p.m.",
+    "actions": [
+     "Book",
+     "Call",
+     "Directions"
+    ],
+    "other": "Spine & Wellness",
+    "otherCategory": "Chiropractor",
+    "question": "Which chiropractor nearby treats sciatica and is open Saturday?",
+    "intro": "Alignment Chiropractic says on its site:",
+    "quote": "“care plans for sciatica, first visit with an exam, open Saturday 9 a.m.–1 p.m.”",
+    "source": "alignmentchiro.example › sciatica"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-fizjoterapii",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fizjoterapeuta w pobliżu",
+    "brand": "Fizjo Oś",
+    "category": "Fizjoterapeuta",
+    "status": "Otwarte · do 20:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Rehabilitacja Ruch",
+    "otherCategory": "Fizjoterapeuta",
+    "question": "Kto prywatnie, bez skierowania, leczy rwę kulszową?",
+    "intro": "Fizjo Oś pisze na stronie:",
+    "quote": "„terapia rwy kulszowej prywatnie bez skierowania, pierwsza wizyta z badaniem”",
+    "source": "fizjo-os.example › rwa-kulszowa"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-osteopata",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "остеопат Варшава",
+    "brand": "Остеопат Анна Ось",
+    "category": "Остеопат",
+    "status": "Открыто · по записи",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Центр «Равновесие»",
+    "otherCategory": "Остеопатия",
+    "question": "Где в Варшаве остеопат с приёмом на русском?",
+    "intro": "Анна Ось пишет на сайте:",
+    "quote": "«приём на русском, первый сеанс 60 минут, запись в WhatsApp на ближайшие дни»",
+    "source": "osteo-os.example › priem"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "dermatology-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "ClearSkin Dermatology",
+    "domain": "clearskin.example",
+    "nav": [
+     "Conditions",
+     "Cosmetic",
+     "Insurance"
+    ],
+    "navCta": "Book a skin check",
+    "title": "Medical and cosmetic dermatology",
+    "subline": "Book a skin check, see the conditions we treat and plans we accept.",
+    "phoneLine": "Book a skin check",
+    "primary": "Skin check",
+    "secondary": "Conditions",
+    "banner": "Plans we accept",
+    "bannerNote": "Listed by insurer",
+    "rows": [
+     "Skin check | 20 min",
+     "Eczema care | consultation"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-gabinetu-dermatologicznego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Dermatologia Skóra",
+    "domain": "derm-skora.example",
+    "nav": [
+     "Zabiegi",
+     "Lekarze",
+     "Cennik"
+    ],
+    "navCta": "Badanie znamion",
+    "title": "Dermatolog prywatnie i konsultacje estetyczne",
+    "subline": "Badanie znamion, dermatolog prywatnie, zapis przez ZnanyLekarz.",
+    "phoneLine": "Dermatolog prywatnie",
+    "primary": "Badanie znamion",
+    "secondary": "Cennik",
+    "banner": "Konsultacja estetyczna",
+    "bannerNote": "Po konsultacji dermatologa",
+    "rows": [
+     "Badanie znamion | dermatoskop",
+     "Konsultacja | 30 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-dermatologa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Дерматология «Кожа»",
+    "domain": "derm-kozha.example",
+    "nav": [
+     "Услуги",
+     "Врачи",
+     "Цены"
+    ],
+    "navCta": "Осмотр родинок",
+    "title": "Дерматолог и косметолог в Варшаве",
+    "subline": "Осмотр родинок, приём дерматолога, консультация косметолога.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Записаться",
+    "secondary": "Цены",
+    "banner": "Осмотр родинок",
+    "bannerNote": "Дерматоскопия на приёме",
+    "rows": [
+     "Осмотр родинок | дерматоскоп",
+     "Консультация | 30 мин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-dermatologists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "skin check near me",
+    "brand": "ClearSkin Dermatology",
+    "category": "Dermatologist",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Book",
+     "Call",
+     "Website"
+    ],
+    "other": "Northside Skin Clinic",
+    "otherCategory": "Dermatologist",
+    "question": "Which dermatologist nearby treats eczema and is in-network with my plan?",
+    "intro": "ClearSkin Dermatology lists it on its site:",
+    "quote": "“eczema care by board-certified dermatologists, in-network with most plans, skin checks this week”",
+    "source": "clearskin.example › eczema"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-dermatologicznego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dermatolog prywatnie Łódź",
+    "brand": "Dermatologia Skóra",
+    "category": "Dermatolog",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Zapisz się",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Gabinet Derma",
+    "otherCategory": "Dermatolog",
+    "question": "Gdzie w Łodzi zbadać znamiona w tym tygodniu?",
+    "intro": "Dermatologia Skóra podaje na stronie:",
+    "quote": "„badanie znamion dermatoskopem, wolne terminy w tym tygodniu, dermatolog prywatnie”",
+    "source": "derm-skora.example › znamiona"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-dermatologicheskoy-kliniki",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "дерматолог в Варшаве",
+    "brand": "Дерматология «Кожа»",
+    "category": "Дерматолог",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Клиника «Дерма»",
+    "otherCategory": "Дерматолог",
+    "question": "Где в Варшаве проверить родинки у дерматолога?",
+    "intro": "«Кожа» пишет на сайте:",
+    "quote": "«осмотр родинок дерматоскопом, приём на русском, запись в WhatsApp»",
+    "source": "derm-kozha.example › rodinki"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "optometrist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Brightview Optometry",
+    "domain": "brightview.example",
+    "nav": [
+     "Eye exams",
+     "Frames",
+     "Contacts"
+    ],
+    "navCta": "Book an eye exam",
+    "title": "Eye exams, frames and contact lenses",
+    "subline": "Book an eye exam, browse our frames and reorder contacts.",
+    "phoneLine": "Book an eye exam",
+    "primary": "Eye exam",
+    "secondary": "Frames",
+    "banner": "Insurance we accept",
+    "bannerNote": "Vision plans listed by name",
+    "rows": [
+     "Eye exam | 30 min",
+     "Contact lens fitting | 20 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-salonu-optycznego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Optyk Soczewka",
+    "domain": "optyk-soczewka.example",
+    "nav": [
+     "Badanie",
+     "Oprawki",
+     "Soczewki"
+    ],
+    "navCta": "Badanie wzroku",
+    "title": "Badanie wzroku, oprawki i soczewki",
+    "subline": "Umów badanie wzroku, zobacz oprawki i zamów soczewki.",
+    "phoneLine": "Salony i godziny",
+    "primary": "Umów badanie",
+    "secondary": "Oprawki",
+    "banner": "Salony i godziny",
+    "bannerNote": "Mokotów, Wola, Praga",
+    "rows": [
+     "Badanie wzroku | 30 min",
+     "Soczewki | zamów online"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-salona-optiki",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Оптика «Линза»",
+    "domain": "optika-linza.example",
+    "nav": [
+     "Проверка",
+     "Оправы",
+     "Линзы"
+    ],
+    "navCta": "Записаться",
+    "title": "Проверка зрения, оправы и линзы в Варшаве",
+    "subline": "Запись на проверку зрения, каталог оправ, заказ линз.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Записаться",
+    "secondary": "Каталог оправ",
+    "banner": "Заказать линзы",
+    "bannerNote": "Доставка или самовывоз",
+    "rows": [
+     "Проверка зрения | 30 мин",
+     "Линзы | заказ онлайн"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "optometry-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "eye exam near me",
+    "brand": "Brightview Optometry",
+    "category": "Optometrist",
+    "status": "Open · Closes 7 p.m.",
+    "actions": [
+     "Book an eye exam",
+     "Call",
+     "Directions"
+    ],
+    "other": "Clear Vision Center",
+    "otherCategory": "Optometrist",
+    "question": "Which eye doctor nearby takes VSP and EyeMed?",
+    "intro": "Brightview Optometry lists the plans on its site:",
+    "quote": "“eye exams with VSP and EyeMed accepted, book online, Ray-Ban frames in stock”",
+    "source": "brightview.example › insurance"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-optycznego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "badanie wzroku Warszawa",
+    "brand": "Optyk Soczewka",
+    "category": "Optyk",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Zapisz się",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Salon Optyczny Oko",
+    "otherCategory": "Optyk",
+    "question": "Gdzie zrobić badanie wzroku u optometrysty dziś?",
+    "intro": "Optyk Soczewka pisze na stronie:",
+    "quote": "„badanie wzroku u optometrysty jeszcze dziś, zapis online, oprawki Ray-Ban w salonie”",
+    "source": "optyk-soczewka.example › badanie"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-salona-optiki",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "проверка зрения Варшава",
+    "brand": "Оптика «Линза»",
+    "category": "Оптика",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Оптика «Взгляд»",
+    "otherCategory": "Оптика",
+    "question": "Где в Варшаве оптометрист, который говорит по-русски?",
+    "intro": "Оптика «Линза» пишет на сайте:",
+    "quote": "«оптометрист говорит по-русски, проверка зрения по записи, оправы Ray-Ban в наличии»",
+    "source": "optika-linza.example › proverka"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "orthodontist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Straight Path Orthodontics",
+    "domain": "straightpath.example",
+    "nav": [
+     "Braces",
+     "Aligners",
+     "Offices"
+    ],
+    "navCta": "Book a consultation",
+    "title": "Braces and clear aligners for kids and adults",
+    "subline": "Book a consultation, compare braces and aligners, see payment plans.",
+    "phoneLine": "Book a consultation",
+    "primary": "Consultation",
+    "secondary": "Braces or aligners?",
+    "banner": "Monthly payment plans",
+    "bannerNote": "Spread the cost of treatment",
+    "rows": [
+     "Braces | kids and adults",
+     "Clear aligners | consultation"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-ortodonty",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Ortodoncja Prosto",
+    "domain": "ortodoncja-prosto.example",
+    "nav": [
+     "Aparaty",
+     "Nakładki",
+     "Gabinety"
+    ],
+    "navCta": "Konsultacja",
+    "title": "Aparaty stałe i nakładki dla dzieci i dorosłych",
+    "subline": "Umów konsultację, porównaj aparat i nakładki, zobacz cennik i raty.",
+    "phoneLine": "Umów konsultację",
+    "primary": "Konsultacja",
+    "secondary": "Aparat czy nakładki?",
+    "banner": "Cennik i raty",
+    "bannerNote": "Leczenie rozłożone na raty",
+    "rows": [
+     "Aparat stały | dzieci i dorośli",
+     "Nakładki | konsultacja"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-ortodonta",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Ортодонтия «Прямо»",
+    "domain": "ortodontiya-pryamo.example",
+    "nav": [
+     "Брекеты",
+     "Элайнеры",
+     "Филиалы"
+    ],
+    "navCta": "Консультация",
+    "title": "Брекеты и элайнеры для детей и взрослых",
+    "subline": "Запись на консультацию, брекеты или элайнеры, цены и рассрочка.",
+    "phoneLine": "Записаться",
+    "primary": "Консультация",
+    "secondary": "Брекеты или элайнеры?",
+    "banner": "Цены и рассрочка",
+    "bannerNote": "Лечение в рассрочку",
+    "rows": [
+     "Брекеты | дети и взрослые",
+     "Элайнеры | консультация"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-orthodontists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "braces for kids near me",
+    "brand": "Straight Path Orthodontics",
+    "category": "Orthodontist",
+    "status": "Open Saturday · 9 a.m.–2 p.m.",
+    "actions": [
+     "Book",
+     "Call",
+     "Directions"
+    ],
+    "other": "Smile Bright Ortho",
+    "otherCategory": "Orthodontist",
+    "question": "How much do clear aligners cost and is there a payment plan?",
+    "intro": "Straight Path Orthodontics explains it on its site:",
+    "quote": "“clear aligner cost explained at the consultation, monthly payment plans, open Saturday”",
+    "source": "straightpath.example › aligners"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-ortodontycznego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ortodonta dla dziecka",
+    "brand": "Ortodoncja Prosto",
+    "category": "Ortodonta",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Zapisz się",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Gabinet Uśmiech Plus",
+    "otherCategory": "Ortodonta",
+    "question": "Ile kosztuje aparat stały i czy są raty?",
+    "intro": "Ortodoncja Prosto pisze na stronie:",
+    "quote": "„cena aparatu stałego po konsultacji, nakładki przezroczyste, leczenie na raty”",
+    "source": "ortodoncja-prosto.example › aparat"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-ortodonta",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "брекеты ребёнку Варшава",
+    "brand": "Ортодонтия «Прямо»",
+    "category": "Ортодонт",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Клиника «Улыбка+»",
+    "otherCategory": "Ортодонт",
+    "question": "Сколько стоят элайнеры и есть ли рассрочка?",
+    "intro": "«Прямо» пишет на сайте:",
+    "quote": "«цена элайнеров после консультации, рассрочка на лечение, запись в WhatsApp»",
+    "source": "ortodontiya-pryamo.example › elaynery"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "pediatrician-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Little Oaks Pediatrics",
+    "domain": "littleoaks.example",
+    "nav": [
+     "Visits",
+     "Vaccines",
+     "Doctors"
+    ],
+    "navCta": "Call now",
+    "title": "Pediatric care, open late today",
+    "subline": "Open until 9 p.m. today, home visits and the vaccination schedule.",
+    "phoneLine": "Open until 9 p.m. today",
+    "primary": "Call now",
+    "secondary": "Home visits",
+    "banner": "Vaccination schedule",
+    "bannerNote": "By age, from birth",
+    "rows": [
+     "Sick visit | today",
+     "Home visit | by request"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pediatry",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Pediatra Dębowa",
+    "domain": "pediatra-debowa.example",
+    "nav": [
+     "Wizyty",
+     "Szczepienia",
+     "Lekarze"
+    ],
+    "navCta": "Zadzwoń",
+    "title": "Pediatra, dziś otwarte do 20:00",
+    "subline": "Wizyty w gabinecie i domowe, kalendarz szczepień.",
+    "phoneLine": "Dziś otwarte do 20:00",
+    "primary": "Zadzwoń",
+    "secondary": "Wizyty domowe",
+    "banner": "Kalendarz szczepień",
+    "bannerNote": "Według wieku dziecka",
+    "rows": [
+     "Wizyta chorego | dziś",
+     "Wizyta domowa | na telefon"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pediatra",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Педиатр «Дубок»",
+    "domain": "pediatr-dubok.example",
+    "nav": [
+     "Приём",
+     "Прививки",
+     "Врачи"
+    ],
+    "navCta": "Позвонить",
+    "title": "Детский врач в Варшаве, сегодня до 21:00",
+    "subline": "Приём в кабинете и вызов на дом, календарь прививок.",
+    "phoneLine": "Сегодня до 21:00",
+    "primary": "Позвонить",
+    "secondary": "Вызов на дом",
+    "banner": "Календарь прививок",
+    "bannerNote": "По возрасту ребёнка",
+    "rows": [
+     "Приём | сегодня",
+     "Вызов на дом | по звонку"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "podiatrist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "StepWell Podiatry",
+    "domain": "stepwell.example",
+    "nav": [
+     "Treatments",
+     "Prices",
+     "Team"
+    ],
+    "navCta": "Book a visit",
+    "title": "Foot care and ingrown nail treatment",
+    "subline": "Earliest slot tomorrow, prices per procedure listed.",
+    "phoneLine": "Earliest slot: tomorrow",
+    "primary": "Book a visit",
+    "secondary": "Prices",
+    "banner": "Ingrown nail",
+    "bannerNote": "Treated in one visit",
+    "rows": [
+     "Ingrown nail | per procedure",
+     "Foot assessment | 30 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-podologa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Podologia Krok",
+    "domain": "podologia-krok.example",
+    "nav": [
+     "Zabiegi",
+     "Cennik",
+     "Zespół"
+    ],
+    "navCta": "Zapisz się",
+    "title": "Podolog: wrastające paznokcie i stopy",
+    "subline": "Najbliższy termin we wtorek, cennik za zabieg na stronie.",
+    "phoneLine": "Najbliższy termin: wtorek",
+    "primary": "Zapisz się",
+    "secondary": "Cennik",
+    "banner": "Wrastający paznokieć",
+    "bannerNote": "Zabieg na jednej wizycie",
+    "rows": [
+     "Wrastający paznokieć | za zabieg",
+     "Konsultacja | 30 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-podologa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Подология «Шаг»",
+    "domain": "podologiya-shag.example",
+    "nav": [
+     "Процедуры",
+     "Цены",
+     "Мастера"
+    ],
+    "navCta": "Записаться",
+    "title": "Подолог в Варшаве: вросший ноготь и уход",
+    "subline": "Ближайшее время во вторник, цены за процедуру.",
+    "phoneLine": "Ближайшее время: вторник",
+    "primary": "Записаться",
+    "secondary": "Цены",
+    "banner": "Вросший ноготь",
+    "bannerNote": "Процедура за один визит",
+    "rows": [
+     "Вросший ноготь | за процедуру",
+     "Консультация | 30 мин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "psychiatrist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Dr. Elena Ward",
+    "domain": "drward.example",
+    "nav": [
+     "Who I see",
+     "Fees",
+     "Contact"
+    ],
+    "navCta": "Book",
+    "title": "Adult psychiatry, in person and online",
+    "subline": "Who I see, the current wait and what to do in an emergency.",
+    "phoneLine": "Current wait: 3 weeks",
+    "primary": "Request a visit",
+    "secondary": "Who I see",
+    "banner": "In an emergency",
+    "bannerNote": "Call your local emergency number",
+    "rows": [
+     "First assessment | 60 min",
+     "Follow-up | 30 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-psychiatry",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Psychiatra Ward",
+    "domain": "psychiatra-ward.example",
+    "nav": [
+     "Kogo przyjmuję",
+     "Cennik",
+     "Kontakt"
+    ],
+    "navCta": "Termin",
+    "title": "Psychiatra dla dorosłych, w gabinecie i online",
+    "subline": "Kogo przyjmuję, czas oczekiwania i co zrobić w nagłym kryzysie.",
+    "phoneLine": "Czas oczekiwania: 3 tygodnie",
+    "primary": "Zapytaj o termin",
+    "secondary": "Kogo przyjmuję",
+    "banner": "W nagłym kryzysie",
+    "bannerNote": "Zadzwoń pod numer alarmowy 112",
+    "rows": [
+     "Pierwsza wizyta | 60 min",
+     "Kontrolna | 30 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-psihiatra",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Психиатр Елена Вард",
+    "domain": "psihiatr-ward.example",
+    "nav": [
+     "Кого принимаю",
+     "Цены",
+     "Контакты"
+    ],
+    "navCta": "Записаться",
+    "title": "Психиатр для взрослых, очно и онлайн",
+    "subline": "Кого принимаю, сколько ждать и что делать, если нужна срочная помощь.",
+    "phoneLine": "Ожидание: 3 недели",
+    "primary": "Записаться",
+    "secondary": "Кого принимаю",
+    "banner": "Если нужна срочная помощь",
+    "bannerNote": "Звоните на номер экстренной службы",
+    "rows": [
+     "Первичный приём | 60 мин",
+     "Повторный | 30 мин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-psychologists-therapists",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Maya Brooks Counseling",
+    "domain": "mayabrooks.example",
+    "nav": [
+     "Approach",
+     "Fees",
+     "Contact"
+    ],
+    "navCta": "Message",
+    "title": "Therapy for anxiety, in person and online",
+    "subline": "How I work, fees and insurance, and a short message to start.",
+    "phoneLine": "In person and online",
+    "primary": "Send a message",
+    "secondary": "Fees",
+    "banner": "Therapy for anxiety",
+    "bannerNote": "Individual sessions, 50 min",
+    "rows": [
+     "Individual session | 50 min",
+     "First call | 15 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-psychologow-terapeutow",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Maja Brzoza",
+    "domain": "maja-brzoza.example",
+    "nav": [
+     "Jak pracuję",
+     "Cennik",
+     "Kontakt"
+    ],
+    "navCta": "Napisz",
+    "title": "Psychoterapia indywidualna, także online",
+    "subline": "Jak pracuję, cennik sesji i krótka wiadomość na początek.",
+    "phoneLine": "Spotkania online",
+    "primary": "Napisz do mnie",
+    "secondary": "Cennik",
+    "banner": "Psychoterapia indywidualna",
+    "bannerNote": "Sesja 50 minut",
+    "rows": [
+     "Sesja indywidualna | 50 min",
+     "Konsultacja | 50 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-psihologov-terapevtov",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Психолог Майя Берёза",
+    "domain": "maya-bereza.example",
+    "nav": [
+     "Подход",
+     "Стоимость",
+     "Контакты"
+    ],
+    "navCta": "Написать",
+    "title": "Психолог в Варшаве, онлайн и очно",
+    "subline": "Консультации на русском, стоимость сессии, запись в Telegram.",
+    "phoneLine": "Консультации на русском",
+    "primary": "Написать",
+    "secondary": "Стоимость",
+    "banner": "Психолог, онлайн и очно",
+    "bannerNote": "Сессия 50 минут",
+    "rows": [
+     "Индивидуальная сессия | 50 мин",
+     "Первая встреча | 50 мин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-therapists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "anxiety therapist near me",
+    "brand": "Maya Brooks Counseling",
+    "category": "Psychotherapist",
+    "status": "Accepting new clients",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Harbor Counseling",
+    "otherCategory": "Counselor",
+    "question": "Is there an EMDR therapist accepting new clients online?",
+    "intro": "Maya Brooks Counseling says on her site:",
+    "quote": "“EMDR therapy online and in person, accepting new clients, licensed in your state”",
+    "source": "mayabrooks.example › emdr"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-psychologa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "psycholog Mokotów",
+    "brand": "Maja Brzoza",
+    "category": "Psychoterapeuta",
+    "status": "Przyjmuje nowe osoby",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Gabinet Spokój",
+    "otherCategory": "Psycholog",
+    "question": "Gdzie na Mokotowie terapia par i pierwsza konsultacja?",
+    "intro": "Maja Brzoza pisze na stronie:",
+    "quote": "„terapia par i psychoterapia indywidualna, także online po polsku, pierwsza konsultacja 50 minut”",
+    "source": "maja-brzoza.example › terapia-par"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-psihologa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "русскоязычный психолог Варшава",
+    "brand": "Психолог Майя Берёза",
+    "category": "Психолог",
+    "status": "Принимает новых клиентов",
+    "actions": [
+     "Telegram",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "Центр «Опора»",
+    "otherCategory": "Психолог",
+    "question": "Где найти психолога на русском при тревоге?",
+    "intro": "Майя Берёза пишет на сайте:",
+    "quote": "«работа с тревогой и паническими атаками, онлайн на русском и очно в Варшаве, запись в Telegram»",
+    "source": "maya-bereza.example › trevoga"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "plastic-surgeon-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Hale Plastic Surgery",
+    "domain": "drhale.example",
+    "nav": [
+     "Procedures",
+     "Gallery",
+     "Financing"
+    ],
+    "navCta": "Consult",
+    "title": "Board-certified plastic surgery",
+    "subline": "Meet the surgeon, see the before-and-after gallery, ask about financing.",
+    "phoneLine": "Virtual consultation",
+    "primary": "Consultation",
+    "secondary": "Gallery",
+    "banner": "Before & after gallery",
+    "bannerNote": "Real patients, with consent",
+    "rows": [
+     "Rhinoplasty | consultation",
+     "Tummy tuck | financing"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-chirurga-plastycznego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Klinika Hale",
+    "domain": "klinika-hale.example",
+    "nav": [
+     "Operacje",
+     "Chirurg",
+     "Cennik"
+    ],
+    "navCta": "Konsultacja online",
+    "title": "Chirurgia plastyczna: operacje i rekonwalescencja",
+    "subline": "Poznaj chirurga, przebieg operacji i rekonwalescencji, cennik i raty.",
+    "phoneLine": "Konsultacja online",
+    "primary": "Konsultacja",
+    "secondary": "Cennik",
+    "banner": "Operacje i rekonwalescencja",
+    "bannerNote": "Krok po kroku",
+    "rows": [
+     "Plastyka nosa | konsultacja",
+     "Plastyka brzucha | raty"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-plasticheskogo-hirurga",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Клиника «Хейл»",
+    "domain": "klinika-hale.example",
+    "nav": [
+     "Операции",
+     "Хирург",
+     "Цены"
+    ],
+    "navCta": "Консультация",
+    "title": "Пластическая хирургия в Варшаве",
+    "subline": "О хирурге, операции и восстановление, цены и рассрочка.",
+    "phoneLine": "Онлайн-консультация",
+    "primary": "Консультация",
+    "secondary": "Цены",
+    "banner": "Операции и восстановление",
+    "bannerNote": "Шаг за шагом",
+    "rows": [
+     "Ринопластика | консультация",
+     "Абдоминопластика | рассрочка"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-plastic-surgeons",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "rhinoplasty surgeon near me",
+    "brand": "Hale Plastic Surgery",
+    "category": "Plastic surgeon",
+    "status": "Open · By appointment",
+    "actions": [
+     "Request a consultation",
+     "Call",
+     "Website"
+    ],
+    "other": "Elite Aesthetic Surgery",
+    "otherCategory": "Plastic surgeon",
+    "question": "How much does a tummy tuck cost with a board-certified surgeon?",
+    "intro": "Dr. Hale explains it on his site:",
+    "quote": "“tummy tuck cost explained at the consultation, certified by the ABPS, financing available”",
+    "source": "drhale.example › tummy-tuck"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-chirurga-plastycznego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "plastyka nosa Kraków",
+    "brand": "Klinika Hale",
+    "category": "Chirurg plastyczny",
+    "status": "Otwarte · po umówieniu",
+    "actions": [
+     "Konsultacja",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Centrum Estetyki",
+    "otherCategory": "Chirurg plastyczny",
+    "question": "Kto w Krakowie robi plastykę nosa i ile to kosztuje?",
+    "intro": "Klinika Hale pisze na stronie:",
+    "quote": "„plastykę nosa wykonuje specjalista chirurgii plastycznej, cena i raty po konsultacji online”",
+    "source": "klinika-hale.example › nos"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-plasticheskogo-hirurga",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ринопластика Варшава",
+    "brand": "Клиника «Хейл»",
+    "category": "Пластический хирург",
+    "status": "Открыто · по записи",
+    "actions": [
+     "Консультация",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "Центр «Эстетика»",
+    "otherCategory": "Пластический хирург",
+    "question": "Кто в Варшаве делает ринопластику и сколько это стоит?",
+    "intro": "Клиника «Хейл» пишет на сайте:",
+    "quote": "«ринопластику проводит хирург с дипломами и опытом, цена и рассрочка после онлайн-консультации»",
+    "source": "klinika-hale.example › rinoplastika"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "speech-therapist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Little Words Speech Therapy",
+    "domain": "littlewords.example",
+    "nav": [
+     "For parents",
+     "Evaluation",
+     "Fees"
+    ],
+    "navCta": "Book an evaluation",
+    "title": "Speech therapy for children",
+    "subline": "Two and not talking yet? Trouble with «r»? Bilingual family?",
+    "phoneLine": "Book an evaluation",
+    "primary": "Book an evaluation",
+    "secondary": "For parents",
+    "banner": "Two and not talking yet",
+    "bannerNote": "Start with an evaluation",
+    "rows": [
+     "Evaluation | 60 min",
+     "Session | 45 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-logopedy",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Logopeda Słówko",
+    "domain": "logopeda-slowko.example",
+    "nav": [
+     "Dla rodziców",
+     "Diagnoza",
+     "Cennik"
+    ],
+    "navCta": "Zapisz na diagnozę",
+    "title": "Logopeda dla dzieci",
+    "subline": "2 lata i nie mówi? Nie wymawia „r”? Rodzina dwujęzyczna?",
+    "phoneLine": "Zapisz na diagnozę",
+    "primary": "Zapisz na diagnozę",
+    "secondary": "Dla rodziców",
+    "banner": "2 lata, nie mówi",
+    "bannerNote": "Zacznij od diagnozy",
+    "rows": [
+     "Diagnoza | 60 min",
+     "Terapia | 45 min"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-logopeda",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Логопед «Словечко»",
+    "domain": "logoped-slovechko.example",
+    "nav": [
+     "Родителям",
+     "Диагностика",
+     "Цены"
+    ],
+    "navCta": "Диагностика",
+    "title": "Детский логопед в Варшаве",
+    "subline": "Ребёнку 2 года, не говорит? Не выговаривает «р»? Двуязычная семья?",
+    "phoneLine": "Записаться",
+    "primary": "Записаться",
+    "secondary": "Родителям",
+    "banner": "Двуязычная семья",
+    "bannerNote": "Занятия на русском и польском",
+    "rows": [
+     "Диагностика | 60 мин",
+     "Занятие | 45 мин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-hair-transplant-clinics",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "best clinic for a hair transplant",
+    "brand": "Crown Hair Clinic",
+    "category": "Hair transplant clinic",
+    "status": "Open · Consultations online",
+    "actions": [
+     "Consultation",
+     "WhatsApp",
+     "Website"
+    ],
+    "other": "Follicle Center",
+    "otherCategory": "Hair transplant clinic",
+    "question": "Who performs the incisions in a hair transplant, the doctor or a technician?",
+    "intro": "Crown Hair Clinic says it on its site:",
+    "quote": "“the incisions are made by the doctor, FUE or DHI chosen at the consultation, the cost depends on the graft count”",
+    "source": "crownhair.example › who-operates"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kliniki-przeszczepu-wlosow",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "przeszczep włosów cena",
+    "brand": "Klinika Korona",
+    "category": "Przeszczep włosów",
+    "status": "Otwarte · konsultacje online",
+    "actions": [
+     "Konsultacja",
+     "Zadzwoń",
+     "Witryna"
+    ],
+    "other": "Centrum Włosów",
+    "otherCategory": "Przeszczep włosów",
+    "question": "Kto wykonuje nacięcia przy przeszczepie włosów?",
+    "intro": "Klinika Korona odpowiada na stronie:",
+    "quote": "„nacięcia wykonuje lekarz, metoda FUE lub DHI ustalana na konsultacji, cena zależy od liczby graftów”",
+    "source": "klinika-korona.example › kto-operuje"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kliniki-peresadki-volos",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "пересадка волос цена",
+    "brand": "Клиника «Корона»",
+    "category": "Пересадка волос",
+    "status": "Открыто · онлайн-консультации",
+    "actions": [
+     "Консультация",
+     "WhatsApp",
+     "Сайт"
+    ],
+    "other": "Центр «Фолликул»",
+    "otherCategory": "Пересадка волос",
+    "question": "Сколько графтов нужно и кто делает надрезы?",
+    "intro": "Клиника «Корона» пишет на сайте:",
+    "quote": "«надрезы делает врач, FUE или DHI выбираем на консультации, число графтов считаем по фото»",
+    "source": "klinika-korona.example › grafty"
+   }
+  }
+ }
+]

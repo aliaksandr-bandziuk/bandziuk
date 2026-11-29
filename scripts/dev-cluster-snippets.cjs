@@ -53,7 +53,7 @@ const client = createClient({
 const key = () => crypto.randomBytes(6).toString("hex");
 const text = (b) => (b && Array.isArray(b.children) ? b.children.map((c) => c.text || "").join("") : "");
 const isPara = (b) => b && b._type === "block" && (b.style || "normal") === "normal" && !b.listItem && text(b).trim() !== "";
-const isListItem = (b) => b && b._type === "block" && b.listItem === "bullet";
+const isListItem = (b) => b && b._type === "block" && !!b.listItem; // bullet or numbered
 const isH2 = (b) => b && b._type === "block" && b.style === "h2";
 
 (async () => {

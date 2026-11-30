@@ -1,6 +1,6 @@
 import "@/app/globals.css";
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Wix_Madefor_Display, Inter, JetBrains_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { ModalProvider } from "../context/ModalContext";
@@ -26,6 +26,29 @@ const fontHeading = Space_Grotesk({
   display: "swap",
   preload: false,
 });
+
+// Space Grotesk has no Cyrillic. Russian letters in headings come from Wix
+// Madefor Display (closest in width and x-height); Latin stays Space Grotesk,
+// so EN/PL pages never download the Cyrillic file. Order matters: the metric
+// fallback (local Arial) has Cyrillic too and must come after this font.
+const fontHeadingCyr = Wix_Madefor_Display({
+  subsets: ["cyrillic"],
+  weight: ["500", "700"],
+  variable: "--font-heading-cyr",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+});
+
+const [headingFamily, ...headingFallback] = fontHeading.style.fontFamily
+  .split(",")
+  .map((f) => f.trim());
+const headingStack = [
+  headingFamily,
+  fontHeadingCyr.style.fontFamily.split(",")[0].trim(),
+  ...headingFallback,
+  "sans-serif",
+].join(", ");
 
 const fontBody = Inter({
   subsets: ["latin", "latin-ext"],
@@ -81,7 +104,8 @@ export default async function RootLayout(
         // Browser extensions (ColorZilla, Grammarly…) add attributes to <body>
         // before React hydrates; this silences that one-level mismatch only.
         suppressHydrationWarning
-        className={`${fontHeading.variable} ${fontBody.variable} ${fontMono.variable}`}
+        className={`${fontHeading.variable} ${fontHeadingCyr.variable} ${fontBody.variable} ${fontMono.variable}`}
+        style={{ "--font-heading": headingStack } as React.CSSProperties}
       >
         {/* Site-wide entity graph. Must stay on every page: it's the node all
             other schema on the site references by @id. */}

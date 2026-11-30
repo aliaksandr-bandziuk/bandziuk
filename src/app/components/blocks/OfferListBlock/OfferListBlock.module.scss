@@ -589,6 +589,26 @@
 // hairline, the icon bare in the accent colour. No cards (the service pages
 // use tiles), no eyebrow, no prices here.
 // ─────────────────────────────────────────────────────────────────────────────
+.title.titleTight {
+  margin-bottom: 14px;
+}
+
+// Answer under the heading (2026-11-29): the paragraph AI search quotes, so it
+// reads as body text, not as a caption.
+.answer {
+  max-width: 68ch;
+  margin: 0 0 32px;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  text-wrap: pretty;
+
+  @media screen and (min-width: 768px) {
+    font-size: 1.125rem;
+    margin-bottom: 40px;
+  }
+}
+
 .landing {
   .title {
     max-width: 24ch;
@@ -597,6 +617,18 @@
     letter-spacing: -0.01em;
     margin-bottom: 24px;
 
+    @media screen and (min-width: 768px) {
+      margin-bottom: 56px;
+    }
+  }
+
+  .title.titleTight {
+    @media screen and (min-width: 768px) {
+      margin-bottom: 24px;
+    }
+  }
+
+  .answer {
     @media screen and (min-width: 768px) {
       margin-bottom: 56px;
     }

@@ -7,16 +7,23 @@ import { ICON_NAME_OPTIONS } from "./iconOptions";
 // phone: keep each text to one line.
 const offerListBlock = defineType({
   name: "offerListBlock",
-  title: "Offer List Block (What you get)",
+  title: "Offer List Block (scope of work)",
   type: "object",
   fields: [
-    defineField({ name: "eyebrow", title: "Eyebrow", type: "string", description: "Short label above the title, e.g. “What you get”." }),
+    defineField({ name: "eyebrow", title: "Eyebrow", type: "string", description: "Short label above the title, e.g. “Scope of work”. Hidden on industry landings." }),
     defineField({
       name: "title",
       title: "Title (H2)",
       type: "string",
-      description: "Put the page's keyword here, e.g. “What you get with restaurant website design”.",
+      description: "A question the buyer asks with the page's keyword, e.g. “Which pages and features should a restaurant website have?”",
       validation: (Rule) => Rule.required(),
+    }),
+    defineField({
+      name: "answer",
+      title: "Answer under the heading",
+      type: "text",
+      rows: 3,
+      description: "One or two sentences that answer the heading on their own: the subject first, then what the work or the site consists of, prices if this block has them. AI search quotes this paragraph.",
     }),
     defineField({
       name: "items",

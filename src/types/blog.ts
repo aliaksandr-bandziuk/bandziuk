@@ -601,6 +601,8 @@ export type OfferListBlock = {
   _type: "offerListBlock";
   eyebrow?: string;
   title: string;
+  /** Short paragraph that answers the heading (2026-11-29). */
+  answer?: string;
   items?: Array<{ _key: string; iconName?: string; title: string; text?: string }>;
   prices?: Array<{ _key: string; label: string; value: string; note?: string; highlight?: boolean }>;
   /** Portable Text beside the prices; same shape as TextContent.content. */

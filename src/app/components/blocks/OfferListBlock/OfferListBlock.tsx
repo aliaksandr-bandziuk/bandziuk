@@ -26,7 +26,8 @@ const OfferListBlock: FC<Props> = ({ block, variant }) => {
     <section className={landing ? `${styles.offerList} ${styles.landing}` : styles.offerList}>
       <div className="container">
         {block.eyebrow && !landing && <div className={styles.eyebrow}>{block.eyebrow}</div>}
-        <h2 className={styles.title}>{block.title}</h2>
+        <h2 className={block.answer ? `${styles.title} ${styles.titleTight}` : styles.title}>{block.title}</h2>
+        {block.answer && <p className={styles.answer}>{block.answer}</p>}
 
         {items.length > 0 && (
           <ul className={styles.list} data-count={items.length}>

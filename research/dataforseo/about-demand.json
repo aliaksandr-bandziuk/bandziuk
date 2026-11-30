@@ -1,0 +1,5558 @@
+{
+ "volume": [
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "brand",
+   "keyword": "bandziuk",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "brand",
+   "keyword": "bandziuk seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "brand",
+   "keyword": "bandziuk.com",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "seo consultant",
+   "volume": 6600,
+   "cpc": 65,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "freelance seo consultant",
+   "volume": 390,
+   "cpc": 508.51,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "independent seo consultant",
+   "volume": 140,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "seo specialist",
+   "volume": 3600,
+   "cpc": 72.24,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "seo expert",
+   "volume": 3600,
+   "cpc": 60.71,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "technical seo consultant",
+   "volume": 320,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "ai seo consultant",
+   "volume": 210,
+   "cpc": 17.82,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "geo consultant",
+   "volume": 210,
+   "cpc": 12.81,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "hire seo consultant",
+   "volume": 260,
+   "cpc": 40.36,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "seo consultant poland",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "seo consultant warsaw",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "role",
+   "keyword": "seo consultant europe",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "how to choose an seo consultant",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "how to hire an seo consultant",
+   "volume": 20,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "what to look for in an seo consultant",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "seo consultant reviews",
+   "volume": 30,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "seo consultant portfolio",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "seo consultant experience",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "questions to ask an seo consultant",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "seo consultant vs agency",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "group": "choosing",
+   "keyword": "is an seo consultant worth it",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "brand",
+   "keyword": "bandziuk",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "brand",
+   "keyword": "bandziuk seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "brand",
+   "keyword": "bandziuk.com",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "seo consultant",
+   "volume": 1900,
+   "cpc": 23.62,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "freelance seo consultant",
+   "volume": 1000,
+   "cpc": 8.47,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "independent seo consultant",
+   "volume": 40,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "seo specialist",
+   "volume": 720,
+   "cpc": 21.46,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "seo expert",
+   "volume": 720,
+   "cpc": 48.67,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "technical seo consultant",
+   "volume": 170,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "ai seo consultant",
+   "volume": 70,
+   "cpc": null,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "geo consultant",
+   "volume": 50,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "hire seo consultant",
+   "volume": 50,
+   "cpc": null,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "seo consultant poland",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "seo consultant warsaw",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "role",
+   "keyword": "seo consultant europe",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "how to choose an seo consultant",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "how to hire an seo consultant",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "what to look for in an seo consultant",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "seo consultant reviews",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "seo consultant portfolio",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "seo consultant experience",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "questions to ask an seo consultant",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "seo consultant vs agency",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "en",
+   "market": "UK",
+   "group": "choosing",
+   "keyword": "is an seo consultant worth it",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "bandziuk",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "bandziuk seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "bandziuk.com",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "specjalista seo",
+   "volume": 390,
+   "cpc": 1.7,
+   "competition": "LOW"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "konsultant seo",
+   "volume": 260,
+   "cpc": 2.88,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "freelancer seo",
+   "volume": 880,
+   "cpc": 7.78,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "ekspert seo",
+   "volume": 210,
+   "cpc": 11.41,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "specjalista seo warszawa",
+   "volume": 30,
+   "cpc": 8.66,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "konsultant seo warszawa",
+   "volume": 50,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "specjalista seo freelancer",
+   "volume": 50,
+   "cpc": 6.99,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "niezależny specjalista seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "ekspert ai seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "role",
+   "keyword": "specjalista geo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "jak wybrać specjalistę seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "specjalista seo opinie",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "specjalista seo portfolio",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "freelancer seo czy agencja",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "czy warto zatrudnić specjalistę seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "pytania do specjalisty seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "александр бандюк",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "бандюк",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "бандюк seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "brand",
+   "keyword": "bandziuk",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "seo специалист",
+   "volume": 30,
+   "cpc": 1.58,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "seo консультант",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "частный seo специалист",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "сео специалист фрилансер",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "seo эксперт",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "seo специалист варшава",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "seo специалист польша",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "role",
+   "keyword": "ai seo консультант",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "как выбрать seo специалиста",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "seo специалист отзывы",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "seo специалист портфолио",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "seo специалист или агентство",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "group": "choosing",
+   "keyword": "вопросы seo специалисту",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "brand",
+   "keyword": "александр бандюк",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "brand",
+   "keyword": "бандюк",
+   "volume": 40,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "brand",
+   "keyword": "бандюк seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "brand",
+   "keyword": "bandziuk",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "seo специалист",
+   "volume": 480,
+   "cpc": 2.74,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "seo консультант",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "частный seo специалист",
+   "volume": 210,
+   "cpc": 1.32,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "сео специалист фрилансер",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "seo эксперт",
+   "volume": 10,
+   "cpc": null,
+   "competition": "HIGH"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "seo специалист варшава",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "seo специалист польша",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "role",
+   "keyword": "ai seo консультант",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "choosing",
+   "keyword": "как выбрать seo специалиста",
+   "volume": 20,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "choosing",
+   "keyword": "seo специалист отзывы",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "choosing",
+   "keyword": "seo специалист портфолио",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "choosing",
+   "keyword": "seo специалист или агентство",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "group": "choosing",
+   "keyword": "вопросы seo специалисту",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "brand",
+   "keyword": "александр бандюк",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "brand",
+   "keyword": "бандюк",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "brand",
+   "keyword": "бандюк seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "brand",
+   "keyword": "aliaksandr bandziuk",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "brand",
+   "keyword": "bandziuk",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "seo специалист",
+   "volume": 110,
+   "cpc": 1.87,
+   "competition": "MEDIUM"
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "seo консультант",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "частный seo специалист",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "сео специалист фрилансер",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "seo эксперт",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "seo специалист варшава",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "seo специалист польша",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "role",
+   "keyword": "ai seo консультант",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "choosing",
+   "keyword": "как выбрать seo специалиста",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "choosing",
+   "keyword": "seo специалист отзывы",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "choosing",
+   "keyword": "seo специалист портфолио",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "choosing",
+   "keyword": "seo специалист или агентство",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "lang": "ru",
+   "market": "KZ",
+   "group": "choosing",
+   "keyword": "вопросы seo специалисту",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  }
+ ],
+ "ideas": [
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "staples print & marketing services",
+   "volume": 201000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing and job",
+   "volume": 165000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs",
+   "volume": 165000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "social media jobs",
+   "volume": 135000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo services",
+   "volume": 40500,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for agent",
+   "volume": 22200,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo agency",
+   "volume": 22200,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo a company",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo digital marketing",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "companies for seo",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo company",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing consultant",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing jobs",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for digital marketers",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "remote marketing jobs",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "internet marketing services",
+   "volume": 14800,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "social media management jobs",
+   "volume": 14800,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "freelance marketplace",
+   "volume": 9900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital-marketing-services",
+   "volume": 9900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing services",
+   "volume": 9900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digial marketing services",
+   "volume": 9900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "brand ambassador jobs",
+   "volume": 8100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "entry level marketing jobs",
+   "volume": 8100,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "job entry level marketing",
+   "volume": 8100,
+   "intent": "transactional"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo marketing",
+   "volume": 8100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "jobs for brand ambassadors",
+   "volume": 8100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "advertising job ads",
+   "volume": 6600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "social media marketing services",
+   "volume": 6600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "local seo services",
+   "volume": 6600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing company",
+   "volume": 6600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "rich communication services",
+   "volume": 6600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "content marketing services",
+   "volume": 6600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing assistant jobs",
+   "volume": 5400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "company and marketing",
+   "volume": 5400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "creative director jobs",
+   "volume": 5400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "company slogans",
+   "volume": 5400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "local seo agency",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "content creator jobs",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo agency",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing specialist jobs",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "social media marketing jobs",
+   "volume": 4400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs nyc",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing manager jobs",
+   "volume": 4400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is seo marketing",
+   "volume": 4400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "instagram marketing services",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "jobs management marketing",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "link building company",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "good seo agency",
+   "volume": 4400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing salary",
+   "volume": 3600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "linkedin company page",
+   "volume": 3600,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "jobs in marketing",
+   "volume": 3600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo strategy",
+   "volume": 3600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "in marketing jobs",
+   "volume": 3600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo strategies",
+   "volume": 3600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo marketing agency",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for small business",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for local companies",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "local seo company",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing specialist",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo consulting services",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "austin seo agency",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "remote marketing",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "advertising services",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing jobs remote",
+   "volume": 2900,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "small business seo services",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs chicago",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "austin seo agencies",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for small biz",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo marketing services",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "programmatic ad company",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo service consultants",
+   "volume": 2900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing director jobs",
+   "volume": 2400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "part time marketing jobs",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing manager jobs",
+   "volume": 2400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "denver seo agencies",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing services",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing job fashion",
+   "volume": 2400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital media jobs",
+   "volume": 2400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing specialist",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "lawyer seo marketing",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo career",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "fashion marketing jobs",
+   "volume": 2400,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "online marketing company",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing small company",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "denver seo company",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo pricing",
+   "volume": 2400,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs los angeles",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "world cup ads",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo and blogger",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing degree jobs",
+   "volume": 1900,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs boston",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "facebook advertising company",
+   "volume": 1900,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs in san diego",
+   "volume": 1900,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "united states seo company",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "influencer marketing jobs",
+   "volume": 1900,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "link building services",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "communication marketing jobs",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "social media management services",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "facebook ads company",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing communications jobs",
+   "volume": 1900,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "lead generation company",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo agency nyc",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "freelance copywriting opportunities",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo company in la",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "technical seo services",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "ads of the world",
+   "volume": 1900,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "linkedin marketing jobs",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo agencies los angeles",
+   "volume": 1900,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "vector marketing jobs",
+   "volume": 1900,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing analyst jobs",
+   "volume": 1600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "freelance brand scaling",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs in austin",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "indeed brand ambassador jobs",
+   "volume": 1600,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "atl marketing jobs",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing healthcare jobs",
+   "volume": 1600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "experiential marketing jobs",
+   "volume": 1600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "freelance copywriter",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "services seo company",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo company in long island",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "social media management company",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing manager job description",
+   "volume": 1600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "web design-seo-marketing",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing manager job duties",
+   "volume": 1600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs dallas",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "brand manager jobs",
+   "volume": 1600,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "long island seo agencies",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "brand manager job vacancy",
+   "volume": 1600,
+   "intent": "transactional"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo company services",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs atlanta",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "media services",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "jobs brand management",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo agency",
+   "volume": 1600,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "ecommerce seo services",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "website marketing company",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo service business",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing indeed jobs",
+   "volume": 1300,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "indeed marketing jobs",
+   "volume": 1300,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "press release distribution services",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "highest paying marketing job",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo service for business",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "tampa marketing job",
+   "volume": 1300,
+   "intent": "transactional"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing expert",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "entry level digital marketing jobs",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo in business",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "local business seo",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs orlando",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "digital marketing consultant",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "lead generation seo",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "events marketing jobs",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs san antonio",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo company in usa",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "freelance digital marketing",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "indeed marketing job",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "houston seo company",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs tampa",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "famous company slogans",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "indeed job marketing",
+   "volume": 1300,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "content creation services",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing job indeed",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo services business",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo meaning marketing",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "nyc pr company",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "jobs marketing branding",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "high paying marketing jobs",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "generate seo leads",
+   "volume": 1300,
+   "intent": "transactional"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "brand marketing jobs",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "affiliate marketing jobs",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs on indeed",
+   "volume": 1300,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "event marketing jobs",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs nashville",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo company in the us",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing specialist jobs",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo best practices",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo services for businesses",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "business marketing jobs",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo local businesses",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo content marketing",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "job marketing branding",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "professional seo services",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo services for business",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "branding services",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "highest paying marketing jobs",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "job specialist marketing",
+   "volume": 1300,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "create linkedin company page",
+   "volume": 1300,
+   "intent": "navigational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "beauty marketing jobs",
+   "volume": 1000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs roles",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "denver marketing jobs",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "direct mail marketing services",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "content marketing world",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing jobs in minnesota",
+   "volume": 1000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "pr services",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "copywriting services",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "freelance marketing careers",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "local seo for small business",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "creative agencies in dallas",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "freelance marketing",
+   "volume": 1000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is a marketing job",
+   "volume": 1000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "marketing job scope",
+   "volume": 1000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "jobs for marketing majors",
+   "volume": 1000,
+   "intent": "informational"
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "keyword": "nonprofit marketing jobs",
+   "volume": 1000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań",
+   "volume": 1500000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "legia warszawa",
+   "volume": 1000000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pogoda rzeszów",
+   "volume": 673000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "warszawa",
+   "volume": 673000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "dysk google",
+   "volume": 550000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "warszawa pogoda",
+   "volume": 450000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kurs złota",
+   "volume": 450000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "gry online",
+   "volume": 450000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "arka gdynia",
+   "volume": 301000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "bitcoina kurs",
+   "volume": 301000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "canał plus online",
+   "volume": 301000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "poznań",
+   "volume": 301000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ztm warszawa",
+   "volume": 246000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "złoto kurs",
+   "volume": 201000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rankingi legia warszawa",
+   "volume": 201000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "poznań główny",
+   "volume": 201000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "dworzec kolejowy pkp warszawa centralna",
+   "volume": 165000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca",
+   "volume": 165000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "zdjęcia google",
+   "volume": 135000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "zkm gdynia",
+   "volume": 135000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "port lotniczy warszawa modlin",
+   "volume": 135000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań: rozgrywki",
+   "volume": 110000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "jak dojadę warszawa",
+   "volume": 110000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kurs euro dziś",
+   "volume": 90500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "nieruchomości online",
+   "volume": 90500,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "legia warszawa rozgrywki",
+   "volume": 90500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "zeszyt online",
+   "volume": 90500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "legalne kasyno online",
+   "volume": 74000,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "galeria rzeszów",
+   "volume": 74000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pogoń szczecin legia warszawa",
+   "volume": 74000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "hasła google",
+   "volume": 74000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "radio maryja online",
+   "volume": 74000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "plaza poznań",
+   "volume": 74000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "hala koszyki warszawa",
+   "volume": 74000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kurs złota wykres",
+   "volume": 74000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "google webmaster",
+   "volume": 74000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rzeszów stal",
+   "volume": 74000,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "gry online za darmo",
+   "volume": 74000,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "warta poznań",
+   "volume": 60500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mpk poznań",
+   "volume": 60500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "helios gdynia",
+   "volume": 60500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "diagnostyki wyniki online",
+   "volume": 60500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "www google",
+   "volume": 60500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "konto google",
+   "volume": 60500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kurs euro na zł",
+   "volume": 60500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznan legia warszawa",
+   "volume": 60500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "agencja restrukturyzacji i modernizacji rolnictwa logowanie",
+   "volume": 60500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań legia warszawa",
+   "volume": 60500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "białystok online",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "temp warszawa",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "euro zloty kurs",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "multikino rzeszów",
+   "volume": 49500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "hotel warszawa",
+   "volume": 49500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "jakdojade poznań",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "arkusze google",
+   "volume": 49500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kurs euro zloty",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kurs euro złoty",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "wiadomości google",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rankingi arka gdynia",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "msza online",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca olx",
+   "volume": 49500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "legia warszawa gornik zabrze",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "zoo warszawa",
+   "volume": 49500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "temperatura warszawa",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "warszawa gdańska",
+   "volume": 49500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kasyno online polska",
+   "volume": 40500,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "koło fortuny online",
+   "volume": 40500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rayo lech poznań",
+   "volume": 40500,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "siarka tarnobrzeg lech poznań",
+   "volume": 40500,
+   "intent": "transactional"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "teatr muzyczny gdynia",
+   "volume": 40500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "restauracje warszawa",
+   "volume": 40500,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "polskie kasyno online",
+   "volume": 40500,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "metro warszawa",
+   "volume": 40500,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pasjans darmowy",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mecze lecha poznań",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ztm warszawa rozklad jazdy",
+   "volume": 33100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "legia warszawa tabela",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kasyno online opinie",
+   "volume": 33100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mpk-rzeszów",
+   "volume": 33100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "alab wyniki online",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "maszyna online",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań bruk-bet termalica",
+   "volume": 33100,
+   "intent": "transactional"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mecz lech poznań",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "legia warszawa lechia",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "brydż online",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "jak zrobić",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "darmowy pasjans online",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pks rzeszów",
+   "volume": 33100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "arka lech poznań",
+   "volume": 33100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "projekt warszawa",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "legia warszawa tabele",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mecz lecha poznań",
+   "volume": 33100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "hotel leonardo warszawa",
+   "volume": 33100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "najlepsze kasyna online",
+   "volume": 33100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "bruk-bet termalica legia warszawa",
+   "volume": 33100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "agencja mienia wojskowego",
+   "volume": 27100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "wtp warszawa",
+   "volume": 27100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "strefa czystego transportu warszawa",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "gdynia orłowo",
+   "volume": 27100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "eurowizja junior 2026",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca za granicą",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "stare zoo poznań",
+   "volume": 27100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "eurowizja junior 2025",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "otodom warszawa",
+   "volume": 27100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "nk celje legia warszawa",
+   "volume": 27100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca za granica",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "służba cywilna praca",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pogoda godzinowa warszawa",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań tabele",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "średni kurs nbp",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "radio poznań",
+   "volume": 27100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań tabela",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mieszkania na sprzedaż warszawa",
+   "volume": 27100,
+   "intent": "transactional"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań mainz",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca dla nauczyciela",
+   "volume": 27100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "riviera gdynia",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "msza św online",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "teatr warszawa",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "zus praca",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "zakład transportu miejskiego poznań rozkład jazdy",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca nowy sącz",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "arka gdynia: rozgrywki",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca tarnów",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "meteo warszawa",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "google zdjęcia",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "arka gdynia rozgrywki",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "escape room warszawa",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rondo rataje poznań",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rossmann praca",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "tor poznań",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ztm poznań rozkład jazdy",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "www google c",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "prezentacje google",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "formularze google",
+   "volume": 22200,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pasjans pająk online",
+   "volume": 22200,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "hotel bristol warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "słownik polsko angielski online",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ibis budget warszawa centrum",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chwilówka online",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kino rzeszów helios",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "y r no warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "restauracja poznań",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mieszkanie warszawa",
+   "volume": 18100,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "sigma lech poznań",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "słownik polsko-angielski online",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "novotel poznań centrum",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "leclerc rzeszów",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kprm praca",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mpk poznań rozkład jazdy",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "yr no warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "gry dla dzieci online",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mini zoo warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ch riviera gdynia",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "gry online dla dzieci",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "dworzec pkp warszawa zachodnia",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "śniadanie warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "muzeum sztuki nowoczesnej warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "oke poznań",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "bricoman połczyńska warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "sniadania warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "lech poznań bilety",
+   "volume": 18100,
+   "intent": "transactional"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kino helios rzeszów",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "yr.no warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kebab warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "księga wieczysta online",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "intercontinental warszawa",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "hotel mercure gdynia",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "stron bierna angielski",
+   "volume": 18100,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "dworzec gdynia główna skm",
+   "volume": 18100,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pracuj pl warszawa",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "zoo poznań",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rankingi polonia warszawa",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mieszkania na wynajem warszawa",
+   "volume": 14800,
+   "intent": "transactional"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ks developres rzeszów",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "port gdynia",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kino warszawa",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kino plaza poznań",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "tanie loty google",
+   "volume": 14800,
+   "intent": "commercial"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "resovia rzeszów",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "peka poznań",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "wiad warszawa",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rankingi lech poznań raków częstochowa",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "koncerty warszawa",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "primark warszawa",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "menedżer haseł google",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "restauracja gdynia",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "leroy merlin rzeszów",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "radio jedynka online",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kurnik gry online",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rankingi lechia gdańsk legia warszawa",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "praca toruń",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "wynajem mieszkania warszawa",
+   "volume": 14800,
+   "intent": "transactional"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "kursy walut online",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "castorama rzeszów",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "mercure poznań centrum",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "urząd pracy warszawa",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rankingi lech poznań legia warszawa",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "apteka warszawa",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "sushi warszawa",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "powerpoint online",
+   "volume": 14800,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "гугл сайтес",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "гугл сайт",
+   "volume": 14800,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "киев цифровой",
+   "volume": 4400,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo",
+   "volume": 3600,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "услуги",
+   "volume": 1900,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "проверка сайта",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "шапка сайта",
+   "volume": 1300,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "описание сайта пример",
+   "volume": 1000,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "прототип сайта пример",
+   "volume": 880,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайтов",
+   "volume": 720,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "реклама гугл",
+   "volume": 720,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "скриншот сайта",
+   "volume": 590,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "гугл сайт створити",
+   "volume": 590,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "дескриптор сайта",
+   "volume": 590,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создать сайт бесплатно",
+   "volume": 590,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "конструктор сайтов",
+   "volume": 590,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo спеціаліст",
+   "volume": 480,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "раскрутка сайта",
+   "volume": 480,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "повна версія гугл",
+   "volume": 480,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "шаблоны новостных сайтов",
+   "volume": 480,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "анализ сайта",
+   "volume": 480,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение на украинском",
+   "volume": 480,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "кампании или компании",
+   "volume": 480,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "гугл сайт создать",
+   "volume": 480,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "surfer seo",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сайт ясно киев",
+   "volume": 390,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "проверить доступность сайта",
+   "volume": 390,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "шапка для сайта",
+   "volume": 390,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сайти гугл",
+   "volume": 390,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo агентства",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo оптимізація",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-агентства",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo тексты пример",
+   "volume": 390,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo текст пример",
+   "volume": 390,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-тексты примеры",
+   "volume": 390,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo тексты примеры",
+   "volume": 390,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo консультации",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo агентство",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-агентство",
+   "volume": 390,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "реклама в гугл",
+   "volume": 320,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайтов",
+   "volume": 320,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "интернет киев",
+   "volume": 320,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "настройки сайтов",
+   "volume": 320,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "днс гугл",
+   "volume": 320,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-спеціаліст це",
+   "volume": 320,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "прототип сайта",
+   "volume": 320,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "промоутер киев",
+   "volume": 260,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "иконки для сайта",
+   "volume": 260,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo блоги",
+   "volume": 260,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "адрес сайта пример",
+   "volume": 260,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo компания",
+   "volume": 260,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "онлайн-табло киев",
+   "volume": 260,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo блог",
+   "volume": 260,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "купить домен для сайта",
+   "volume": 260,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "онлайн табло киев",
+   "volume": 260,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo блога",
+   "volume": 260,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "промоутеры киев",
+   "volume": 260,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo компанії",
+   "volume": 260,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo просування",
+   "volume": 260,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo тексты",
+   "volume": 210,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo текст",
+   "volume": 210,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-тексты",
+   "volume": 210,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-текст",
+   "volume": 210,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo продвижение",
+   "volume": 210,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "адрес веб сайта",
+   "volume": 210,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайтов киев",
+   "volume": 210,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "бриф на разработку сайта пример",
+   "volume": 210,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать сайт",
+   "volume": 210,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "шаблоны сайтов",
+   "volume": 210,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo текста",
+   "volume": 210,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "форум сайта",
+   "volume": 170,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "header сайта",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайта киев",
+   "volume": 170,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "макет сайта",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "раскрутка юридического сайта",
+   "volume": 170,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "презентация онлайн бесплатно",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "история сайтов",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo продвижение сайта",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "мерчендайзинг вакансии",
+   "volume": 170,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "форум сайтов",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "yoast seo",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "история сайта",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "разработка сайта",
+   "volume": 170,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайтов киев",
+   "volume": 170,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "определение сайта",
+   "volume": 140,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео продвижение",
+   "volume": 140,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo agency",
+   "volume": 140,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "как выглядит адрес сайта",
+   "volume": 140,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "веб сайта",
+   "volume": 140,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "веб-сайта",
+   "volume": 140,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "аудит сайта",
+   "volume": 140,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "рейтинг сайта",
+   "volume": 140,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "smm менеджер вакансии",
+   "volume": 140,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сетка для мобильной версии сайта",
+   "volume": 140,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "оптимизация сайтов",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "аудит сайта примеры",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo вакансії",
+   "volume": 110,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "тестировщик сайтов",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайтов в google",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайтов цена",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "компанія гугл",
+   "volume": 110,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo цена",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайта одесса",
+   "volume": 110,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "оптимизацией сайта",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайтов одесса",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-тексты это",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "раскрутка сайта заказать",
+   "volume": 110,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижения сайта цена",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "значки сайтов",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "курс seo",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайта в google",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайта цена",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео просування сайту",
+   "volume": 110,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "веб архив сайтов",
+   "volume": 110,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo вакансии",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo просування сайту",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайта цены",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "курсы seo",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать продвижение сайта",
+   "volume": 110,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "оптимизация сайта",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "баннер для сайта",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать продвижения сайта",
+   "volume": 110,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo цены",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "карта сайта",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo тексты это",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "інформаційна структура сайта",
+   "volume": 110,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайтов цены",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать продвижение сайтов",
+   "volume": 110,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo аудит",
+   "volume": 110,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo сайта",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "раскрутка сайтов киев",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "website seo checker",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать раскрутку сайта",
+   "volume": 90,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео продвижение сайта",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео сайта",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo сайт",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "онлайн услуги",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "hm киев сайт",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "парсинг сайтов",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео-продвижение сайта",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo сайты",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео сайты",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайтов под ключ",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сайт вакансии",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "маркетинг вакансии",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "названия сайтов",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "hdrezka зеркала сайта",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сайты вакансии",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "прототипирование сайта онлайн",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "контекстная реклама гугл",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "реклама сайта вконтакте",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайта под ключ",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo checker website",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "курсы smm",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-fast ru",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "название сайта",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео сайт",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сайт метро киев",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео продвижение сайтов",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать разработку сайтов",
+   "volume": 90,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео сайтов",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "пиар компании",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать раскрутку сайтов",
+   "volume": 90,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "об єктив гугл",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "онлайн-услуги",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать сайт под ключ",
+   "volume": 90,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "услуги seo продвижения",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "гугл онлайн",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo сайту",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "каркас сайта",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "название сайтов",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo аудит сайта",
+   "volume": 90,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "домен сайта",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "реклама сайта вк",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "раскрутка сайта юридических услуг",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "прототип сайта онлайн",
+   "volume": 90,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "раскрутка сайта киев",
+   "volume": 90,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заказать создание сайта под ключ",
+   "volume": 90,
+   "intent": "transactional"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео оптимизация сайтов",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo companies",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "сео гугла",
+   "volume": 70,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "website seo",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "онлайн чаты для сайта",
+   "volume": 70,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "шаблоны для сайта",
+   "volume": 70,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "услуги продвижения сайтов",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "футуристический дизайн сайта",
+   "volume": 70,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "редактор сайтов",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайта в киеве",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение сайта в гугле",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo услуги",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo firms",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "создание сайта днепр",
+   "volume": 70,
+   "intent": "navigational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "прототип сайта на бумаге",
+   "volume": 70,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-продвижение цены",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "теми для сайта",
+   "volume": 70,
+   "intent": "informational"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "услуги создания сайта",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "услуги создание сайтов",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo услуга",
+   "volume": 70,
+   "intent": "commercial"
+  },
+  {
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "цена продвижение сайта",
+   "volume": 70,
+   "intent": "commercial"
+  }
+ ],
+ "serp": [
+  {
+   "lang": "en",
+   "market": "US",
+   "query": "seo consultant",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto",
+    "17. google.com/goto",
+    "18. google.com/goto"
+   ]
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "query": "freelance seo consultant",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto",
+    "17. google.com/goto",
+    "18. google.com/goto"
+   ]
+  },
+  {
+   "lang": "en",
+   "market": "US",
+   "query": "aliaksandr bandziuk",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto",
+    "17. google.com/goto"
+   ]
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "query": "specjalista seo",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto",
+    "17. google.com/goto",
+    "18. google.com/goto"
+   ]
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "query": "freelancer seo",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto",
+    "17. google.com/goto",
+    "18. google.com/goto",
+    "19. google.com/goto"
+   ]
+  },
+  {
+   "lang": "pl",
+   "market": "PL",
+   "query": "aliaksandr bandziuk",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto",
+    "17. google.com/goto",
+    "18. google.com/goto",
+    "19. google.com/goto"
+   ]
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "query": "seo специалист",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto"
+   ]
+  },
+  {
+   "lang": "ru",
+   "market": "PL",
+   "query": "частный seo специалист",
+   "own": [],
+   "aboutPages": [],
+   "top": [
+    "1. google.com/goto",
+    "2. google.com/goto",
+    "3. google.com/goto",
+    "4. google.com/goto",
+    "5. google.com/goto",
+    "6. google.com/goto",
+    "7. google.com/goto",
+    "8. google.com/goto",
+    "9. google.com/goto",
+    "10. google.com/goto",
+    "11. google.com/goto",
+    "12. google.com/goto",
+    "13. google.com/goto",
+    "14. google.com/goto",
+    "15. google.com/goto",
+    "16. google.com/goto",
+    "17. google.com/goto",
+    "18. google.com/goto"
+   ]
+  }
+ ],
+ "updated": "2026-11-30T14:35:22.462Z"
+}

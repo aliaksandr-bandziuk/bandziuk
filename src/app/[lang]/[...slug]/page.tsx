@@ -87,6 +87,11 @@ import LandingGlance, { type LandingAuthor, type LandingPrice } from "@/app/comp
 import LandingGuide from "@/app/components/landing/LandingGuide";
 import LandingFaq from "@/app/components/landing/LandingFaq";
 import LandingRelated, { type RelatedLink } from "@/app/components/landing/LandingRelated";
+import AboutHero from "@/app/components/about/AboutHero";
+import AboutTimeline from "@/app/components/about/AboutTimeline";
+import AboutWork from "@/app/components/about/AboutWork";
+import AboutFacts from "@/app/components/about/AboutFacts";
+import type { TimelineBlock, AboutWorkBlock, AboutFactsBlock } from "@/types/blog";
 
 type Props = {
   params: Promise<{
@@ -300,6 +305,9 @@ const SinglePage = async (props: Props) => {
   // guide as a long read with a pinned price card → FAQ → related services.
   // Mockup: cro-proto/text7.html. Service pages and other pages are untouched.
   const landing = page.pageType === "page" && page.heroLayout === "landing";
+  // The page about the person (2026-11-30): its own hero, and every section
+  // below draws its own ground (timeline, work, facts, cases grid, FAQ).
+  const about = page.heroLayout === "about";
   const h2Of = (b: any) =>
     (b?.content || []).filter((n: any) => n?._type === "block" && n.style === "h2").length;
   const guideBlock: any = landing
@@ -496,6 +504,12 @@ const SinglePage = async (props: Props) => {
         return <OfferListBlock key={block._key} block={block} variant={landing ? "landing" : undefined} />;
       case "portfolioPickBlock":
         return <PortfolioPickBlock key={block._key} block={block} lang={lang} />;
+      case "timelineBlock":
+        return <AboutTimeline key={block._key} block={block as TimelineBlock} />;
+      case "aboutWorkBlock":
+        return <AboutWork key={block._key} block={block as AboutWorkBlock} />;
+      case "aboutFactsBlock":
+        return <AboutFacts key={block._key} block={block as AboutFactsBlock} />;
       case "pricePickerBlock":
         return <PricePickerBlock key={block._key} block={block as PricePickerBlockType} />;
       case "quoteFormBlock":
@@ -645,6 +659,13 @@ const SinglePage = async (props: Props) => {
       // внутри renderContentBlock
       case "faqBlock": {
         const fb = block as FaqBlock;
+        if (about) {
+          return (
+            <div key={fb._key} className={styles.sectionBanded}>
+              <LandingFaq lang={lang} title={fb.title} faq={fb.faq} />
+            </div>
+          );
+        }
         if (landing) {
           return (
             <React.Fragment key={fb._key}>
@@ -704,8 +725,9 @@ const SinglePage = async (props: Props) => {
     "formMinimalBlock",
     "formFullBlock",
   ]);
+  const ABOUT_OWN_SECTION = new Set(["timelineBlock", "aboutWorkBlock", "aboutFactsBlock", "faqBlock"]);
   const isLandingHero = page.heroLayout === "landing";
-  const hasHero = !isLandingHero && Boolean(page.previewImage && page.allowIntroBlock);
+  const hasHero = !isLandingHero && !about && Boolean(page.previewImage && page.allowIntroBlock);
   const firstBlockType = allBlocks[0]?._type;
   const firstBlockIsWrapperBanded =
     hasHero && !!firstBlockType && WRAPPER_BANDED_TYPES.has(firstBlockType);
@@ -716,7 +738,7 @@ const SinglePage = async (props: Props) => {
     <>
       <Header params={params} translations={translations} />
       <StructuredData {...structuredDataProps} />
-      <main className="singlepage" data-page-type={landing ? "landing" : page.pageType}>
+      <main className="singlepage" data-page-type={landing ? "landing" : about ? "about" : page.pageType}>
         {isLandingHero && (
           <LandingHero
             title={page.title}
@@ -732,6 +754,18 @@ const SinglePage = async (props: Props) => {
             screen={page.heroScreen}
             site={page.heroSite}
             serp={page.heroSerp}
+            photo={page.heroPhoto}
+          />
+        )}
+        {about && (
+          <AboutHero
+            title={page.title}
+            heading={page.heading}
+            excerpt={page.excerpt}
+            lang={lang}
+            segments={params.slug}
+            crumbTitles={crumbTitles}
+            chips={page.heroChips}
             photo={page.heroPhoto}
           />
         )}
@@ -789,6 +823,11 @@ const SinglePage = async (props: Props) => {
               block._type === "faqBlock" ||
               (block._type === "textContent" && h2Of(block) >= 1));
           if (ownsSection) return renderContentBlock(block);
+          const aboutOwn =
+            about &&
+            (ABOUT_OWN_SECTION.has(block._type) ||
+              (block._type === "portfolioPickBlock" && (block as { layout?: string }).layout === "grid"));
+          if (aboutOwn) return renderContentBlock(block);
           // Grounds alternate after the short answer (surface): portfolio or
           // package second on the page ground, then the other on the surface.
           const landingBand: Record<string, boolean> = seoLanding

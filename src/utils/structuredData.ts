@@ -86,7 +86,9 @@ export function generateStructuredData({
   areaServed,
   offers,
 }: PageInput) {
-  const aboutKeywords = ["ueber-uns", "about", "o-kompanii", "o-nas"];
+  // o-mnie and obo-mne are this site's PL and RU about pages (2026-11-30):
+  // without them both got plain WebPage while EN got AboutPage.
+  const aboutKeywords = ["ueber-uns", "about", "o-kompanii", "o-nas", "o-mnie", "obo-mne"];
   const contactsKeywords = ["kontakt", "contacts", "kontakty"];
   const slugLower = slug.toLowerCase();
 
@@ -240,6 +242,13 @@ export function generateStructuredData({
         url,
       };
     });
+  }
+
+  // The about page is about the person: point it at the site-wide Person node
+  // instead of describing him again (2026-11-30).
+  if (schemaPageType === "AboutPage" && pageType !== "service") {
+    jsonLd.mainEntity = personRef();
+    jsonLd.about = personRef();
   }
 
   // Отзывы в разметку не выводятся — сознательно.

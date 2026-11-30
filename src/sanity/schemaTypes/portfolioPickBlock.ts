@@ -11,6 +11,21 @@ const portfolioPickBlock = defineType({
   title: "Portfolio Pick Block (chosen projects)",
   type: "object",
   fields: [
+    defineField({
+      name: "layout",
+      title: "Layout",
+      description: "Slider: three cards per view with arrows (landings). Grid: two columns, every card visible, with the project's industry over its title (About page).",
+      type: "string",
+      options: { list: [{ title: "Slider (default)", value: "slider" }, { title: "Grid", value: "grid" }], layout: "radio" },
+      initialValue: "slider",
+    }),
+    defineField({
+      name: "allLabel",
+      title: "Link to all projects",
+      description: "Grid only. Label of the link to the portfolio beside the title, e.g. “View all projects”.",
+      type: "string",
+      hidden: ({ parent }) => (parent as any)?.layout !== "grid",
+    }),
     defineField({ name: "eyebrow", title: "Eyebrow", type: "string" }),
     defineField({ name: "title", title: "Title (H2)", type: "string", validation: (Rule) => Rule.required() }),
     defineField({

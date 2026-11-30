@@ -259,3 +259,111 @@
     background: rgba(255, 255, 255, 0.07);
   }
 }
+
+// ── Grid layout (About page, 2026-11-30) ──────────────────────────────────
+.gridSection {
+  padding: clamp(72px, 9vw, 128px) 0;
+}
+
+.gridHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px 40px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+.gridTitle {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  max-width: 22ch;
+  margin: 0;
+}
+
+.all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: var(--accent);
+
+  svg {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  &:hover svg {
+    transform: translateX(3px);
+  }
+}
+
+.gridList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 40px 24px;
+  grid-template-columns: minmax(0, 1fr);
+
+  @media screen and (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.gridCard {
+  display: block;
+  color: inherit;
+
+  &:hover .gridFrame {
+    transform: translateY(-2px);
+  }
+
+  &:hover .gridFrame img {
+    transform: scale(1.03);
+  }
+
+  &:hover .gridCardTitle {
+    color: var(--accent);
+  }
+}
+
+.gridFrame {
+  display: block;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-surface);
+  margin-bottom: 18px;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
+
+.industry {
+  display: block;
+  font-size: 14px;
+  color: var(--text-tertiary);
+  margin-bottom: 6px;
+}
+
+.gridCardTitle {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+  line-height: 1.25;
+  color: var(--text-primary);
+  margin: 0 0 14px;
+  transition: color 0.2s;
+}

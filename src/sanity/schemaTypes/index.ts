@@ -44,6 +44,7 @@ import siteDefaults from "./siteDefaults";
 import aiVisibilityCheck from "./aiVisibilityCheck";
 import offerListBlock from "./offerListBlock";
 import portfolioPickBlock from "./portfolioPickBlock";
+import { timelineBlock, aboutWorkBlock, aboutFactsBlock } from "./aboutBlocks";
 import quoteFormBlock from "./quoteFormBlock";
 
 export const schemaTypes = [
@@ -87,6 +88,9 @@ export const schemaTypes = [
   workProcessBlock,
   offerListBlock,
   portfolioPickBlock,
+  timelineBlock,
+  aboutWorkBlock,
+  aboutFactsBlock,
   quoteFormBlock,
   stepsBlock,
   relatedServicesBlock,

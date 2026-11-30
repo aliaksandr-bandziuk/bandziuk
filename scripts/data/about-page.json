@@ -1,0 +1,2050 @@
+{
+  "en": {
+    "docId": "e0fd3298-9a46-4281-bbea-e23dca38284c",
+    "fields": {
+      "heading": "Aliaksandr Bandziuk — SEO consultant and web developer for businesses worldwide",
+      "excerpt": "I'm Aliaksandr Bandziuk. I do SEO and I build websites. I bring businesses customers from Google and from AI search: ChatGPT, Perplexity, Gemini and Google's AI Overviews. I have worked in internet marketing since 2010. I work from Europe with clients around the world, in English, Polish and Russian. I work under a contract and issue an invoice.",
+      "heroLayout": "about",
+      "heroChips": [
+        "SEO since 2014",
+        "Code since 2019",
+        "EN · PL · RU"
+      ],
+      "heroPhoto": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-f672c00fe2c4d1b2e6dfd5f64d9b65c50f20a3d1-446x559-png"
+        },
+        "alt": "Aliaksandr Bandziuk"
+      },
+      "seo.metaTitle": "Aliaksandr Bandziuk — SEO consultant and web developer",
+      "seo.metaDescription": "Aliaksandr Bandziuk: SEO, visibility in ChatGPT, Perplexity and Gemini, and websites since 2010. Profiles, a published study and projects you can check."
+    },
+    "portfolioSlugs": [
+      "seo-case-study-education-agency",
+      "consultant-website-design-retail-analytics",
+      "tyre-storage-landing-page-with-editable-seo",
+      "residency-by-investment-guide-with-sourced-figures"
+    ],
+    "blocks": [
+      {
+        "_key": "4475319886df",
+        "_type": "timelineBlock",
+        "title": "Aliaksandr Bandziuk's career: copywriting, SEO and web development since 2010",
+        "nowLabel": "today",
+        "items": [
+          {
+            "_key": "e2640f808b8c",
+            "_type": "timelineItem",
+            "year": "2010",
+            "ongoing": false,
+            "title": "website copywriting",
+            "text": [
+              {
+                "_key": "4101105dc04a",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "1139f7882937",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "I started out writing texts for websites. So I write page copy for the buyer. The page explains what you sell and why to contact you, and the keywords sit where Google looks for them."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "dd297cb815b7",
+            "_type": "timelineItem",
+            "year": "2014",
+            "ongoing": false,
+            "title": "SEO",
+            "text": [
+              {
+                "_key": "042cbe8d02a3",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "1aff7a5bfa2d",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Keyword research, site structure, technical SEO. I plan pages from real searches, including the long, specific questions your customers type."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "d3b2652e6be1",
+            "_type": "timelineItem",
+            "year": "2017",
+            "ongoing": false,
+            "title": "large websites",
+            "text": [
+              {
+                "_key": "ea4554b0c0d7",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "81615913f8d7",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "The first site I worked on with over a million organic visits a month. I know how a site behaves when it has thousands of pages: indexing, duplicates, internal links. So your site is built with room to grow from day one."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "a07d073e3b40",
+            "_type": "timelineItem",
+            "year": "2019",
+            "ongoing": false,
+            "title": "web development",
+            "text": [
+              {
+                "_key": "22cf84f80088",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "f9327526c106",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "I started writing the code myself. One person does both the SEO and the development. Fixes don't get lost between contractors and don't wait in a developer's queue."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "1d700883a504",
+            "_type": "timelineItem",
+            "year": "2022",
+            "ongoing": false,
+            "title": "Next.js",
+            "text": [
+              {
+                "_key": "3e9635dcb08b",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "ea6ab15674aa",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "I moved to Next.js and headless CMS. The sites are fast and multilingual, and SEO is built into the page templates. You edit the texts yourself in the CMS."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "fddae8fc8f99",
+            "_type": "timelineItem",
+            "year": "2024",
+            "ongoing": true,
+            "title": "AI search",
+            "text": [
+              {
+                "_key": "583048ed7873",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                  {
+                    "_key": "5805f911b3f1",
+                    "_type": "link",
+                    "href": "/blog/ai-assistant-recommendations-study"
+                  }
+                ],
+                "children": [
+                  {
+                    "_key": "18ef3381cd0a",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "I work on getting your business named in answers from ChatGPT, Perplexity, Gemini and Google's AI Overviews, not only found in Google. I have published a "
+                  },
+                  {
+                    "_key": "44d1acfdc516",
+                    "_type": "span",
+                    "marks": [
+                      "5805f911b3f1"
+                    ],
+                    "text": "study of 141 AI-assistant answers"
+                  },
+                  {
+                    "_key": "d2a401778c2c",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "8b821f0ba1be",
+        "_type": "aboutWorkBlock",
+        "title": "SEO, AI search visibility and websites: the work I do today",
+        "items": [
+          {
+            "_key": "e79c3fd8b8f2",
+            "_type": "aboutWorkItem",
+            "icon": "search",
+            "title": "SEO for Google and AI search",
+            "text": "Strategy and monthly SEO, technical fixes in the code, international SEO and audits.",
+            "links": [
+              {
+                "_key": "95b581ee7d1b",
+                "_type": "aboutLink",
+                "label": "SEO consultant",
+                "href": "/services/seo-consultant"
+              },
+              {
+                "_key": "5dd4684d5e1f",
+                "_type": "aboutLink",
+                "label": "Technical SEO",
+                "href": "/services/technical-seo-services"
+              },
+              {
+                "_key": "7aea7d6f36fd",
+                "_type": "aboutLink",
+                "label": "International SEO",
+                "href": "/services/international-seo"
+              },
+              {
+                "_key": "4c823d132bfe",
+                "_type": "aboutLink",
+                "label": "SEO audit",
+                "href": "/services/seo-audit"
+              }
+            ]
+          },
+          {
+            "_key": "4910bd09d578",
+            "_type": "aboutWorkItem",
+            "icon": "spark",
+            "title": "Visibility in ChatGPT, Perplexity, Gemini and AI Overviews",
+            "text": "I check what AI assistants say about your business, then fix the sources they read.",
+            "links": [
+              {
+                "_key": "dbe8d2df9779",
+                "_type": "aboutLink",
+                "label": "AI visibility audit",
+                "href": "/services/ai-visibility-audit"
+              },
+              {
+                "_key": "b7c8b8c7f1e9",
+                "_type": "aboutLink",
+                "label": "AI SEO consultant",
+                "href": "/services/ai-seo-consultant"
+              }
+            ]
+          },
+          {
+            "_key": "585fbd8b739a",
+            "_type": "aboutWorkItem",
+            "icon": "code",
+            "title": "Website development with SEO built in",
+            "text": "Fast business websites, multilingual sites and redesigns that keep the traffic.",
+            "links": [
+              {
+                "_key": "803763f76831",
+                "_type": "aboutLink",
+                "label": "Business websites",
+                "href": "/services/website-development"
+              },
+              {
+                "_key": "075f90c730ee",
+                "_type": "aboutLink",
+                "label": "Next.js development",
+                "href": "/services/nextjs-development-services"
+              },
+              {
+                "_key": "4af9d07a4d69",
+                "_type": "aboutLink",
+                "label": "Multilingual websites",
+                "href": "/services/multilingual-website-development"
+              },
+              {
+                "_key": "64710f4102d7",
+                "_type": "aboutLink",
+                "label": "Redesign without losing traffic",
+                "href": "/services/website-redesign-services"
+              }
+            ]
+          }
+        ],
+        "note": [
+          {
+            "_key": "5e3d3acefc29",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "927099f3cfe6",
+                "_type": "link",
+                "href": "/pricing"
+              }
+            ],
+            "children": [
+              {
+                "_key": "3e148dc7bbf9",
+                "_type": "span",
+                "marks": [],
+                "text": "Prices for every service are on the "
+              },
+              {
+                "_key": "319d646c93c7",
+                "_type": "span",
+                "marks": [
+                  "927099f3cfe6"
+                ],
+                "text": "pricing page"
+              },
+              {
+                "_key": "7dfbe2da2085",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          }
+        ],
+        "photo": {
+          "_type": "image",
+          "asset": {
+            "_type": "reference",
+            "_ref": "image-f1980e120e866ae4936800342f2e7a9780325a58-3500x2175-jpg"
+          },
+          "alt": ""
+        }
+      },
+      {
+        "_key": "a4cf05ccff3b",
+        "_type": "aboutFactsBlock",
+        "title": "Facts about Aliaksandr Bandziuk you can check",
+        "study": {
+          "number": "141",
+          "text": "answers from AI assistants in a published study about which businesses they recommend.",
+          "linkLabel": "Read the study",
+          "href": "/blog/ai-assistant-recommendations-study"
+        },
+        "profilesTitle": "Profiles and listings",
+        "profiles": [
+          {
+            "_key": "9f3263922606",
+            "_type": "aboutProfile",
+            "platform": "linkedin",
+            "name": "LinkedIn",
+            "note": "Profile",
+            "href": "https://www.linkedin.com/in/bandziuk"
+          },
+          {
+            "_key": "9d702389d9bd",
+            "_type": "aboutProfile",
+            "platform": "x",
+            "name": "X",
+            "note": "Posts",
+            "href": "https://x.com/bandziuk"
+          },
+          {
+            "_key": "fde5d95645ac",
+            "_type": "aboutProfile",
+            "platform": "devto",
+            "name": "Dev.to",
+            "note": "Articles",
+            "href": "https://dev.to/aliaksandrbandziuk"
+          },
+          {
+            "_key": "7e4d1957cbff",
+            "_type": "aboutProfile",
+            "platform": "medium",
+            "name": "Medium",
+            "note": "Articles",
+            "href": "https://medium.com/@aliaksandr_bandziuk"
+          },
+          {
+            "_key": "7d7e7cff20f3",
+            "_type": "aboutProfile",
+            "platform": "google",
+            "name": "Google",
+            "note": "Verified business profile",
+            "href": "https://www.google.com/search?kgmid=/g/11nw1z00dz"
+          },
+          {
+            "_key": "e8b830ce548d",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "Sortlist",
+            "note": "Listing",
+            "href": "https://www.sortlist.com/agency/aliaksandr-bandziuk"
+          },
+          {
+            "_key": "7b1d842a7236",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "The Manifest",
+            "note": "Listing",
+            "href": "https://themanifest.com/company/aliaksandr-bandziuk"
+          },
+          {
+            "_key": "2098dc0f9d1c",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "DesignRush",
+            "note": "Listing",
+            "href": "https://www.designrush.com/agency/profile/aliaksandr-bandziuk"
+          }
+        ],
+        "portfolio": {
+          "text": "Working websites in the portfolio. Open them and check their speed and structure yourself.",
+          "linkLabel": "Open the portfolio",
+          "href": "/portfolio"
+        },
+        "languages": {
+          "big": "EN · PL · RU",
+          "text": "Three working languages: English, Polish and Russian."
+        }
+      },
+      {
+        "_key": "5f855a6f50c8",
+        "_type": "portfolioPickBlock",
+        "layout": "grid",
+        "title": "Selected SEO and web development projects by Aliaksandr Bandziuk",
+        "allLabel": "View all projects",
+        "items": "PORTFOLIO"
+      },
+      {
+        "_key": "3aa6dc3a4596",
+        "_type": "faqBlock",
+        "title": "Questions about working with Aliaksandr Bandziuk",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "39ca4af3776a",
+              "question": "Do you work alone or with a team?",
+              "answer": [
+                {
+                  "_key": "7f19f83a3af8",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "ff29123c275a",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Alone. I do the research, write the code and the texts, and prepare the reports myself. You always talk to the person who does the work, so nothing gets lost on the way from a call to the site. There is no account manager in between and no handover between an SEO team and developers."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "eb9e8cb88ccb",
+              "question": "Which languages do you work in?",
+              "answer": [
+                {
+                  "_key": "a560744ef8d6",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "362a34427367",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "English, Polish and Russian. Calls, offers, contracts, reports and website texts can be in any of them. A multilingual site gets language versions set up for search in each market, with their own keywords, not a word-for-word translation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "197010a389e5",
+              "question": "Where are you based, and do you work with clients in other countries?",
+              "answer": [
+                {
+                  "_key": "7bf8d8b2797b",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "b0c3ccf47172",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "I work from Europe, on Central European Time. My clients are in different countries, and the whole project runs online: video calls, WhatsApp and email. We pick a call time that works for both time zones."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "361e00c295cb",
+              "question": "How do we start working together?",
+              "answer": [
+                {
+                  "_key": "cc762e8a56c5",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_key": "0fa1f660aebe",
+                      "_type": "link",
+                      "href": "https://www.bandziuk.com/pricing"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_key": "14b81c58b14b",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Write to me through the form or on WhatsApp: what your business does, which site you have now and what you want from it. Then we have a short call. After it I send a written offer with the scope, the timeline and a fixed price. Prices for every service are on the "
+                    },
+                    {
+                      "_key": "e955f7a7caed",
+                      "_type": "span",
+                      "marks": [
+                        "0fa1f660aebe"
+                      ],
+                      "text": "pricing page"
+                    },
+                    {
+                      "_key": "3de796f41fb8",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "38b5f99f3c4a",
+              "question": "Do you work under a contract and issue invoices?",
+              "answer": [
+                {
+                  "_key": "070bd7427fd7",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "69b8c610de6d",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes. We sign a contract before the work starts. It can be monthly, per project or open-ended, depending on the work. I issue invoices as a registered business, usually in euros. Another currency is possible by agreement."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "44907c3c4a24",
+              "question": "Can you sign an NDA?",
+              "answer": [
+                {
+                  "_key": "948937da7f35",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "b73c27985f88",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes, and before you share any data. Part of my work is under NDA, so not every project is in the portfolio. Access to your analytics, Search Console and CMS stays between us, and I don't name your business without your consent."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "ec505083eaf4",
+              "question": "How do you report on SEO and AI search results?",
+              "answer": [
+                {
+                  "_key": "f85add0dbd2a",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "d18b7d421d2c",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Reports show traffic and enquiries by page, the changes I made, and what did not work. Visibility in ChatGPT, Perplexity, Gemini and AI Overviews is checked every month with the same set of questions, so you can compare one month with the next."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "9e9c5c1c2f3b",
+              "question": "Do you use AI tools in your work?",
+              "answer": [
+                {
+                  "_key": "6c715f4a5283",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "e8a1fc660551",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes, for research, analysis and code: they make the work faster. Every text, every change and every number I check myself before it goes on your site."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "14073cafc8dd",
+              "question": "Do you support the website after launch?",
+              "answer": [
+                {
+                  "_key": "94f84bf938a5",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "acd0625193b4",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes. Support after launch can be part of the work, from one to six months, as we agree. I keep looking after the sites I have built: updates, new pages, fixes and SEO growth."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "4d959f7de836",
+              "question": "Can you work on a website that someone else built?",
+              "answer": [
+                {
+                  "_key": "f66038431508",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "481824248fbf",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes, for SEO: an audit, technical fixes and ongoing optimisation of an existing site. If the site holds back growth, I rebuild it and keep the traffic: redirects, content carried over page by page and rankings checked after launch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "bb1d3c41e90b",
+              "question": "Which businesses do you work with?",
+              "answer": [
+                {
+                  "_key": "c1a9ef002629",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "421d4a10b656",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Small and mid-sized companies that sell services or products: local services, clinics, real estate, education, online shops, consultants and B2B firms. The portfolio shows sites for an education agency, a real-estate platform, a psychotherapist, a retail analytics consultant, a tyre storage business and a laser 3D scanning company."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pl": {
+    "docId": "5fb61b86-903d-4cdb-81b6-55ce34d1d319",
+    "fields": {
+      "heading": "Aliaksandr Bandziuk — specjalista SEO i twórca stron internetowych z Warszawy",
+      "excerpt": "Nazywam się Aliaksandr Bandziuk. Zajmuję się pozycjonowaniem stron i tworzę strony internetowe. Pozyskuję firmom klientów z Google i z wyszukiwarek AI: ChatGPT, Perplexity, Gemini i AI Overviews w Google. W marketingu internetowym pracuję od 2010 roku. Mieszkam i pracuję w Warszawie. Współpracuję z firmami z całej Polski i z zagranicy, po polsku, angielsku i rosyjsku. Pracuję na podstawie umowy i wystawiam fakturę.",
+      "heroLayout": "about",
+      "heroChips": [
+        "SEO od 2014",
+        "Kod od 2019",
+        "PL · EN · RU"
+      ],
+      "heroPhoto": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-f672c00fe2c4d1b2e6dfd5f64d9b65c50f20a3d1-446x559-png"
+        },
+        "alt": "Aliaksandr Bandziuk"
+      },
+      "seo.metaTitle": "Aliaksandr Bandziuk — specjalista SEO i strony www, Warszawa",
+      "seo.metaDescription": "Aliaksandr Bandziuk z Warszawy: pozycjonowanie stron, widoczność w ChatGPT, Perplexity i Gemini oraz tworzenie stron od 2010 roku. Profile, badanie i projekty."
+    },
+    "portfolioSlugs": [
+      "case-study-pozycjonowania-agencji-edukacyjnej",
+      "strona-dla-eksperta-od-analityki-handlu",
+      "landing-przechowalni-opon-w-warszawie",
+      "przewodnik-po-rezydencji-za-inwestycje-ze-zrodlami"
+    ],
+    "blocks": [
+      {
+        "_key": "ac4de19ee2b3",
+        "_type": "timelineBlock",
+        "title": "Kariera Aliaksandra Bandziuka: copywriting, SEO i tworzenie stron od 2010 roku",
+        "nowLabel": "dziś",
+        "items": [
+          {
+            "_key": "07c43b4a85d0",
+            "_type": "timelineItem",
+            "year": "2010",
+            "ongoing": false,
+            "title": "teksty na strony internetowe",
+            "text": [
+              {
+                "_key": "168ee0b8d9ef",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "2a4cef965ecf",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Zaczynałem jako copywriter. Dlatego teksty stron piszę z myślą o kliencie. Strona tłumaczy, co sprzedajesz i dlaczego warto się do Ciebie odezwać, a słowa kluczowe stoją tam, gdzie szuka ich Google."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "f530bc9dcf53",
+            "_type": "timelineItem",
+            "year": "2014",
+            "ongoing": false,
+            "title": "pozycjonowanie stron",
+            "text": [
+              {
+                "_key": "db7068296759",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "922d9d1bbf25",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Słowa kluczowe, struktura strony, SEO techniczne. Podstrony planuję na podstawie prawdziwych wyszukiwań, także długich, konkretnych pytań, które wpisują Twoi klienci."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "fbb20a2ebc3d",
+            "_type": "timelineItem",
+            "year": "2017",
+            "ongoing": false,
+            "title": "duże serwisy",
+            "text": [
+              {
+                "_key": "bd1846094ae2",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "4d5e7652b2db",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Pierwszy serwis, przy którym pracowałem, z ponad milionem wejść z wyszukiwarki miesięcznie. Wiem, jak zachowuje się strona, która ma tysiące podstron: indeksowanie, duplikaty, linkowanie wewnętrzne. Dlatego Twoja strona od początku ma miejsce na rozwój."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "8bab1eba91ba",
+            "_type": "timelineItem",
+            "year": "2019",
+            "ongoing": false,
+            "title": "programowanie stron",
+            "text": [
+              {
+                "_key": "64a0dd170c20",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "a99562a780f6",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Zacząłem sam pisać kod. SEO i programowanie robi jedna osoba. Poprawki nie giną między wykonawcami i nie czekają w kolejce u programisty."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "742d81e888af",
+            "_type": "timelineItem",
+            "year": "2022",
+            "ongoing": false,
+            "title": "Next.js",
+            "text": [
+              {
+                "_key": "d0687c4432d9",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "9ef9f7ea738c",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Przeszedłem na Next.js i headless CMS. Strony są szybkie i wielojęzyczne, a SEO jest wbudowane w szablony. Teksty edytujesz sam w panelu CMS."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "dffdb64099c0",
+            "_type": "timelineItem",
+            "year": "2024",
+            "ongoing": true,
+            "title": "wyszukiwanie AI",
+            "text": [
+              {
+                "_key": "932d8efffccc",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                  {
+                    "_key": "dd5e4b0d8a97",
+                    "_type": "link",
+                    "href": "/pl/blog/pozycjonowanie-w-ai-badanie"
+                  }
+                ],
+                "children": [
+                  {
+                    "_key": "396bf6d038a6",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Pracuję nad tym, żeby Twoją firmę wymieniały w odpowiedziach ChatGPT, Perplexity, Gemini i AI Overviews, a nie tylko znajdowało ją Google. Opublikowałem "
+                  },
+                  {
+                    "_key": "eba731279913",
+                    "_type": "span",
+                    "marks": [
+                      "dd5e4b0d8a97"
+                    ],
+                    "text": "badanie 141 odpowiedzi asystentów AI"
+                  },
+                  {
+                    "_key": "5c398ec2d997",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "5943b9498d42",
+        "_type": "aboutWorkBlock",
+        "title": "Pozycjonowanie stron, widoczność w AI i tworzenie stron: moja praca dziś",
+        "items": [
+          {
+            "_key": "a221a7e89f0a",
+            "_type": "aboutWorkItem",
+            "icon": "search",
+            "title": "Pozycjonowanie stron w Google i w wyszukiwarkach AI",
+            "text": "Strategia i stała optymalizacja, poprawki techniczne w kodzie, SEO międzynarodowe i audyty.",
+            "links": [
+              {
+                "_key": "b85472322d9b",
+                "_type": "aboutLink",
+                "label": "Pozycjonowanie stron w Warszawie",
+                "href": "/pl/oferty/pozycjonowanie-stron-warszawa"
+              },
+              {
+                "_key": "071549168117",
+                "_type": "aboutLink",
+                "label": "SEO techniczne",
+                "href": "/pl/oferty/seo-techniczne"
+              },
+              {
+                "_key": "65dc0fa04bc0",
+                "_type": "aboutLink",
+                "label": "SEO międzynarodowe",
+                "href": "/pl/oferty/seo-miedzynarodowe"
+              },
+              {
+                "_key": "89044d59b155",
+                "_type": "aboutLink",
+                "label": "Audyt SEO strony",
+                "href": "/pl/oferty/audyt-seo-strony-internetowej"
+              }
+            ]
+          },
+          {
+            "_key": "14b31a061900",
+            "_type": "aboutWorkItem",
+            "icon": "spark",
+            "title": "Widoczność w ChatGPT, Perplexity, Gemini i AI Overviews",
+            "text": "Sprawdzam, co asystenci AI mówią o Twojej firmie, i poprawiam źródła, z których korzystają.",
+            "links": [
+              {
+                "_key": "e1974dc64092",
+                "_type": "aboutLink",
+                "label": "Audyt widoczności w AI",
+                "href": "/pl/oferty/audyt-widocznosci-w-ai"
+              },
+              {
+                "_key": "bb6b3e205594",
+                "_type": "aboutLink",
+                "label": "Ekspert AI SEO",
+                "href": "/pl/oferty/ekspert-ai-seo"
+              }
+            ]
+          },
+          {
+            "_key": "be7ef8ee4c58",
+            "_type": "aboutWorkItem",
+            "icon": "code",
+            "title": "Tworzenie stron internetowych z wbudowanym SEO",
+            "text": "Szybkie strony firmowe, strony wielojęzyczne i przebudowy bez utraty ruchu.",
+            "links": [
+              {
+                "_key": "1cbcecdbbcd2",
+                "_type": "aboutLink",
+                "label": "Strony internetowe dla firm",
+                "href": "/pl/oferty/tworzenie-stron-internetowych"
+              },
+              {
+                "_key": "200555781d35",
+                "_type": "aboutLink",
+                "label": "Strony w Next.js",
+                "href": "/pl/oferty/strony-w-nextjs"
+              },
+              {
+                "_key": "af9e84f829e4",
+                "_type": "aboutLink",
+                "label": "Strony wielojęzyczne",
+                "href": "/pl/oferty/tworzenie-stron-wielojezycznych"
+              },
+              {
+                "_key": "41d56baa9e25",
+                "_type": "aboutLink",
+                "label": "Przebudowa strony bez utraty ruchu",
+                "href": "/pl/oferty/przebudowa-strony-internetowej"
+              }
+            ]
+          }
+        ],
+        "note": [
+          {
+            "_key": "97ad6d72674f",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "ded65ca74b64",
+                "_type": "link",
+                "href": "/pl/cennik"
+              }
+            ],
+            "children": [
+              {
+                "_key": "fdce24f193be",
+                "_type": "span",
+                "marks": [],
+                "text": "Ceny wszystkich usług są w "
+              },
+              {
+                "_key": "0b410e91491d",
+                "_type": "span",
+                "marks": [
+                  "ded65ca74b64"
+                ],
+                "text": "cenniku"
+              },
+              {
+                "_key": "5026e9113bc9",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          }
+        ],
+        "photo": {
+          "_type": "image",
+          "asset": {
+            "_type": "reference",
+            "_ref": "image-f1980e120e866ae4936800342f2e7a9780325a58-3500x2175-jpg"
+          },
+          "alt": ""
+        }
+      },
+      {
+        "_key": "02b7be108bbe",
+        "_type": "aboutFactsBlock",
+        "title": "Fakty o Aliaksandrze Bandziuku, które możesz sprawdzić",
+        "study": {
+          "number": "141",
+          "text": "odpowiedzi asystentów AI w opublikowanym badaniu o tym, jakie firmy polecają.",
+          "linkLabel": "Przeczytaj badanie",
+          "href": "/pl/blog/pozycjonowanie-w-ai-badanie"
+        },
+        "profilesTitle": "Profile i wpisy w katalogach",
+        "profiles": [
+          {
+            "_key": "7bddcbcfbe65",
+            "_type": "aboutProfile",
+            "platform": "linkedin",
+            "name": "LinkedIn",
+            "note": "Profil",
+            "href": "https://www.linkedin.com/in/bandziuk"
+          },
+          {
+            "_key": "3fa0aa8fba4a",
+            "_type": "aboutProfile",
+            "platform": "x",
+            "name": "X",
+            "note": "Wpisy",
+            "href": "https://x.com/bandziuk"
+          },
+          {
+            "_key": "f7355cb76da2",
+            "_type": "aboutProfile",
+            "platform": "devto",
+            "name": "Dev.to",
+            "note": "Artykuły",
+            "href": "https://dev.to/aliaksandrbandziuk"
+          },
+          {
+            "_key": "97d1e7112c68",
+            "_type": "aboutProfile",
+            "platform": "medium",
+            "name": "Medium",
+            "note": "Artykuły",
+            "href": "https://medium.com/@aliaksandr_bandziuk"
+          },
+          {
+            "_key": "2f92f73fddcd",
+            "_type": "aboutProfile",
+            "platform": "google",
+            "name": "Google",
+            "note": "Zweryfikowany profil firmy",
+            "href": "https://www.google.com/search?kgmid=/g/11nw1z00dz"
+          },
+          {
+            "_key": "25dd901d60c9",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "Useme",
+            "note": "Profil wykonawcy",
+            "href": "https://useme.com/pl/roles/contractor/aliaksandr-bandziuk,303312/"
+          },
+          {
+            "_key": "cac3b087a838",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "Oferteo",
+            "note": "Profil wykonawcy",
+            "href": "https://www.oferteo.pl/aliaksandr-bandziuk/firma/7647076"
+          },
+          {
+            "_key": "1cde49b9e848",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "Sortlist",
+            "note": "Wpis w katalogu",
+            "href": "https://www.sortlist.com/agency/aliaksandr-bandziuk"
+          },
+          {
+            "_key": "54361c0048b8",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "The Manifest",
+            "note": "Wpis w katalogu",
+            "href": "https://themanifest.com/company/aliaksandr-bandziuk"
+          }
+        ],
+        "portfolio": {
+          "text": "Działające strony w portfolio. Możesz je otworzyć i sam sprawdzić ich szybkość i strukturę.",
+          "linkLabel": "Otwórz portfolio",
+          "href": "/pl/portfolio"
+        },
+        "languages": {
+          "big": "PL · EN · RU",
+          "text": "Trzy języki pracy: polski, angielski i rosyjski."
+        }
+      },
+      {
+        "_key": "e5f69226d9ab",
+        "_type": "portfolioPickBlock",
+        "layout": "grid",
+        "title": "Wybrane projekty SEO i strony internetowe Aliaksandra Bandziuka",
+        "allLabel": "Zobacz wszystkie projekty",
+        "items": "PORTFOLIO"
+      },
+      {
+        "_key": "3aa6dc3a4596",
+        "_type": "faqBlock",
+        "title": "Pytania o współpracę z Aliaksandrem Bandziukiem",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "9af1855a2a11",
+              "question": "Czy pracujesz sam, czy z zespołem?",
+              "answer": [
+                {
+                  "_key": "103aa685d095",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "d54d7c5792ea",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Sam. Analizę robię osobiście, piszę kod i teksty, przygotowuję raporty. Zawsze rozmawiasz z osobą, która wykonuje pracę, więc nic nie ginie po drodze od rozmowy do strony. Nie ma między nami opiekuna klienta ani przekazywania zadań między działem SEO a programistami."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "87cdf0c3b406",
+              "question": "W jakich językach pracujesz?",
+              "answer": [
+                {
+                  "_key": "a840773a5a93",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "f146eab0b791",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Po polsku, angielsku i rosyjsku. Rozmowy, oferty, umowy, raporty i teksty na stronę mogą być w każdym z tych języków. Strona wielojęzyczna dostaje wersje językowe przygotowane pod wyszukiwanie na każdym rynku, z własnymi słowami kluczowymi, a nie tłumaczenie słowo w słowo."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "78ff08079bef",
+              "question": "Gdzie pracujesz i czy współpracujesz z firmami spoza Warszawy?",
+              "answer": [
+                {
+                  "_key": "c8728175a9e3",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "7141f60eec76",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Mieszkam i pracuję w Warszawie. Z firmami z Warszawy i okolic mogę spotkać się osobiście, a przy większym projekcie także w Krakowie. Z firmami z reszty Polski i z zagranicy pracujemy online: przez wideo, WhatsApp albo e-mail."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "69802c0bc3dc",
+              "question": "Jak zacząć współpracę?",
+              "answer": [
+                {
+                  "_key": "6d337bf73a0c",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_key": "e6c7d964c3cc",
+                      "_type": "link",
+                      "href": "https://www.bandziuk.com/pl/cennik"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_key": "4eb3e22c3bc7",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Napisz do mnie przez formularz albo na WhatsApp: czym zajmuje się Twoja firma, jaką masz stronę i czego od niej oczekujesz. Potem krótka rozmowa. Po niej wysyłam ofertę na piśmie z zakresem, terminem i stałą ceną. Ceny wszystkich usług są w "
+                    },
+                    {
+                      "_key": "cf4feae5d1ad",
+                      "_type": "span",
+                      "marks": [
+                        "e6c7d964c3cc"
+                      ],
+                      "text": "cenniku"
+                    },
+                    {
+                      "_key": "28dbb1a4ebd5",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "5b73dc6fd251",
+              "question": "Czy podpisujesz umowę i wystawiasz fakturę?",
+              "answer": [
+                {
+                  "_key": "b54a8ef37fbc",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "5eebdedf0151",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak. Umowę podpisujemy przed rozpoczęciem pracy. Może być miesięczna, na projekt albo na czas nieokreślony, zależnie od zakresu. Wystawiam fakturę w złotych, euro albo dolarach."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "7889c0cf7c10",
+              "question": "Czy podpiszesz umowę o zachowaniu poufności (NDA)?",
+              "answer": [
+                {
+                  "_key": "49e991b86bf6",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "2ebe62deb030",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak, także zanim przekażesz mi jakiekolwiek dane. Część moich projektów jest objęta NDA, dlatego nie każdy trafia do portfolio. Dostępy do analityki, Search Console i panelu strony zostają między nami, a nazwy Twojej firmy nie podaję bez Twojej zgody."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "cbd48d270eaf",
+              "question": "Jak raportujesz wyniki SEO i widoczności w AI?",
+              "answer": [
+                {
+                  "_key": "ec7570d62b50",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "a240874c3b96",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Raport pokazuje ruch i zgłoszenia z podziałem na podstrony, zmiany, które wprowadziłem, i to, co nie zadziałało. Widoczność w ChatGPT, Perplexity, Gemini i AI Overviews sprawdzam co miesiąc tym samym zestawem pytań, więc wyniki da się porównać miesiąc do miesiąca."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "caed00588130",
+              "question": "Czy korzystasz z narzędzi AI w pracy?",
+              "answer": [
+                {
+                  "_key": "4336e4d920a6",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "115461e98e5b",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak, przy analizie, badaniu rynku i kodzie: dzięki nim pracuję szybciej. Każdy tekst, każdą zmianę i każdą liczbę sprawdzam sam, zanim trafi na Twoją stronę."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "203277ad631e",
+              "question": "Czy opiekujesz się stroną po uruchomieniu?",
+              "answer": [
+                {
+                  "_key": "bc2d46ca51b8",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "5bc28105664d",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak. Opieka po uruchomieniu może wchodzić w zakres pracy, od jednego do sześciu miesięcy, zależnie od ustaleń. Strony, które zbudowałem, prowadzę dalej: aktualizacje, nowe podstrony, poprawki i rozwój SEO."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "1996d91170be",
+              "question": "Czy zajmiesz się stroną, którą zrobił ktoś inny?",
+              "answer": [
+                {
+                  "_key": "1d1bbcd39cf0",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "0ffe62a0637f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak, w zakresie SEO: audyt, poprawki techniczne i stała optymalizacja istniejącej strony. Jeśli strona blokuje rozwój, przebudowuję ją bez utraty ruchu: przekierowania, treści przeniesione podstrona po podstronie i sprawdzenie pozycji po uruchomieniu."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "00ea5e9459ec",
+              "question": "Z jakimi firmami współpracujesz?",
+              "answer": [
+                {
+                  "_key": "569abafbd3b6",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "f1af6d0973ca",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Z małymi i średnimi firmami, które sprzedają usługi lub produkty: usługi lokalne, kliniki, nieruchomości, edukacja, sklepy internetowe, konsultanci i firmy B2B. W portfolio są strony agencji edukacyjnej, platformy nieruchomości, psychoterapeuty, eksperta od analityki handlu, przechowalni opon i firmy skanowania laserowego 3D."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ru": {
+    "docId": "55558168-9538-43ee-be55-6f7f62a777ef",
+    "fields": {
+      "heading": "Александр Бандюк — SEO-специалист и разработчик сайтов для бизнеса по всему миру",
+      "excerpt": "Меня зовут Александр Бандюк. Я продвигаю и разрабатываю сайты. Привожу бизнесу клиентов из Google и из ИИ-поиска: ChatGPT, Perplexity, Gemini и AI Overviews в Google. В интернет-маркетинге работаю с 2010 года. Работаю из Европы с клиентами по всему миру на русском, английском и польском. Работаю по договору и выставляю счёт.",
+      "heroLayout": "about",
+      "heroChips": [
+        "SEO с 2014",
+        "Код с 2019",
+        "RU · EN · PL"
+      ],
+      "heroPhoto": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-f672c00fe2c4d1b2e6dfd5f64d9b65c50f20a3d1-446x559-png"
+        },
+        "alt": "Александр Бандюк"
+      },
+      "seo.metaTitle": "Александр Бандюк — SEO-специалист и разработчик сайтов",
+      "seo.metaDescription": "Александр Бандюк: продвижение сайтов в Google и ИИ-поиске (ChatGPT, Perplexity, Gemini) и разработка сайтов с 2010 года. Профили, исследование и проекты."
+    },
+    "portfolioSlugs": [
+      "keys-prodvizheniya-sayta-obrazovatelnogo-agentstva",
+      "sayt-eksperta-po-analitike-riteyla",
+      "lending-sklada-sezonnogo-hraneniya-koles",
+      "spravochnik-po-vnzh-za-investicii-s-pervoistochnikami"
+    ],
+    "blocks": [
+      {
+        "_key": "8ba8e51aa063",
+        "_type": "timelineBlock",
+        "title": "Карьера Александра Бандюка: копирайтинг, SEO и разработка сайтов с 2010 года",
+        "nowLabel": "сегодня",
+        "items": [
+          {
+            "_key": "ee9bd005ea2c",
+            "_type": "timelineItem",
+            "year": "2010",
+            "ongoing": false,
+            "title": "тексты для сайтов",
+            "text": [
+              {
+                "_key": "aa3998ea927f",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "034693310054",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Начинал с копирайтинга. Поэтому тексты страниц пишу для покупателя. Страница объясняет, что вы продаёте и почему стоит обратиться к вам, а ключевые слова стоят там, где их ищет Google."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "e3c5d18f2bf8",
+            "_type": "timelineItem",
+            "year": "2014",
+            "ongoing": false,
+            "title": "продвижение сайтов",
+            "text": [
+              {
+                "_key": "130341b372bc",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "77365510168b",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Семантика, структура сайта, техническое SEO. Страницы планирую по реальным запросам, включая длинные конкретные вопросы, которые вводят ваши клиенты."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "6b7306ee1ad3",
+            "_type": "timelineItem",
+            "year": "2017",
+            "ongoing": false,
+            "title": "большие сайты",
+            "text": [
+              {
+                "_key": "f94eef4ae86a",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "0e338d1d7b0c",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Первый сайт, на котором я работал, с больше чем миллионом органических визитов в месяц. Я знаю, как ведёт себя сайт, когда страниц тысячи: индексация, дубли, внутренние ссылки. Поэтому ваш сайт с самого начала строится с запасом на рост."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "805234c8445e",
+            "_type": "timelineItem",
+            "year": "2019",
+            "ongoing": false,
+            "title": "разработка сайтов",
+            "text": [
+              {
+                "_key": "70a303e9c221",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "b1a315004de8",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Начал сам писать код. SEO и разработку делает один человек. Правки не теряются между подрядчиками и не ждут очереди у программиста."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "77f4fd99ad3d",
+            "_type": "timelineItem",
+            "year": "2022",
+            "ongoing": false,
+            "title": "Next.js",
+            "text": [
+              {
+                "_key": "3fd8012e9d4b",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [],
+                "children": [
+                  {
+                    "_key": "a85b1d9b3791",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Перешёл на Next.js и headless CMS. Сайты быстрые и многоязычные, а SEO заложено в шаблоны страниц. Тексты вы правите сами в админке."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "8ab45ad92de3",
+            "_type": "timelineItem",
+            "year": "2024",
+            "ongoing": true,
+            "title": "ИИ-поиск",
+            "text": [
+              {
+                "_key": "9515a779c980",
+                "_type": "block",
+                "style": "normal",
+                "markDefs": [
+                  {
+                    "_key": "4dea36e7c57e",
+                    "_type": "link",
+                    "href": "/ru/blog/issledovanie-otvetov-ii-assistentov"
+                  }
+                ],
+                "children": [
+                  {
+                    "_key": "39b090184aed",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Работаю над тем, чтобы ваш бизнес называли в ответах ChatGPT, Perplexity, Gemini и AI Overviews, а не только находили в Google. Опубликовал "
+                  },
+                  {
+                    "_key": "4fdafee33f84",
+                    "_type": "span",
+                    "marks": [
+                      "4dea36e7c57e"
+                    ],
+                    "text": "исследование 141 ответа ИИ-ассистентов"
+                  },
+                  {
+                    "_key": "360d88cf62de",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "73e86072e543",
+        "_type": "aboutWorkBlock",
+        "title": "Продвижение сайтов, видимость в ИИ-поиске и разработка: моя работа сегодня",
+        "items": [
+          {
+            "_key": "a5f33e8b2b91",
+            "_type": "aboutWorkItem",
+            "icon": "search",
+            "title": "Продвижение сайтов в Google и ИИ-поиске",
+            "text": "Стратегия и ежемесячная работа, технические правки в коде, международное SEO и аудиты.",
+            "links": [
+              {
+                "_key": "2b16bdae4d86",
+                "_type": "aboutLink",
+                "label": "Частный SEO-специалист",
+                "href": "/ru/uslugi/chastnyi-seo-specialist"
+              },
+              {
+                "_key": "4217ee7211c7",
+                "_type": "aboutLink",
+                "label": "Техническое SEO",
+                "href": "/ru/uslugi/tehnicheskoe-seo"
+              },
+              {
+                "_key": "1531308898f9",
+                "_type": "aboutLink",
+                "label": "Международное SEO",
+                "href": "/ru/uslugi/mezhdunarodnoe-seo"
+              },
+              {
+                "_key": "0de310fad32b",
+                "_type": "aboutLink",
+                "label": "SEO-аудит сайта",
+                "href": "/ru/uslugi/seo-audit-saita"
+              }
+            ]
+          },
+          {
+            "_key": "b4fc6f45e6e8",
+            "_type": "aboutWorkItem",
+            "icon": "spark",
+            "title": "Видимость в ChatGPT, Perplexity, Gemini и AI Overviews",
+            "text": "Проверяю, что ИИ-ассистенты говорят о вашем бизнесе, и исправляю источники, которые они читают.",
+            "links": [
+              {
+                "_key": "22b288847be2",
+                "_type": "aboutLink",
+                "label": "Аудит видимости в ИИ-поиске",
+                "href": "/ru/uslugi/audit-vidimosti-v-ii-poiske"
+              },
+              {
+                "_key": "d500628752a9",
+                "_type": "aboutLink",
+                "label": "AI SEO-консультант",
+                "href": "/ru/uslugi/ai-seo-konsultant"
+              }
+            ]
+          },
+          {
+            "_key": "030f9f4c0c15",
+            "_type": "aboutWorkItem",
+            "icon": "code",
+            "title": "Разработка сайтов с SEO с первого дня",
+            "text": "Быстрые сайты для бизнеса, многоязычные сайты и редизайн без потери трафика.",
+            "links": [
+              {
+                "_key": "783e387c3263",
+                "_type": "aboutLink",
+                "label": "Сайты для бизнеса",
+                "href": "/ru/uslugi/razrabotka-saitov"
+              },
+              {
+                "_key": "c2b86c7cba2d",
+                "_type": "aboutLink",
+                "label": "Разработка на Next.js",
+                "href": "/ru/uslugi/razrabotka-na-nextjs"
+              },
+              {
+                "_key": "fccf279accf8",
+                "_type": "aboutLink",
+                "label": "Многоязычные сайты",
+                "href": "/ru/uslugi/razrabotka-multiyazychnogo-saita"
+              },
+              {
+                "_key": "45a14ed8fbc1",
+                "_type": "aboutLink",
+                "label": "Редизайн без потери трафика",
+                "href": "/ru/uslugi/redizayn-sayta"
+              }
+            ]
+          }
+        ],
+        "note": [
+          {
+            "_key": "3f0d62335890",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "12b0b1aa1686",
+                "_type": "link",
+                "href": "/ru/ceny"
+              }
+            ],
+            "children": [
+              {
+                "_key": "4cfed40ec237",
+                "_type": "span",
+                "marks": [],
+                "text": "Цены на все услуги на "
+              },
+              {
+                "_key": "86e4151fc311",
+                "_type": "span",
+                "marks": [
+                  "12b0b1aa1686"
+                ],
+                "text": "странице цен"
+              },
+              {
+                "_key": "f92a14fe8559",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          }
+        ],
+        "photo": {
+          "_type": "image",
+          "asset": {
+            "_type": "reference",
+            "_ref": "image-f1980e120e866ae4936800342f2e7a9780325a58-3500x2175-jpg"
+          },
+          "alt": ""
+        }
+      },
+      {
+        "_key": "e252d9c1e6e8",
+        "_type": "aboutFactsBlock",
+        "title": "Факты об Александре Бандюке, которые можно проверить",
+        "study": {
+          "number": "141",
+          "text": "ответ ИИ-ассистентов в опубликованном исследовании о том, какие компании они советуют.",
+          "linkLabel": "Читать исследование",
+          "href": "/ru/blog/issledovanie-otvetov-ii-assistentov"
+        },
+        "profilesTitle": "Профили и каталоги",
+        "profiles": [
+          {
+            "_key": "9f480824f4f7",
+            "_type": "aboutProfile",
+            "platform": "linkedin",
+            "name": "LinkedIn",
+            "note": "Профиль",
+            "href": "https://www.linkedin.com/in/bandziuk"
+          },
+          {
+            "_key": "bc0226c34669",
+            "_type": "aboutProfile",
+            "platform": "x",
+            "name": "X",
+            "note": "Посты",
+            "href": "https://x.com/bandziuk"
+          },
+          {
+            "_key": "b0b518462361",
+            "_type": "aboutProfile",
+            "platform": "devto",
+            "name": "Dev.to",
+            "note": "Статьи",
+            "href": "https://dev.to/aliaksandrbandziuk"
+          },
+          {
+            "_key": "bfac04e14fee",
+            "_type": "aboutProfile",
+            "platform": "medium",
+            "name": "Medium",
+            "note": "Статьи",
+            "href": "https://medium.com/@aliaksandr_bandziuk"
+          },
+          {
+            "_key": "e19ed7e2c6da",
+            "_type": "aboutProfile",
+            "platform": "google",
+            "name": "Google",
+            "note": "Подтверждённый профиль компании",
+            "href": "https://www.google.com/search?kgmid=/g/11nw1z00dz"
+          },
+          {
+            "_key": "2b79c9bab2c8",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "Sortlist",
+            "note": "Каталог",
+            "href": "https://www.sortlist.com/agency/aliaksandr-bandziuk"
+          },
+          {
+            "_key": "16c1ecd25b34",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "The Manifest",
+            "note": "Каталог",
+            "href": "https://themanifest.com/company/aliaksandr-bandziuk"
+          },
+          {
+            "_key": "51579b6c801e",
+            "_type": "aboutProfile",
+            "platform": "other",
+            "name": "DesignRush",
+            "note": "Каталог",
+            "href": "https://www.designrush.com/agency/profile/aliaksandr-bandziuk"
+          }
+        ],
+        "portfolio": {
+          "text": "Работающие сайты в портфолио. Их можно открыть и самому проверить скорость и структуру.",
+          "linkLabel": "Открыть портфолио",
+          "href": "/ru/portfolio"
+        },
+        "languages": {
+          "big": "RU · EN · PL",
+          "text": "Три рабочих языка: русский, английский и польский."
+        }
+      },
+      {
+        "_key": "00483d9d50f1",
+        "_type": "portfolioPickBlock",
+        "layout": "grid",
+        "title": "Избранные проекты Александра Бандюка по SEO и разработке сайтов",
+        "allLabel": "Все проекты",
+        "items": "PORTFOLIO"
+      },
+      {
+        "_key": "3aa6dc3a4596",
+        "_type": "faqBlock",
+        "title": "Вопросы о работе с Александром Бандюком",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "e94c443aded9",
+              "question": "Вы работаете один или с командой?",
+              "answer": [
+                {
+                  "_key": "e0f5c0f18122",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "f0aefa08ffe5",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Один. Исследование, код, тексты и отчёты делаю сам. Вы всегда говорите с тем, кто делает работу, поэтому ничего не теряется по дороге от созвона до сайта. Между нами нет менеджера и нет передачи задач от SEO-отдела программистам."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "3dfb93a38eb5",
+              "question": "На каких языках вы работаете?",
+              "answer": [
+                {
+                  "_key": "70493cfc13f3",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "fb5b95055d17",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "На русском, английском и польском. Созвоны, предложения, договоры, отчёты и тексты для сайта могут быть на любом из них. Многоязычный сайт получает языковые версии, настроенные под поиск на каждом рынке, со своими ключевыми словами, а не дословный перевод."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "482e687b5a7c",
+              "question": "Где вы находитесь и работаете ли с клиентами из других стран?",
+              "answer": [
+                {
+                  "_key": "7d385ac1d51c",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "46758ae86be0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Работаю из Европы, по центральноевропейскому времени. Клиенты в разных странах, и весь проект идёт онлайн: видеозвонки, WhatsApp и почта. Время созвона выбираем так, чтобы оно подходило обоим часовым поясам."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "162236fe5057",
+              "question": "Как начать работу?",
+              "answer": [
+                {
+                  "_key": "5c918c02c882",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [
+                    {
+                      "_key": "3b4b2110cb40",
+                      "_type": "link",
+                      "href": "https://www.bandziuk.com/ru/ceny"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "_key": "2e6a74c6f44d",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Напишите мне через форму или в WhatsApp: чем занимается ваш бизнес, какой у вас сайт сейчас и чего вы от него хотите. Потом короткий созвон. После него присылаю письменное предложение с объёмом работ, сроками и фиксированной ценой. Цены на все услуги есть на "
+                    },
+                    {
+                      "_key": "da706c723f29",
+                      "_type": "span",
+                      "marks": [
+                        "3b4b2110cb40"
+                      ],
+                      "text": "странице цен"
+                    },
+                    {
+                      "_key": "9e12473cbaba",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "bd81cb80aeed",
+              "question": "Вы работаете по договору и выставляете счёт?",
+              "answer": [
+                {
+                  "_key": "d5f85a38cbd1",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "e2071c9452c3",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да. Договор подписываем до начала работы. Он бывает помесячный, на проект или бессрочный, в зависимости от работы. Счёт выставляю как зарегистрированный предприниматель, обычно в евро. По договорённости можно в другой валюте."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "7a300ae24a69",
+              "question": "Можете подписать NDA?",
+              "answer": [
+                {
+                  "_key": "05e106efe1cb",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "0d72357501b8",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да, в том числе до того, как вы передадите мне какие-либо данные. Часть моих проектов под NDA, поэтому не всё попадает в портфолио. Доступы к аналитике, Search Console и админке остаются между нами, а название вашего бизнеса я не называю без вашего согласия."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "fa389f2fbbc3",
+              "question": "Как вы отчитываетесь о результатах SEO и видимости в ИИ-поиске?",
+              "answer": [
+                {
+                  "_key": "e772d0e2c112",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "0d8019531bd9",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "В отчёте трафик и заявки по страницам, изменения, которые я внёс, и то, что не сработало. Видимость в ChatGPT, Perplexity, Gemini и AI Overviews проверяю каждый месяц одним и тем же набором вопросов, поэтому месяцы можно сравнивать между собой."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "77418e855383",
+              "question": "Вы используете ИИ в работе?",
+              "answer": [
+                {
+                  "_key": "e791a97846e5",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "14cf6f8e7f73",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да, для исследований, анализа и кода: так работа идёт быстрее. Каждый текст, каждое изменение и каждую цифру проверяю сам, прежде чем они попадут на ваш сайт."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "53c880e053a1",
+              "question": "Вы поддерживаете сайт после запуска?",
+              "answer": [
+                {
+                  "_key": "c21f3e38ef90",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "5eb6340507a9",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да. Поддержка после запуска может входить в работу, от одного до шести месяцев, по договорённости. Сайты, которые сделал сам, веду и дальше: обновления, новые страницы, исправления и рост в поиске."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "758e41faf08d",
+              "question": "Возьмётесь за сайт, который делал кто-то другой?",
+              "answer": [
+                {
+                  "_key": "ea5a49459d77",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "dd1e9fd6aa0f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да, в части SEO: аудит, технические исправления и постоянная оптимизация существующего сайта. Если сайт мешает росту, переделываю его без потери трафика: редиректы, перенос контента страница за страницей и проверка позиций после запуска."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "2f0a1f93060f",
+              "question": "С какими компаниями вы работаете?",
+              "answer": [
+                {
+                  "_key": "65f193cdca1d",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "5c58a3a5c339",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "С небольшими и средними компаниями, которые продают услуги или товары: локальный сервис, клиники, недвижимость, образование, интернет-магазины, консультанты и B2B. В портфолио есть сайты образовательного агентства, платформы недвижимости, психотерапевта, эксперта по аналитике ритейла, склада хранения колёс и компании лазерного 3D-сканирования."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -79,12 +79,13 @@ const singlepage = {
       name: "heroLayout",
       title: "Hero layout",
       description:
-        "Image: the photo hero (shown only with a preview image and Allow Intro Block). Landing: text on the left with facts and buttons, a phone sketch on the right on desktop; needs no photo.",
+        "Image: the photo hero (shown only with a preview image and Allow Intro Block). Landing: text on the left with facts and buttons, a phone sketch on the right on desktop; needs no photo. About: the page about the person — heading, intro, facts and buttons on the left, the hero photo (a transparent portrait) on the right; uses Hero facts and Hero photo.",
       type: "string",
       options: {
         list: [
           { title: "Image (default)", value: "image" },
           { title: "Landing", value: "landing" },
+          { title: "About (person)", value: "about" },
         ],
         layout: "radio",
       },
@@ -93,11 +94,11 @@ const singlepage = {
     defineField({
       name: "heroChips",
       title: "Hero facts",
-      description: "Landing hero only. Up to 3 short facts under the text; the first is highlighted. Only facts the page states (prices, reply time).",
+      description: "Landing and About heroes. Up to 3 short facts under the text; the first is highlighted. Only facts the page states (prices, reply time, years).",
       type: "array",
       of: [{ type: "string" }],
       validation: (Rule) => Rule.max(3),
-      hidden: ({ document }) => (document as any)?.heroLayout !== "landing",
+      hidden: ({ document }) => !["landing", "about"].includes((document as any)?.heroLayout),
     }),
     defineField({
       name: "heroVisual",
@@ -259,7 +260,8 @@ const singlepage = {
         }),
       ],
       hidden: ({ document }) =>
-        (document as any)?.heroLayout !== "landing" || (document as any)?.heroVisual !== "photo",
+        (document as any)?.heroLayout !== "about" &&
+        ((document as any)?.heroLayout !== "landing" || (document as any)?.heroVisual !== "photo"),
       validation: (Rule) =>
         Rule.custom((value: any, context: any) =>
           context.document?.heroLayout === "landing" && context.document?.heroVisual === "photo" && !value?.asset
@@ -297,6 +299,9 @@ const singlepage = {
         { type: "offerListBlock" },
         { type: "portfolioPickBlock" },
         { type: "quoteFormBlock" },
+        { type: "timelineBlock" },
+        { type: "aboutWorkBlock" },
+        { type: "aboutFactsBlock" },
       ],
     }),
     defineField({

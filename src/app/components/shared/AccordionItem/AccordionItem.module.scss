@@ -106,3 +106,17 @@
     border-bottom: 0;
   }
 }
+
+// About page: each question is a card on the band, no rules between them.
+:global(main[data-page-type="about"]) {
+  .item {
+    border-bottom: 0;
+    background: var(--bg-base);
+    border-radius: 14px;
+    overflow: hidden;
+
+    & + .item {
+      margin-top: 10px;
+    }
+  }
+}

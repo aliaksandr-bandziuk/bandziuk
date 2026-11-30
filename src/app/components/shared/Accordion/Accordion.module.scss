@@ -118,3 +118,14 @@
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
   }
 }
+
+// About page (main[data-page-type="about"], 2026-11-30): no outer frame —
+// each question is its own card (AccordionItem), set apart by air.
+:global(main[data-page-type="about"]) {
+  .accordion {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+  }
+}

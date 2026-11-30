@@ -1,0 +1,299 @@
+// About timeline (2026-11-30). States come from TimelineMotion as data
+// attributes on the grid: data-live (script running), data-now (the ongoing
+// milestone is active); on items data-active and data-seen.
+$ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+.timeline {
+  background: var(--bg-surface);
+  padding: clamp(72px, 9vw, 128px) 0;
+}
+
+.h2 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  max-width: 26ch;
+  margin: 0 0 clamp(32px, 5vw, 64px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.pin {
+  display: none;
+}
+
+// Odometer
+.odo {
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.digit {
+  display: block;
+  height: 1em;
+  overflow: hidden;
+}
+
+.strip {
+  display: flex;
+  flex-direction: column;
+  transform: translateY(calc(var(--n) * -1em));
+
+  > span {
+    display: block;
+    height: 1em;
+    text-align: center;
+  }
+}
+
+.digit:nth-child(2) .strip { transition-delay: 0.04s; }
+.digit:nth-child(3) .strip { transition-delay: 0.08s; }
+.digit:nth-child(4) .strip { transition-delay: 0.12s; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .strip {
+    transition-property: transform;
+    transition-duration: 0.9s;
+    transition-timing-function: $ease;
+  }
+}
+
+// Milestones
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 48px;
+}
+
+.item {
+  scroll-margin-top: 120px;
+}
+
+.mob {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.odoItem {
+  font-size: clamp(3.5rem, 2.6rem + 4vw, 5rem);
+}
+
+.mobNow {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent);
+  padding-bottom: 0.5em;
+  white-space: nowrap;
+}
+
+.h3 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.375rem, 1.15rem + 0.9vw, 2rem);
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin: 0 0 12px;
+}
+
+.yr {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+// Kept in the heading text ("2010: website copywriting"), hidden on screen.
+.sep {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.t {
+  display: block;
+
+  &::first-letter {
+    text-transform: uppercase;
+  }
+}
+
+.text {
+  color: var(--text-reading);
+  font-size: 17px;
+  line-height: 1.65;
+  max-width: 58ch;
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: var(--text-primary);
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 138, 60, 0.6);
+    text-underline-offset: 4px;
+    transition: color 0.2s;
+
+    &:hover {
+      color: var(--accent);
+    }
+  }
+}
+
+// Phones and tablets: the big year of each milestone replaces the small one,
+// and each milestone rises in once.
+@media screen and (max-width: 1023px) {
+  .yr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .grid[data-live] .item {
+      transition: opacity 0.7s $ease, transform 0.7s $ease;
+    }
+
+    .grid[data-live] .item:not([data-seen]) {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+  }
+
+  .pin {
+    display: block;
+    position: sticky;
+    top: 22vh;
+    align-self: start;
+  }
+
+  .mob {
+    display: none;
+  }
+
+  // "– today" goes under the year when the two do not fit the column (RU).
+  .big {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 6px 14px;
+  }
+
+  .odoBig {
+    font-size: clamp(8rem, 4rem + 9vw, 13.5rem);
+  }
+
+  .now {
+    font-family: var(--font-mono);
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--accent);
+    white-space: nowrap;
+    padding-bottom: 0.9em;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.4s, transform 0.4s $ease;
+  }
+
+  .grid[data-now] .now {
+    opacity: 1;
+    transform: none;
+  }
+
+  .years {
+    list-style: none;
+    margin: 28px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    a {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--text-tertiary);
+      transition: color 0.25s, background-color 0.25s;
+
+      &:hover {
+        color: var(--text-primary);
+      }
+
+      &[aria-current] {
+        color: var(--accent);
+        background: var(--accent-muted);
+      }
+    }
+  }
+
+  .list {
+    gap: 0;
+  }
+
+  .item {
+    min-height: 46vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4vh 0;
+
+    &:first-child {
+      min-height: 34vh;
+      justify-content: flex-start;
+      padding-top: 3vh;
+    }
+
+    &:last-child {
+      min-height: 52vh;
+    }
+  }
+
+  .h3 {
+    font-size: clamp(1.75rem, 1.2rem + 1.2vw, 2.5rem);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .grid[data-live] .item {
+      opacity: 0.28;
+      transition: opacity 0.5s $ease;
+    }
+
+    .grid[data-live] .item[data-active] {
+      opacity: 1;
+    }
+  }
+}

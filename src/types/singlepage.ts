@@ -70,7 +70,7 @@ export type Singlepage = {
   /** Phones: fixed "Get a quote" + WhatsApp bar instead of the round WhatsApp button. */
   stickyCta?: boolean;
   /** "landing": LandingHero instead of the photo hero (PropertyIntro). */
-  heroLayout?: "image" | "landing";
+  heroLayout?: "image" | "landing" | "about";
   heroChips?: string[];
   heroPhonePoints?: string[];
   /** Landing hero, right side on desktop: phone sketch (default) or a photo. */

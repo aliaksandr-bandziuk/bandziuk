@@ -615,6 +615,8 @@ export type PortfolioPickBlock = {
   eyebrow?: string;
   title: string;
   subtitle?: string;
+  layout?: "slider" | "grid";
+  allLabel?: string;
   /** Dereferenced projects; a deleted reference arrives as null. */
   items?: Array<(Portfolio & { cardTags?: string[] }) | null>;
 };
@@ -633,4 +635,47 @@ export type QuoteFormBlock = {
   returnsIntro?: string;
   returns?: Array<{ _key: string; title?: string; note?: string }>;
   form: FormStandardDocument;
+};
+
+// About page blocks (2026-11-30), schemas in src/sanity/schemaTypes/aboutBlocks.ts.
+export type TimelineItem = {
+  _key: string;
+  year: string;
+  ongoing?: boolean;
+  title: string;
+  text?: any[];
+};
+
+export type TimelineBlock = {
+  _key: string;
+  _type: "timelineBlock";
+  title: string;
+  nowLabel?: string;
+  items?: TimelineItem[];
+};
+
+export type AboutWorkBlock = {
+  _key: string;
+  _type: "aboutWorkBlock";
+  title: string;
+  items?: Array<{
+    _key: string;
+    icon?: "search" | "spark" | "code";
+    title: string;
+    text?: string;
+    links?: Array<{ _key: string; label: string; href: string }>;
+  }>;
+  note?: any[];
+  photo?: { asset?: { _ref: string }; alt?: string; hotspot?: unknown; crop?: unknown };
+};
+
+export type AboutFactsBlock = {
+  _key: string;
+  _type: "aboutFactsBlock";
+  title: string;
+  study?: { number?: string; text?: string; linkLabel?: string; href?: string };
+  profilesTitle?: string;
+  profiles?: Array<{ _key: string; platform?: string; name: string; note?: string; href: string }>;
+  portfolio?: { text?: string; linkLabel?: string; href?: string };
+  languages?: { big?: string; text?: string };
 };

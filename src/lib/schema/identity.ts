@@ -20,6 +20,10 @@ export const WEBSITE_ID = `${SITE_URL}/#website`;
 
 export const PERSON_NAME = "Aliaksandr Bandziuk";
 
+/** Portrait used in the About hero; the Person node's image (2026-11-30). */
+export const PERSON_IMAGE_URL =
+  "https://cdn.sanity.io/images/x6jc462y/production/f672c00fe2c4d1b2e6dfd5f64d9b65c50f20a3d1-446x559.png";
+
 /** Previously declared only inside the portfolio schema; belongs to the org. */
 export const LOGO_URL =
   "https://cdn.sanity.io/images/x6jc462y/production/f070d11f862c00400711d6efca18504713a95c27-772x242.png";
@@ -68,6 +72,7 @@ export function personNode(): Graph {
     "@id": PERSON_ID,
     name: PERSON_NAME,
     url: SITE_URL,
+    image: PERSON_IMAGE_URL,
     jobTitle: "SEO Consultant and Web Developer",
     description:
       "Independent SEO consultant and web developer. Runs SEO, technical SEO and AI search visibility for businesses in Europe, the UK and the US, and builds multilingual websites on Next.js and headless CMS, without an agency layer.",

@@ -1,0 +1,422 @@
+[
+ {
+  "lang": "en",
+  "slug": "seo-for-accounting-firms",
+  "old": "What SEO for an accounting firm actually consists of",
+  "heading": "Which services does SEO for an accounting firm include?",
+  "answer": "SEO for an accounting firm covers a page for each client type, local search for one or several offices, pricing stated as a fixed fee or a range, and credentials such as licences and who signs the return. Seasonal content is published months before the busy season, and the firm is made easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "accounting-firm-website",
+  "old": "What goes into an accounting firm website",
+  "heading": "Which pages and features should an accounting firm website have?",
+  "answer": "An accounting firm website needs a page for each client type, fees stated as a monthly figure or a range, document exchange through the portal your practice software already has, and the licences and signing accountant shown clearly. You edit fees, people and deadlines yourself, and services, prices and area are written so ChatGPT can quote them."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-biura-rachunkowego",
+  "old": "Co wchodzi w stronę internetową biura rachunkowego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa biura rachunkowego?",
+  "answer": "Strona internetowa biura rachunkowego potrzebuje podstrony dla każdego typu klienta, cennika w formie kwoty miesięcznej albo widełek, przekazywania dokumentów przez portal programu, który już prowadzisz, oraz informacji, kto podpisuje i ma uprawnienia. Do tego treści o KSeF i JPK oraz usługi, ceny i obszar zapisane tak, żeby zacytował je ChatGPT."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-buhgalterskoy-firmy",
+  "old": "Что входит в сайт бухгалтерской фирмы",
+  "heading": "Какие разделы и функции нужны сайту бухгалтерской фирмы?",
+  "answer": "Сайту бухгалтерской фирмы нужны страница под каждый тип клиента, цены суммой в месяц или вилкой, передача документов через портал программы, которую вы уже ведёте, и сведения о том, кто подписывает и у кого какой допуск. Если клиенты в разных юрисдикциях, сайт работает на несколько стран, а цены, людей и сроки вы правите сами."
+ },
+ {
+  "lang": "en",
+  "slug": "adult-seo",
+  "old": "What you get with adult SEO services",
+  "heading": "Which tasks do adult SEO services include?",
+  "answer": "Adult SEO covers keyword research for business, brand and SFW searches, a structure that keeps explicit and SFW sections apart for SafeSearch, SFW pages and a blog that rank, technical SEO for large catalogs, earned links and agency facts written for ChatGPT. An audit costs from 250 €, monthly work from 800 €, large catalogs and platforms from 1,300 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-dla-branzy-adult",
+  "old": "Co obejmuje pozycjonowanie stron dla branży adult",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron dla branży adult?",
+  "answer": "Pozycjonowanie stron dla branży adult obejmuje analizę fraz biznesowych, produktowych i SFW, strukturę, w której strefa 18+ jest oddzielona od treści SFW, własne opisy kategorii i produktów, SEO techniczne dużych katalogów, linki bez zapleczy i fakty o firmie dla ChatGPT. Audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-adalt-saitov",
+  "old": "Что входит в SEO для адалт-сайтов",
+  "heading": "Какие работы входят в SEO для адалт-сайтов?",
+  "answer": "SEO для адалт-сайтов включает семантику по деловым, брендовым и SFW-запросам, структуру, где зона 18+ отделена от SFW-страниц для Безопасного поиска, SFW-страницы и блог, техническое SEO больших каталогов, ссылки без сеток и бирж и факты о бренде для ChatGPT. Аудит стоит от 250 €, ежемесячное продвижение от 800 €, крупные каталоги и платформы от 1 300 €."
+ },
+ {
+  "lang": "en",
+  "slug": "adult-website-design",
+  "old": "What you get with adult website development",
+  "heading": "Which pages and features should an adult website have?",
+  "answer": "An adult website needs an age gate that fits your markets, payments through a high-risk processor such as CCBill, Segpay or Epoch, fast video on adult-friendly hosting, SFW landing pages you can share on social networks, and terms, privacy, consent and removal-request pages. A simple creator or agency site costs 700–1,400 €, a site with payments, a members area, video and languages from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-branzy-adult",
+  "old": "Co dostajesz ze stroną internetową dla branży adult",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla branży adult?",
+  "answer": "Strona internetowa dla branży adult potrzebuje bramki wiekowej dopasowanej do rynków, płatności przez operatora akceptującego treści 18+, szybkiego wideo na hostingu, który dopuszcza adult, strony SFW do social mediów oraz miejsca na regulamin, RODO i zgody. Prosta strona twórcy lub agencji kosztuje 3000–6000 zł, wersja z płatnościami, strefą członkowską i wideo od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-adalt-proekta",
+  "old": "Что входит в разработку сайта для адалт-проекта",
+  "heading": "Какие разделы и функции нужны сайту для адалт-проекта?",
+  "answer": "Сайту для адалт-проекта нужны возрастной гейт под ваши рынки, приём оплат через high-risk процессинг вроде CCBill, Segpay или Epoch, лендинги под трафик из партнёрок, быстрое видео на хостинге, где контент 18+ разрешён, и юридические страницы с согласиями. Простой сайт креатора или агентства стоит 700–1 400 €, с оплатой, закрытой зоной, видео и языками — от 2 000 €."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-advokata",
+  "old": "Что входит в продвижение и раскрутку сайта адвоката",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта адвоката?",
+  "answer": "Продвижение сайта адвоката включает выдачу по вашему имени на каждом языке, страницу под каждый тип дел, статьи с вашей подписью и карточки в Google Картах, 2GIS и реестрах с одинаковыми данными, всё в рамках адвокатской этики. Сюда же входит видимость в ответах ИИ; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "ai-seo-consultant",
+  "old": "What you get from an AI SEO consultant",
+  "heading": "Which tasks does an AI SEO consultant take on?",
+  "answer": "An AI SEO consultant works as one person from audit to result: fixes go into the code, your visibility in AI answers is measured on a fixed set of buyer questions before any work, and reports are in enquiries. The work runs in English, Polish and Russian on methods from my own study of 141 AI answers; an audit costs from 250 €, monthly work from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "ekspert-ai-seo",
+  "old": "Co daje współpraca z ekspertem AI SEO",
+  "heading": "Jakie zadania przejmuje ekspert AI SEO?",
+  "answer": "Ekspert AI SEO prowadzi pracę sam od audytu do wyniku: poprawki wprowadza w kodzie, punkt wyjścia w odpowiedziach AI mierzy na stałym zestawie pytań klientów przed pracą, a raportuje w zapytaniach od klientów. Pracuje po polsku, angielsku i rosyjsku, na metodach z własnego badania 141 odpowiedzi AI; audyt kosztuje od 1000 zł, stała praca od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "ai-seo-konsultant",
+  "old": "Что даёт работа с AI SEO-консультантом",
+  "heading": "Какие задачи берёт на себя AI SEO-консультант?",
+  "answer": "AI SEO-консультант ведёт работу сам от аудита до результата: исправления вносит в код, исходную точку в ответах ИИ замеряет по постоянному набору вопросов клиентов до начала работы, а отчитывается в заявках. Работа идёт на русском, английском и польском, на методах из собственного разбора 141 ответа ИИ; аудит стоит от 250 €, ежемесячная работа от 800 €."
+ },
+ {
+  "lang": "en",
+  "slug": "ai-seo-services",
+  "old": "What you get with AI SEO services",
+  "heading": "Which tasks do AI SEO services include?",
+  "answer": "AI SEO services start with a baseline in Google and AI answers on a fixed set of buyer questions, then cover pages assistants can quote, structured data and crawlable content, mentions on the sites assistants read and wrong facts corrected at the source. Results are measured monthly on the same questions; an audit costs from 250 €, monthly AI SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "uslugi-ai-seo",
+  "old": "Co obejmują usługi AI SEO",
+  "heading": "Jakie prace obejmują usługi AI SEO?",
+  "answer": "Usługi AI SEO zaczynają się od punktu wyjścia w Google i odpowiedziach AI na stałym zestawie pytań klientów, a obejmują podstrony, które asystent może zacytować, dane strukturalne, wzmianki tam, gdzie czytają asystenci, i poprawianie błędnych faktów u źródła. Pomiar odbywa się co miesiąc na tych samych pytaniach; audyt kosztuje od 1000 zł, stałe AI SEO od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "ai-seo-prodvizhenie",
+  "old": "Что входит в AI SEO-продвижение",
+  "heading": "Какие работы входят в AI SEO-продвижение?",
+  "answer": "AI SEO-продвижение начинается с исходной точки в Google и ответах ИИ по постоянному набору вопросов клиентов, а дальше включает страницы, которые ассистент может процитировать, структурированные данные, упоминания там, где читают ассистенты, и исправление неверных фактов в источнике. Замер идёт каждый месяц по тем же вопросам; аудит стоит от 250 €, ежемесячное AI SEO от 800 €."
+ },
+ {
+  "lang": "en",
+  "slug": "appliance-repair-seo",
+  "old": "What you get with appliance repair SEO services",
+  "heading": "Which tasks do appliance repair SEO services include?",
+  "answer": "Appliance repair SEO covers search data by appliance, brand and zip code, pages for each appliance and brand, service call fee and warranty pages, and a Google Business Profile with the towns your technicians reach. Brands, areas and fees are written so ChatGPT and AI Overviews can quote them, and reports count booked repairs; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-serwisu-agd",
+  "old": "Co obejmuje pozycjonowanie strony serwisu AGD",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony serwisu AGD?",
+  "answer": "Pozycjonowanie strony serwisu AGD obejmuje frazy klientów według urządzenia, marki, usterki i kodu błędu, podstrony urządzeń i marek, cennik dojazdu, diagnozy i napraw oraz wizytówkę Google z obszarem dojazdu. Marki, obszar i ceny są zapisane tak, żeby cytował je ChatGPT, a raport liczy zlecenia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-remonta-bytovoy-tehniki",
+  "old": "Что входит в продвижение и раскрутку сайта ремонта бытовой техники",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта ремонта бытовой техники?",
+  "answer": "Продвижение сайта ремонта бытовой техники включает запросы по технике, брендам и районам, страницы техники и брендов, цены выезда, диагностики и ремонта, карточки в 2GIS и Google Картах и видимость в ChatGPT и нейросетях. Заявки из WhatsApp и Telegram учитываются по видам техники; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "architecture-website-design",
+  "old": "What you get with architecture website design",
+  "heading": "Which pages and features should an architecture website have?",
+  "answer": "An architecture website needs project pages with the brief, site, constraints, drawings and result, filters by typology, place and status, plans and before/after views readable on a phone, team and process pages, and awards linked to their sources. A simple site costs 700–1,400 €, one with filters, drawings, team and languages from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-artists",
+  "old": "What SEO for an artist's website actually consists of",
+  "heading": "Which services does SEO for an artist's website include?",
+  "answer": "SEO for an artist's website gives every work for sale its own page, uses the words collectors search with, brings your own name back above marketplace profiles and adds series, commission and print pages. It also makes you easy for AI assistants to name when someone looks for an artist to buy from directly."
+ },
+ {
+  "lang": "en",
+  "slug": "artist-website-design",
+  "old": "What artist website design includes",
+  "heading": "Which pages and features should an artist website have?",
+  "answer": "An artist website needs full-screen images that load fast with true colour, a page for every artwork with medium, size, year and price, series and collections, a CV with exhibitions, and enquiries linked to the exact work. A simple portfolio costs 700–1,400 €, one with artwork pages, CV, commissions and prints from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-artysty",
+  "old": "Co obejmuje strona internetowa dla artysty",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla artysty?",
+  "answer": "Strona internetowa dla artysty potrzebuje dużych, szybko ładujących się zdjęć prac, karty każdej pracy z techniką, wymiarami, rokiem i ceną, cykli i serii, CV artystycznego z wystawami oraz sprzedaży grafik z płatnością BLIK. Prosta strona-portfolio kosztuje 3000–6000 zł, wersja z kartami prac, CV, zamówieniami i sklepem od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-hudozhnika",
+  "old": "Что входит в создание сайта для художника",
+  "heading": "Какие разделы и функции нужны сайту для художника?",
+  "answer": "Сайту для художника нужны крупные изображения, которые грузятся без ожидания, карточка каждой работы с техникой, размером, годом и ценой, страницы серий, заявки в WhatsApp и Telegram с названием работы и версии на языках ваших покупателей. Простой сайт-портфолио стоит 700–1 400 €, с работами, сериями, CV, заказами и принтами — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-authors",
+  "old": "What SEO for an author actually consists of",
+  "heading": "Which services does SEO for an author include?",
+  "answer": "SEO for an author puts your own site beside the retailers when people search your name, makes a series easy to enter at any book and targets recommendation searches such as «books like X». It turns searches into newsletter subscribers and gives titles, ISBNs and series in a form machines and AI assistants can read."
+ },
+ {
+  "lang": "en",
+  "slug": "author-website-design",
+  "old": "What author website design includes",
+  "heading": "Which pages and features should an author website have?",
+  "answer": "An author website needs one page per book with cover, blurb, sample chapter and ISBNs, series in reading order, links to every retailer, a newsletter sign-up with a reader magnet and a media kit ready to download. A simple site costs 700–1,400 €, one with series, newsletter, ARCs, media kit and events from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pisarza",
+  "old": "Co obejmuje strona internetowa dla pisarza",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pisarza?",
+  "answer": "Strona internetowa dla pisarza potrzebuje osobnej podstrony każdej książki, linków do księgarń i aplikacji, cyklu w kolejności czytania, newslettera z darmowym rozdziałem zgodnego z RODO i kalendarza spotkań autorskich. Prosta strona kosztuje 3000–6000 zł, wersja z cyklami, newsletterem, sklepem z autografami i spotkaniami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pisatelya",
+  "old": "Что входит в создание сайта для писателя",
+  "heading": "Какие разделы и функции нужны сайту для писателя?",
+  "answer": "Сайту для писателя нужны страница каждой книги с обложкой, аннотацией и фрагментом, ссылки «где купить» по странам, цикл в порядке чтения, рассылка и Telegram-канал и языковые версии. Простой сайт стоит 700–1 400 €, с циклами, рассылкой, продажей, переводами и пресс-китом — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "auto-detailing-website-design",
+  "old": "What you get with auto detailing website design",
+  "heading": "Which pages and features should an auto detailing website have?",
+  "answer": "An auto detailing website needs package pages from interior cleaning to PPF with price by vehicle size, fast before/after galleries, the mobile service area, online booking with a deposit, and coating warranty terms with reviews. A simple site costs 700–1,400 €, one with package pages, galleries, service areas and deposits from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-detailingu",
+  "old": "Co dostajesz ze stroną internetową dla studia detailingu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla studia detailingu?",
+  "answer": "Strona internetowa dla studia detailingu potrzebuje pakietów od prania tapicerki po folię PPF z ceną według wielkości auta, szybkich galerii przed i po, oferty przygotowania auta do sprzedaży, rezerwacji z zadatkiem oraz gwarancji powłok i opinii z Google. Prosta strona kosztuje 3000–6000 zł, wersja z pakietami, galeriami i rezerwacją z zadatkiem od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-deteyling-studii",
+  "old": "Что входит в сайт детейлинг-студии",
+  "heading": "Какие разделы и функции нужны сайту детейлинг-студии?",
+  "answer": "Сайту детейлинг-студии нужны услуги от химчистки салона до PPF с ценой по классу авто, быстрые фото до и после, запись в WhatsApp и Telegram, предоплата с правилами переноса и версии на русском и языке страны. Простой сайт стоит 700–1 400 €, со страницами услуг, галереями, предоплатой и двумя языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-auto-repair-shop",
+  "old": "What SEO for an auto repair shop includes",
+  "heading": "Which services does SEO for an auto repair shop include?",
+  "answer": "SEO for an auto repair shop covers a page for every repair, a Google Business Profile with real bay photos, price ranges instead of «call us», and keywords by repair and make based on real search volumes. It also covers visibility in ChatGPT, Perplexity and AI Overviews, and reports count calls and bookings, not positions alone."
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-warsztatu-samochodowego",
+  "old": "Co obejmuje pozycjonowanie strony warsztatu samochodowego",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony warsztatu samochodowego?",
+  "answer": "Pozycjonowanie strony warsztatu samochodowego obejmuje podstronę pod każdą naprawę, wizytówkę Google ze zdjęciami hali, widełki cenowe zamiast „zadzwoń” i frazy według napraw i marek z prawdziwych danych wyszukiwań. Do tego widoczność w ChatGPT, Perplexity, Gemini i podsumowaniach AI w Google oraz raport w telefonach i zapisach, a nie tylko w pozycjach."
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-avtoservisa",
+  "old": "Что входит в SEO-продвижение сайта автосервиса",
+  "heading": "Какие работы входят в SEO-продвижение сайта автосервиса?",
+  "answer": "SEO-продвижение сайта автосервиса включает страницу под каждый ремонт, карточку на картах с фото цеха, цены вилкой вместо «по телефону» и семантику по ремонтам и маркам на реальных частотах. Сюда же входят видимость в ChatGPT, Perplexity и AI Overviews и отчёт в звонках и записях, а не только в позициях."
+ },
+ {
+  "lang": "en",
+  "slug": "garage-and-auto-repair-website",
+  "old": "What a garage website build includes",
+  "heading": "Which pages and features should a garage website have?",
+  "answer": "A garage website needs a page for every repair, price ranges with what moves them, a four-field booking form connected to your calendar, speed on a phone and a structure AI assistants can read. The code and domain stay yours, with no locked exports or hosting held hostage."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-dla-warsztatow-samochodowych",
+  "old": "Co obejmuje tworzenie strony dla warsztatu samochodowego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla warsztatu samochodowego?",
+  "answer": "Strona internetowa dla warsztatu samochodowego potrzebuje podstrony pod każdą naprawę, widełek cenowych z wyjaśnieniem, od czego zależą, zapisu online z czterema polami podłączonego do kalendarza, szybkości na telefonie i struktury czytelnej dla AI. Kod i domena zostają u Was, bez blokowania eksportu."
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-dlya-avtoservisa",
+  "old": "Что входит в создание сайта для автосервиса",
+  "heading": "Какие разделы и функции нужны сайту для автосервиса?",
+  "answer": "Сайту для автосервиса нужны страница под каждый ремонт, цены вилкой с тем, от чего они зависят, онлайн-запись из четырёх полей с подключением к календарю, скорость на телефоне и структура, понятная ИИ. Код и домен остаются у вас, без блокировки экспорта и чужого хостинга."
+ },
+ {
+  "lang": "en",
+  "slug": "b2b-seo",
+  "old": "What you get with SEO services for B2B companies",
+  "heading": "Which tasks do SEO services for B2B companies include?",
+  "answer": "SEO services for B2B companies cover keywords from your sales team checked in data, pages per industry and use case, product and spec pages that rank, and language versions for export markets. They also put you on AI vendor shortlists and trace enquiries into your CRM; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-b2b",
+  "old": "Что входит в продвижение и раскрутку сайта B2B-компании",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта B2B-компании?",
+  "answer": "Продвижение сайта B2B-компании включает запросы закупщиков и инженеров, страницы отраслей и применений, каталог с характеристиками текстом и запросом КП и языковые версии для экспорта. Сюда же входят видимость в ответах ИИ и отчёт в заявках и сделках с источником в CRM; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "b2b-website-design",
+  "old": "What you get with B2B website design services",
+  "heading": "Which pages and features should a B2B website have?",
+  "answer": "A B2B website needs navigation by industry, application and product, spec sheets with PDF and CAD downloads, RFQ forms with product, quantity, deadline and drawings, a dealer locator and certificates shown up front. A simple site costs 700–1,400 €, one with a catalog, downloads, RFQ, language versions and CRM from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "bakery-seo",
+  "old": "What you get with bakery SEO",
+  "heading": "Which services does bakery SEO include?",
+  "answer": "Bakery SEO covers custom and wedding cake pages with price by servings and lead time, cake photos Google Images can read, gluten-free and vegan pages and a map listing for «bakery near me». Lead times, prices and diets are written for ChatGPT and AI Overviews, and reports count cake orders; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-piekarni",
+  "old": "Co obejmuje pozycjonowanie strony piekarni",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony piekarni?",
+  "answer": "Pozycjonowanie strony piekarni obejmuje podstrony tortów na zamówienie z ceną i terminem, podstrony na tłusty czwartek, Wielkanoc i komunie gotowe przed szczytem, wizytówkę Google oraz zdjęcia tortów w Grafice Google. Ceny, terminy i składniki są zapisane tekstem dla AI, a raport liczy zamówienia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-pekarni",
+  "old": "Что входит в продвижение и раскрутку сайта пекарни",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта пекарни?",
+  "answer": "Продвижение сайта пекарни включает страницы тортов на заказ с ценами и сроками, предзаказы к Пасхе и Новому году, карточки в 2GIS и Google Картах и выпечку на русском и языке страны. Цены, сроки и состав записаны текстом для нейросетей, а в отчёте видно, какая страница начала заказ в WhatsApp или Telegram; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "bakery-website-design",
+  "old": "What you get with bakery website design",
+  "heading": "Which pages and features should a bakery website have?",
+  "answer": "A bakery website needs a catalog of breads, pastries and cakes with prices and baking days, a custom cake order form, deposits paid online, pre-orders with pickup slots and a page for each shop with hours and delivery area. A simple site costs 700–1,400 €, one with cake orders, deposits and pickup slots from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-piekarni",
+  "old": "Co dostajecie ze stroną internetową dla piekarni",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla piekarni?",
+  "answer": "Strona internetowa dla piekarni potrzebuje katalogu pieczywa, ciast i tortów z cenami i dniami wypieku, formularza zamówienia tortu, zaliczki BLIK-iem lub kartą, zamówień z odbiorem o godzinie oraz podstron sklepów z godzinami i strefami dostawy. Prosta strona kosztuje 3000–6000 zł, wersja z tortami na zaliczkę i odbiorem o godzinie od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pekarni",
+  "old": "Что входит в сайт для пекарни",
+  "heading": "Какие разделы и функции нужны сайту для пекарни?",
+  "answer": "Сайту для пекарни нужны каталог хлеба, выпечки и тортов с ценами и днями выпечки, форма заказа торта, предоплата онлайн, заказы в WhatsApp и Telegram и предзаказ к праздникам с выдачей по часам. Простой сайт стоит 700–1 400 €, с тортами по предоплате, предзаказом и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "band-website-design",
+  "old": "What you get with band website design",
+  "heading": "Which pages and features should a band website have?",
+  "answer": "A band website needs a look taken from your current record, tour dates fed from Bandsintown, music players that load on tap, an EPK page for bookers and a mailing list with a booking form. A simple band or musician site costs 700–1,400 €, one with releases, EPK, merch and booking from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-zespolu-muzycznego",
+  "old": "Co dostajecie ze stroną internetową dla zespołu muzycznego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla zespołu muzycznego?",
+  "answer": "Strona internetowa dla zespołu muzycznego potrzebuje koncertów z linkami do biletów, odtwarzaczy, które nie spowalniają strony, repertuaru i wolnych terminów dla par młodych i firm, EPK dla klubów i mediów oraz newslettera z zapytaniami o termin. Prosta strona kosztuje 3000–6000 zł, wersja z płytami, EPK, sklepem i sekcją weselną od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-muzykalnoy-gruppy",
+  "old": "Что входит в создание сайта для музыкальной группы",
+  "heading": "Какие разделы и функции нужны сайту для музыкальной группы?",
+  "answer": "Сайту для музыкальной группы нужны афиша по странам и городам, плееры, которые не тормозят страницу, EPK с техническим райдером, раздел для свадеб и корпоративов и рассылка с заявками. Простой сайт группы или диджея стоит 700–1 400 €, с релизами, афишей, EPK, мерчем и свадьбами — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-banks",
+  "old": "Which services does SEO for a bank actually include?",
+  "heading": "Which services does SEO for a bank include?",
+  "answer": "SEO for a bank covers a page for each product and condition, a page for every branch, text written to pass compliance, fast calculators and one domain instead of campaign microsites. Conditions are written as text, not images, so AI assistants can quote them."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-banku",
+  "old": "Co obejmuje pozycjonowanie strony banku",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony banku?",
+  "answer": "Pozycjonowanie strony banku obejmuje podstronę na każdy produkt i warunek, stronę każdej placówki, teksty pisane pod akceptację działu zgodności, szybkie kalkulatory i jedną domenę zamiast mikrostron. Warunki są zapisane tekstem, a nie obrazkiem, żeby mogły je cytować odpowiedzi AI."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-banka",
+  "old": "Что входит в продвижение сайта банка",
+  "heading": "Какие работы входят в продвижение сайта банка?",
+  "answer": "Продвижение сайта банка включает страницу на каждый продукт и условие, страницу каждого отделения, тексты, написанные под согласование, быстрые калькуляторы и один домен вместо микросайтов. Условия записаны текстом, а не картинкой, чтобы их цитировали ответы ИИ."
+ },
+ {
+  "lang": "en",
+  "slug": "bank-website-design",
+  "old": "What a bank website build covers",
+  "heading": "Which pages and features should a bank website have?",
+  "answer": "A bank website needs product conditions stored as data, so an approved rate appears everywhere, tariffs and terms as readable pages, a page for every branch and accessibility built in. It is built to pass a security review, and conditions are written so ChatGPT can quote them."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-banku",
+  "old": "Co obejmuje budowa strony internetowej dla banku",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla banku?",
+  "answer": "Strona internetowa dla banku potrzebuje warunków przechowywanych jako dane, jednej domeny, tabel opłat jako podstron, a nie tylko PDF, podstrony każdej placówki i dostępności od początku. Warunki produktów są zapisane tak, żeby zacytował je ChatGPT."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-banka",
+  "old": "Что входит в создание сайта для банка",
+  "heading": "Какие разделы и функции нужны сайту для банка?",
+  "answer": "Сайту для банка нужны условия, хранящиеся как данные, тарифы страницами, а не только в PDF, страница на каждое отделение и доступность с самого начала. Сайт собран под проверку безопасности, а условия продуктов записаны фактами для ChatGPT и обзоров ИИ."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-beauty-salons",
+  "old": "What SEO for a beauty salon includes",
+  "heading": "Which services does SEO for a beauty salon include?",
+  "answer": "SEO for a beauty salon covers a page for every treatment, a Google Business Profile that matches the site, prices and durations as text, a booking path of two taps and speed on a phone. It also covers visibility in ChatGPT, Perplexity and Google AI Overviews."
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-salonu-kosmetycznego",
+  "old": "Co obejmuje pozycjonowanie strony salonu kosmetycznego",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony salonu kosmetycznego?",
+  "answer": "Pozycjonowanie strony salonu kosmetycznego obejmuje podstronę pod każdy zabieg, profil Google zgodny ze stroną, ceny i czas trwania tekstem, rezerwację w dwa kliknięcia i szybkość na telefonie. Do tego widoczność w ChatGPT, Perplexity i przeglądach AI w Google."
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-salona-krasoty",
+  "old": "Что входит в SEO-продвижение сайта салона красоты",
+  "heading": "Какие работы входят в SEO-продвижение сайта салона красоты?",
+  "answer": "SEO-продвижение сайта салона красоты включает страницу под каждую процедуру, профиль в Google, совпадающий с сайтом, цены и длительность текстом, запись в два касания и скорость на телефоне. Сюда же входит видимость в ChatGPT, Perplexity и обзорах ИИ в Google."
+ },
+ {
+  "lang": "en",
+  "slug": "beauty-salon-website",
+  "old": "What a beauty salon website build includes",
+  "heading": "Which pages and features should a beauty salon website have?",
+  "answer": "A beauty salon website needs a page for every treatment with price, duration and who performs it, booking connected to your own system, team profiles with direct booking links, a gallery of your work and speed on a phone. Prices are written as text with matching markup, so AI assistants can read them."
+ }
+]

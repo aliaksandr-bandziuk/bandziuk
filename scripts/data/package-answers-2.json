@@ -1,0 +1,422 @@
+[
+ {
+  "lang": "pl",
+  "slug": "strona-salonu-kosmetycznego",
+  "old": "Co obejmuje tworzenie strony salonu kosmetycznego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona salonu kosmetycznego?",
+  "answer": "Strona salonu kosmetycznego potrzebuje podstrony pod każdy zabieg z ceną, czasem trwania i osobą, która go wykonuje, rezerwacji do kalendarza, w którym już pracuje recepcja, podstron osób z zespołu i galerii prawdziwych prac. Do tego szybkość na telefonie i ceny zapisane tekstem, czytelne dla asystentów AI."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-salona-krasoty",
+  "old": "Что входит в создание сайта салона красоты",
+  "heading": "Какие разделы и функции нужны сайту салона красоты?",
+  "answer": "Сайту салона красоты нужны страница под каждую процедуру с ценой, длительностью и мастером, запись в тот календарь, где уже работает ресепшен, страницы мастеров и галерея настоящих работ. Сюда же входят скорость на телефоне и цены текстом с разметкой, понятной ИИ-ассистентам."
+ },
+ {
+  "lang": "en",
+  "slug": "bed-and-breakfast-website-design",
+  "old": "What you get with bed and breakfast website design",
+  "heading": "Which pages and features should a bed and breakfast website have?",
+  "answer": "A bed and breakfast website needs a booking engine on your own site, reasons to book direct next to the button, a page for every room with photos, bed size and view, breakfast and local guide pages, and translations for the languages your guests speak. A simple site costs 700–1,400 €, one with room pages, a booking engine, guides and languages from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pensjonatu",
+  "old": "Co dostajesz ze stroną internetową dla pensjonatu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pensjonatu?",
+  "answer": "Strona internetowa pensjonatu potrzebuje systemu rezerwacji zgodnego z portalami, powodów, by rezerwować bezpośrednio, podstrony każdego pokoju, przewodnika po okolicy z dojazdem i parkingiem oraz wersji po niemiecku i angielsku razem z rezerwacją. Prosta strona kosztuje 3000–6000 zł, wersja z rezerwacjami, okolicą, językami i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-gostevogo-doma",
+  "old": "Что входит в сайт гостевого дома",
+  "heading": "Какие разделы и функции нужны сайту гостевого дома?",
+  "answer": "Сайту гостевого дома нужны бронирование с календарём, синхронизированным с Booking.com и Airbnb, заявки в WhatsApp и Telegram с датами, страница каждого номера, гид по кухне и окрестностям и версии на русском, английском и языке страны. Простой сайт стоит 700–1 400 €, с бронированием, гидом, языками и локальным SEO — от 2 000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-wizytowka",
+  "old": "Co obejmuje wykonanie strony wizytówki",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona wizytówka?",
+  "answer": "Strona wizytówka to jedna strona albo 3–7 podstron z projektem graficznym pod Twoją firmę, kontaktem jednym dotknięciem, domeną, hostingiem, SSL i skrzynką e-mail. Godziny, ceny i zdjęcia zmieniasz sam w panelu; wizytówka kosztuje 3000–6000 zł, a pełna strona firmowa od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vizitka",
+  "old": "Что входит в создание сайта-визитки",
+  "heading": "Какие разделы и функции нужны сайту-визитке?",
+  "answer": "Сайт-визитка — это одна страница или 3–7 разделов с индивидуальным дизайном, кнопками WhatsApp, Telegram и звонка, доменом, хостингом, SSL и почтой. Цены, фото и контакты вы меняете сами; визитка стоит 700–1 400 €, полноценный сайт — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-seo",
+  "old": "What you get with cafe SEO",
+  "heading": "Which services does cafe SEO include?",
+  "answer": "Cafe SEO covers the map pack within walking distance, pages for brunch, laptops, vegan options or dogs where that is true, coffee, bean and event pages, and reviews from your regulars. Wi-Fi, hours and menu facts are written for ChatGPT and AI Overviews, and reports count directions, calls and pickups; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kawiarni",
+  "old": "Co obejmuje pozycjonowanie strony kawiarni",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony kawiarni?",
+  "answer": "Pozycjonowanie strony kawiarni obejmuje Mapy Google w zasięgu spaceru, podstrony pod powody wizyty, kawę specialty, ziarno i wydarzenia oraz najważniejsze podstrony po angielsku dla turystów. Wi-Fi, godziny i menu są zapisane tekstem dla AI, a raport liczy trasy i zamówienia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-kafe",
+  "old": "Что входит в продвижение и раскрутку сайта кафе",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта кафе?",
+  "answer": "Продвижение сайта кафе включает 2GIS и Google Карты рядом с кафе, страницы под повод визита, запросы на русском, языке страны и английском и страницы кофе specialty и зерна. Wi-Fi, часы и меню записаны простым текстом для нейросетей, а в отчёте видно, с какой страницы написал гость; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-website-design",
+  "old": "What you get with cafe website design",
+  "heading": "Which pages and features should a cafe website have?",
+  "answer": "A cafe website needs your brand carried from cup to screen, photography planned for the layout, a menu that reads at a glance, a first screen designed for the phone and seasonal looks you switch from the CMS. A simple site costs 700–1,400 €, one with ordering, a shop, events and seasonal looks from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-website",
+  "old": "What you get with a cafe website",
+  "heading": "Which pages and features should a cafe website have?",
+  "answer": "A cafe website needs a menu written as text, hours with holiday hours and directions, order-ahead pickup next to the delivery apps, a small shop for beans, subscriptions and gift cards, and pages for events and private hire. A simple site costs 700–1,400 €, one with pickup ordering, a shop and events from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kawiarni",
+  "old": "Co dostajecie ze stroną internetową dla kawiarni",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla kawiarni?",
+  "answer": "Strona internetowa kawiarni potrzebuje menu zapisanego tekstem, godzin z dojazdem, własnych zamówień z odbiorem obok Pyszne.pl, Glovo i Wolt, małego sklepu z kawą i voucherami oraz zapisów na warsztaty i wynajem. Prosta strona kosztuje 3000–6000 zł, wersja z zamówieniami, sklepem i warsztatami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-kafe",
+  "old": "Что входит в сайт для кафе",
+  "heading": "Какие разделы и функции нужны сайту для кафе?",
+  "answer": "Сайту для кафе нужны меню текстом на нескольких языках, часы и маршрут, заказ навынос на сайте и в WhatsApp, небольшой магазин зерна и сертификатов и запись на мероприятия с арендой зала. Простой сайт стоит 700–1 400 €, с заказом навынос, зерном, мероприятиями и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "car-dealer-seo",
+  "old": "What you get with SEO for car dealers",
+  "heading": "Which services does SEO for car dealers include?",
+  "answer": "SEO for car dealers covers vehicle pages Google can index, make, model and price pages built from your stock, Car and AutoDealer structured data generated from the feed, and a Google profile for each lot. Facts and reviews are written for ChatGPT and AI Overviews, and reports count calls and test drives; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-samochodowego",
+  "old": "Co obejmuje pozycjonowanie strony salonu samochodowego",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony salonu samochodowego?",
+  "answer": "Pozycjonowanie strony salonu samochodowego obejmuje podstrony aut widoczne w Google, podstrony marek i modeli z miastem, artykuły o autach z Niemiec i wizytówkę Google każdego placu. Fakty o placu są zapisane tak, żeby polecał go ChatGPT, a raport liczy zapytania i oględziny; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-avtosalona",
+  "old": "Что входит в продвижение и раскрутку сайта автосалона",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта автосалона?",
+  "answer": "Продвижение сайта автосалона включает страницы машин в поиске Google, страницы марок, моделей и стран происхождения, статьи для покупателей из других стран и карточки в Google Картах и 2GIS для каждой площадки. Факты о салоне записаны для ChatGPT и нейросетей, а звонки и сообщения учитываются по площадкам; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "car-dealer-website-design",
+  "old": "What you get with car dealer website design",
+  "heading": "Which pages and features should a car dealer website have?",
+  "answer": "A car dealer website needs inventory synced from your feed, vehicle pages built around photos, inventory search that works on a phone, financing and trade-in forms and fast loading with dozens of photos per car. A simple site costs 700–1,400 €, one with an inventory feed, vehicle pages, forms and locations from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-komisu-samochodowego",
+  "old": "Co dostajesz ze stroną internetową dla komisu samochodowego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla komisu samochodowego?",
+  "answer": "Strona internetowa komisu samochodowego potrzebuje aut pobieranych z Otomoto lub programu komisu, karty auta z galerią, ceną, VIN i przebiegiem, jasnej informacji o fakturze VAT, marży lub umowie, formularzy kredytu i leasingu oraz szybkości mimo setek zdjęć. Prosta strona kosztuje 3000–6000 zł, wersja z importem ogłoszeń, wyszukiwarką i formularzami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-avtosalona",
+  "old": "Что входит в сайт автосалона",
+  "heading": "Какие разделы и функции нужны сайту автосалона?",
+  "answer": "Сайту автосалона нужны машины из учётной программы или таблицы без двойного ввода, карточка автомобиля с галереей, ценой, VIN и пробегом, валюта и спецификация для вашего рынка, кнопки WhatsApp и Telegram с карточки и скорость даже с сотнями фото. Простой сайт стоит 700–1 400 €, с выгрузкой, фильтрами, кредитом и trade-in — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "car-rental-seo",
+  "old": "What you get with car rental SEO",
+  "heading": "Which services does car rental SEO include?",
+  "answer": "Car rental SEO covers search data for your city, airport and fleet, fleet and car-class pages that work without dates, location and airport pickup pages, and answers on deposit, insurance and driver age. Rental terms are written for ChatGPT and AI Overviews, and reports count direct bookings; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-wypozyczalni-samochodow",
+  "old": "Co obejmuje pozycjonowanie strony wypożyczalni samochodów",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony wypożyczalni samochodów?",
+  "answer": "Pozycjonowanie strony wypożyczalni samochodów obejmuje frazy klientów, podstrony floty widoczne bez wpisywania dat, wynajem na lotnisku i podstawienie auta oraz najem długoterminowy i auto zastępcze. Warunki najmu są zapisane tekstem dla ChatGPT, a raport liczy rezerwacje bezpośrednie; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-prokata-avtomobiley",
+  "old": "Что входит в продвижение и раскрутку сайта проката автомобилей",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта проката автомобилей?",
+  "answer": "Продвижение сайта проката автомобилей включает запросы туристов и местных на трёх языках, страницы автопарка без ввода дат, аэропорты и доставку в отель и ответы про залог, страховку и правила страны. Условия аренды записаны текстом для нейросетей, а бронирования из WhatsApp и Telegram учитываются по страницам; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-cardiologists",
+  "old": "What SEO for a cardiology practice covers",
+  "heading": "Which services does SEO for a cardiology practice include?",
+  "answer": "SEO for a cardiology practice covers a page for every test such as echo, Holter, stress test and ABPM, prices and waiting times on the page, a map listing written as tests and second opinions on existing results. Every page shows its author, credentials and review date, and tests and prices are written so ChatGPT can quote them."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kardiologa",
+  "old": "Co obejmuje pozycjonowanie strony kardiologa",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony kardiologa?",
+  "answer": "Pozycjonowanie strony kardiologa obejmuje podstronę na każde badanie, takie jak echo, holter, próba wysiłkowa i ABPM, cenę i termin na podstronie, termin pokazany obok kolejki NFZ i wizytówkę jako listę badań. Do tego druga opinia na gotowych wynikach oraz badania i ceny zapisane tak, żeby zacytował je ChatGPT."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kardiologa",
+  "old": "Что входит в продвижение сайта кардиолога",
+  "heading": "Какие работы входят в продвижение сайта кардиолога?",
+  "answer": "Продвижение сайта кардиолога включает страницу на каждое исследование — ЭхоКГ, холтер, нагрузочную пробу и СМАД, цену и срок на самой странице, карточку как список исследований и второе мнение по готовым результатам. На каждой странице видны автор, регистрация и дата проверки, а исследования и цены записаны фактами для ChatGPT."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-carpenters",
+  "old": "What SEO for a carpentry business actually consists of",
+  "heading": "Which services does SEO for a carpentry business include?",
+  "answer": "SEO for a carpentry business covers separate pages for site work and joinery, a page per piece of fitted furniture, the room and the timber as search terms, and the local pack with photographs of finished work. The minimum project size is stated on the page, and the business is made easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "carpentry-website-design",
+  "old": "What you get with carpentry website design",
+  "heading": "Which pages and features should a carpentry website have?",
+  "answer": "A carpentry website needs a project gallery sorted by type of work, a quote request that takes sizes, photos and drawings, wood species and finishes explained with what each costs, a trade page for builders and designers and the workshop address with the install area. A simple site costs 700–1,400 €, one with a gallery by job type, quotes with drawings and a trade page from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-stolarza",
+  "old": "Co dostajesz ze stroną internetową dla stolarza",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla stolarza?",
+  "answer": "Strona internetowa stolarza potrzebuje realizacji według rodzaju prac, wyceny z wymiarami i rzutem mieszkania, materiałów opisanych po ludzku z cenami, podstrony dla architektów wnętrz oraz adresu warsztatu i obszaru montażu. Prosta strona kosztuje 3000–6000 zł, wersja z realizacjami, wyceną z rzutem i podstroną dla architektów od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stolyarnoi-masterskoi",
+  "old": "Что входит в сайт для столярной мастерской",
+  "heading": "Какие разделы и функции нужны сайту для столярной мастерской?",
+  "answer": "Сайту для столярной мастерской нужны портфолио по видам работ, заявка с размерами и проектом, материалы простыми словами с разницей в цене, страница для дизайнеров и строителей и версии на русском и языке страны. Простой сайт стоит 700–1 400 €, с портфолио, материалами, заявкой с проектом и страницей для дизайнеров — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "carpet-cleaning-seo",
+  "old": "What you get with carpet cleaning SEO services",
+  "heading": "Which tasks do carpet cleaning SEO services include?",
+  "answer": "Carpet cleaning SEO covers search data for carpet, rug and upholstery jobs by town, a page for each cleaning service, price pages per room, seat or square foot, and before-and-after galleries with text. It also covers Google Maps for a service-area business and answers ChatGPT can quote; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-prania-dywanow",
+  "old": "Co obejmuje pozycjonowanie strony firmy prania dywanów",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony firmy prania dywanów?",
+  "answer": "Pozycjonowanie strony firmy prania dywanów obejmuje dane wyszukiwań dla Waszych miejscowości, podstronę dla każdej usługi, cennik za m² i za miejsce siedzące oraz galerie przed i po z opisami. Do tego wizytówka Google dla firmy z dojazdem i odpowiedzi w ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-himchistki-kovrov",
+  "old": "Что входит в продвижение и раскрутку сайта химчистки ковров и мебели",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта химчистки ковров и мебели?",
+  "answer": "Продвижение сайта химчистки ковров и мебели включает данные поиска по вашему городу, страницу на каждую услугу, понятные цены за м² и за посадочное место и фото до и после с подписями. Сюда же входят 2GIS и Google Карты и ответы в ChatGPT и нейросетях; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "catering-seo",
+  "old": "What you get with SEO for catering companies",
+  "heading": "Which services does SEO for catering companies include?",
+  "answer": "SEO for catering companies covers search data by event type and area, a page for each kind of event, service-area and venue pages and menus with price-per-person ranges written as text. Headcounts, area and lead times are written for ChatGPT and AI Overviews, and reports count quote requests and booked events; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-cateringowej",
+  "old": "Co obejmuje pozycjonowanie strony firmy cateringowej",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony firmy cateringowej?",
+  "answer": "Pozycjonowanie strony firmy cateringowej obejmuje frazy, którymi szuka się cateringu, podstronę dla każdego rodzaju przyjęcia, podstrony miast i sal oraz menu z ceną za osobę zapisane tekstem. Obszar, liczba gości i terminy są opisane jako fakty dla asystentów AI, a raport liczy zapytania i przyjęcia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-keiteringa",
+  "old": "Что входит в продвижение и раскрутку сайта кейтеринга",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта кейтеринга?",
+  "answer": "Продвижение сайта кейтеринга включает запросы по вашему городу и мероприятиям на трёх языках, страницу под каждый тип мероприятия, страницы городов и площадок и меню с ценой за персону текстом. Город, число гостей и сроки записаны фактами для нейросетей, а в отчёте видно, с какой страницы пришло каждое сообщение; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "catering-website-design",
+  "old": "What you get with catering website design",
+  "heading": "Which pages and features should a catering website have?",
+  "answer": "A catering website needs menus by event type, a quote form with date, guests, venue, budget and dietary needs, deposits paid online after you accept the quote, office lunch ordering with cutoff times and photos of your real events. A simple site costs 700–1,400 €, one with a quote form, office ordering, deposits and accounts from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-cateringowej",
+  "old": "Co dostajecie ze stroną internetową dla firmy cateringowej",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy cateringowej?",
+  "answer": "Strona internetowa firmy cateringowej potrzebuje menu według okazji z alergenami, formularza wyceny w trzech krokach, zaliczki online przez BLIK, Przelewy24 lub PayU, lunchy do biura z fakturą i zdjęć z Waszych przyjęć. Prosta strona kosztuje 3000–6000 zł, wersja z wyceną, lunchami, zaliczkami i kontami firm od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-keiteringa",
+  "old": "Что входит в сайт для кейтеринга",
+  "heading": "Какие разделы и функции нужны сайту для кейтеринга?",
+  "answer": "Сайту для кейтеринга нужны меню по типам мероприятий, форма заявки в три шага, предоплата онлайн, обеды в офис с минимумом и счётом за месяц и кнопки WhatsApp и Telegram рядом с заявкой. Простой сайт стоит 700–1 400 €, с заявками, обедами в офис, предоплатой и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "charity-website-design",
+  "old": "What you get with charity website design",
+  "heading": "Which pages and features should a charity website have?",
+  "answer": "A charity website needs the charity number and legal details in place, a donation form with a Gift Aid declaration, your donation platform such as JustGiving, Enthuse or CAF Donate, consent recorded under UK GDPR and PECR, and trustee, annual report and accounts pages. A simple site costs 700–1,400 €, one with a Gift Aid form, platform pages, consent and governance pages from 2,000 €, invoiced in EUR."
+ },
+ {
+  "lang": "en",
+  "slug": "chatgpt-seo-services",
+  "old": "What you get with ChatGPT SEO services",
+  "heading": "Which tasks do ChatGPT SEO services include?",
+  "answer": "ChatGPT SEO services start by recording what ChatGPT says about you on your buyers' questions, then trace the sources it uses in your market, build mentions where it looks and write facts it can quote. OpenAI crawlers are set up correctly and results are measured monthly; an audit costs from 250 €, monthly work with monitoring from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-w-chatgpt",
+  "old": "Co obejmuje pozycjonowanie w ChatGPT",
+  "heading": "Jakie prace obejmuje pozycjonowanie w ChatGPT?",
+  "answer": "Pozycjonowanie w ChatGPT zaczyna się od sprawdzenia, co ChatGPT mówi o Was na pytania klientów, a obejmuje źródła, z których korzysta, wzmianki tam, gdzie szuka, i fakty, które może zacytować. Roboty OpenAI są ustawione poprawnie, a pomiar odbywa się co miesiąc; audyt kosztuje od 1000 zł, stała praca z monitoringiem od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-v-chatgpt",
+  "old": "Что входит в продвижение в ChatGPT",
+  "heading": "Какие работы входят в продвижение в ChatGPT?",
+  "answer": "Продвижение в ChatGPT начинается с проверки, что ChatGPT говорит о вас по вопросам клиентов, а дальше включает источники, которыми он пользуется, упоминания там, где он ищет, и факты, которые он может процитировать. Роботы OpenAI настроены правильно, замер идёт каждый месяц; аудит стоит от 250 €, ежемесячная работа с мониторингом от 800 €."
+ },
+ {
+  "lang": "en",
+  "slug": "chiropractor-website-design",
+  "old": "What you get with chiropractor website design",
+  "heading": "Which pages and features should a chiropractor website have?",
+  "answer": "A chiropractor website needs photos of your real office and team, a first-visit page with length, clothing, imaging and fees, scheduling from the system you already use, loading under 2.5 s on a phone and intake that keeps health details safe. A simple site costs 700–1,400 €, one with doctors, offices, techniques, scheduling and video from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-fizjoterapeuty",
+  "old": "Co dostajesz ze stroną internetową dla fizjoterapeuty",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla fizjoterapeuty?",
+  "answer": "Strona internetowa fizjoterapeuty potrzebuje zdjęć Waszej sali i zespołu, podstrony dla każdej terapii, rezerwacji z Waszego kalendarza, cennika i pakietów zapisanych tekstem oraz formularzy bez danych o zdrowiu. Prosta strona kosztuje 3000–6000 zł, wersja z terapeutami, terapiami, rezerwacją i wideo od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-osteopata",
+  "old": "Что входит в сайт для остеопата",
+  "heading": "Какие разделы и функции нужны сайту для остеопата?",
+  "answer": "Сайту для остеопата нужны фото вашего кабинета и вас за работой, страница первого приёма с длительностью и ценой, дипломы и обучение на виду, запись в WhatsApp и Telegram и версии на нескольких языках. Сайт-визитка стоит 700–1 400 €, сайт кабинета со специалистами, методами, записью и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-coaches",
+  "old": "What SEO for a coaching practice actually consists of",
+  "heading": "Which services does SEO for a coaching practice include?",
+  "answer": "SEO for a coaching practice covers a page per client situation, credentials made findable, a price or a range on the page and proof with outcomes rather than adjectives. It competes by language rather than by city, and makes the practice easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "construction-company-website",
+  "old": "What you get with a construction company website",
+  "heading": "Which pages and features should a construction company website have?",
+  "answer": "A construction company website needs pages for each service and area, a project portfolio your team updates from a phone, a quote form that takes photos and plans, pages that load in under 2.5 s on mobile data and facts readable by Google and AI. The code, content and domain stay yours; a simple site costs 700–1,400 €, one with projects, service areas and local SEO from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-budowlanej",
+  "old": "Co dostajesz ze stroną internetową dla firmy budowlanej",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy budowlanej?",
+  "answer": "Strona internetowa firmy budowlanej potrzebuje podstron usług i miejscowości, realizacji, które ekipa dodaje sama z telefonu, formularza wyceny ze zdjęciami i rysunkami oraz podstron ładujących się w mniej niż 2,5 s. Kod, treści i domena są Wasze; prosta strona kosztuje 3000–6000 zł, wersja z realizacjami, miejscowościami i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stroitelnoi-kompanii",
+  "old": "Что входит в сайт для строительной компании",
+  "heading": "Какие разделы и функции нужны сайту для строительной компании?",
+  "answer": "Сайту для строительной компании нужны страницы услуг и районов, портфолио, которое бригада пополняет с телефона, форма заявки с фото и чертежами и страницы, которые открываются быстрее 2,5 с. Код, тексты и домен остаются у вас; простой сайт стоит 700–1 400 €, с объектами, районами и локальным SEO — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-construction-companies",
+  "old": "What you get with construction company SEO",
+  "heading": "Which services does construction company SEO include?",
+  "answer": "Construction company SEO covers a Google Business Profile for every office, pages for each service and area, project pages search engines can read and reviews tied to finished jobs. Services, areas and reviews are marked up for Google and AI, and the monthly report counts enquiries; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-budowlanej",
+  "old": "Co obejmuje pozycjonowanie strony firmy budowlanej",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony firmy budowlanej?",
+  "answer": "Pozycjonowanie strony firmy budowlanej obejmuje wizytówkę Google dla każdego biura, podstrony usług i miejscowości, realizacje czytelne dla wyszukiwarki i opinie przypisane do realizacji. Do tego widoczność w odpowiedziach AI i raport w zapytaniach, nie tylko w pozycjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-saita-stroitelnoi-kompanii",
+  "old": "Что входит в SEO-продвижение сайта строительной компании",
+  "heading": "Какие работы входят в SEO-продвижение сайта строительной компании?",
+  "answer": "SEO-продвижение сайта строительной компании включает карточку Google для каждого офиса, страницы для каждой услуги и района, страницы объектов, которые читает поиск, и отзывы, привязанные к объектам. Сюда же входят видимость в ответах ИИ и отчёт в заявках, а не только в позициях; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "construction-website-design",
+  "old": "What you get with construction website design",
+  "heading": "Which pages and features should a construction website have?",
+  "answer": "A construction website needs project pages with type, scope, size, location and real photos, service and area pages, a quote form your estimator can use, and licences, insurance, warranties and reviews where clients look for them. You add new projects from a phone; a simple site costs 700–1,400 €, one with projects, service areas and local SEO from 2,000 €."
+ },
+ {
+  "lang": "ru",
+  "slug": "dizain-saita-stroitelnoi-kompanii",
+  "old": "Что входит в дизайн сайта строительной компании",
+  "heading": "Какие разделы и функции нужны сайту строительной компании?",
+  "answer": "Сайту строительной компании нужны страницы объектов с видом работ, площадью и настоящими фото, страницы услуг и районов, форма заявки для сметчика, лицензии, страховка и отзывы на виду и скорость на телефоне. Новые объекты вы добавляете сами; простой сайт стоит 700–1 400 €, с объектами, районами и локальным SEO — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "contractor-website-design",
+  "old": "What you get with contractor website design",
+  "heading": "Which pages and features should a contractor website have?",
+  "answer": "A contractor website needs call and estimate buttons that stay on screen, before-and-after project galleries, an estimate form that takes photos, licences, insurance and reviews next to the button, and pages for each service and service area. A simple site costs 700–1,400 €, one with galleries, service areas, an estimate form and local SEO from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "conversion-rate-optimization-services",
+  "old": "What you get with conversion rate optimization services",
+  "heading": "Which tasks do conversion rate optimization services include?",
+  "answer": "Conversion rate optimization services cover tracking that counts leads and sales, funnel and behavior analysis, first screens that say what you sell, forms and contact paths that work, and trust shown where the decision is made. An audit costs from 250 €, monthly CRO work with changes in the code from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "optymalizacja-konwersji",
+  "old": "Co obejmuje optymalizacja konwersji strony",
+  "heading": "Jakie prace obejmuje optymalizacja konwersji strony?",
+  "answer": "Optymalizacja konwersji strony obejmuje pomiar zapytań i sprzedaży w GA4, analizę ścieżki klienta, pierwszy ekran, który mówi, co sprzedajecie, formularze zgodne z RODO oraz szybkość i wersję mobilną. Audyt kosztuje od 1000 zł, stała optymalizacja ze zmianami w kodzie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "optimizaciya-konversii",
+  "old": "Что входит в оптимизацию конверсии сайта",
+  "heading": "Какие работы входят в оптимизацию конверсии сайта?",
+  "answer": "Оптимизация конверсии сайта включает учёт заявок и продаж в GA4, анализ воронки, первый экран, который объясняет предложение, заявки в WhatsApp и Telegram и русскую версию, которая продаёт. Аудит стоит от 250 €, ежемесячная работа с правками в коде — от 800 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-courier-companies",
+  "old": "What SEO for a courier company actually consists of",
+  "heading": "Which services does SEO for a courier company include?",
+  "answer": "SEO for a courier company covers a page per route you run, cargo types as separate pages, cut-off times stated plainly and worked price examples. Tracking, insurance and proof of delivery are explained for first-time senders, and the company is made easy for AI assistants to name."
+ }
+]

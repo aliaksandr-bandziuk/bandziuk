@@ -1,0 +1,1316 @@
+[
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-advokata",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "адвокат по семейным делам Варшава",
+    "brand": "Адвокат Анна Новак",
+    "category": "Адвокат",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Позвонить",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "Юрфирма «Право»",
+    "otherCategory": "Юридическая фирма",
+    "question": "Кто ведёт семейные дела в Варшаве на русском?",
+    "intro": "Адвокат Новак пишет на сайте:",
+    "quote": "«развод и раздел имущества, алименты, статья о каждом типе дел, позвоните — первая консультация по телефону»",
+    "source": "advokat-novak.example › semeinye-dela"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "web-development-limassol",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Seafront Dental",
+    "domain": "seafrontdental.example",
+    "nav": [
+     "Services",
+     "Team",
+     "Visit"
+    ],
+    "navCta": "Request a quote",
+    "title": "Dental clinic in Limassol",
+    "subline": "English, Русский and Ελληνικά on every page. Request a quote or call.",
+    "phoneLine": "English · Русский · Ελληνικά",
+    "primary": "Request a quote",
+    "secondary": "Call",
+    "banner": "Three languages, one site",
+    "bannerNote": "Switch without losing the page",
+    "rows": [
+     "Implants | quote",
+     "Whitening | quote"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saitov-v-limassole",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Клиника «Марина»",
+    "domain": "klinika-marina.example",
+    "nav": [
+     "Услуги",
+     "Врачи",
+     "Контакты"
+    ],
+    "navCta": "Расчёт",
+    "title": "Стоматология в Лимассоле",
+    "subline": "Русский, English и Ελληνικά на каждой странице. Запросите расчёт или позвоните.",
+    "phoneLine": "Русский · English · Ελληνικά",
+    "primary": "Запросить расчёт",
+    "secondary": "Позвонить",
+    "banner": "Три языка, один сайт",
+    "bannerNote": "Язык меняется, страница та же",
+    "rows": [
+     "Импланты | расчёт",
+     "Отбеливание | расчёт"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "web-design-cyprus",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Ledger & Co. Nicosia",
+    "domain": "ledgerco.example",
+    "nav": [
+     "Services",
+     "Team",
+     "Contact"
+    ],
+    "navCta": "Request a quote",
+    "title": "Accountants for companies in Nicosia",
+    "subline": "English, Ελληνικά and Русский on every page. Request a quote or call.",
+    "phoneLine": "English · Ελληνικά · Русский",
+    "primary": "Request a quote",
+    "secondary": "Call",
+    "banner": "Three languages, one site",
+    "bannerNote": "Switch without losing the page",
+    "rows": [
+     "Bookkeeping | quote",
+     "VAT returns | quote"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "web-development-cyprus",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Bayside Realty",
+    "domain": "baysiderealty.example",
+    "nav": [
+     "Buy",
+     "Rent",
+     "Services"
+    ],
+    "navCta": "Request a quote",
+    "title": "Property sales and rentals in Larnaca",
+    "subline": "English, Ελληνικά and Русский on every page. Request a quote or call us.",
+    "phoneLine": "English · Ελληνικά · Русский",
+    "primary": "Request a quote",
+    "secondary": "Call us",
+    "banner": "Three languages, one site",
+    "bannerNote": "Switch without losing the page",
+    "rows": [
+     "Apartments | Larnaca",
+     "Villas | Larnaca"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saitov-na-kipre",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Бухгалтерия «Олива»",
+    "domain": "oliva-buh.example",
+    "nav": [
+     "Услуги",
+     "Клиентам",
+     "Контакты"
+    ],
+    "navCta": "Расчёт",
+    "title": "Бухгалтерия для компаний на Кипре",
+    "subline": "Для кого мы работаем, языки сайта: Русский, English, Ελληνικά. Напишите в WhatsApp.",
+    "phoneLine": "Русский · English · Ελληνικά",
+    "primary": "Запросить расчёт",
+    "secondary": "WhatsApp",
+    "banner": "Ваш клиент на первом экране",
+    "bannerNote": "Компании, ИП, нерезиденты",
+    "rows": [
+     "Бухучёт | расчёт",
+     "Декларации НДС | расчёт"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-na-polskiy-rynok",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "transport międzynarodowy Warszawa",
+    "brand": "TransBałt Logistyka",
+    "category": "Транспортная компания",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Позвонить",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "Euro-Spedycja",
+    "otherCategory": "Транспортная компания",
+    "question": "Какая компания в Варшаве возит грузы по ЕС?",
+    "intro": "TransBałt пишет на сайте на польском:",
+    "quote": "«перевозки по ЕС из Варшавы, страницы на польском, русском и английском, запросите расчёт»",
+    "source": "transbalt.example › transport-ue"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-security-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "alarm monitoring for warehouse",
+    "brand": "Shieldline Security",
+    "category": "Security service",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Guardian Patrol Co.",
+    "otherCategory": "Security guard service",
+    "question": "Which security company publishes its alarm response time?",
+    "intro": "Shieldline Security says on its site:",
+    "quote": "“alarm response time published, guarding for warehouses and offices, CCTV with data-protection duties covered”",
+    "source": "shieldline.example › response"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "senior-living-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "memory care cost near me",
+    "brand": "Maple Grove Senior Living",
+    "category": "Assisted living facility",
+    "status": "Open · Tours daily",
+    "actions": [
+     "Schedule a tour",
+     "Call",
+     "Website"
+    ],
+    "other": "Willow Creek Residence",
+    "otherCategory": "Assisted living",
+    "question": "How much does memory care cost per month nearby?",
+    "intro": "Maple Grove explains on its site:",
+    "quote": "“assisted living and memory care, the monthly starting price on the page, schedule a tour”",
+    "source": "maplegrove.example › memory-care"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-domu-opieki",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dom seniora Kraków",
+    "brand": "Dom Seniora Klon",
+    "category": "Dom opieki",
+    "status": "Otwarte · wizyty codziennie",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Rezydencja Wierzba",
+    "otherCategory": "Dom opieki",
+    "question": "Ile kosztuje miesięczny pobyt w domu seniora w Krakowie?",
+    "intro": "Dom Seniora Klon podaje na stronie:",
+    "quote": "„opieka nad osobą z demencją, cena pobytu miesięcznie na stronie, umów wizytę w domu”",
+    "source": "dom-klon.example › cennik"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-pansionata-dlya-pozhilyh",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "пансионат для пожилых Варшава",
+    "brand": "Пансионат «Клён»",
+    "category": "Пансионат для пожилых",
+    "status": "Открыто · визиты ежедневно",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "Резиденция «Ива»",
+    "otherCategory": "Пансионат",
+    "question": "Сколько стоит месяц в пансионате с уходом за лежачими?",
+    "intro": "«Клён» пишет на сайте:",
+    "quote": "«уход за лежачими, цена в месяц указана на сайте, напишите в WhatsApp — покажем комнаты по видео»",
+    "source": "pansionat-klen.example › ceny"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "senior-living-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Maple Grove",
+    "domain": "maplegrove.example",
+    "nav": [
+     "Care",
+     "Rooms",
+     "Pricing"
+    ],
+    "navCta": "Schedule a tour",
+    "title": "Assisted living and memory care",
+    "subline": "Rooms and garden, the monthly starting price, call or text us.",
+    "phoneLine": "Call · Text",
+    "primary": "Schedule a tour",
+    "secondary": "Pricing",
+    "banner": "Assisted living · Memory care",
+    "bannerNote": "Both levels of care, one home",
+    "rows": [
+     "Assisted living | pricing",
+     "Memory care | pricing"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-domu-opieki",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Dom Seniora Klon",
+    "domain": "dom-klon.example",
+    "nav": [
+     "Opieka",
+     "Pokoje",
+     "Cennik"
+    ],
+    "navCta": "Umów wizytę",
+    "title": "Dom opieki z ogrodem",
+    "subline": "Pokoje i ogród, cennik pobytu, zadzwoń albo napisz na WhatsApp.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Umów wizytę",
+    "secondary": "Cennik",
+    "banner": "Pokoje i ogród",
+    "bannerNote": "Zobacz przed wizytą",
+    "rows": [
+     "Pokój jednoosobowy | cennik",
+     "Pokój dwuosobowy | cennik"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-pansionata-dlya-pozhilyh",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Пансионат «Клён»",
+    "domain": "pansionat-klen.example",
+    "nav": [
+     "Уход",
+     "Комнаты",
+     "Цены"
+    ],
+    "navCta": "Комнаты",
+    "title": "Пансионат для пожилых в Варшаве",
+    "subline": "Комнаты, уход за лежачими, стоимость в месяц. WhatsApp и Telegram.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Смотреть",
+    "secondary": "Цены",
+    "banner": "Уход за лежачими",
+    "bannerNote": "Подробно на странице ухода",
+    "rows": [
+     "Одноместная | цена",
+     "Двухместная | цена"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-contractors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "kitchen remodel near me",
+    "brand": "Keystone Builders",
+    "category": "General contractor",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Pro Build Services",
+    "otherCategory": "Contractor",
+    "question": "Who does kitchen remodels nearby with a free estimate?",
+    "intro": "Keystone Builders says on its site:",
+    "quote": "“kitchen remodels with project photos, free estimate, calls go straight to the office”",
+    "source": "keystonebuilders.example › kitchens"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-doctors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dermatologist near me",
+    "brand": "Dr. Hannah Reyes, Dermatology",
+    "category": "Dermatologist",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Book online",
+     "Call",
+     "Directions"
+    ],
+    "other": "Clearview Skin Clinic",
+    "otherCategory": "Dermatologist",
+    "question": "Which dermatologist nearby treats adult acne and takes new patients?",
+    "intro": "Dr. Reyes answers it on her site:",
+    "quote": "“adult acne and eczema treatment, new patients welcome, insurance listed, book online”",
+    "source": "drreyes.example › acne"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-home-inspectors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "home inspector near me",
+    "brand": "Keyline Inspections",
+    "category": "Home inspector",
+    "status": "Open · Book online",
+    "actions": [
+     "Book online",
+     "Call",
+     "Website"
+    ],
+    "other": "Cornerstone Inspect",
+    "otherCategory": "Home inspector",
+    "question": "Can a home inspector also do radon and sewer scope?",
+    "intro": "Keyline Inspections says on its site:",
+    "quote": "“book online, sample report on the site, radon and sewer scope added to the inspection”",
+    "source": "keyline.example › sample-report"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-odbiorow-mieszkan",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "odbiór mieszkania Wrocław",
+    "brand": "Odbiory Klucz",
+    "category": "Odbiór mieszkań",
+    "status": "Otwarte · wolny termin w czwartek",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Inspekt-Dom",
+    "otherCategory": "Odbiór mieszkań",
+    "question": "Jak wygląda protokół z odbioru mieszkania od dewelopera?",
+    "intro": "Odbiory Klucz pokazuje na stronie:",
+    "quote": "„przykładowy protokół do pobrania, cena za m² podana na stronie, wolny termin w czwartek”",
+    "source": "odbiory-klucz.example › protokol"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-priemki-kvartir",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "приёмка квартиры Варшава",
+    "brand": "Приёмка «Ключ»",
+    "category": "Приёмка квартир",
+    "status": "Открыто · есть окна",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«ИнспектДом»",
+    "otherCategory": "Приёмка квартир",
+    "question": "Как выглядит акт приёмки квартиры от застройщика?",
+    "intro": "«Ключ» показывает на сайте:",
+    "quote": "«пример акта осмотра, цена за м² на сайте, напишите в WhatsApp дату приёмки»",
+    "source": "priemka-klyuch.example › akt"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-painting-contractors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "house painters near me",
+    "brand": "Brightcoat Painting",
+    "category": "Painter",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Estimate",
+     "Call",
+     "Website"
+    ],
+    "other": "Fresh Finish Painters",
+    "otherCategory": "Painter",
+    "question": "Which painters nearby show before and after photos?",
+    "intro": "Brightcoat Painting shows them on its site:",
+    "quote": "“before and after photos of every house, interior and exterior, request an estimate online”",
+    "source": "brightcoat.example › before-after"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-real-estate-developers",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "pre-construction condos 2 bed",
+    "brand": "Harborview Residences",
+    "category": "Real estate developer",
+    "status": "Sales office open",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Parkline Towers",
+    "otherCategory": "Real estate developer",
+    "question": "Which pre-construction projects have 2-bed units completing in 2027?",
+    "intro": "Harborview Residences lists them on its site:",
+    "quote": "“2-bed units, completion 2027, floor plans and prices on every unit page”",
+    "source": "harborviewres.example › 2-bed"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-dewelopera",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "mieszkania od dewelopera Kraków",
+    "brand": "Osiedle Przystań",
+    "category": "Deweloper",
+    "status": "Biuro sprzedaży otwarte",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Apartamenty Park",
+    "otherCategory": "Deweloper",
+    "question": "Gdzie w Krakowie 3 pokoje z oddaniem w 2027?",
+    "intro": "Osiedle Przystań podaje na stronie:",
+    "quote": "„3 pokoje, oddanie 2027, cena za m² i rzut przy każdym mieszkaniu”",
+    "source": "osiedle-przystan.example › 3-pokoje"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-zastroishchika",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "новостройки Варшава",
+    "brand": "ЖК «Пристань»",
+    "category": "Застройщик",
+    "status": "Офис продаж открыт",
+    "actions": [
+     "Сайт",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "ЖК «Парк»",
+    "otherCategory": "Застройщик",
+    "question": "Где в Варшаве новостройки со сдачей в 2027?",
+    "intro": "ЖК «Пристань» пишет на сайте:",
+    "quote": "«квартиры на этапе строительства, сдача в 2027, планировки и цены у каждой квартиры»",
+    "source": "zhk-pristan.example › planirovki"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-realtors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "realtor in Brookside",
+    "brand": "Jenna Cole, Realtor",
+    "category": "Real estate agent",
+    "status": "Open · By appointment",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Brookside Homes Group",
+    "otherCategory": "Real estate agency",
+    "question": "How much is my home in Brookside worth?",
+    "intro": "Jenna Cole answers it on her site:",
+    "quote": "“free home valuation for Brookside, agent bio and reviews from sellers”",
+    "source": "jennacole.example › home-value"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agenta-nieruchomosci",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "agent nieruchomości Ursynów",
+    "brand": "Agentka Anna Lis",
+    "category": "Agent nieruchomości",
+    "status": "Otwarte · po umówieniu",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Biuro Ursynów Dom",
+    "otherCategory": "Biuro nieruchomości",
+    "question": "Ile jest warte moje mieszkanie na Ursynowie?",
+    "intro": "Anna Lis odpowiada na stronie:",
+    "quote": "„bezpłatna wycena mieszkania na Ursynowie, opinie sprzedających w Google”",
+    "source": "anna-lis.example › wycena"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-rieltora",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "риелтор в Варшаве на русском",
+    "brand": "Риелтор Анна Лис",
+    "category": "Агент по недвижимости",
+    "status": "Открыто · по записи",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«Варшава Дом»",
+    "otherCategory": "Агентство недвижимости",
+    "question": "Кто в Варшаве поможет купить квартиру на русском?",
+    "intro": "Анна Лис пишет на сайте:",
+    "quote": "«покупка и аренда в Варшаве на русском, отзывы клиентов в Google, напишите в WhatsApp»",
+    "source": "anna-lis-ru.example › kupit"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-recruitment-agencies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "IT recruiters in Austin",
+    "brand": "Talentbridge Recruiting",
+    "category": "Employment agency",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Hire Path Staffing",
+    "otherCategory": "Staffing agency",
+    "question": "Which recruiters in Austin hire senior developers?",
+    "intro": "Talentbridge Recruiting says on its site:",
+    "quote": "“IT recruiting in Austin, open roles in the Google jobs block, warehouse jobs with weekly pay on their own page”",
+    "source": "talentbridge.example › it"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agencji-pracy",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "agencja pracy tymczasowej Łódź",
+    "brand": "Agencja Pracy Most",
+    "category": "Agencja pracy",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Praca-Plus",
+    "otherCategory": "Agencja pracy",
+    "question": "Gdzie w Łodzi praca na magazynie od zaraz?",
+    "intro": "Agencja Most pisze na stronie:",
+    "quote": "„praca na magazynie od zaraz, oferty widoczne w Google for Jobs, rodzaj umowy w ogłoszeniu”",
+    "source": "agencja-most.example › magazyn"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kadrovogo-agentstva",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "подбор персонала Варшава",
+    "brand": "Кадровое агентство «Мост»",
+    "category": "Кадровое агентство",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Telegram",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«Персонал Плюс»",
+    "otherCategory": "Кадровое агентство",
+    "question": "Где найти работу в Варшаве с вакансиями на русском?",
+    "intro": "«Мост» пишет на сайте:",
+    "quote": "«вакансии в Варшаве на русском, подбор персонала для компаний, напишите в Telegram»",
+    "source": "kadry-most.example › vakansii"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-startups",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "best scheduling tool for small teams",
+    "brand": "Shiftly",
+    "category": "Scheduling software",
+    "status": "Free trial · No card",
+    "actions": [
+     "Website",
+     "Pricing",
+     "Docs"
+    ],
+    "other": "Rosterly",
+    "otherCategory": "Scheduling software",
+    "question": "Which scheduling tool for small teams integrates with Slack?",
+    "intro": "Shiftly says on its site:",
+    "quote": "“an alternatives page that compares it with the market leader, integrates with Slack, start a free trial”",
+    "source": "shiftly.example › slack"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-services-for-small-business",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "bakery near me open now",
+    "brand": "Butter & Rye Bakery",
+    "category": "Bakery",
+    "status": "Open · Closes 7 p.m.",
+    "actions": [
+     "Directions",
+     "Call",
+     "Website"
+    ],
+    "other": "Golden Crust",
+    "otherCategory": "Bakery",
+    "question": "Which bakery nearby takes custom cake orders?",
+    "intro": "Butter & Rye says on its site:",
+    "quote": "“custom cake orders, request a quote online or call from search”",
+    "source": "butterandrye.example › cakes"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-malej-firmy",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "księgowa Poznań Jeżyce",
+    "brand": "Biuro Rachunkowe Saldo",
+    "category": "Biuro rachunkowe",
+    "status": "Otwarte · do 16:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Księgi Jeżyce",
+    "otherCategory": "Biuro rachunkowe",
+    "question": "Kto na Jeżycach prowadzi księgi dla JDG?",
+    "intro": "Biuro Saldo pisze na stronie:",
+    "quote": "„księgowość dla JDG i spółek na Jeżycach, cennik na stronie, zadzwoń”",
+    "source": "biuro-saldo.example › jdg"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-malogo-biznesa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "барбершоп рядом Варшава",
+    "brand": "Барбершоп «Бритва»",
+    "category": "Барбершоп",
+    "status": "Открыто · до 21:00",
+    "actions": [
+     "WhatsApp",
+     "Маршрут",
+     "Сайт"
+    ],
+    "other": "«Борода»",
+    "otherCategory": "Барбершоп",
+    "question": "Где рядом подстричься сегодня вечером?",
+    "intro": "«Бритва» пишет на сайте:",
+    "quote": "«запись на сегодня, мастера и цены на сайте, напишите в WhatsApp»",
+    "source": "britva.example › zapis"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "small-business-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Northside Plumbing",
+    "domain": "northsideplumbing.example",
+    "nav": [
+     "Services",
+     "Prices",
+     "Areas"
+    ],
+    "navCta": "Request a quote",
+    "title": "Plumbing repairs and installations",
+    "subline": "Services and prices on one page, open today 8–18, call or WhatsApp.",
+    "phoneLine": "Open today 8–18",
+    "primary": "Request a quote",
+    "secondary": "Call · WhatsApp",
+    "banner": "Services and prices",
+    "bannerNote": "No surprises on the invoice",
+    "rows": [
+     "Leak repair | price",
+     "Boiler service | price"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-malej-firmy",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Hydraulik Kran",
+    "domain": "hydraulik-kran.example",
+    "nav": [
+     "Usługi",
+     "Ceny",
+     "Opinie"
+    ],
+    "navCta": "Zapytaj o termin",
+    "title": "Hydraulik na Ursynowie",
+    "subline": "Usługi i ceny, opinie z Google, zadzwoń albo napisz na WhatsApp.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Zapytaj o termin",
+    "secondary": "Ceny",
+    "banner": "Opinie z Google",
+    "bannerNote": "Od klientów z okolicy",
+    "rows": [
+     "Usuwanie przecieku | cena",
+     "Serwis pieca | cena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-malogo-biznesa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Сантехник «Кран»",
+    "domain": "santehnik-kran.example",
+    "nav": [
+     "Услуги",
+     "Цены",
+     "Контакты"
+    ],
+    "navCta": "Записаться",
+    "title": "Сантехник в Варшаве",
+    "subline": "Услуги и цены, как добраться, WhatsApp и Telegram.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Записаться",
+    "secondary": "Цены",
+    "banner": "Как добраться",
+    "bannerNote": "Карта и вход",
+    "rows": [
+     "Устранение протечки | цена",
+     "Обслуживание котла | цена"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "solar-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "solar installers near me",
+    "brand": "Sunfield Solar",
+    "category": "Solar energy company",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Brightpanel Energy",
+    "otherCategory": "Solar installer",
+    "question": "Is solar worth it in my area with battery backup?",
+    "intro": "Sunfield Solar answers it on its site:",
+    "quote": "“payback explained for your area, battery backup quote, installer reviews”",
+    "source": "sunfield.example › worth-it"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-fotowoltaicznej",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fotowoltaika Rzeszów",
+    "brand": "SunPole Fotowoltaika",
+    "category": "Firma fotowoltaiczna",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Energia Podkarpacie",
+    "otherCategory": "Firma fotowoltaiczna",
+    "question": "Czy warto dołożyć magazyn energii do PV?",
+    "intro": "SunPole odpowiada na stronie:",
+    "quote": "„magazyn energii do istniejącej instalacji PV, wycena po zdjęciu licznika, opinie klientów”",
+    "source": "sunpole.example › magazyn"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-solnechnyh-panelei",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "солнечные панели Варшава",
+    "brand": "«Солнечный дом»",
+    "category": "Солнечные электростанции",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Telegram",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«ЭнергоПанель»",
+    "otherCategory": "Солнечные панели",
+    "question": "Сколько стоит солнечная станция для дома под ключ?",
+    "intro": "«Солнечный дом» пишет на сайте:",
+    "quote": "«станция для дома под ключ, расчёт по фото счёта за электричество, напишите в Telegram»",
+    "source": "solnechny-dom.example › pod-klyuch"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "startup-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Shiftly",
+    "domain": "shiftly.example",
+    "nav": [
+     "Product",
+     "Pricing",
+     "Docs"
+    ],
+    "navCta": "Book a demo",
+    "title": "Team scheduling without spreadsheets",
+    "subline": "See it in 60 seconds. Free, Pro and Team plans, waitlist for the mobile app.",
+    "phoneLine": "Free · Pro · Team",
+    "primary": "Book a demo",
+    "secondary": "Join the waitlist",
+    "banner": "See it in 60 seconds",
+    "bannerNote": "Watch the product tour",
+    "rows": [
+     "Free | small teams",
+     "Pro | growing teams"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "tree-service-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "tree removal near me",
+    "brand": "Timberline Tree Care",
+    "category": "Tree service",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Evergreen Arborists",
+    "otherCategory": "Tree service",
+    "question": "Who does storm cleanup tonight with a certified arborist?",
+    "intro": "Timberline Tree Care says on its site:",
+    "quote": "“24/7 storm cleanup, ISA Certified Arborist on every job, free estimate”",
+    "source": "timberline.example › storm"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-wycinki-drzew",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wycinka drzew Piaseczno",
+    "brand": "Wycinka Dąb",
+    "category": "Usługi arborystyczne",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Arbor-Serwis",
+    "otherCategory": "Wycinka drzew",
+    "question": "Czy na wycinkę drzewa na działce trzeba złożyć zgłoszenie?",
+    "intro": "Wycinka Dąb wyjaśnia na stronie:",
+    "quote": "„wycinka alpinistyczna w Piasecznie, pomoc z wnioskiem do gminy, zadzwoń po wycenę”",
+    "source": "wycinka-dab.example › wniosek"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-spila-derevev",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "спил дерева Варшава",
+    "brand": "Спил «Дуб»",
+    "category": "Спил деревьев",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«АрборСервис»",
+    "otherCategory": "Спил деревьев",
+    "question": "Кто спилит аварийное дерево у дома?",
+    "intro": "«Дуб» пишет на сайте:",
+    "quote": "«альпинисты и автовышка, фото до и после, пришлите фото дерева в WhatsApp»",
+    "source": "spil-dub.example › avariynye"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "veterinary-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "emergency vet near me",
+    "brand": "Riverside Animal Hospital",
+    "category": "Veterinarian",
+    "status": "Open now · 24 hours",
+    "actions": [
+     "Call",
+     "Book",
+     "Directions"
+    ],
+    "other": "Paws & Claws Vet",
+    "otherCategory": "Veterinarian",
+    "question": "Is there an emergency vet open now that sees exotics?",
+    "intro": "Riverside Animal Hospital says on its site:",
+    "quote": "“emergency care open now, dogs, cats and exotics, book a wellness visit online”",
+    "source": "riversidevet.example › emergency"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-veterinarnoy-kliniki",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ветклиника рядом круглосуточно",
+    "brand": "Ветклиника «Лапа»",
+    "category": "Ветеринарная клиника",
+    "status": "Открыто круглосуточно",
+    "actions": [
+     "Позвонить",
+     "Записаться",
+     "Маршрут"
+    ],
+    "other": "«ВетДруг»",
+    "otherCategory": "Ветклиника",
+    "question": "Где рядом ветклиника, которая принимает экзотов?",
+    "intro": "«Лапа» пишет на сайте:",
+    "quote": "«круглосуточно, кошки, собаки и экзоты, запись онлайн»",
+    "source": "vet-lapa.example › ekzoty"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "veterinary-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Riverside Vet",
+    "domain": "riversidevet.example",
+    "nav": [
+     "Services",
+     "Our vets",
+     "Visit"
+    ],
+    "navCta": "Book",
+    "title": "Animal hospital for dogs, cats and exotics",
+    "subline": "Emergency? Call now. Book an appointment online and meet our vets.",
+    "phoneLine": "Emergency? Call now",
+    "primary": "Book a visit",
+    "secondary": "Meet our vets",
+    "banner": "Dogs · Cats · Exotics",
+    "bannerNote": "Every species we treat",
+    "rows": [
+     "Wellness visit | book online",
+     "Vaccinations | book online"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "website-design-for-models",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Mara Lind",
+    "domain": "maralind.example",
+    "nav": [
+     "Polaroids",
+     "Portfolio",
+     "Contact"
+    ],
+    "navCta": "Request booking",
+    "title": "Fashion and commercial model",
+    "subline": "Polaroids taken this month, measurements and agency contacts.",
+    "phoneLine": "Height 5′10″ · 178 cm",
+    "primary": "Book",
+    "secondary": "Polaroids",
+    "banner": "Represented by",
+    "bannerNote": "Agency contacts for bookings",
+    "rows": [
+     "Polaroids | this month",
+     "Portfolio | editorial"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-modelki",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Ola Lind",
+    "domain": "ola-lind.example",
+    "nav": [
+     "Polaroidy",
+     "Portfolio",
+     "Kontakt"
+    ],
+    "navCta": "Zapytaj o termin",
+    "title": "Modelka modowa i komercyjna, Warszawa",
+    "subline": "Polaroidy z tego miesiąca, wymiary, kontakt do agencji macierzystej.",
+    "phoneLine": "Wzrost 176 cm, Warszawa",
+    "primary": "Zapytaj o termin",
+    "secondary": "Polaroidy",
+    "banner": "Agencja macierzysta",
+    "bannerNote": "Kontakt do bookingu",
+    "rows": [
+     "Polaroidy | ten miesiąc",
+     "Portfolio | edytorial"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-modeli",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Мара Линд",
+    "domain": "mara-lind.example",
+    "nav": [
+     "Снепы",
+     "Портфолио",
+     "Контакты"
+    ],
+    "navCta": "Написать",
+    "title": "Модель для фэшн и коммерческих съёмок",
+    "subline": "Снепы за этот месяц, параметры, контакты материнского агентства.",
+    "phoneLine": "Рост 178 см · 5′10″",
+    "primary": "Написать",
+    "secondary": "Снепы",
+    "banner": "Материнское агентство",
+    "bannerNote": "Контакты для букинга",
+    "rows": [
+     "Снепы | этот месяц",
+     "Портфолио | эдиториал"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-contractors",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Keystone Builders",
+    "domain": "keystonebuilders.example",
+    "nav": [
+     "Services",
+     "Areas",
+     "Projects"
+    ],
+    "navCta": "Get an estimate",
+    "title": "Remodeling and home additions",
+    "subline": "Services and the areas you cover, estimate requests, projects added from a phone.",
+    "phoneLine": "Free estimate",
+    "primary": "Get an estimate",
+    "secondary": "Projects",
+    "banner": "Projects from a phone",
+    "bannerNote": "Added right from the job site",
+    "rows": [
+     "Kitchen remodel | estimate",
+     "Home addition | estimate"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-po-remontu-kvartir",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Ремонт «Стена»",
+    "domain": "remont-stena.example",
+    "nav": [
+     "Ремонт",
+     "Цены",
+     "Работы"
+    ],
+    "navCta": "Замер",
+    "title": "Ремонт квартир под ключ в Варшаве",
+    "subline": "Калькулятор стоимости, фото до и после, бесплатный замер.",
+    "phoneLine": "Бесплатный замер",
+    "primary": "Рассчитать",
+    "secondary": "До и после",
+    "banner": "Калькулятор стоимости",
+    "bannerNote": "Площадь и тип ремонта",
+    "rows": [
+     "Косметический | расчёт",
+     "Капитальный | расчёт"
+    ]
+   }
+  }
+ }
+]

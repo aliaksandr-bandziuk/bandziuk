@@ -1,0 +1,797 @@
+[
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-bialystok",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "stomatolog Białystok Bojary",
+    "brand": "Stomatologia Bojary",
+    "category": "Dentysta",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Dental Podlasie",
+    "otherCategory": "Dentysta",
+    "question": "Który dentysta na Bojarach przyjmie w tym tygodniu?",
+    "intro": "Stomatologia Bojary podaje na stronie:",
+    "quote": "„wolne terminy w tym tygodniu, cennik leczenia na stronie, zadzwoń”",
+    "source": "stomatologia-bojary.example › terminy"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-bydgoszcz",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wtryskiwanie tworzyw Bydgoszcz",
+    "brand": "PlastForm Bydgoszcz",
+    "category": "Przetwórstwo tworzyw",
+    "status": "Otwarte · do 16:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Tworzywa Fordon",
+    "otherCategory": "Przetwórstwo tworzyw",
+    "question": "Kto w Bydgoszczy zrobi krótką serię detali z tworzywa?",
+    "intro": "PlastForm pisze na stronie:",
+    "quote": "„wtryskiwanie tworzyw, krótkie i długie serie, wyślij rysunek w zapytaniu ofertowym”",
+    "source": "plastform.example › wtrysk"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-czestochowa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "nocleg blisko Jasnej Góry",
+    "brand": "Pokoje Pod Wałami",
+    "category": "Pensjonat",
+    "status": "Wolne pokoje dziś",
+    "actions": [
+     "Zarezerwuj",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Hostel Aleje",
+    "otherCategory": "Hostel",
+    "question": "Gdzie przenocować blisko Jasnej Góry z grupą?",
+    "intro": "Pokoje Pod Wałami pisze na stronie:",
+    "quote": "„5 minut do Jasnej Góry, oferta dla grup, rezerwacja bezpośrednio, bez prowizji portali”",
+    "source": "pod-walami.example › grupy"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-gdansk",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "apartamenty Gdańsk Oliwa",
+    "brand": "Apartamenty Oliwa Park",
+    "category": "Apartament",
+    "status": "Wolne terminy",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Nocleg Przymorze",
+    "otherCategory": "Apartament",
+    "question": "Gdzie w Oliwie apartament blisko parku?",
+    "intro": "Oliwa Park pisze na stronie:",
+    "quote": "„apartamenty w Oliwie, ceny i dojazd na stronie, rezerwacja bezpośrednio”",
+    "source": "oliwa-park.example › apartamenty"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-katowice",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fizjoterapeuta Katowice Ligota",
+    "brand": "Fizjo Ligota",
+    "category": "Fizjoterapeuta",
+    "status": "Otwarte · do 20:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Rehabilitacja Śląsk",
+    "otherCategory": "Fizjoterapeuta",
+    "question": "Kto w Ligocie przyjmie z bólem kręgosłupa bez skierowania?",
+    "intro": "Fizjo Ligota pisze na stronie:",
+    "quote": "„terapia bólu kręgosłupa, wizyta bez skierowania, cennik i godziny na stronie”",
+    "source": "fizjo-ligota.example › kregoslup"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-krakow",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dentysta Kraków Podgórze",
+    "brand": "Dentysta Podgórze",
+    "category": "Dentysta",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Stomatologia Rynek",
+    "otherCategory": "Dentysta",
+    "question": "Czy dentysta na Podgórzu przyjmuje pacjentów po angielsku?",
+    "intro": "Dentysta Podgórze pisze na stronie:",
+    "quote": "„strona po polsku i angielsku, wolne terminy, cennik leczenia”",
+    "source": "dentysta-podgorze.example › en"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-lodz",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fizjoterapia Łódź Widzew",
+    "brand": "Fizjo Widzew",
+    "category": "Fizjoterapeuta",
+    "status": "Otwarte · do 20:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Rehabilitacja Centrum",
+    "otherCategory": "Fizjoterapeuta",
+    "question": "Ile kosztuje wizyta u fizjoterapeuty na Widzewie?",
+    "intro": "Fizjo Widzew podaje na stronie:",
+    "quote": "„cennik wizyt na stronie, terapia manualna i rehabilitacja po urazach, zadzwoń”",
+    "source": "fizjo-widzew.example › cennik"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-lublin",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dentysta Lublin Czuby",
+    "brand": "Stomatologia Czuby",
+    "category": "Dentysta",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Dental Lublin",
+    "otherCategory": "Dentysta",
+    "question": "Który dentysta na Czubach leczy kanałowo pod mikroskopem?",
+    "intro": "Stomatologia Czuby pisze na stronie:",
+    "quote": "„leczenie kanałowe pod mikroskopem, cennik na stronie, zadzwoń”",
+    "source": "stomatologia-czuby.example › endodoncja"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-opole",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "hydraulik Opole Zaodrze",
+    "brand": "Hydraulik Zaodrze",
+    "category": "Hydraulik",
+    "status": "Otwarte · dojazd dziś",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Instal-Opole",
+    "otherCategory": "Hydraulik",
+    "question": "Kto na Zaodrzu przyjedzie dziś do cieknącej rury?",
+    "intro": "Hydraulik Zaodrze pisze na stronie:",
+    "quote": "„dojazd w Opolu i okolicach, strona po polsku i niemiecku, zadzwoń”",
+    "source": "hydraulik-zaodrze.example › awarie"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-poznan",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "hydraulik Poznań Rataje",
+    "brand": "Hydraulik Rataje",
+    "category": "Hydraulik",
+    "status": "Otwarte · dojazd dziś",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Instalacje Wielkopolska",
+    "otherCategory": "Hydraulik",
+    "question": "Kto na Ratajach naprawi dziś przeciek?",
+    "intro": "Hydraulik Rataje pisze na stronie:",
+    "quote": "„naprawa przecieków na Ratajach, cennik usług, zadzwoń”",
+    "source": "hydraulik-rataje.example › przecieki"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-radom",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "elektryk Radom Kozienice",
+    "brand": "Elektro-Radom",
+    "category": "Elektryk",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Instal-Elektro",
+    "otherCategory": "Elektryk",
+    "question": "Który elektryk dojedzie z Radomia do Kozienic?",
+    "intro": "Elektro-Radom pisze na stronie:",
+    "quote": "„dojazd w Radomiu, Kozienicach i okolicznych gminach, pomiary instalacji, zadzwoń”",
+    "source": "elektro-radom.example › dojazd"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-rzeszow",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "elektryk Rzeszów Słocina",
+    "brand": "Elektryk Słocina",
+    "category": "Elektryk",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Elektro-Podkarpacie",
+    "otherCategory": "Elektryk",
+    "question": "Kto w Słocinie wymieni rozdzielnicę w domu?",
+    "intro": "Elektryk Słocina pisze na stronie:",
+    "quote": "„wymiana rozdzielnic i instalacji w domach, dojazd w Rzeszowie, zadzwoń”",
+    "source": "elektryk-slocina.example › rozdzielnice"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-szczecin",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "mechanik Szczecin Pogodno",
+    "brand": "Auto-Serwis Pogodno",
+    "category": "Mechanik",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Warsztat Portowy",
+    "otherCategory": "Mechanik",
+    "question": "Czy warsztat na Pogodnie obsługuje klientów po niemiecku?",
+    "intro": "Auto-Serwis Pogodno pisze na stronie:",
+    "quote": "„strona po polsku i niemiecku, diagnostyka i naprawy, zadzwoń”",
+    "source": "serwis-pogodno.example › de"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-torun",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "apartament Toruń Starówka",
+    "brand": "Apartamenty Starówka",
+    "category": "Apartament",
+    "status": "Wolne terminy",
+    "actions": [
+     "Zarezerwuj",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Nocleg Wisła",
+    "otherCategory": "Apartament",
+    "question": "Gdzie w Toruniu apartament na Starówce z rezerwacją bezpośrednią?",
+    "intro": "Apartamenty Starówka pisze na stronie:",
+    "quote": "„apartamenty na Starówce, rezerwacja bezpośrednio, zadzwoń”",
+    "source": "starowka-torun.example › rezerwacja"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-wroclaw",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fizjoterapia Wrocław Krzyki",
+    "brand": "Fizjo Krzyki",
+    "category": "Fizjoterapeuta",
+    "status": "Otwarte · do 20:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Rehabilitacja Odra",
+    "otherCategory": "Fizjoterapeuta",
+    "question": "Kto na Krzykach prowadzi rehabilitację po operacji kolana?",
+    "intro": "Fizjo Krzyki pisze na stronie:",
+    "quote": "„rehabilitacja po operacji kolana, plan wizyt, cennik na stronie”",
+    "source": "fizjo-krzyki.example › kolano"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-bialystok",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Agro-Podlasie",
+    "domain": "agro-podlasie.example",
+    "nav": [
+     "Oferta",
+     "Ceny",
+     "Dojazd"
+    ],
+    "navCta": "Zapytaj",
+    "title": "Maszyny rolnicze w Białymstoku",
+    "subline": "Oferta i ceny, strona po litewsku i angielsku, dojazd i parking.",
+    "phoneLine": "Lietuvių · English",
+    "primary": "Zapytaj o ofertę",
+    "secondary": "Zadzwoń",
+    "banner": "Dojazd i parking",
+    "bannerNote": "Mapa i godziny otwarcia",
+    "rows": [
+     "Ciągniki | cena",
+     "Przyczepy | cena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-bydgoszcz",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "PlastForm",
+    "domain": "plastform.example",
+    "nav": [
+     "Maszyny",
+     "Oferta",
+     "Praca"
+    ],
+    "navCta": "Wyślij rysunek",
+    "title": "Wtryskiwanie tworzyw w Bydgoszczy",
+    "subline": "Park maszynowy, zapytanie z rysunkiem, praca u nas.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Wyślij rysunek",
+    "secondary": "Park maszynowy",
+    "banner": "Praca u nas",
+    "bannerNote": "Aktualne oferty pracy",
+    "rows": [
+     "Wtrysk | zapytanie",
+     "Narzędziownia | zapytanie"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-czestochowa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Pod Wałami",
+    "domain": "pod-walami.example",
+    "nav": [
+     "Pokoje",
+     "Grupy",
+     "Dojazd"
+    ],
+    "navCta": "Zarezerwuj",
+    "title": "Pokoje 5 minut od Jasnej Góry",
+    "subline": "Oferta dla grup, rezerwacja bezpośrednia, strona po angielsku i włosku.",
+    "phoneLine": "English · Italiano",
+    "primary": "Zarezerwuj",
+    "secondary": "Zadzwoń",
+    "banner": "Oferta dla grup",
+    "bannerNote": "Pielgrzymki i wycieczki",
+    "rows": [
+     "Pokój dwuosobowy | wolny",
+     "Pokój rodzinny | wolny"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-gdansk",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Oliwa Park",
+    "domain": "oliwa-park.example",
+    "nav": [
+     "Apartamenty",
+     "Ceny",
+     "Dojazd"
+    ],
+    "navCta": "Zarezerwuj",
+    "title": "Apartamenty w Gdańsku Oliwie",
+    "subline": "Ceny i dojazd, rezerwacja bezpośrednia, English i Deutsch.",
+    "phoneLine": "English · Deutsch",
+    "primary": "Zarezerwuj",
+    "secondary": "Zadzwoń",
+    "banner": "Ceny i dojazd",
+    "bannerNote": "Bez prowizji portali",
+    "rows": [
+     "Apartament z balkonem | wolny",
+     "Studio | wolne"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-katowice",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Instal-Śląsk",
+    "domain": "instal-slask.example",
+    "nav": [
+     "Usługi",
+     "Realizacje",
+     "Obszar"
+    ],
+    "navCta": "Wycena",
+    "title": "Instalacje grzewcze na Śląsku",
+    "subline": "Obsługujemy Katowice, Chorzów, Sosnowiec. Realizacje z regionu, wersja EN.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Wycena",
+    "secondary": "Realizacje",
+    "banner": "Realizacje z regionu",
+    "bannerNote": "Zdjęcia z każdej budowy",
+    "rows": [
+     "Pompa ciepła | wycena",
+     "Podłogówka | wycena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-krakow",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Bistro Szeroka",
+    "domain": "bistro-szeroka.example",
+    "nav": [
+     "Menu",
+     "Godziny",
+     "Dojazd"
+    ],
+    "navCta": "Zarezerwuj",
+    "title": "Bistro na Kazimierzu",
+    "subline": "Menu i godziny, dojazd, rezerwacja po polsku i angielsku.",
+    "phoneLine": "Book a table · Zarezerwuj",
+    "primary": "Zarezerwuj",
+    "secondary": "WhatsApp",
+    "banner": "Menu i godziny",
+    "bannerNote": "Aktualne menu dnia",
+    "rows": [
+     "Pierogi | menu",
+     "Żurek | menu"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-lodz",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Loft Remonty",
+    "domain": "loft-remonty.example",
+    "nav": [
+     "Realizacje",
+     "Oferta",
+     "Kontakt"
+    ],
+    "navCta": "Zapytaj",
+    "title": "Remonty mieszkań i lokali w Łodzi",
+    "subline": "Realizacje ze zdjęciami, oferta dla firm, wersja EN i UA.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Zapytaj o termin",
+    "secondary": "Realizacje",
+    "banner": "Oferta dla firm",
+    "bannerNote": "Lokale usługowe i biura",
+    "rows": [
+     "Mieszkanie | zdjęcia",
+     "Lokal | zdjęcia"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-lublin",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Fizjo Czechów",
+    "domain": "fizjo-czechow.example",
+    "nav": [
+     "Zabiegi",
+     "Cennik",
+     "Kontakt"
+    ],
+    "navCta": "Umów wizytę",
+    "title": "Fizjoterapia w Lublinie, Czechów",
+    "subline": "Umów wizytę online, cennik, strona po ukraińsku i angielsku.",
+    "phoneLine": "Українська · English",
+    "primary": "Umów wizytę",
+    "secondary": "Zadzwoń",
+    "banner": "Cennik zabiegów",
+    "bannerNote": "Bez skierowania",
+    "rows": [
+     "Terapia manualna | cennik",
+     "Rehabilitacja | cennik"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-opole",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Remonty Odra",
+    "domain": "remonty-odra.example",
+    "nav": [
+     "Oferta",
+     "Realizacje",
+     "Deutsch"
+    ],
+    "navCta": "Wycena",
+    "title": "Remonty w Opolu i okolicach",
+    "subline": "Realizacje ze zdjęciami, wersja niemiecka, zapytaj o wycenę.",
+    "phoneLine": "Polski · Deutsch",
+    "primary": "Wycena",
+    "secondary": "Realizacje",
+    "banner": "Realizacje",
+    "bannerNote": "Przed i po remoncie",
+    "rows": [
+     "Łazienka | wycena",
+     "Elewacja | wycena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-poznan",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Hydraulik Rataje",
+    "domain": "hydraulik-rataje.example",
+    "nav": [
+     "Usługi",
+     "Ceny",
+     "Obszar"
+    ],
+    "navCta": "Zadzwoń",
+    "title": "Hydraulik w Poznaniu i gminach",
+    "subline": "Usługi i ceny, dojazd w Poznaniu i gminach, wersja DE i EN.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Zadzwoń",
+    "secondary": "Usługi i ceny",
+    "banner": "Dojazd: Poznań i gminy",
+    "bannerNote": "Lista miejscowości",
+    "rows": [
+     "Przeciek | cena",
+     "Montaż baterii | cena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-radom",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Elektro-Radom",
+    "domain": "elektro-radom.example",
+    "nav": [
+     "Usługi",
+     "Realizacje",
+     "Obszar"
+    ],
+    "navCta": "Zadzwoń",
+    "title": "Elektryk w Radomiu i okolicach",
+    "subline": "Usługi i ceny, realizacje, dojeżdżamy w Radomiu i okolicach.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Zadzwoń",
+    "secondary": "Usługi i ceny",
+    "banner": "Dojeżdżamy: Radom i okolice",
+    "bannerNote": "Lista gmin na stronie",
+    "rows": [
+     "Pomiary | cena",
+     "Rozdzielnica | cena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-rzeszow",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "CNC-Rzeszów",
+    "domain": "cnc-rzeszow.example",
+    "nav": [
+     "Obróbka",
+     "Realizacje",
+     "Kontakt"
+    ],
+    "navCta": "Zapytanie",
+    "title": "Obróbka CNC w Rzeszowie",
+    "subline": "Zapytanie ofertowe z rysunkiem, realizacje z Rzeszowa i Łańcuta, wersja po ukraińsku.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Wyślij zapytanie",
+    "secondary": "Realizacje",
+    "banner": "Українською",
+    "bannerNote": "Strona także po ukraińsku",
+    "rows": [
+     "Frezowanie | zapytanie",
+     "Toczenie | zapytanie"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-szczecin",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Serwis Pogodno",
+    "domain": "serwis-pogodno.example",
+    "nav": [
+     "Usługi",
+     "Ceny",
+     "Dojazd"
+    ],
+    "navCta": "Zadzwoń",
+    "title": "Warsztat samochodowy w Szczecinie",
+    "subline": "Usługi i ceny, strona auf Deutsch, dojazd i parking.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Umów naprawę",
+    "secondary": "Auf Deutsch",
+    "banner": "Dojazd i parking",
+    "bannerNote": "Mapa i godziny",
+    "rows": [
+     "Diagnostyka | cena",
+     "Wymiana oleju | cena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-torun",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Bistro Starówka",
+    "domain": "bistro-starowka.example",
+    "nav": [
+     "Menu",
+     "Godziny",
+     "Rezerwacja"
+    ],
+    "navCta": "Zarezerwuj",
+    "title": "Bistro 5 minut od Rynku",
+    "subline": "Menu i godziny, rezerwacja bezpośrednio, zadzwoń albo napisz na WhatsApp.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Zarezerwuj",
+    "secondary": "Menu",
+    "banner": "Menu i godziny",
+    "bannerNote": "Aktualne menu dnia",
+    "rows": [
+     "Pierniki | menu",
+     "Obiad dnia | menu"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-wroclaw",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Klima-Wrocław",
+    "domain": "klima-wroclaw.example",
+    "nav": [
+     "Usługi",
+     "Ceny",
+     "Obszar"
+    ],
+    "navCta": "Zapytanie",
+    "title": "Montaż klimatyzacji we Wrocławiu",
+    "subline": "Usługi i ceny, zapytanie ofertowe, dojazd we Wrocławiu i gminach.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Wyślij zapytanie",
+    "secondary": "Usługi i ceny",
+    "banner": "Dojazd: Wrocław i gminy",
+    "bannerNote": "Lista gmin na stronie",
+    "rows": [
+     "Montaż klimatyzacji | cena",
+     "Serwis | cena"
+    ]
+   }
+  }
+ }
+]

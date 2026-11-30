@@ -1,0 +1,3369 @@
+[
+ {
+  "lang": "en",
+  "slug": "seo-for-accounting-firms",
+  "kind": "block",
+  "old": "What SEO for an accounting firm actually consists of",
+  "new": "Which services does SEO for an accounting firm include?"
+ },
+ {
+  "lang": "en",
+  "slug": "accounting-firm-website",
+  "kind": "block",
+  "old": "What goes into an accounting firm website",
+  "new": "Which pages and features should an accounting firm website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-biura-rachunkowego",
+  "kind": "block",
+  "old": "Co wchodzi w stronę internetową biura rachunkowego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa biura rachunkowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-buhgalterskoy-firmy",
+  "kind": "block",
+  "old": "Что входит в сайт бухгалтерской фирмы",
+  "new": "Какие разделы и функции нужны сайту бухгалтерской фирмы?"
+ },
+ {
+  "lang": "en",
+  "slug": "adult-seo",
+  "kind": "block",
+  "old": "What you get with adult SEO services",
+  "new": "Which tasks do adult SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-dla-branzy-adult",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron dla branży adult",
+  "new": "Jakie prace obejmuje pozycjonowanie stron dla branży adult?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-adalt-saitov",
+  "kind": "block",
+  "old": "Что входит в SEO для адалт-сайтов",
+  "new": "Какие работы входят в SEO для адалт-сайтов?"
+ },
+ {
+  "lang": "en",
+  "slug": "adult-website-design",
+  "kind": "block",
+  "old": "What you get with adult website development",
+  "new": "Which pages and features should an adult website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-branzy-adult",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla branży adult",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla branży adult?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-adalt-proekta",
+  "kind": "block",
+  "old": "Что входит в разработку сайта для адалт-проекта",
+  "new": "Какие разделы и функции нужны сайту для адалт-проекта?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-advokata",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта адвоката",
+  "new": "Какие работы входят в продвижение и раскрутку сайта адвоката?"
+ },
+ {
+  "lang": "en",
+  "slug": "ai-seo-consultant",
+  "kind": "block",
+  "old": "What you get from an AI SEO consultant",
+  "new": "Which tasks does an AI SEO consultant take on?"
+ },
+ {
+  "lang": "pl",
+  "slug": "ekspert-ai-seo",
+  "kind": "block",
+  "old": "Co daje współpraca z ekspertem AI SEO",
+  "new": "Jakie zadania przejmuje ekspert AI SEO?"
+ },
+ {
+  "lang": "ru",
+  "slug": "ai-seo-konsultant",
+  "kind": "block",
+  "old": "Что даёт работа с AI SEO-консультантом",
+  "new": "Какие задачи берёт на себя AI SEO-консультант?"
+ },
+ {
+  "lang": "en",
+  "slug": "ai-seo-services",
+  "kind": "block",
+  "old": "What you get with AI SEO services",
+  "new": "Which tasks do AI SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "uslugi-ai-seo",
+  "kind": "block",
+  "old": "Co obejmują usługi AI SEO",
+  "new": "Jakie prace obejmują usługi AI SEO?"
+ },
+ {
+  "lang": "ru",
+  "slug": "ai-seo-prodvizhenie",
+  "kind": "block",
+  "old": "Что входит в AI SEO-продвижение",
+  "new": "Какие работы входят в AI SEO-продвижение?"
+ },
+ {
+  "lang": "en",
+  "slug": "appliance-repair-seo",
+  "kind": "block",
+  "old": "What you get with appliance repair SEO services",
+  "new": "Which tasks do appliance repair SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-serwisu-agd",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony serwisu AGD",
+  "new": "Jakie prace obejmuje pozycjonowanie strony serwisu AGD?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-remonta-bytovoy-tehniki",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта ремонта бытовой техники",
+  "new": "Какие работы входят в продвижение и раскрутку сайта ремонта бытовой техники?"
+ },
+ {
+  "lang": "en",
+  "slug": "architecture-website-design",
+  "kind": "block",
+  "old": "What you get with architecture website design",
+  "new": "Which pages and features should an architecture website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-artists",
+  "kind": "block",
+  "old": "What SEO for an artist's website actually consists of",
+  "new": "Which services does SEO for an artist's website include?"
+ },
+ {
+  "lang": "en",
+  "slug": "artist-website-design",
+  "kind": "block",
+  "old": "What artist website design includes",
+  "new": "Which pages and features should an artist website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-artysty",
+  "kind": "block",
+  "old": "Co obejmuje strona internetowa dla artysty",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla artysty?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-hudozhnika",
+  "kind": "block",
+  "old": "Что входит в создание сайта для художника",
+  "new": "Какие разделы и функции нужны сайту для художника?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-authors",
+  "kind": "block",
+  "old": "What SEO for an author actually consists of",
+  "new": "Which services does SEO for an author include?"
+ },
+ {
+  "lang": "en",
+  "slug": "author-website-design",
+  "kind": "block",
+  "old": "What author website design includes",
+  "new": "Which pages and features should an author website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pisarza",
+  "kind": "block",
+  "old": "Co obejmuje strona internetowa dla pisarza",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pisarza?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pisatelya",
+  "kind": "block",
+  "old": "Что входит в создание сайта для писателя",
+  "new": "Какие разделы и функции нужны сайту для писателя?"
+ },
+ {
+  "lang": "en",
+  "slug": "auto-detailing-website-design",
+  "kind": "block",
+  "old": "What you get with auto detailing website design",
+  "new": "Which pages and features should an auto detailing website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-detailingu",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla studia detailingu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla studia detailingu?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-deteyling-studii",
+  "kind": "block",
+  "old": "Что входит в сайт детейлинг-студии",
+  "new": "Какие разделы и функции нужны сайту детейлинг-студии?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-auto-repair-shop",
+  "kind": "block",
+  "old": "What SEO for an auto repair shop includes",
+  "new": "Which services does SEO for an auto repair shop include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-warsztatu-samochodowego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony warsztatu samochodowego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony warsztatu samochodowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-avtoservisa",
+  "kind": "block",
+  "old": "Что входит в SEO-продвижение сайта автосервиса",
+  "new": "Какие работы входят в SEO-продвижение сайта автосервиса?"
+ },
+ {
+  "lang": "en",
+  "slug": "garage-and-auto-repair-website",
+  "kind": "block",
+  "old": "What a garage website build includes",
+  "new": "Which pages and features should a garage website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-dla-warsztatow-samochodowych",
+  "kind": "block",
+  "old": "Co obejmuje tworzenie strony dla warsztatu samochodowego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla warsztatu samochodowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-dlya-avtoservisa",
+  "kind": "block",
+  "old": "Что входит в создание сайта для автосервиса",
+  "new": "Какие разделы и функции нужны сайту для автосервиса?"
+ },
+ {
+  "lang": "en",
+  "slug": "b2b-seo",
+  "kind": "block",
+  "old": "What you get with SEO services for B2B companies",
+  "new": "Which tasks do SEO services for B2B companies include?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-b2b",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта B2B-компании",
+  "new": "Какие работы входят в продвижение и раскрутку сайта B2B-компании?"
+ },
+ {
+  "lang": "en",
+  "slug": "b2b-website-design",
+  "kind": "block",
+  "old": "What you get with B2B website design services",
+  "new": "Which pages and features should a B2B website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "bakery-seo",
+  "kind": "block",
+  "old": "What you get with bakery SEO",
+  "new": "Which services does bakery SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-piekarni",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony piekarni",
+  "new": "Jakie prace obejmuje pozycjonowanie strony piekarni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-pekarni",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта пекарни",
+  "new": "Какие работы входят в продвижение и раскрутку сайта пекарни?"
+ },
+ {
+  "lang": "en",
+  "slug": "bakery-website-design",
+  "kind": "block",
+  "old": "What you get with bakery website design",
+  "new": "Which pages and features should a bakery website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-piekarni",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla piekarni",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla piekarni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pekarni",
+  "kind": "block",
+  "old": "Что входит в сайт для пекарни",
+  "new": "Какие разделы и функции нужны сайту для пекарни?"
+ },
+ {
+  "lang": "en",
+  "slug": "band-website-design",
+  "kind": "block",
+  "old": "What you get with band website design",
+  "new": "Which pages and features should a band website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-zespolu-muzycznego",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla zespołu muzycznego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla zespołu muzycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-muzykalnoy-gruppy",
+  "kind": "block",
+  "old": "Что входит в создание сайта для музыкальной группы",
+  "new": "Какие разделы и функции нужны сайту для музыкальной группы?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-banks",
+  "kind": "block",
+  "old": "Which services does SEO for a bank actually include?",
+  "new": "Which services does SEO for a bank include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-banku",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony banku",
+  "new": "Jakie prace obejmuje pozycjonowanie strony banku?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-banka",
+  "kind": "block",
+  "old": "Что входит в продвижение сайта банка",
+  "new": "Какие работы входят в продвижение сайта банка?"
+ },
+ {
+  "lang": "en",
+  "slug": "bank-website-design",
+  "kind": "block",
+  "old": "What a bank website build covers",
+  "new": "Which pages and features should a bank website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-banku",
+  "kind": "block",
+  "old": "Co obejmuje budowa strony internetowej dla banku",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla banku?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-banka",
+  "kind": "block",
+  "old": "Что входит в создание сайта для банка",
+  "new": "Какие разделы и функции нужны сайту для банка?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-beauty-salons",
+  "kind": "block",
+  "old": "What SEO for a beauty salon includes",
+  "new": "Which services does SEO for a beauty salon include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-salonu-kosmetycznego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony salonu kosmetycznego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony salonu kosmetycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-salona-krasoty",
+  "kind": "block",
+  "old": "Что входит в SEO-продвижение сайта салона красоты",
+  "new": "Какие работы входят в SEO-продвижение сайта салона красоты?"
+ },
+ {
+  "lang": "en",
+  "slug": "beauty-salon-website",
+  "kind": "block",
+  "old": "What a beauty salon website build includes",
+  "new": "Which pages and features should a beauty salon website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-salonu-kosmetycznego",
+  "kind": "block",
+  "old": "Co obejmuje tworzenie strony salonu kosmetycznego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona salonu kosmetycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-salona-krasoty",
+  "kind": "block",
+  "old": "Что входит в создание сайта салона красоты",
+  "new": "Какие разделы и функции нужны сайту салона красоты?"
+ },
+ {
+  "lang": "en",
+  "slug": "bed-and-breakfast-website-design",
+  "kind": "block",
+  "old": "What you get with bed and breakfast website design",
+  "new": "Which pages and features should a bed and breakfast website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pensjonatu",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla pensjonatu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pensjonatu?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-gostevogo-doma",
+  "kind": "block",
+  "old": "Что входит в сайт гостевого дома",
+  "new": "Какие разделы и функции нужны сайту гостевого дома?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-wizytowka",
+  "kind": "block",
+  "old": "Co obejmuje wykonanie strony wizytówki",
+  "new": "Jakie podstrony i funkcje powinna mieć strona wizytówka?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vizitka",
+  "kind": "block",
+  "old": "Что входит в создание сайта-визитки",
+  "new": "Какие разделы и функции нужны сайту-визитке?"
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-seo",
+  "kind": "block",
+  "old": "What you get with cafe SEO",
+  "new": "Which services does cafe SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kawiarni",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony kawiarni",
+  "new": "Jakie prace obejmuje pozycjonowanie strony kawiarni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-kafe",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта кафе",
+  "new": "Какие работы входят в продвижение и раскрутку сайта кафе?"
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-website-design",
+  "kind": "block",
+  "old": "What you get with cafe website design",
+  "new": "Which pages and features should a cafe website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "cafe-website",
+  "kind": "block",
+  "old": "What you get with a cafe website",
+  "new": "Which pages and features should a cafe website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kawiarni",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla kawiarni",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla kawiarni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-kafe",
+  "kind": "block",
+  "old": "Что входит в сайт для кафе",
+  "new": "Какие разделы и функции нужны сайту для кафе?"
+ },
+ {
+  "lang": "en",
+  "slug": "car-dealer-seo",
+  "kind": "block",
+  "old": "What you get with SEO for car dealers",
+  "new": "Which services does SEO for car dealers include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-samochodowego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony salonu samochodowego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony salonu samochodowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-avtosalona",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта автосалона",
+  "new": "Какие работы входят в продвижение и раскрутку сайта автосалона?"
+ },
+ {
+  "lang": "en",
+  "slug": "car-dealer-website-design",
+  "kind": "block",
+  "old": "What you get with car dealer website design",
+  "new": "Which pages and features should a car dealer website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-komisu-samochodowego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla komisu samochodowego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla komisu samochodowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-avtosalona",
+  "kind": "block",
+  "old": "Что входит в сайт автосалона",
+  "new": "Какие разделы и функции нужны сайту автосалона?"
+ },
+ {
+  "lang": "en",
+  "slug": "car-rental-seo",
+  "kind": "block",
+  "old": "What you get with car rental SEO",
+  "new": "Which services does car rental SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-wypozyczalni-samochodow",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony wypożyczalni samochodów",
+  "new": "Jakie prace obejmuje pozycjonowanie strony wypożyczalni samochodów?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-prokata-avtomobiley",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта проката автомобилей",
+  "new": "Какие работы входят в продвижение и раскрутку сайта проката автомобилей?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-cardiologists",
+  "kind": "block",
+  "old": "What SEO for a cardiology practice covers",
+  "new": "Which services does SEO for a cardiology practice include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kardiologa",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony kardiologa",
+  "new": "Jakie prace obejmuje pozycjonowanie strony kardiologa?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kardiologa",
+  "kind": "block",
+  "old": "Что входит в продвижение сайта кардиолога",
+  "new": "Какие работы входят в продвижение сайта кардиолога?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-carpenters",
+  "kind": "block",
+  "old": "What SEO for a carpentry business actually consists of",
+  "new": "Which services does SEO for a carpentry business include?"
+ },
+ {
+  "lang": "en",
+  "slug": "carpentry-website-design",
+  "kind": "block",
+  "old": "What you get with carpentry website design",
+  "new": "Which pages and features should a carpentry website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-stolarza",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla stolarza",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla stolarza?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stolyarnoi-masterskoi",
+  "kind": "block",
+  "old": "Что входит в сайт для столярной мастерской",
+  "new": "Какие разделы и функции нужны сайту для столярной мастерской?"
+ },
+ {
+  "lang": "en",
+  "slug": "carpet-cleaning-seo",
+  "kind": "block",
+  "old": "What you get with carpet cleaning SEO services",
+  "new": "Which tasks do carpet cleaning SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-prania-dywanow",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy prania dywanów",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy prania dywanów?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-himchistki-kovrov",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта химчистки ковров и мебели",
+  "new": "Какие работы входят в продвижение и раскрутку сайта химчистки ковров и мебели?"
+ },
+ {
+  "lang": "en",
+  "slug": "catering-seo",
+  "kind": "block",
+  "old": "What you get with SEO for catering companies",
+  "new": "Which services does SEO for catering companies include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-cateringowej",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy cateringowej",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy cateringowej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-keiteringa",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта кейтеринга",
+  "new": "Какие работы входят в продвижение и раскрутку сайта кейтеринга?"
+ },
+ {
+  "lang": "en",
+  "slug": "catering-website-design",
+  "kind": "block",
+  "old": "What you get with catering website design",
+  "new": "Which pages and features should a catering website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-cateringowej",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla firmy cateringowej",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy cateringowej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-keiteringa",
+  "kind": "block",
+  "old": "Что входит в сайт для кейтеринга",
+  "new": "Какие разделы и функции нужны сайту для кейтеринга?"
+ },
+ {
+  "lang": "en",
+  "slug": "charity-website-design",
+  "kind": "block",
+  "old": "What you get with charity website design",
+  "new": "Which pages and features should a charity website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "chatgpt-seo-services",
+  "kind": "block",
+  "old": "What you get with ChatGPT SEO services",
+  "new": "Which tasks do ChatGPT SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-w-chatgpt",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie w ChatGPT",
+  "new": "Jakie prace obejmuje pozycjonowanie w ChatGPT?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-v-chatgpt",
+  "kind": "block",
+  "old": "Что входит в продвижение в ChatGPT",
+  "new": "Какие работы входят в продвижение в ChatGPT?"
+ },
+ {
+  "lang": "en",
+  "slug": "chiropractor-website-design",
+  "kind": "block",
+  "old": "What you get with chiropractor website design",
+  "new": "Which pages and features should a chiropractor website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-fizjoterapeuty",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla fizjoterapeuty",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla fizjoterapeuty?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-osteopata",
+  "kind": "block",
+  "old": "Что входит в сайт для остеопата",
+  "new": "Какие разделы и функции нужны сайту для остеопата?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-coaches",
+  "kind": "block",
+  "old": "What SEO for a coaching practice actually consists of",
+  "new": "Which services does SEO for a coaching practice include?"
+ },
+ {
+  "lang": "en",
+  "slug": "construction-company-website",
+  "kind": "block",
+  "old": "What you get with a construction company website",
+  "new": "Which pages and features should a construction company website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-budowlanej",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla firmy budowlanej",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy budowlanej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stroitelnoi-kompanii",
+  "kind": "block",
+  "old": "Что входит в сайт для строительной компании",
+  "new": "Какие разделы и функции нужны сайту для строительной компании?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-construction-companies",
+  "kind": "block",
+  "old": "What you get with construction company SEO",
+  "new": "Which services does construction company SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-budowlanej",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy budowlanej",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy budowlanej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-saita-stroitelnoi-kompanii",
+  "kind": "block",
+  "old": "Что входит в SEO-продвижение сайта строительной компании",
+  "new": "Какие работы входят в SEO-продвижение сайта строительной компании?"
+ },
+ {
+  "lang": "en",
+  "slug": "construction-website-design",
+  "kind": "block",
+  "old": "What you get with construction website design",
+  "new": "Which pages and features should a construction website have?"
+ },
+ {
+  "lang": "ru",
+  "slug": "dizain-saita-stroitelnoi-kompanii",
+  "kind": "block",
+  "old": "Что входит в дизайн сайта строительной компании",
+  "new": "Какие разделы и функции нужны сайту строительной компании?"
+ },
+ {
+  "lang": "en",
+  "slug": "contractor-website-design",
+  "kind": "block",
+  "old": "What you get with contractor website design",
+  "new": "Which pages and features should a contractor website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "conversion-rate-optimization-services",
+  "kind": "block",
+  "old": "What you get with conversion rate optimization services",
+  "new": "Which tasks do conversion rate optimization services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "optymalizacja-konwersji",
+  "kind": "block",
+  "old": "Co obejmuje optymalizacja konwersji strony",
+  "new": "Jakie prace obejmuje optymalizacja konwersji strony?"
+ },
+ {
+  "lang": "ru",
+  "slug": "optimizaciya-konversii",
+  "kind": "block",
+  "old": "Что входит в оптимизацию конверсии сайта",
+  "new": "Какие работы входят в оптимизацию конверсии сайта?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-courier-companies",
+  "kind": "block",
+  "old": "What SEO for a courier company actually consists of",
+  "new": "Which services does SEO for a courier company include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-daycares",
+  "kind": "block",
+  "old": "What SEO for a daycare or nursery actually consists of",
+  "new": "Which services does SEO for a daycare or nursery include?"
+ },
+ {
+  "lang": "en",
+  "slug": "daycare-website-design",
+  "kind": "block",
+  "old": "What you get with daycare website design",
+  "new": "Which pages and features should a daycare website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-przedszkola",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla przedszkola",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla przedszkola?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-detskogo-sada",
+  "kind": "block",
+  "old": "Что входит в сайт для детского сада",
+  "new": "Какие разделы и функции нужны сайту для детского сада?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-debt-collection-agencies",
+  "kind": "block",
+  "old": "What SEO for a debt collection agency actually consists of",
+  "new": "Which services does SEO for a debt collection agency include?"
+ },
+ {
+  "lang": "en",
+  "slug": "dental-website-design",
+  "kind": "block",
+  "old": "What you get with dental website design",
+  "new": "Which pages and features should a dental website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "dentist-seo",
+  "kind": "block",
+  "old": "What you get with dentist SEO services",
+  "new": "Which tasks do dentist SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-stomatologicznego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony gabinetu stomatologicznego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony gabinetu stomatologicznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-stomatologii",
+  "kind": "block",
+  "old": "Что входит в SEO-продвижение стоматологии",
+  "new": "Какие работы входят в SEO-продвижение стоматологии?"
+ },
+ {
+  "lang": "en",
+  "slug": "dermatology-website-design",
+  "kind": "block",
+  "old": "What you get with dermatology website design",
+  "new": "Which pages and features should a dermatology website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-gabinetu-dermatologicznego",
+  "kind": "block",
+  "old": "Co obejmuje strona internetowa dla gabinetu dermatologicznego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla gabinetu dermatologicznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-dermatologa",
+  "kind": "block",
+  "old": "Что входит в создание сайта для дерматолога",
+  "new": "Какие разделы и функции нужны сайту для дерматолога?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-driving-schools",
+  "kind": "block",
+  "old": "What SEO for a driving school actually consists of",
+  "new": "Which services does SEO for a driving school include?"
+ },
+ {
+  "lang": "en",
+  "slug": "ecommerce-web-design",
+  "kind": "block",
+  "old": "What I build for online stores",
+  "new": "Which online store projects can you order?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-sklepu-internetowego",
+  "kind": "block",
+  "old": "Co buduję dla sklepów internetowych",
+  "new": "Jakie sklepy internetowe można zamówić?"
+ },
+ {
+  "lang": "ru",
+  "slug": "razrabotka-internet-magazina",
+  "kind": "block",
+  "old": "Что я делаю для интернет-магазинов",
+  "new": "Какие интернет-магазины можно заказать?"
+ },
+ {
+  "lang": "en",
+  "slug": "electrician-website-design",
+  "kind": "block",
+  "old": "What you get with electrician website design",
+  "new": "Which pages and features should an electrician website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "farm-website-design",
+  "kind": "block",
+  "old": "What you get with farm website design",
+  "new": "Which pages and features should a farm website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-gospodarstwa",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla gospodarstwa",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla gospodarstwa?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fermy",
+  "kind": "block",
+  "old": "Что входит в сайт для фермы",
+  "new": "Какие разделы и функции нужны сайту для фермы?"
+ },
+ {
+  "lang": "en",
+  "slug": "financial-advisor-seo",
+  "kind": "block",
+  "old": "What you get with financial advisor SEO",
+  "new": "Which services does financial advisor SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-doradcy-finansowego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony doradcy finansowego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony doradcy finansowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-finansovogo-konsultanta",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта финансового консультанта",
+  "new": "Какие работы входят в продвижение и раскрутку сайта финансового консультанта?"
+ },
+ {
+  "lang": "en",
+  "slug": "financial-advisor-website-design",
+  "kind": "block",
+  "old": "What you get with financial advisor website design",
+  "new": "Which pages and features should a financial advisor website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-doradcy-finansowego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla doradcy finansowego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla doradcy finansowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-finansovogo-konsultanta",
+  "kind": "block",
+  "old": "Что входит в сайт для финансового консультанта",
+  "new": "Какие разделы и функции нужны сайту для финансового консультанта?"
+ },
+ {
+  "lang": "en",
+  "slug": "fitness-studio-website",
+  "kind": "block",
+  "old": "What you get with gym website design",
+  "new": "Which pages and features should a gym website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-studia-fitness",
+  "kind": "block",
+  "old": "Co obejmuje strona internetowa dla siłowni",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla siłowni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fitnes-studii",
+  "kind": "block",
+  "old": "Что входит в сайт для фитнес-клуба",
+  "new": "Какие разделы и функции нужны сайту для фитнес-клуба?"
+ },
+ {
+  "lang": "en",
+  "slug": "florist-seo",
+  "kind": "block",
+  "old": "What you get with SEO for florists",
+  "new": "Which services does SEO for florists include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kwiaciarni",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony kwiaciarni",
+  "new": "Jakie prace obejmuje pozycjonowanie strony kwiaciarni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-cvetochnogo-magazina",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта цветочного магазина",
+  "new": "Какие работы входят в продвижение и раскрутку сайта цветочного магазина?"
+ },
+ {
+  "lang": "en",
+  "slug": "florist-website-design",
+  "kind": "block",
+  "old": "What you get with florist website design",
+  "new": "Which pages and features should a florist website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kwiaciarni",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla kwiaciarni",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla kwiaciarni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-cvetochnogo-magazina",
+  "kind": "block",
+  "old": "Что входит в сайт цветочного магазина",
+  "new": "Какие разделы и функции нужны сайту цветочного магазина?"
+ },
+ {
+  "lang": "en",
+  "slug": "food-truck-website-design",
+  "kind": "block",
+  "old": "What you get with food truck website design",
+  "new": "Which pages and features should a food truck website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-food-trucka",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla food trucka",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla food trucka?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fudtraka",
+  "kind": "block",
+  "old": "Что входит в сайт для фудтрака",
+  "new": "Какие разделы и функции нужны сайту для фудтрака?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-furniture-stores",
+  "kind": "block",
+  "old": "What SEO for a furniture store actually consists of",
+  "new": "Which services does SEO for a furniture store include?"
+ },
+ {
+  "lang": "en",
+  "slug": "garage-door-seo",
+  "kind": "block",
+  "old": "What you get with SEO for garage door companies",
+  "new": "Which services does SEO for garage door companies include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-bram-garazowych",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy bram garażowych",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy bram garażowych?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-avtomaticheskih-vorot",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта автоматических ворот",
+  "new": "Какие работы входят в продвижение и раскрутку сайта автоматических ворот?"
+ },
+ {
+  "lang": "en",
+  "slug": "gym-seo",
+  "kind": "block",
+  "old": "What you get with gym SEO",
+  "new": "Which services does gym SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-silowni",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony siłowni",
+  "new": "Jakie prace obejmuje pozycjonowanie strony siłowni?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-fitnes-kluba",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта фитнес-клуба",
+  "new": "Какие работы входят в продвижение и раскрутку сайта фитнес-клуба?"
+ },
+ {
+  "lang": "en",
+  "slug": "hair-salon-website-design",
+  "kind": "block",
+  "old": "What you get with a hair salon website",
+  "new": "Which pages and features should a hair salon website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-salonu-fryzjerskiego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla salonu fryzjerskiego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla salonu fryzjerskiego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-parikmaherskoy-i-barbershopa",
+  "kind": "block",
+  "old": "Что входит в сайт парикмахерской",
+  "new": "Какие разделы и функции нужны сайту парикмахерской?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-handyman-services",
+  "kind": "block",
+  "old": "What SEO for a handyman business actually consists of",
+  "new": "Which services does SEO for a handyman business include?"
+ },
+ {
+  "lang": "en",
+  "slug": "handyman-website-design",
+  "kind": "block",
+  "old": "What you get with handyman website design",
+  "new": "Which pages and features should a handyman website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-zlotej-raczki",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla złotej rączki",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla złotej rączki?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-mastera-na-chas",
+  "kind": "block",
+  "old": "Что входит в сайт мастера на час",
+  "new": "Какие разделы и функции нужны сайту мастера на час?"
+ },
+ {
+  "lang": "en",
+  "slug": "healthcare-seo",
+  "kind": "block",
+  "old": "What you get with healthcare SEO services",
+  "new": "Which tasks do healthcare SEO services include?"
+ },
+ {
+  "lang": "en",
+  "slug": "home-builder-website-design",
+  "kind": "block",
+  "old": "What you get with home builder website design",
+  "new": "Which pages and features should a home builder website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-budujacej-domy",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla firmy budującej domy",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy budującej domy?"
+ },
+ {
+  "lang": "en",
+  "slug": "hotel-seo",
+  "kind": "block",
+  "old": "What you get with hotel SEO services",
+  "new": "Which tasks do hotel SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-hotelu",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony hotelu",
+  "new": "Jakie prace obejmuje pozycjonowanie strony hotelu?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-otelya",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта отеля",
+  "new": "Какие работы входят в продвижение и раскрутку сайта отеля?"
+ },
+ {
+  "lang": "en",
+  "slug": "hotel-website-design",
+  "kind": "block",
+  "old": "What you get with hotel website design",
+  "new": "Which pages and features should a hotel website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "hvac-seo",
+  "kind": "block",
+  "old": "What you get with HVAC SEO services",
+  "new": "Which tasks do HVAC SEO services include?"
+ },
+ {
+  "lang": "en",
+  "slug": "hvac-website-design",
+  "kind": "block",
+  "old": "What you get with HVAC website design",
+  "new": "Which pages and features should an HVAC website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "hvac-websites",
+  "kind": "block",
+  "old": "What you get with a website for your HVAC company",
+  "new": "Which pages and features should an HVAC company website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "insurance-agency-seo",
+  "kind": "block",
+  "old": "What you get with insurance agency SEO",
+  "new": "Which services does insurance agency SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agenta-ubezpieczeniowego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony agenta ubezpieczeniowego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony agenta ubezpieczeniowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-strahovogo-agenta",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта страхового агента",
+  "new": "Какие работы входят в продвижение и раскрутку сайта страхового агента?"
+ },
+ {
+  "lang": "en",
+  "slug": "insurance-agency-website-design",
+  "kind": "block",
+  "old": "What you get with insurance agency website design",
+  "new": "Which pages and features should an insurance agency website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-agenta-ubezpieczeniowego",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla agenta ubezpieczeniowego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla agenta ubezpieczeniowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-strahovogo-agenta",
+  "kind": "block",
+  "old": "Что входит в сайт для страхового агента",
+  "new": "Какие разделы и функции нужны сайту для страхового агента?"
+ },
+ {
+  "lang": "en",
+  "slug": "interior-designer-website-design",
+  "kind": "block",
+  "old": "What you get with interior designer website design",
+  "new": "Which pages and features should an interior designer website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-projektanta-wnetrz",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla projektanta wnętrz",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla projektanta wnętrz?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dizainera-interera",
+  "kind": "block",
+  "old": "Что входит в создание сайта дизайнера интерьера",
+  "new": "Какие разделы и функции нужны сайту дизайнера интерьера?"
+ },
+ {
+  "lang": "en",
+  "slug": "it-company-website-design",
+  "kind": "block",
+  "old": "What you get with IT company website design",
+  "new": "Which pages and features should an IT company website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "jewelry-store-seo",
+  "kind": "block",
+  "old": "What you get with SEO for a jewelry store",
+  "new": "Which services does SEO for a jewelry store include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-sklepu-jubilerskiego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony sklepu jubilerskiego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony sklepu jubilerskiego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-yuvelirnogo-magazina",
+  "kind": "block",
+  "old": "Что входит в продвижение сайта ювелирного магазина",
+  "new": "Какие работы входят в продвижение сайта ювелирного магазина?"
+ },
+ {
+  "lang": "en",
+  "slug": "junk-removal-seo",
+  "kind": "block",
+  "old": "What you get with junk removal SEO",
+  "new": "Which services does junk removal SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-wywozu-gruzu",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy wywozu gruzu",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy wywozu gruzu?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-vyvoza-musora",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта вывоза мусора",
+  "new": "Какие работы входят в продвижение и раскрутку сайта вывоза мусора?"
+ },
+ {
+  "lang": "en",
+  "slug": "landscaping-seo",
+  "kind": "block",
+  "old": "What you get with landscaping SEO services",
+  "new": "Which tasks do landscaping SEO services include?"
+ },
+ {
+  "lang": "en",
+  "slug": "landscaping-website-design",
+  "kind": "block",
+  "old": "What you get with landscaping website design",
+  "new": "Which pages and features should a landscaping website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "law-firm-website-design",
+  "kind": "block",
+  "old": "What you get with law firm website design",
+  "new": "Which pages and features should a law firm website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "lawn-care-website",
+  "kind": "block",
+  "old": "What you get with a website for your lawn care business",
+  "new": "Which pages and features should a lawn care business website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "lawyer-website-development",
+  "kind": "block",
+  "old": "What you get with law firm website development",
+  "new": "Which pages and features should a law firm website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-adwokata",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla kancelarii",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla kancelarii?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-dlya-advokata",
+  "kind": "block",
+  "old": "Что входит в создание сайта для адвоката и юриста",
+  "new": "Какие разделы и функции нужны сайту для адвоката и юриста?"
+ },
+ {
+  "lang": "en",
+  "slug": "life-coach-website-design",
+  "kind": "block",
+  "old": "What you get with life coach website design",
+  "new": "Which pages and features should a life coach website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-coacha",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla coacha",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla coacha?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-koucha",
+  "kind": "block",
+  "old": "Что входит в сайт для коуча",
+  "new": "Какие разделы и функции нужны сайту для коуча?"
+ },
+ {
+  "lang": "en",
+  "slug": "web-development-limassol",
+  "kind": "block",
+  "old": "What I build for companies in Limassol",
+  "new": "Which website projects can a company in Limassol order?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saitov-v-limassole",
+  "kind": "block",
+  "old": "Что я делаю для компаний в Лимассоле",
+  "new": "Какие сайты можно заказать компании в Лимассоле?"
+ },
+ {
+  "lang": "en",
+  "slug": "llm-seo-services",
+  "kind": "block",
+  "old": "What you get with LLM SEO services",
+  "new": "Which tasks do LLM SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "llm-seo",
+  "kind": "block",
+  "old": "Co obejmują usługi LLM SEO",
+  "new": "Jakie prace obejmują usługi LLM SEO?"
+ },
+ {
+  "lang": "ru",
+  "slug": "llm-seo",
+  "kind": "block",
+  "old": "Что входит в LLM SEO",
+  "new": "Какие работы входят в LLM SEO?"
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-contractors",
+  "kind": "block",
+  "old": "What you get with local SEO for contractors",
+  "new": "Which services does local SEO for contractors include?"
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-dentists",
+  "kind": "block",
+  "old": "What you get with local SEO for dentists",
+  "new": "Which services does local SEO for dentists include?"
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-lawyers",
+  "kind": "block",
+  "old": "What you get with local SEO services for lawyers",
+  "new": "Which tasks do local SEO services for lawyers include?"
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-plumbers",
+  "kind": "block",
+  "old": "What you get with local SEO for plumbers",
+  "new": "Which services does local SEO for plumbers include?"
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-small-business",
+  "kind": "block",
+  "old": "What you get with local SEO services for small business",
+  "new": "Which tasks do local SEO services for small business include?"
+ },
+ {
+  "lang": "en",
+  "slug": "locksmith-seo",
+  "kind": "block",
+  "old": "What you get with locksmith SEO services",
+  "new": "Which tasks do locksmith SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-slusarza",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony ślusarza",
+  "new": "Jakie prace obejmuje pozycjonowanie strony ślusarza?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-vskrytiya-zamkov",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта вскрытия замков",
+  "new": "Какие работы входят в продвижение и раскрутку сайта вскрытия замков?"
+ },
+ {
+  "lang": "en",
+  "slug": "makeup-artist-website-design",
+  "kind": "block",
+  "old": "What you get with makeup artist website design",
+  "new": "Which pages and features should a makeup artist website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-wizazystki",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla wizażystki",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla wizażystki?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vizazhista",
+  "kind": "block",
+  "old": "Что входит в создание сайта визажиста",
+  "new": "Какие разделы и функции нужны сайту визажиста?"
+ },
+ {
+  "lang": "en",
+  "slug": "manufacturing-seo",
+  "kind": "block",
+  "old": "What you get with manufacturing SEO services",
+  "new": "Which tasks do manufacturing SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-produkcyjnej",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy produkcyjnej",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy produkcyjnej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-proizvoditelya",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта производителя",
+  "new": "Какие работы входят в продвижение и раскрутку сайта производителя?"
+ },
+ {
+  "lang": "en",
+  "slug": "manufacturing-website-design",
+  "kind": "block",
+  "old": "What you get with manufacturing website design",
+  "new": "Which pages and features should a manufacturing website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-massage-therapists",
+  "kind": "block",
+  "old": "What SEO for a massage practice actually consists of",
+  "new": "Which services does SEO for a massage practice include?"
+ },
+ {
+  "lang": "en",
+  "slug": "med-spa-seo",
+  "kind": "block",
+  "old": "What you get with SEO for a med spa",
+  "new": "Which services does SEO for a med spa include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kliniki-medycyny-estetycznej",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony kliniki medycyny estetycznej",
+  "new": "Jakie prace obejmuje pozycjonowanie strony kliniki medycyny estetycznej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-kliniki-kosmetologii",
+  "kind": "block",
+  "old": "Что входит в продвижение клиники косметологии",
+  "new": "Какие работы входят в продвижение клиники косметологии?"
+ },
+ {
+  "lang": "en",
+  "slug": "med-spa-website-design",
+  "kind": "block",
+  "old": "What you get with med spa website design",
+  "new": "Which pages and features should a med spa website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kliniki-medycyny-estetycznej",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla kliniki medycyny estetycznej",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla kliniki medycyny estetycznej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-kliniki-kosmetologii",
+  "kind": "block",
+  "old": "Что входит в сайт клиники косметологии",
+  "new": "Какие разделы и функции нужны сайту клиники косметологии?"
+ },
+ {
+  "lang": "en",
+  "slug": "medical-seo",
+  "kind": "block",
+  "old": "What you get with SEO for medical practices",
+  "new": "Which services does SEO for medical practices include?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-medicinskogo-saita",
+  "kind": "block",
+  "old": "Что входит в продвижение медицинского сайта",
+  "new": "Какие работы входят в продвижение медицинского сайта?"
+ },
+ {
+  "lang": "en",
+  "slug": "medical-website-design",
+  "kind": "block",
+  "old": "What you get with medical website design",
+  "new": "Which pages and features should a medical website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-lekarza",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla lekarza",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla lekarza?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-kliniki",
+  "kind": "block",
+  "old": "Что входит в сайт для клиники",
+  "new": "Какие разделы и функции нужны сайту для клиники?"
+ },
+ {
+  "lang": "en",
+  "slug": "mortgage-broker-seo",
+  "kind": "block",
+  "old": "What you get with SEO for mortgage brokers",
+  "new": "Which services does SEO for mortgage brokers include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-posrednika-kredytowego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony pośrednika kredytowego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony pośrednika kredytowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-ipotechnogo-brokera",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта ипотечного брокера",
+  "new": "Какие работы входят в продвижение и раскрутку сайта ипотечного брокера?"
+ },
+ {
+  "lang": "en",
+  "slug": "mortgage-broker-website-design",
+  "kind": "block",
+  "old": "What you get with mortgage broker website design",
+  "new": "Which pages and features should a mortgage broker website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-posrednika-kredytowego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla pośrednika kredytowego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pośrednika kredytowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-ipotechnogo-brokera",
+  "kind": "block",
+  "old": "Что входит в создание сайта для ипотечного брокера",
+  "new": "Какие разделы и функции нужны сайту для ипотечного брокера?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-musicians",
+  "kind": "block",
+  "old": "What SEO for a musician, band or DJ actually consists of",
+  "new": "Which services does SEO for a musician, band or DJ include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-nail-salons",
+  "kind": "block",
+  "old": "What SEO for a nail salon actually consists of",
+  "new": "Which services does SEO for a nail salon include?"
+ },
+ {
+  "lang": "en",
+  "slug": "nextjs-development-services",
+  "kind": "block",
+  "old": "What Next.js development services include",
+  "new": "Which tasks do Next.js development services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strony-w-nextjs",
+  "kind": "block",
+  "old": "Co obejmuje tworzenie strony w Next.js",
+  "new": "Jakie prace obejmuje tworzenie strony w Next.js?"
+ },
+ {
+  "lang": "ru",
+  "slug": "razrabotka-na-nextjs",
+  "kind": "block",
+  "old": "Что входит в разработку сайта на Next.js",
+  "new": "Какие работы входят в разработку сайта на Next.js?"
+ },
+ {
+  "lang": "en",
+  "slug": "nonprofit-seo",
+  "kind": "block",
+  "old": "What you get with nonprofit SEO services",
+  "new": "Which tasks do nonprofit SEO services include?"
+ },
+ {
+  "lang": "en",
+  "slug": "nonprofit-website-design",
+  "kind": "block",
+  "old": "What you get with nonprofit website design",
+  "new": "Which pages and features should a nonprofit website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-fundacji",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla fundacji",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla fundacji?"
+ },
+ {
+  "lang": "en",
+  "slug": "optometrist-website-design",
+  "kind": "block",
+  "old": "What you get with optometrist website design",
+  "new": "Which pages and features should an optometrist website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-salonu-optycznego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla salonu optycznego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla salonu optycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-salona-optiki",
+  "kind": "block",
+  "old": "Что входит в сайт салона оптики",
+  "new": "Какие разделы и функции нужны сайту салона оптики?"
+ },
+ {
+  "lang": "en",
+  "slug": "optometry-seo",
+  "kind": "block",
+  "old": "What optometry SEO includes",
+  "new": "Which services does optometry SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-optycznego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony salonu optycznego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony salonu optycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-salona-optiki",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта салона оптики",
+  "new": "Какие работы входят в продвижение и раскрутку сайта салона оптики?"
+ },
+ {
+  "lang": "en",
+  "slug": "orthodontist-website-design",
+  "kind": "block",
+  "old": "What you get with orthodontist website design",
+  "new": "Which pages and features should an orthodontist website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-ortodonty",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla ortodonty",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla ortodonty?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-ortodonta",
+  "kind": "block",
+  "old": "Что входит в сайт ортодонта",
+  "new": "Какие разделы и функции нужны сайту ортодонта?"
+ },
+ {
+  "lang": "en",
+  "slug": "pediatrician-website-design",
+  "kind": "block",
+  "old": "What a pediatrician website build covers",
+  "new": "Which pages and features should a pediatrician website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pediatry",
+  "kind": "block",
+  "old": "Co obejmuje strona internetowa dla pediatry",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pediatry?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pediatra",
+  "kind": "block",
+  "old": "Что входит в создание сайта для педиатра",
+  "new": "Какие разделы и функции нужны сайту для педиатра?"
+ },
+ {
+  "lang": "en",
+  "slug": "personal-injury-seo",
+  "kind": "block",
+  "old": "What you get with personal injury SEO services",
+  "new": "Which tasks do personal injury SEO services include?"
+ },
+ {
+  "lang": "en",
+  "slug": "personal-trainer-website-design",
+  "kind": "block",
+  "old": "What you get with personal trainer website design",
+  "new": "Which pages and features should a personal trainer website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-trenera-personalnego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla trenera personalnego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla trenera personalnego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fitnes-trenera",
+  "kind": "block",
+  "old": "Что входит в сайт для фитнес-тренера",
+  "new": "Какие разделы и функции нужны сайту для фитнес-тренера?"
+ },
+ {
+  "lang": "en",
+  "slug": "pest-control-seo",
+  "kind": "block",
+  "old": "What you get with pest control SEO services",
+  "new": "Which tasks do pest control SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-ddd",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy DDD",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy DDD?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-dezinsekcii",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта дезинсекции",
+  "new": "Какие работы входят в продвижение и раскрутку сайта дезинсекции?"
+ },
+ {
+  "lang": "en",
+  "slug": "pest-control-website-design",
+  "kind": "block",
+  "old": "What you get with pest control website design",
+  "new": "Which pages and features should a pest control website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-ddd",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla firmy DDD",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy DDD?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-sluzhby-dezinsekcii",
+  "kind": "block",
+  "old": "Что входит в сайт для службы дезинсекции",
+  "new": "Какие разделы и функции нужны сайту для службы дезинсекции?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-pharmacies",
+  "kind": "block",
+  "old": "What SEO for a pharmacy actually consists of",
+  "new": "Which services does SEO for a pharmacy include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-photographers",
+  "kind": "block",
+  "old": "What SEO for a photographer actually consists of",
+  "new": "Which services does SEO for a photographer include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-fotografa",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony fotografa",
+  "new": "Jakie prace obejmuje pozycjonowanie strony fotografa?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-physiotherapists",
+  "kind": "block",
+  "old": "What SEO for a physiotherapy clinic actually consists of",
+  "new": "Which services does SEO for a physiotherapy clinic include?"
+ },
+ {
+  "lang": "en",
+  "slug": "plastic-surgeon-website-design",
+  "kind": "block",
+  "old": "What you get with plastic surgeon website design",
+  "new": "Which pages and features should a plastic surgeon website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-chirurga-plastycznego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla chirurga plastycznego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla chirurga plastycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-plasticheskogo-hirurga",
+  "kind": "block",
+  "old": "Что входит в сайт пластического хирурга",
+  "new": "Какие разделы и функции нужны сайту пластического хирурга?"
+ },
+ {
+  "lang": "en",
+  "slug": "plumbing-website-design",
+  "kind": "block",
+  "old": "What you get with plumbing website design",
+  "new": "Which pages and features should a plumbing website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "podiatrist-website-design",
+  "kind": "block",
+  "old": "What a podiatry clinic website build covers",
+  "new": "Which pages and features should a podiatry clinic website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-podologa",
+  "kind": "block",
+  "old": "Co obejmuje wykonanie strony dla podologa",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla podologa?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-podologa",
+  "kind": "block",
+  "old": "Что входит в создание сайта для подолога",
+  "new": "Какие разделы и функции нужны сайту для подолога?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-bialystok",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Białymstoku",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Białymstoku?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-bydgoszcz",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Bydgoszczy",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Bydgoszczy?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-czestochowa",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Częstochowie",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Częstochowie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-gdansk",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Gdańsku",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Gdańsku?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-katowice",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Katowicach",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Katowicach?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-krakow",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Krakowie",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Krakowie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-lodz",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Łodzi",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Łodzi?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-lublin",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Lublinie",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Lublinie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-opole",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Opolu",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Opolu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-poznan",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Poznaniu",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Poznaniu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-radom",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Radomiu",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Radomiu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-rzeszow",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Rzeszowie",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Rzeszowie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-szczecin",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Szczecinie",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Szczecinie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-torun",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron w Toruniu",
+  "new": "Jakie prace obejmuje pozycjonowanie stron w Toruniu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-wroclaw",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie stron we Wrocławiu",
+  "new": "Jakie prace obejmuje pozycjonowanie stron we Wrocławiu?"
+ },
+ {
+  "lang": "en",
+  "slug": "pressure-washing-website-design",
+  "kind": "block",
+  "old": "What you get with pressure washing website design",
+  "new": "Which pages and features should a pressure washing website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-mycia-cisnieniowego",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną dla firmy mycia ciśnieniowego",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy mycia ciśnieniowego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-moyki-vysokim-davleniem",
+  "kind": "block",
+  "old": "Что входит в сайт для мойки высоким давлением",
+  "new": "Какие разделы и функции нужны сайту для мойки высоким давлением?"
+ },
+ {
+  "lang": "en",
+  "slug": "property-developer-website",
+  "kind": "block",
+  "old": "What a property developer website build includes",
+  "new": "Which pages and features should a property developer website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-dewelopera",
+  "kind": "block",
+  "old": "Co obejmuje tworzenie strony dla dewelopera",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla dewelopera?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-zastroishchika",
+  "kind": "block",
+  "old": "Что входит в разработку сайта для застройщика",
+  "new": "Какие разделы и функции нужны сайту для застройщика?"
+ },
+ {
+  "lang": "en",
+  "slug": "psychiatrist-website-design",
+  "kind": "block",
+  "old": "What a psychiatrist website build covers",
+  "new": "Which pages and features should a psychiatrist website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-psychiatry",
+  "kind": "block",
+  "old": "Co obejmuje wykonanie strony dla psychiatry",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla psychiatry?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-psihiatra",
+  "kind": "block",
+  "old": "Что входит в создание сайта для психиатра",
+  "new": "Какие разделы и функции нужны сайту для психиатра?"
+ },
+ {
+  "lang": "en",
+  "slug": "real-estate-agency-website",
+  "kind": "block",
+  "old": "What a real estate agency website build includes",
+  "new": "Which pages and features should a real estate agency website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-agencji-nieruchomosci",
+  "kind": "block",
+  "old": "Co obejmuje tworzenie strony dla agencji nieruchomości",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla agencji nieruchomości?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-agentstva-nedvizhimosti",
+  "kind": "block",
+  "old": "Что входит в разработку сайта для агентства недвижимости",
+  "new": "Какие разделы и функции нужны сайту для агентства недвижимости?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-real-estate",
+  "kind": "block",
+  "old": "What SEO for a real estate website includes",
+  "new": "Which services does SEO for a real estate website include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-stron-nieruchomosci",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony nieruchomości",
+  "new": "Jakie prace obejmuje pozycjonowanie strony nieruchomości?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-nedvizhimosti",
+  "kind": "block",
+  "old": "Что входит в SEO-продвижение сайта недвижимости",
+  "new": "Какие работы входят в SEO-продвижение сайта недвижимости?"
+ },
+ {
+  "lang": "en",
+  "slug": "realtor-website-design",
+  "kind": "block",
+  "old": "What you get with realtor website design",
+  "new": "Which pages and features should a realtor website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-agenta-nieruchomosci",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla agenta nieruchomości",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla agenta nieruchomości?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-rieltora",
+  "kind": "block",
+  "old": "Что входит в создание сайта для риелтора",
+  "new": "Какие разделы и функции нужны сайту для риелтора?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-remodeling-companies",
+  "kind": "block",
+  "old": "What SEO for a remodeling company actually consists of",
+  "new": "Which services does SEO for a remodeling company include?"
+ },
+ {
+  "lang": "en",
+  "slug": "restaurant-seo",
+  "kind": "block",
+  "old": "What you get with restaurant SEO",
+  "new": "Which services does restaurant SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-restauracji",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony restauracji",
+  "new": "Jakie prace obejmuje pozycjonowanie strony restauracji?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-saita-restorana",
+  "kind": "block",
+  "old": "Что входит в SEO-продвижение сайта ресторана",
+  "new": "Какие работы входят в SEO-продвижение сайта ресторана?"
+ },
+ {
+  "lang": "en",
+  "slug": "restaurant-website-design",
+  "kind": "block",
+  "old": "What you get with restaurant website design",
+  "new": "Which pages and features should a restaurant website have?"
+ },
+ {
+  "lang": "ru",
+  "slug": "dizain-saita-restorana",
+  "kind": "block",
+  "old": "Что входит в дизайн сайта ресторана",
+  "new": "Какие разделы и функции нужны сайту ресторана?"
+ },
+ {
+  "lang": "en",
+  "slug": "restoration-seo",
+  "kind": "block",
+  "old": "What you get with SEO for restoration companies",
+  "new": "Which services does SEO for restoration companies include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-osuszania-po-zalaniu",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy osuszania po zalaniu",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy osuszania po zalaniu?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-osusheniya-posle-zatopleniya",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта осушения после затопления",
+  "new": "Какие работы входят в продвижение и раскрутку сайта осушения после затопления?"
+ },
+ {
+  "lang": "en",
+  "slug": "roofing-seo",
+  "kind": "block",
+  "old": "What you get with roofing SEO services",
+  "new": "Which tasks do roofing SEO services include?"
+ },
+ {
+  "lang": "en",
+  "slug": "roofing-website-design",
+  "kind": "block",
+  "old": "What you get with roofing website design",
+  "new": "Which pages and features should a roofing website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "roofing-websites",
+  "kind": "block",
+  "old": "What you get with a website for your roofing company",
+  "new": "Which pages and features should a roofing company website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "saas-seo",
+  "kind": "block",
+  "old": "What you get with SaaS SEO services",
+  "new": "Which tasks do SaaS SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-saas",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony SaaS",
+  "new": "Jakie prace obejmuje pozycjonowanie strony SaaS?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saas",
+  "kind": "block",
+  "old": "Что входит в SEO-продвижение и раскрутку сайта SaaS",
+  "new": "Какие работы входят в SEO-продвижение и раскрутку сайта SaaS?"
+ },
+ {
+  "lang": "en",
+  "slug": "saas-website-design",
+  "kind": "block",
+  "old": "What you get with SaaS website design",
+  "new": "Which pages and features should a SaaS website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-saas",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla firmy SaaS",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy SaaS?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-saas",
+  "kind": "block",
+  "old": "Что входит в создание сайта для SaaS-продукта",
+  "new": "Какие разделы и функции нужны сайту для SaaS-продукта?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-security-companies",
+  "kind": "block",
+  "old": "What SEO for a security company actually consists of",
+  "new": "Which services does SEO for a security company include?"
+ },
+ {
+  "lang": "en",
+  "slug": "senior-living-seo",
+  "kind": "block",
+  "old": "What you get with SEO for senior living",
+  "new": "Which services does SEO for senior living include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-domu-opieki",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony domu opieki",
+  "new": "Jakie prace obejmuje pozycjonowanie strony domu opieki?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-pansionata-dlya-pozhilyh",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта пансионата для пожилых",
+  "new": "Какие работы входят в продвижение и раскрутку сайта пансионата для пожилых?"
+ },
+ {
+  "lang": "en",
+  "slug": "senior-living-website-design",
+  "kind": "block",
+  "old": "What you get with senior living website design",
+  "new": "Which pages and features should a senior living website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-domu-opieki",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową domu opieki",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa domu opieki?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-pansionata-dlya-pozhilyh",
+  "kind": "block",
+  "old": "Что входит в сайт пансионата для пожилых",
+  "new": "Какие разделы и функции нужны сайту пансионата для пожилых?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-consultant",
+  "kind": "block",
+  "old": "What you get when you hire an SEO consultant",
+  "new": "Which tasks does an SEO consultant take on?"
+ },
+ {
+  "lang": "pl",
+  "slug": "freelancer-seo",
+  "kind": "block",
+  "old": "Co dostajecie, zlecając pozycjonowanie freelancerowi SEO",
+  "new": "Jakie prace obejmuje pozycjonowanie u freelancera SEO?"
+ },
+ {
+  "lang": "ru",
+  "slug": "chastnyi-seo-specialist",
+  "kind": "block",
+  "old": "Что вы получаете, когда нанимаете частного SEO-специалиста",
+  "new": "Какие задачи берёт на себя частный SEO-специалист?"
+ },
+ {
+  "lang": "pl",
+  "slug": "konsultacje-seo",
+  "kind": "block",
+  "old": "Co obejmuje konsultacja SEO",
+  "new": "Jakie tematy obejmuje konsultacja SEO?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-konsultaciya",
+  "kind": "block",
+  "old": "Что входит в SEO-консультацию",
+  "new": "Какие вопросы разбираются на SEO-консультации?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-architects",
+  "kind": "block",
+  "old": "What you get with SEO services for architects",
+  "new": "Which tasks do SEO services for architects include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-biura-architektonicznego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony biura architektonicznego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony biura architektonicznego?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-chiropractors",
+  "kind": "block",
+  "old": "What you get with SEO for chiropractors",
+  "new": "Which services does SEO for chiropractors include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-fizjoterapii",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony gabinetu fizjoterapii",
+  "new": "Jakie prace obejmuje pozycjonowanie strony gabinetu fizjoterapii?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-osteopata",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта остеопата",
+  "new": "Какие работы входят в продвижение и раскрутку сайта остеопата?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-contractors",
+  "kind": "block",
+  "old": "What you get with SEO services for contractors",
+  "new": "Which tasks do SEO services for contractors include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-dermatologists",
+  "kind": "block",
+  "old": "What you get with SEO for dermatologists",
+  "new": "Which services does SEO for dermatologists include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-dermatologicznego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony gabinetu dermatologicznego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony gabinetu dermatologicznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-dermatologicheskoy-kliniki",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта дерматологической клиники",
+  "new": "Какие работы входят в продвижение и раскрутку сайта дерматологической клиники?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-doctors",
+  "kind": "block",
+  "old": "What you get with SEO services for doctors",
+  "new": "Which tasks do SEO services for doctors include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-electricians",
+  "kind": "block",
+  "old": "What you get with SEO services for electricians",
+  "new": "Which tasks do SEO services for electricians include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-flooring-companies",
+  "kind": "block",
+  "old": "What you get with SEO for flooring companies",
+  "new": "Which services does SEO for flooring companies include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-montazu-podlog",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy montażu podłóg",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy montażu podłóg?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-ukladki-napolnyh-pokrytiy",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта компании по укладке напольных покрытий",
+  "new": "Какие работы входят в продвижение и раскрутку сайта компании по укладке напольных покрытий?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-hair-transplant-clinics",
+  "kind": "block",
+  "old": "What you get with SEO for a hair transplant clinic",
+  "new": "Which services does SEO for a hair transplant clinic include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kliniki-przeszczepu-wlosow",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony kliniki przeszczepu włosów",
+  "new": "Jakie prace obejmuje pozycjonowanie strony kliniki przeszczepu włosów?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kliniki-peresadki-volos",
+  "kind": "block",
+  "old": "Что входит в продвижение сайта клиники пересадки волос",
+  "new": "Какие работы входят в продвижение сайта клиники пересадки волос?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-home-builders",
+  "kind": "block",
+  "old": "What you get with SEO for home builders",
+  "new": "Which services does SEO for home builders include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-budujacej-domy",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy budującej domy",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy budującej domy?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-home-inspectors",
+  "kind": "block",
+  "old": "What you get with SEO for home inspectors",
+  "new": "Which services does SEO for home inspectors include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-odbiorow-mieszkan",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy odbiorów mieszkań",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy odbiorów mieszkań?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-priemki-kvartir",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта приёмки квартир",
+  "new": "Какие работы входят в продвижение и раскрутку сайта приёмки квартир?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-interior-designers",
+  "kind": "block",
+  "old": "What you get with SEO for interior designers",
+  "new": "Which services does SEO for interior designers include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-projektanta-wnetrz",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony projektanta wnętrz",
+  "new": "Jakie prace obejmuje pozycjonowanie strony projektanta wnętrz?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-dizainera-interera",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта дизайнера интерьера",
+  "new": "Какие работы входят в продвижение и раскрутку сайта дизайнера интерьера?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-it-companies",
+  "kind": "block",
+  "old": "What you get with SEO for IT services",
+  "new": "Which tasks do SEO for IT services include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-law-firms",
+  "kind": "block",
+  "old": "What you get with law firm SEO and legal SEO services",
+  "new": "Which tasks do law firm SEO and legal SEO services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-kancelarii-prawnych",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony kancelarii prawnej",
+  "new": "Jakie prace obejmuje pozycjonowanie strony kancelarii prawnej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-yuridicheskogo-sayta",
+  "kind": "block",
+  "old": "Что входит в продвижение сайта юридической компании",
+  "new": "Какие работы входят в продвижение сайта юридической компании?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-moving-companies",
+  "kind": "block",
+  "old": "What you get with SEO for moving companies",
+  "new": "Which services does SEO for moving companies include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-przeprowadzkowej",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy przeprowadzkowej",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy przeprowadzkowej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-pereezdov",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта переездов и грузоперевозок",
+  "new": "Какие работы входят в продвижение и раскрутку сайта переездов и грузоперевозок?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-orthodontists",
+  "kind": "block",
+  "old": "What SEO for orthodontists includes",
+  "new": "Which services does SEO for orthodontists include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-ortodontycznego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony gabinetu ortodontycznego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony gabinetu ortodontycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-ortodonta",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта ортодонта",
+  "new": "Какие работы входят в продвижение и раскрутку сайта ортодонта?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-painting-contractors",
+  "kind": "block",
+  "old": "What you get with SEO for painting contractors",
+  "new": "Which services does SEO for painting contractors include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-plastic-surgeons",
+  "kind": "block",
+  "old": "What you get with SEO for plastic surgeons",
+  "new": "Which services does SEO for plastic surgeons include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-chirurga-plastycznego",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony chirurga plastycznego",
+  "new": "Jakie prace obejmuje pozycjonowanie strony chirurga plastycznego?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-plasticheskogo-hirurga",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта пластического хирурга",
+  "new": "Какие работы входят в продвижение и раскрутку сайта пластического хирурга?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-plumbers",
+  "kind": "block",
+  "old": "What you get with SEO services for plumbers",
+  "new": "Which tasks do SEO services for plumbers include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-real-estate-developers",
+  "kind": "block",
+  "old": "What you get with SEO for real estate developers",
+  "new": "Which services does SEO for real estate developers include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-dewelopera",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony dewelopera",
+  "new": "Jakie prace obejmuje pozycjonowanie strony dewelopera?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-zastroishchika",
+  "kind": "block",
+  "old": "Что получает застройщик от продвижения и раскрутки сайта",
+  "new": "Какие работы входят в продвижение и раскрутку сайта застройщика?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-realtors",
+  "kind": "block",
+  "old": "What you get with SEO for real estate agents",
+  "new": "Which services does SEO for real estate agents include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agenta-nieruchomosci",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony agenta nieruchomości",
+  "new": "Jakie prace obejmuje pozycjonowanie strony agenta nieruchomości?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-rieltora",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта риелтора",
+  "new": "Какие работы входят в продвижение и раскрутку сайта риелтора?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-recruitment-agencies",
+  "kind": "block",
+  "old": "What you get with SEO for recruitment agencies",
+  "new": "Which services does SEO for recruitment agencies include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agencji-pracy",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony agencji pracy",
+  "new": "Jakie prace obejmuje pozycjonowanie strony agencji pracy?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kadrovogo-agentstva",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта кадрового агентства",
+  "new": "Какие работы входят в продвижение и раскрутку сайта кадрового агентства?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-startups",
+  "kind": "block",
+  "old": "What you get with SEO services for startups",
+  "new": "Which tasks do SEO services for startups include?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-therapists",
+  "kind": "block",
+  "old": "What you get with SEO for therapists",
+  "new": "Which services does SEO for therapists include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-psychologa",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony psychologa",
+  "new": "Jakie prace obejmuje pozycjonowanie strony psychologa?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-psihologa",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта психолога",
+  "new": "Какие работы входят в продвижение и раскрутку сайта психолога?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-tour-operators",
+  "kind": "block",
+  "old": "What you get with SEO for tour operators",
+  "new": "Which services does SEO for tour operators include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-biura-podrozy",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony biura podróży",
+  "new": "Jakie prace obejmuje pozycjonowanie strony biura podróży?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-turoperatora",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта туроператора",
+  "new": "Какие работы входят в продвижение и раскрутку сайта туроператора?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-na-polskiy-rynok",
+  "kind": "block",
+  "old": "Что входит в продвижение сайта на польском рынке",
+  "new": "Какие работы входят в продвижение сайта на польском рынке?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-services-for-small-business",
+  "kind": "block",
+  "old": "What you get with SEO services for small business",
+  "new": "Which tasks do SEO services for small business include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-malej-firmy",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony małej firmy",
+  "new": "Jakie prace obejmuje pozycjonowanie strony małej firmy?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-malogo-biznesa",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта малого бизнеса",
+  "new": "Какие работы входят в продвижение и раскрутку сайта малого бизнеса?"
+ },
+ {
+  "lang": "en",
+  "slug": "small-business-website-design",
+  "kind": "block",
+  "old": "What you get with small business website design",
+  "new": "Which pages and features should a small business website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-malej-firmy",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową dla małej firmy",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla małej firmy?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-malogo-biznesa",
+  "kind": "block",
+  "old": "Что входит в сайт для малого бизнеса",
+  "new": "Какие разделы и функции нужны сайту для малого бизнеса?"
+ },
+ {
+  "lang": "en",
+  "slug": "solar-seo",
+  "kind": "block",
+  "old": "What you get with SEO for solar companies",
+  "new": "Which services does SEO for solar companies include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-fotowoltaicznej",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy fotowoltaicznej",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy fotowoltaicznej?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-solnechnyh-panelei",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта солнечных панелей",
+  "new": "Какие работы входят в продвижение и раскрутку сайта солнечных панелей?"
+ },
+ {
+  "lang": "en",
+  "slug": "spa-website-design",
+  "kind": "block",
+  "old": "What you get with spa website design",
+  "new": "Which pages and features should a spa website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-spa",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla spa",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla spa?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-spa-salona",
+  "kind": "block",
+  "old": "Что входит в сайт СПА-салона",
+  "new": "Какие разделы и функции нужны сайту СПА-салона?"
+ },
+ {
+  "lang": "en",
+  "slug": "speech-therapist-website-design",
+  "kind": "block",
+  "old": "What a speech therapy website build covers",
+  "new": "Which pages and features should a speech therapy website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-logopedy",
+  "kind": "block",
+  "old": "Co obejmuje wykonanie strony dla logopedy",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla logopedy?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-logopeda",
+  "kind": "block",
+  "old": "Что входит в создание сайта для логопеда",
+  "new": "Какие разделы и функции нужны сайту для логопеда?"
+ },
+ {
+  "lang": "en",
+  "slug": "startup-website-design",
+  "kind": "block",
+  "old": "What you get with startup website design",
+  "new": "Which pages and features should a startup website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-tattoo-artists",
+  "kind": "block",
+  "old": "What SEO for a tattoo studio actually consists of",
+  "new": "Which services does SEO for a tattoo studio include?"
+ },
+ {
+  "lang": "en",
+  "slug": "tattoo-website-design",
+  "kind": "block",
+  "old": "What you get with tattoo website design",
+  "new": "Which pages and features should a tattoo website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-tatuazu",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla studia tatuażu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla studia tatuażu?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-tatu-salona",
+  "kind": "block",
+  "old": "Что входит в сайт для тату-салона",
+  "new": "Какие разделы и функции нужны сайту для тату-салона?"
+ },
+ {
+  "lang": "en",
+  "slug": "tree-service-seo",
+  "kind": "block",
+  "old": "What you get with tree service SEO",
+  "new": "Which services does tree service SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-wycinki-drzew",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony firmy wycinki drzew",
+  "new": "Jakie prace obejmuje pozycjonowanie strony firmy wycinki drzew?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-spila-derevev",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта по спилу деревьев",
+  "new": "Какие работы входят в продвижение и раскрутку сайта по спилу деревьев?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-bialystok",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Białymstoku",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Białymstoku?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-bydgoszcz",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Bydgoszczy",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Bydgoszczy?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-czestochowa",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Częstochowie",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Częstochowie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-gdansk",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Gdańsku",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Gdańsku?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-katowice",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową z Katowic",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Katowic?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-krakow",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową z Krakowa",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Krakowa?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-lodz",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Łodzi",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Łodzi?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-lublin",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Lublinie",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Lublinie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-opole",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Opolu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Opolu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-poznan",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Poznaniu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Poznaniu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-radom",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Radomiu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Radomiu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-rzeszow",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową z Rzeszowa",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Rzeszowa?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-szczecin",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Szczecinie",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Szczecinie?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-torun",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową w Toruniu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Toruniu?"
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-wroclaw",
+  "kind": "block",
+  "old": "Co dostajecie ze stroną internetową we Wrocławiu",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy we Wrocławiu?"
+ },
+ {
+  "lang": "en",
+  "slug": "vacation-rental-website-design",
+  "kind": "block",
+  "old": "What you get when I build your vacation rental website",
+  "new": "Which pages and features should a vacation rental website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "veterinary-seo",
+  "kind": "block",
+  "old": "What you get with veterinary SEO services",
+  "new": "Which tasks do veterinary SEO services include?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-veterinarnoy-kliniki",
+  "kind": "block",
+  "old": "Что входит в продвижение ветеринарной клиники",
+  "new": "Какие работы входят в продвижение ветеринарной клиники?"
+ },
+ {
+  "lang": "en",
+  "slug": "veterinary-website-design",
+  "kind": "block",
+  "old": "What you get with veterinary website design",
+  "new": "Which pages and features should a veterinary website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "web-design-cyprus",
+  "kind": "block",
+  "old": "What web design covers on a Cyprus project",
+  "new": "Which web design services can a business in Cyprus order?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saitov-na-kipre",
+  "kind": "block",
+  "old": "Что входит в создание сайта на Кипре",
+  "new": "Какие разделы и функции нужны сайту компании на Кипре?"
+ },
+ {
+  "lang": "en",
+  "slug": "website-design-for-models",
+  "kind": "block",
+  "old": "What you get with model portfolio website design",
+  "new": "Which pages and features should a model portfolio website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-modelki",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla modelki",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla modelki?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-modeli",
+  "kind": "block",
+  "old": "Что входит в создание сайта-портфолио модели",
+  "new": "Какие разделы и функции нужны сайту-портфолио модели?"
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-contractors",
+  "kind": "block",
+  "old": "What you get with a website for your contracting business",
+  "new": "Which pages and features should a contractor website have?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-po-remontu-kvartir",
+  "kind": "block",
+  "old": "Что входит в сайт для компании по ремонту квартир",
+  "new": "Какие разделы и функции нужны сайту для компании по ремонту квартир?"
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-electricians",
+  "kind": "block",
+  "old": "What you get with a website for your electrical business",
+  "new": "Which pages and features should an electrician website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-plumbers",
+  "kind": "block",
+  "old": "What you get with a website for your plumbing business",
+  "new": "Which pages and features should a plumber website have?"
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-psychologists-therapists",
+  "kind": "block",
+  "old": "What you get with therapist website design",
+  "new": "Which pages and features should a therapist website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-psychologow-terapeutow",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla psychologa",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla psychologa?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-psihologov-terapevtov",
+  "kind": "block",
+  "old": "Что входит в сайт для психолога",
+  "new": "Какие разделы и функции нужны сайту для психолога?"
+ },
+ {
+  "lang": "en",
+  "slug": "website-performance-and-code-audit",
+  "kind": "block",
+  "old": "What a website performance audit covers",
+  "new": "Which checks does a website performance audit include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "audyt-wydajnosci-i-kodu",
+  "kind": "block",
+  "old": "Co obejmuje audyt wydajności strony",
+  "new": "Jakie elementy sprawdza audyt wydajności strony?"
+ },
+ {
+  "lang": "ru",
+  "slug": "uskorenie-saita-i-uluchshenie-poiskovoi-vidimosti",
+  "kind": "block",
+  "old": "Что входит в аудит производительности сайта",
+  "new": "Какие проверки входят в аудит производительности сайта?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita",
+  "kind": "block",
+  "old": "Что входит в продвижение сайта",
+  "new": "Какие работы входят в продвижение сайта?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-wedding-planners",
+  "kind": "block",
+  "old": "What SEO for a wedding planner actually consists of",
+  "new": "Which services does SEO for a wedding planner include?"
+ },
+ {
+  "lang": "en",
+  "slug": "winery-seo",
+  "kind": "block",
+  "old": "What you get with winery SEO",
+  "new": "Which services does winery SEO include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-winnicy",
+  "kind": "block",
+  "old": "Co obejmuje pozycjonowanie strony winnicy",
+  "new": "Jakie prace obejmuje pozycjonowanie strony winnicy?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-vinodelni",
+  "kind": "block",
+  "old": "Что входит в продвижение и раскрутку сайта винодельни",
+  "new": "Какие работы входят в продвижение и раскрутку сайта винодельни?"
+ },
+ {
+  "lang": "en",
+  "slug": "winery-website-design",
+  "kind": "block",
+  "old": "What you get with winery website design",
+  "new": "Which pages and features should a winery website have?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-winnicy",
+  "kind": "block",
+  "old": "Co dostajesz ze stroną internetową dla winnicy",
+  "new": "Jakie podstrony i funkcje powinna mieć strona internetowa dla winnicy?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vinodelni",
+  "kind": "block",
+  "old": "Что входит в сайт винодельни",
+  "new": "Какие разделы и функции нужны сайту винодельни?"
+ },
+ {
+  "lang": "en",
+  "slug": "wordpress-development-services",
+  "kind": "block",
+  "old": "What my WordPress development services include",
+  "new": "Which tasks do WordPress development services include?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-na-wordpress",
+  "kind": "block",
+  "old": "Co obejmuje strona na WordPress na zamówienie",
+  "new": "Jakie prace obejmuje wykonanie strony na WordPress na zamówienie?"
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-na-wordpress",
+  "kind": "block",
+  "old": "Что входит в сайт на WordPress под ключ",
+  "new": "Какие работы входят в создание сайта на WordPress под ключ?"
+ },
+ {
+  "lang": "en",
+  "slug": "chatgpt-seo-services",
+  "kind": "item",
+  "old": "What ChatGPT says about you now",
+  "new": "Which answers does ChatGPT give about you now?"
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-w-chatgpt",
+  "kind": "item",
+  "old": "Co ChatGPT mówi o Was teraz",
+  "new": "Jakie odpowiedzi daje dziś ChatGPT o Was?"
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-v-chatgpt",
+  "kind": "item",
+  "old": "Что ChatGPT говорит о вас сейчас",
+  "new": "Какие ответы ChatGPT даёт о вас сейчас?"
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-massage-therapists",
+  "kind": "item",
+  "old": "What may be said and what may not",
+  "new": "Which wording is allowed on a massage website?"
+ },
+ {
+  "lang": "en",
+  "slug": "speech-therapist-website-design",
+  "kind": "item",
+  "old": "What works online and what does not",
+  "new": "Which speech therapy sessions work online?"
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-logopedy",
+  "kind": "item",
+  "old": "Co idzie online, a co nie",
+  "new": "Które zajęcia logopedyczne sprawdzają się online?"
+ }
+]

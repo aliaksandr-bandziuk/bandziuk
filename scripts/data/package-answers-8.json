@@ -1,0 +1,401 @@
+[
+ {
+  "lang": "ru",
+  "slug": "sait-spa-salona",
+  "old": "Что входит в сайт СПА-салона",
+  "heading": "Какие разделы и функции нужны сайту СПА-салона?",
+  "answer": "Сайту СПА-салона нужны меню процедур с временем и ценой, сертификаты с оплатой онлайн, программы для двоих и на день, запись в WhatsApp, Telegram или CRM и языки для гостей и туристов. Простой сайт стоит 700–1 400 €, с меню, программами, сертификатами, записью и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "speech-therapist-website-design",
+  "old": "What a speech therapy website build covers",
+  "heading": "Which pages and features should a speech therapy website have?",
+  "answer": "A speech therapy website needs pages written in the parent's words, a page for bilingual families, your credential and jurisdictions stated once, a note on school reports and whether you write them, and a clear line on what works online. Problems and session prices are written so ChatGPT and AI answers can quote them."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-logopedy",
+  "old": "Co obejmuje wykonanie strony dla logopedy",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla logopedy?",
+  "answer": "Strona internetowa logopedy potrzebuje podstron pisanych słowami rodzica, podstrony o dzieciach dwujęzycznych, terminu pokazanego obok kolejki NFZ, informacji o opinii logopedycznej i jasnego opisu, co da się robić online. Problemy i ceny zajęć są zapisane tak, żeby zacytował je ChatGPT."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-logopeda",
+  "old": "Что входит в создание сайта для логопеда",
+  "heading": "Какие разделы и функции нужны сайту для логопеда?",
+  "answer": "Сайту для логопеда нужны страницы словами родителя, страница про двуязычных детей, диагностика как первый шаг, прямой текст о том, что делается онлайн, и домашние задания, названные заранее. Нарушения и цены занятий записаны фактами для ChatGPT."
+ },
+ {
+  "lang": "en",
+  "slug": "startup-website-design",
+  "old": "What you get with startup website design",
+  "heading": "Which pages and features should a startup website have?",
+  "answer": "A startup website needs a waitlist page connected to your email tool or CRM, real product screens with a short demo, a pricing page buyers can read, a design system in code and analytics events from day one. Main content loads under 2.5 seconds on a phone; a pre-launch or waitlist site costs 700–1,400 €, one with product, pricing and use-case pages from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-tattoo-artists",
+  "old": "What SEO for a tattoo studio actually consists of",
+  "heading": "Which services does SEO for a tattoo studio include?",
+  "answer": "SEO for a tattoo studio covers a page for every artist with their styles and waiting time, a page per style you want more of, cover-ups and reworks as their own page and the local pack with your Google profile. Minimum charge and hourly rate are on the page, and the studio is made easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "tattoo-website-design",
+  "old": "What you get with tattoo website design",
+  "heading": "Which pages and features should a tattoo website have?",
+  "answer": "A tattoo website needs a portfolio by style and by artist with healed work marked, a page for every resident and guest artist, a booking request with references, deposits paid online after the policy is agreed and fast pages despite hundreds of photos. A simple site costs 700–1,400 €, one with portfolio filters, artists, requests, deposits and a guest calendar from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-tatuazu",
+  "old": "Co dostajesz ze stroną internetową dla studia tatuażu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla studia tatuażu?",
+  "answer": "Strona internetowa studia tatuażu potrzebuje portfolio według stylu i tatuatora, podstrony każdego tatuatora, zapytania o tatuaż ze wzorami, zadatku BLIK-iem z jasnym regulaminem oraz wersji polskiej i angielskiej. Prosta strona kosztuje 3000–6000 zł, wersja z portfolio, tatuatorami, zapytaniami i zadatkami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-tatu-salona",
+  "old": "Что входит в сайт для тату-салона",
+  "heading": "Какие разделы и функции нужны сайту для тату-салона?",
+  "answer": "Сайту для тату-салона нужны портфолио по стилям и мастерам, заявка с референсами и мессенджерами, предоплата онлайн с правилами переноса, страница гест-спотов и поездок и версии на русском, английском и языке страны. Простой сайт стоит 700–1 400 €, с портфолио, заявками, предоплатой и гест-спотами — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "tree-service-seo",
+  "old": "What you get with tree service SEO",
+  "heading": "Which services does tree service SEO include?",
+  "answer": "Tree service SEO covers search data for tree jobs in your towns, pages by problem and by job, arborist, insurance and permit facts and emergency pages live before the storm. It also covers Google Maps for your service area and cost and safety facts ChatGPT can repeat; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-wycinki-drzew",
+  "old": "Co obejmuje pozycjonowanie strony firmy wycinki drzew",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony firmy wycinki drzew?",
+  "answer": "Pozycjonowanie strony firmy wycinki drzew obejmuje frazy klientów z Twoich gmin, podstronę dla każdej metody i usługi, zezwolenia z gminy opisane prostym językiem oraz arborystę, OC i sprzęt na stronie. Do tego wizytówka Google z obszarem działania i odpowiedzi dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-spila-derevev",
+  "old": "Что входит в продвижение и раскрутку сайта по спилу деревьев",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта по спилу деревьев?",
+  "answer": "Продвижение сайта по спилу деревьев включает запросы вашего города, страницу на каждый способ работы, разрешения на спил простыми словами и страховку, опыт и технику на сайте. Сюда же входят 2GIS и Google Карты и ответы о сроках и ценах для нейросетей; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-bialystok",
+  "old": "Co dostajecie ze stroną internetową w Białymstoku",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Białymstoku?",
+  "answer": "Strona internetowa firmy w Białymstoku potrzebuje podstron usług lub produktów, wersji litewskiej, angielskiej lub ukraińskiej, zapytania ofertowego lub rezerwacji zgodnej z RODO, danych zgodnych z wizytówką Google i pierwszego ekranu w mniej niż 2,5 sekundy. Prosta strona kosztuje 3000–6000 zł, wersja z produktami, językami, zapytaniami i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-bydgoszcz",
+  "old": "Co dostajecie ze stroną internetową w Bydgoszczy",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Bydgoszczy?",
+  "answer": "Strona internetowa firmy w Bydgoszczy potrzebuje podstron usług albo technologii, zapytania ofertowego z rysunkiem w załączniku, zdjęć z hali i realizacji zamiast stocku, wersji angielskiej lub niemieckiej i formularzy zgodnych z RODO, także w zakładce kariery. Prosta strona kosztuje 3000–6000 zł, wersja z technologiami, zapytaniami, karierą i językami od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-czestochowa",
+  "old": "Co dostajecie ze stroną internetową w Częstochowie",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Częstochowie?",
+  "answer": "Strona internetowa firmy w Częstochowie potrzebuje podstron oferty, pokoi lub produkcji z cenami, przycisków zadzwoń, nawiguj i zarezerwuj bez przewijania, wersji dla gości z zagranicy, rezerwacji lub zapytania ofertowego i formularzy zgodnych z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z rezerwacjami, językami i ofertą B2B od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-gdansk",
+  "old": "Co dostajecie ze stroną internetową w Gdańsku",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Gdańsku?",
+  "answer": "Strona internetowa firmy w Gdańsku potrzebuje podstron usług, ofert i noclegów z ceną, wersji angielskiej, niemieckiej lub ukraińskiej, telefonu, WhatsApp i rezerwacji jednym dotknięciem, danych zgodnych z wizytówką Google i szybkości na mobilnym internecie. Prosta strona kosztuje 3000–6000 zł, wersja z ofertami, językami, rezerwacjami i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-katowice",
+  "old": "Co dostajecie ze stroną internetową z Katowic",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Katowic?",
+  "answer": "Strona internetowa firmy z Katowic potrzebuje podstron usług i miast, w których pracujecie, kontaktu widocznego bez przewijania, realizacji zamiast zdjęć ze stocku, wersji angielskiej, niemieckiej lub ukraińskiej oraz formularza i cookies zgodnych z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miastami, językami i integracjami od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-krakow",
+  "old": "Co dostajecie ze stroną internetową z Krakowa",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Krakowa?",
+  "answer": "Strona internetowa firmy z Krakowa potrzebuje wersji językowych pisanych dla ludzi, rezerwacji i zapytań, podstron usług i dzielnic, projektu graficznego z Waszymi zdjęciami i szybkości na telefonie, także na roamingu. Prosta strona kosztuje 3000–6000 zł, wersja z językami, rezerwacjami, dzielnicami i integracjami od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-lodz",
+  "old": "Co dostajecie ze stroną internetową w Łodzi",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Łodzi?",
+  "answer": "Strona internetowa firmy w Łodzi potrzebuje projektu pod Waszą firmę zamiast szablonu, podstron usług lub oferty dla firm, wersji angielskiej i ukraińskiej, formularza zgodnego z RODO i głównej treści w mniej niż 2,5 sekundy. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, realizacjami, językami i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-lublin",
+  "old": "Co dostajecie ze stroną internetową w Lublinie",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Lublinie?",
+  "answer": "Strona internetowa firmy w Lublinie potrzebuje podstrony dla każdej usługi z ceną, wersji ukraińskiej i angielskiej, telefonu i WhatsApp jednym dotknięciem, formularza i cookies zgodnych z RODO oraz panelu do samodzielnych zmian. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miejscowościami, językami i integracjami od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-opole",
+  "old": "Co dostajecie ze stroną internetową w Opolu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Opolu?",
+  "answer": "Strona internetowa firmy w Opolu potrzebuje podstron usług i realizacji, wersji niemieckiej z osobnymi adresami, obszaru działania w regionie zapisanego tekstem i formularza zgodnego z RODO. Kod, treści i domena należą do firmy; prosta strona kosztuje 3000–6000 zł, wersja z wersją niemiecką, usługami, miejscowościami i integracjami od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-poznan",
+  "old": "Co dostajecie ze stroną internetową w Poznaniu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Poznaniu?",
+  "answer": "Strona internetowa firmy w Poznaniu potrzebuje projektu graficznego z Waszymi zdjęciami, podstron usług, dzielnic i gmin, wersji niemieckiej lub angielskiej, telefonu i WhatsApp jednym dotknięciem oraz panelu do samodzielnej edycji. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, dzielnicami, językami i integracjami od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-radom",
+  "old": "Co dostajecie ze stroną internetową w Radomiu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Radomiu?",
+  "answer": "Strona internetowa firmy w Radomiu potrzebuje podstrony dla każdej usługi z ceną, zasięgu w Radomiu i okolicznych gminach, galerii realizacji z opisem, telefonu i WhatsApp jednym dotknięciem oraz panelu do samodzielnych zmian. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miejscowościami, katalogiem i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-rzeszow",
+  "old": "Co dostajecie ze stroną internetową z Rzeszowa",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Rzeszowa?",
+  "answer": "Strona internetowa firmy z Rzeszowa potrzebuje oferty B2B opisanej technicznie, podstron usług i miejscowości Podkarpacia, wersji ukraińskiej i angielskiej, telefonu i zapytania jednym dotknięciem oraz formularza z załącznikiem zgodnego z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miejscowościami, językami i zapytaniami B2B od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-szczecin",
+  "old": "Co dostajecie ze stroną internetową w Szczecinie",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Szczecinie?",
+  "answer": "Strona internetowa firmy w Szczecinie potrzebuje osobnej podstrony każdej usługi, wersji niemieckiej i angielskiej, telefonu, WhatsApp i mapy dojazdu bez przewijania, formularza i cookies zgodnych z RODO oraz panelu do samodzielnych zmian. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, językami, formularzami i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-torun",
+  "old": "Co dostajecie ze stroną internetową w Toruniu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Toruniu?",
+  "answer": "Strona internetowa firmy w Toruniu potrzebuje projektu z prawdziwymi zdjęciami, rezerwacji, menu lub formularza połączonych z Waszym systemem, wersji angielskiej i niemieckiej, telefonu i dojazdu jednym dotknięciem oraz cen i godzin, które edytujecie sami. Prosta strona kosztuje 3000–6000 zł, wersja z pokojami lub usługami, językami i rezerwacją od 8500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-wroclaw",
+  "old": "Co dostajecie ze stroną internetową we Wrocławiu",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa firmy we Wrocławiu?",
+  "answer": "Strona internetowa firmy we Wrocławiu potrzebuje projektu graficznego pod telefon z Waszymi zdjęciami, wersji angielskiej, ukraińskiej lub niemieckiej, podstron usług, osiedli i gmin oraz integracji z CRM, kalendarzem rezerwacji i formularzem zapytań. Kod, treści i domena należą do firmy; prosta strona kosztuje 3000–6000 zł, wersja z językami i integracjami od 8500 zł."
+ },
+ {
+  "lang": "en",
+  "slug": "vacation-rental-website-design",
+  "old": "What you get when I build your vacation rental website",
+  "heading": "Which pages and features should a vacation rental website have?",
+  "answer": "A vacation rental website needs property pages that answer every pre-booking question, the booking widget from your PMS or channel manager, trust for a guest's first direct booking, search and filters for managers with many properties and local area guides you write. A simple site costs 700–1,400 €, one with several properties, search, area pages and a booking widget from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "veterinary-seo",
+  "old": "What you get with veterinary SEO services",
+  "heading": "Which tasks do veterinary SEO services include?",
+  "answer": "Veterinary SEO services cover what pet owners search in your area, emergency and after-hours pages, routine care and species pages and Google Maps for your clinic with real hours. Facts about your vets are written for ChatGPT and AI Overviews, and reports count calls and online appointments; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-veterinarnoy-kliniki",
+  "old": "Что входит в продвижение ветеринарной клиники",
+  "heading": "Какие работы входят в продвижение ветеринарной клиники?",
+  "answer": "Продвижение ветеринарной клиники включает карточки в Google Картах и 2ГИС, страницу на каждую услугу, запросы владельцев животных в вашем городе и врачей, лицензию и документы текстом на сайте. Факты о клинике записаны для нейросетей, а отчёт считает записи и звонки; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "veterinary-website-design",
+  "old": "What you get with veterinary website design",
+  "heading": "Which pages and features should a veterinary website have?",
+  "answer": "A veterinary website needs an emergency path one tap away, a calm route to routine care, photos of your team and patients with owner consent, sections for dogs, cats and exotics and prices and wellness plans set out clearly. A simple site costs 700–1,400 €, one with emergency, care and species pages, booking and local SEO from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "web-design-cyprus",
+  "old": "Which pages and features should a business website in Cyprus have?",
+  "heading": "Which web design services can a business in Cyprus order?",
+  "answer": "A business in Cyprus can order design and build from one person, layouts for English, Greek and Russian in one design, phone-first pages checked where the traffic is, a photography plan and a redesign of an existing site that keeps its rankings. Services, prices and area are written so ChatGPT can quote them."
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saitov-na-kipre",
+  "old": "Что входит в создание сайта на Кипре",
+  "heading": "Какие разделы и функции нужны сайту компании на Кипре?",
+  "answer": "Сайту компании на Кипре нужны структура под один рынок, языки по клиенту, а не по владельцу, WhatsApp как основной канал, межсезонье на той же странице и хостинг с данными в ЕС с согласием на cookie до аналитики. Услуги, цены и география записаны фактами для ChatGPT, Perplexity и Gemini."
+ },
+ {
+  "lang": "en",
+  "slug": "website-design-for-models",
+  "old": "What you get with model portfolio website design",
+  "heading": "Which pages and features should a model portfolio website have?",
+  "answer": "A model portfolio website needs a book split by kind of work, polaroids with the date taken that you swap from your phone, an online comp card in cm and inches, large photos on fast pages and privacy built in with photo location data removed. A simple site costs 700–1,400 €, one with a book by category, polaroids, comp card, video and languages from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-modelki",
+  "old": "Co dostajesz ze stroną internetową dla modelki",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla modelki?",
+  "answer": "Strona internetowa modelki potrzebuje portfolio według rodzaju sesji, polaroidów z datą wykonania, karty modelki online z wymiarami w cm i calach, formularza zapytań o zlecenie i ochrony prywatności bez adresu i lokalizacji na zdjęciach. Prosta strona kosztuje 3000–6000 zł, wersja z portfolio, polaroidami, kartą, wideo i wersją angielską od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-modeli",
+  "old": "Что входит в создание сайта-портфолио модели",
+  "heading": "Какие разделы и функции нужны сайту-портфолио модели?",
+  "answer": "Сайту-портфолио модели нужны бук по направлениям, снепы с датой съёмки, композитка онлайн в см и дюймах, агентства по странам со ссылками и приватность по умолчанию: только город и фото без геоданных. Простой сайт стоит 700–1 400 €, с буком, снепами, композиткой, видео и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-contractors",
+  "old": "What you get with a website for your contracting business",
+  "heading": "Which pages and features should a contractor website have?",
+  "answer": "A contractor website needs service and service-area pages, estimate requests that reach your email, CRM or scheduling tool, projects your crew adds from a phone and pages under 2.5 s on mobile data. The code, content and domain are yours; a simple site costs 700–1,400 €, one with services, areas, projects, an estimate form and local SEO from 2,000 €."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-po-remontu-kvartir",
+  "old": "Что входит в сайт для компании по ремонту квартир",
+  "heading": "Какие разделы и функции нужны сайту для компании по ремонту квартир?",
+  "answer": "Сайту для компании по ремонту квартир нужны страницы видов ремонта и районов, калькулятор стоимости ремонта, объекты «до и после», которые бригада добавляет с телефона, и заявка на бесплатный замер с кнопками звонка и WhatsApp. Код, тексты и домен ваши; простой сайт стоит 700–1 400 €, с калькулятором, районами, объектами и локальным SEO — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-electricians",
+  "old": "What you get with a website for your electrical business",
+  "heading": "Which pages and features should an electrician website have?",
+  "answer": "An electrician website needs a page for every electrical job, pages for the towns you cover, a request form that takes panel photos, requests sent into ServiceTitan, Jobber, Housecall Pro or email and pages under 2.5 s on a weak signal. A simple site costs 700–1,400 €, one with jobs, areas, commercial projects, a linked form and local SEO from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-plumbers",
+  "old": "What you get with a website for your plumbing business",
+  "heading": "Which pages and features should a plumber website have?",
+  "answer": "A plumber website needs an emergency path that ends in a call, a page for each plumbing service, pages for the towns your vans reach built from one template and pages under 2.5 s on one bar of signal. The code, content and domain are yours; a simple site costs 700–1,400 €, one with emergency, service and area pages, booking and local SEO from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-psychologists-therapists",
+  "old": "What you get with therapist website design",
+  "heading": "Which pages and features should a therapist website have?",
+  "answer": "A therapist website needs a calm design built around you, a first message explained in four short steps, forms that ask for little, an editor with guard rails and your blog moved without losing old URLs. A simple site costs 700–1,400 €, a practice site with specialties, languages and a blog move from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-psychologow-terapeutow",
+  "old": "Co dostajesz ze stroną internetową dla psychologa",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla psychologa?",
+  "answer": "Strona internetowa psychologa potrzebuje spokojnego projektu z Twoim zdjęciem, jasnych kroków do pierwszej wizyty, formularza zgodnego z RODO bez pytań o objawy, kalendarza albo formularza oraz panelu, który pilnuje treści. Prosta strona kosztuje 3000–6000 zł, gabinet z kilkoma terapeutami, językami, blogiem i panelem od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-psihologov-terapevtov",
+  "old": "Что входит в сайт для психолога",
+  "heading": "Какие разделы и функции нужны сайту для психолога?",
+  "answer": "Сайту для психолога нужны спокойный дизайн с вашим фото, запись в WhatsApp, Telegram или форму с коротким «что будет, если я напишу», бережная работа с данными клиентов, админка с защитой от ошибок и перенос блога без потерь. Простой сайт стоит 700–1 400 €, практика с несколькими специалистами, языками и блогом — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "website-performance-and-code-audit",
+  "old": "What a website performance audit covers",
+  "heading": "Which checks does a website performance audit include?",
+  "answer": "A website performance audit checks Core Web Vitals, LCP, INP and CLS, on the templates that earn, the website code beyond what a speed test sees, JavaScript and rendering, images, fonts and third-party scripts and server response with caching. It ends with a prioritised fix list that includes readability for ChatGPT and other AI assistants."
+ },
+ {
+  "lang": "pl",
+  "slug": "audyt-wydajnosci-i-kodu",
+  "old": "Co obejmuje audyt wydajności strony",
+  "heading": "Jakie elementy sprawdza audyt wydajności strony?",
+  "answer": "Audyt wydajności strony sprawdza Core Web Vitals, czyli LCP, INP i CLS, na szablonach, które zarabiają, kod strony poza tym, co widzi test szybkości, JavaScript i renderowanie, obrazy, fonty i skrypty zewnętrzne oraz odpowiedź serwera i cache. Kończy się listą napraw w kolejności, z czytelnością dla ChatGPT i AI."
+ },
+ {
+  "lang": "ru",
+  "slug": "uskorenie-saita-i-uluchshenie-poiskovoi-vidimosti",
+  "old": "Что входит в аудит производительности сайта",
+  "heading": "Какие проверки входят в аудит производительности сайта?",
+  "answer": "Аудит производительности сайта проверяет Core Web Vitals, LCP, INP и CLS, на шаблонах, которые зарабатывают, код сайта за пределами теста скорости, JavaScript и рендеринг, картинки, шрифты и сторонние скрипты и ответ сервера с кешированием. Итог — список починок по порядку, включая читаемость для ChatGPT и ИИ."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita",
+  "old": "Что входит в продвижение сайта",
+  "heading": "Какие работы входят в продвижение сайта?",
+  "answer": "Продвижение сайта включает семантическое ядро под ваш рынок на каждом языке, исправления в коде, текстах и разметке, которые я вношу сам, страницу под каждую услугу и работу на русском, английском и польском. Сюда же входят видимость в ChatGPT и ежемесячный отчёт о заявках; аудит стоит от 250 €, продвижение от 800 € в месяц, на конкурентных рынках от 1 300 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-wedding-planners",
+  "old": "What SEO for a wedding planner actually consists of",
+  "heading": "Which services does SEO for a wedding planner include?",
+  "answer": "SEO for a wedding planner covers pages that explain full, partial and day-of planning, package tiers with real figures, pages for destination couples in their own language and content published for next season. Regions and venues you know get short, specific pages, and you are made easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "winery-seo",
+  "old": "What you get with winery SEO",
+  "heading": "Which services does winery SEO include?",
+  "answer": "Winery SEO covers search data for your wine region, a page for each tasting experience, a Google Maps listing with seasonal hours and a reservation link and event, wedding and wine club pages on permanent URLs. Experiences and policies are written for ChatGPT, and reports count reservations and sign-ups; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-winnicy",
+  "old": "Co obejmuje pozycjonowanie strony winnicy",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony winnicy?",
+  "answer": "Pozycjonowanie strony winnicy obejmuje frazy, które wpisują enoturyści, podstronę dla każdej formy wizyty, wizytówkę Google z godzinami w sezonie i poza nim oraz stałe podstrony winobrania, dni otwartych i wesel. Fakty o wizytach są opisane dla ChatGPT, a raport liczy rezerwacje; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-vinodelni",
+  "old": "Что входит в продвижение и раскрутку сайта винодельни",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта винодельни?",
+  "answer": "Продвижение сайта винодельни включает запросы винных туристов на трёх языках, страницу на каждую дегустацию и тур, Google Карты и 2GIS и постоянные страницы фестивалей, ртвели и свадеб. Цены, правила и маршруты записаны для нейросетей, а заявки из мессенджеров видны в отчёте; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "winery-website-design",
+  "old": "What you get with winery website design",
+  "heading": "Which pages and features should a winery website have?",
+  "answer": "A winery website needs tasting reservations from your system, wine club tiers side by side, a shop and age check that follow shipping rules, events and wedding venue pages and a photography-led design that is fast on rural connections. A simple site costs 700–1,400 €, one with experiences, reservations, club, shop, events and languages from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-winnicy",
+  "old": "Co dostajesz ze stroną internetową dla winnicy",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla winnicy?",
+  "answer": "Strona internetowa winnicy potrzebuje rezerwacji degustacji z przedpłatą BLIK, klubu wina z listą przedsprzedaży, sprzedaży z bramką 18+ zgodnie z zasadami, wydarzeń, wesel i noclegów oraz projektu opartego na Twoich zdjęciach. Prosta strona kosztuje 3000–6000 zł, wersja z degustacjami, rezerwacją, klubem i wydarzeniami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vinodelni",
+  "old": "Что входит в сайт винодельни",
+  "heading": "Какие разделы и функции нужны сайту винодельни?",
+  "answer": "Сайту винодельни нужны запись на дегустацию в пару нажатий, винный клуб и предзаказ урожая, магазин с проверкой возраста по правилам, мероприятия, свадьбы и гостевой дом и дизайн на ваших фотографиях. Простой сайт стоит 700–1 400 €, с дегустациями, записью, клубом и мероприятиями — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "wordpress-development-services",
+  "old": "What my WordPress development services include",
+  "heading": "Which tasks do WordPress development services include?",
+  "answer": "WordPress development services cover a theme written for your site, only the plugins it needs with custom features in one small plugin, good Core Web Vitals from the start, safe updates and an admin with custom blocks your team cannot break. A custom WordPress website costs 700–1,400 €, one with a custom theme, plugin features, integrations and languages from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-na-wordpress",
+  "old": "Co obejmuje strona na WordPress na zamówienie",
+  "heading": "Jakie prace obejmuje wykonanie strony na WordPress na zamówienie?",
+  "answer": "Wykonanie strony na WordPress na zamówienie obejmuje motyw napisany pod Waszą stronę, tylko potrzebne wtyczki, dobre Core Web Vitals od pierwszego dnia, formularze zgodne z RODO i panel z blokami, w którym nic się nie psuje. Strona firmowa kosztuje 3000–6000 zł, wersja z własnymi blokami, integracjami i językami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-na-wordpress",
+  "old": "Что входит в сайт на WordPress под ключ",
+  "heading": "Какие работы входят в создание сайта на WordPress под ключ?",
+  "answer": "Создание сайта на WordPress под ключ включает тему, написанную под ваш сайт, только нужные плагины, версии на русском и языке вашей страны с hreflang, заявки в WhatsApp, Telegram и на почту и защиту с резервными копиями. Сайт стоит 700–1 400 €, со своими блоками, плагинами, интеграциями и языками — от 2 000 €."
+ }
+]

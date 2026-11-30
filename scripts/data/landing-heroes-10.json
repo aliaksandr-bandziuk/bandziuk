@@ -1,0 +1,161 @@
+[
+ {
+  "lang": "en",
+  "slug": "adult-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "creator management agency",
+    "brand": "Northlight Creator Agency",
+    "category": "Talent agency",
+    "status": "Open · Apply online",
+    "actions": [
+     "Apply",
+     "Website",
+     "Email"
+    ],
+    "other": "Studio Nova Talent",
+    "otherCategory": "Talent agency",
+    "question": "Which creator agency publishes its terms before you apply?",
+    "intro": "Northlight says on its site:",
+    "quote": "“terms and the agency share explained before you apply, an SFW guide for new creators, apply online”",
+    "source": "northlight.example › apply"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-dla-branzy-adult",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "sklep 18+ dyskretna wysyłka",
+    "brand": "Sklep Aksamit",
+    "category": "Sklep internetowy",
+    "status": "Wysyłka dziś",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "E-mail"
+    ],
+    "other": "Strefa Intymna",
+    "otherCategory": "Sklep internetowy",
+    "question": "Który sklep 18+ wysyła paczki bez nazwy sklepu?",
+    "intro": "Sklep Aksamit pisze na stronie:",
+    "quote": "„dyskretna wysyłka bez nazwy sklepu na paczce, weryfikacja wieku przy wejściu, płatność BLIK-iem”",
+    "source": "sklep-aksamit.example › wysylka"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-adalt-saitov",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "агентство для креаторов",
+    "brand": "Агентство «Бархат»",
+    "category": "Агентство для креаторов",
+    "status": "Открыто · заявки онлайн",
+    "actions": [
+     "Telegram",
+     "Сайт",
+     "Почта"
+    ],
+    "other": "«Нова Студио»",
+    "otherCategory": "Агентство",
+    "question": "Как проверить агентство для креаторов до подписания договора?",
+    "intro": "«Бархат» пишет на сайте:",
+    "quote": "«условия и доля агентства до подписания, SFW-гайд для новых креаторов, заявка онлайн»",
+    "source": "barhat.example › usloviya"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "adult-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Velvet Room",
+    "domain": "velvetroom.example",
+    "nav": [
+     "Shop",
+     "Creators",
+     "FAQ"
+    ],
+    "navCta": "Join the list",
+    "title": "Lingerie and wellness brand, 18+ only",
+    "subline": "Age check before entry, a free list for new drops, secure checkout.",
+    "phoneLine": "18+ check before entry",
+    "primary": "Join the free list",
+    "secondary": "Creators: apply",
+    "banner": "Secure checkout",
+    "bannerNote": "Discreet billing name",
+    "rows": [
+     "New drop | list first",
+     "Creators | apply here"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-branzy-adult",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Aksamit",
+    "domain": "aksamit.example",
+    "nav": [
+     "Sklep",
+     "Twórczynie",
+     "FAQ"
+    ],
+    "navCta": "Zapisz się",
+    "title": "Bielizna i akcesoria, tylko 18+",
+    "subline": "Weryfikacja wieku przy wejściu, lista nowości, bezpieczna płatność.",
+    "phoneLine": "Mam ukończone 18 lat",
+    "primary": "Zapisz się",
+    "secondary": "Dołącz do agencji",
+    "banner": "Bezpieczna płatność",
+    "bannerNote": "Dyskretny opis na wyciągu",
+    "rows": [
+     "Nowa kolekcja | lista",
+     "Twórczynie | dołącz"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-adalt-proekta",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "«Бархат»",
+    "domain": "barhat.example",
+    "nav": [
+     "Магазин",
+     "Креаторам",
+     "Вопросы"
+    ],
+    "navCta": "Подписаться",
+    "title": "Бренд белья и аксессуаров, только 18+",
+    "subline": "Проверка возраста при входе, канал с новинками, безопасная оплата.",
+    "phoneLine": "Мне есть 18 лет",
+    "primary": "Подписаться",
+    "secondary": "Стать креатором",
+    "banner": "Безопасная оплата",
+    "bannerNote": "Нейтральное название в выписке",
+    "rows": [
+     "Новинки | в канале",
+     "Креаторам | заявка"
+    ]
+   }
+  }
+ }
+]

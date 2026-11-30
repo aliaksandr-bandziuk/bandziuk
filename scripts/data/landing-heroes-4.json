@@ -1,0 +1,1226 @@
+[
+ {
+  "lang": "en",
+  "slug": "construction-company-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Keystone Builders",
+    "domain": "keystonebuilders.example",
+    "nav": [
+     "Services",
+     "Projects",
+     "Areas"
+    ],
+    "navCta": "Get a quote",
+    "title": "Extensions, renovations and new builds",
+    "subline": "Services and areas we cover, projects you add yourself, a quote with photos.",
+    "phoneLine": "Call · WhatsApp",
+    "primary": "Get a quote",
+    "secondary": "Projects",
+    "banner": "Quote with photos",
+    "bannerNote": "Send plans or photos of the site",
+    "rows": [
+     "Home extension | Westfield",
+     "Loft conversion | Riverside"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-budowlanej",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Budmax Kamień",
+    "domain": "budmax-kamien.example",
+    "nav": [
+     "Usługi",
+     "Realizacje",
+     "Obszar"
+    ],
+    "navCta": "Wycena",
+    "title": "Rozbudowy, remonty i domy od podstaw",
+    "subline": "Usługi i miejscowości, realizacje dodawane przez Was, wycena ze zdjęciami.",
+    "phoneLine": "Telefon · WhatsApp",
+    "primary": "Wycena",
+    "secondary": "Realizacje",
+    "banner": "Wycena ze zdjęciami",
+    "bannerNote": "Wyślij rzut lub zdjęcia działki",
+    "rows": [
+     "Rozbudowa domu | Marki",
+     "Poddasze | Ząbki"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stroitelnoi-kompanii",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Стройфирма «Камень»",
+    "domain": "stroy-kamen.example",
+    "nav": [
+     "Услуги",
+     "Объекты",
+     "Районы"
+    ],
+    "navCta": "Расчёт",
+    "title": "Пристройки, ремонт и дома с нуля в Варшаве",
+    "subline": "Услуги и районы, объекты, которые вы добавляете сами, заявка с фото.",
+    "phoneLine": "Звонок · WhatsApp",
+    "primary": "Расчёт",
+    "secondary": "Объекты",
+    "banner": "Заявка с фото",
+    "bannerNote": "Пришлите план или фото участка",
+    "rows": [
+     "Пристройка | Марки",
+     "Мансарда | Зомбки"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "construction-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Ironwood Construction",
+    "domain": "ironwoodbuild.example",
+    "nav": [
+     "Services",
+     "Projects",
+     "About"
+    ],
+    "navCta": "Get a quote",
+    "title": "Commercial and residential construction",
+    "subline": "What we build and where, recent projects, insured with a warranty.",
+    "phoneLine": "Insured · Warranty",
+    "primary": "Get a quote",
+    "secondary": "Recent projects",
+    "banner": "Recent projects",
+    "bannerNote": "Updated every month",
+    "rows": [
+     "Medical office fit-out | 2026",
+     "Custom home | 2026"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "dizain-saita-stroitelnoi-kompanii",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "«Железное дерево»",
+    "domain": "zhelezo-derevo.example",
+    "nav": [
+     "Услуги",
+     "Объекты",
+     "О нас"
+    ],
+    "navCta": "Расчёт",
+    "title": "Коммерческое и жилое строительство в Варшаве",
+    "subline": "Что и где мы строим, свежие объекты, страховка и гарантия.",
+    "phoneLine": "Страховка · Гарантия",
+    "primary": "Рассчитать",
+    "secondary": "Объекты",
+    "banner": "Свежие объекты",
+    "bannerNote": "Обновляем каждый месяц",
+    "rows": [
+     "Офис клиники | 2026",
+     "Частный дом | 2026"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-construction-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "home extension builders near me",
+    "brand": "Keystone Builders",
+    "category": "General contractor",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Request a quote",
+     "Call",
+     "Directions"
+    ],
+    "other": "Summit Contracting",
+    "otherCategory": "General contractor",
+    "question": "Who builds home extensions in my town?",
+    "intro": "Keystone Builders shows projects on its site:",
+    "quote": "“home extensions in Westfield and nearby towns, projects with photos, a quote within a week”",
+    "source": "keystonebuilders.example › extensions"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-budowlanej",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "rozbudowa domu Marki",
+    "brand": "Budmax Kamień",
+    "category": "Firma budowlana",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Wycena",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Bud-Trans",
+    "otherCategory": "Firma budowlana",
+    "question": "Kto robi rozbudowę domu w Markach?",
+    "intro": "Budmax Kamień pokazuje to na stronie:",
+    "quote": "„rozbudowy domów w Markach i okolicy, realizacje ze zdjęciami, wycena w ciągu tygodnia”",
+    "source": "budmax-kamien.example › rozbudowa"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-saita-stroitelnoi-kompanii",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "пристройка к дому Варшава",
+    "brand": "Стройфирма «Камень»",
+    "category": "Строительная компания",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Расчёт",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "«СтройДом»",
+    "otherCategory": "Строительная компания",
+    "question": "Кто под Варшавой делает пристройки к дому?",
+    "intro": "Стройфирма «Камень» пишет на сайте:",
+    "quote": "«пристройки к домам в Варшаве и пригородах, объекты с фото, расчёт за неделю»",
+    "source": "stroy-kamen.example › pristroyki"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "roofing-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Peak Roofing Co.",
+    "domain": "peakroofing.example",
+    "nav": [
+     "Roofing",
+     "Gallery",
+     "Financing"
+    ],
+    "navCta": "Free inspection",
+    "title": "Roof repair and replacement",
+    "subline": "Licensed and insured, before-and-after from above, financing available.",
+    "phoneLine": "Licensed · Insured",
+    "primary": "Free inspection",
+    "secondary": "Gallery",
+    "banner": "Before and after from above",
+    "bannerNote": "Drone photos of every job",
+    "rows": [
+     "Roof replacement | financing",
+     "Storm repair | inspection"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "roofing-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "hail damage roof repair",
+    "brand": "Peak Roofing Co.",
+    "category": "Roofing contractor",
+    "status": "Open · Free inspections",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Top Notch Roofing",
+    "otherCategory": "Roofing contractor",
+    "question": "Who inspects hail damage on a roof this week?",
+    "intro": "Peak Roofing Co. says on its site:",
+    "quote": "“free roof inspection after hail, photos from above, help with the insurance claim”",
+    "source": "peakroofing.example › hail"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "roofing-websites",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Ridgeway Roofing",
+    "domain": "ridgewayroofing.example",
+    "nav": [
+     "Roofs",
+     "Towns",
+     "Reviews"
+    ],
+    "navCta": "Book an inspection",
+    "title": "Roofing in your town, pages per roof type",
+    "subline": "Hail last night? Book an inspection. Requests go straight to your CRM.",
+    "phoneLine": "Hail last night? Book now",
+    "primary": "Book an inspection",
+    "secondary": "Roof types",
+    "banner": "Hail last night?",
+    "bannerNote": "Inspections booked within 48 hours",
+    "rows": [
+     "Shingle roof | inspection",
+     "Metal roof | quote"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "electrician-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "BrightWire Electric",
+    "domain": "brightwire.example",
+    "nav": [
+     "Services",
+     "Panels",
+     "EV chargers"
+    ],
+    "navCta": "Book an estimate",
+    "title": "Licensed residential electricians",
+    "subline": "Power out? Call now. Panel upgrades with before-and-after photos.",
+    "phoneLine": "Power out? Call now",
+    "primary": "Call now",
+    "secondary": "Book an estimate",
+    "banner": "Panel before / after",
+    "bannerNote": "Upgrades with photos",
+    "rows": [
+     "Panel upgrade | estimate",
+     "EV charger | install"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-electricians",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "electrician near me",
+    "brand": "BrightWire Electric",
+    "category": "Electrician",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Volt Pro Electric",
+    "otherCategory": "Electrician",
+    "question": "Who installs EV chargers near me?",
+    "intro": "BrightWire Electric lists it on its site:",
+    "quote": "“EV charger installation by licensed and insured electricians, estimate within 24 hours”",
+    "source": "brightwire.example › ev-chargers"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-electricians",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Spark & Co. Electric",
+    "domain": "sparkco.example",
+    "nav": [
+     "Services",
+     "EV",
+     "Emergency"
+    ],
+    "navCta": "24/7 line",
+    "title": "Electricians with a 24/7 emergency line",
+    "subline": "EV charger installs, send a panel photo, license number shown.",
+    "phoneLine": "24/7 emergency line",
+    "primary": "Call 24/7",
+    "secondary": "Send a photo",
+    "banner": "Send a panel photo",
+    "bannerNote": "Get a price before the visit",
+    "rows": [
+     "EV charger | install",
+     "Panel photo | quote"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "plumbing-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "FlowRight Plumbing",
+    "domain": "flowright.example",
+    "nav": [
+     "Services",
+     "Pricing",
+     "Book"
+    ],
+    "navCta": "Book online",
+    "title": "Plumbing repairs, 24/7",
+    "subline": "Licensed and insured, upfront pricing, book online or call now.",
+    "phoneLine": "Call now · 24/7",
+    "primary": "Call now",
+    "secondary": "Book online",
+    "banner": "Upfront pricing",
+    "bannerNote": "Price agreed before work starts",
+    "rows": [
+     "Leak repair | upfront price",
+     "Water heater | same day"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-plumbers",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "emergency plumber near me",
+    "brand": "FlowRight Plumbing",
+    "category": "Plumber",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Rapid Rooter",
+    "otherCategory": "Plumber",
+    "question": "Is there an emergency plumber with upfront prices nearby?",
+    "intro": "FlowRight Plumbing says on its site:",
+    "quote": "“24/7 emergency plumbing, upfront prices before work starts, licensed and insured”",
+    "source": "flowright.example › emergency"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "website-for-plumbers",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Main Line Plumbing",
+    "domain": "mainlineplumbing.example",
+    "nav": [
+     "Services",
+     "Towns",
+     "Book"
+    ],
+    "navCta": "Book now",
+    "title": "Plumbing services by town",
+    "subline": "Burst pipe? Call now. Book through the software you already use.",
+    "phoneLine": "Burst pipe? Call now",
+    "primary": "Call now",
+    "secondary": "Book now",
+    "banner": "Services and towns",
+    "bannerNote": "A page for each town you cover",
+    "rows": [
+     "Burst pipe | 24/7",
+     "Drain cleaning | today"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-plumbers",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "plumber open 24 hours",
+    "brand": "Main Line Plumbing",
+    "category": "Plumber",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call now",
+     "Website",
+     "Directions"
+    ],
+    "other": "Ace Drain Co.",
+    "otherCategory": "Plumber",
+    "question": "Which plumber nearby fixes burst pipes at night?",
+    "intro": "Main Line Plumbing says on its site:",
+    "quote": "“burst pipe repairs 24 hours a day, reviews that name the job, call now for a time”",
+    "source": "mainlineplumbing.example › burst-pipe"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hvac-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Polar Comfort HVAC",
+    "domain": "polarcomfort.example",
+    "nav": [
+     "Cooling",
+     "Heating",
+     "Plans"
+    ],
+    "navCta": "Book service",
+    "title": "Heating and air conditioning service",
+    "subline": "AC repair today, NATE-certified techs, financing and a comfort plan.",
+    "phoneLine": "AC repair today",
+    "primary": "Book service",
+    "secondary": "Comfort plan",
+    "banner": "Join the comfort plan",
+    "bannerNote": "Two tune-ups a year",
+    "rows": [
+     "AC repair | today",
+     "Furnace tune-up | plan"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hvac-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ac repair near me",
+    "brand": "Polar Comfort HVAC",
+    "category": "HVAC contractor",
+    "status": "Open now · Same day",
+    "actions": [
+     "Book a technician",
+     "Call",
+     "Website"
+    ],
+    "other": "Cool Breeze Air",
+    "otherCategory": "HVAC contractor",
+    "question": "Can someone fix my AC today?",
+    "intro": "Polar Comfort HVAC says on its site:",
+    "quote": "“same-day AC repair by NATE-certified technicians, maintenance plan with two visits a year”",
+    "source": "polarcomfort.example › ac-repair"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hvac-websites",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Northwind Heating & Air",
+    "domain": "northwindhvac.example",
+    "nav": [
+     "Heating",
+     "Cooling",
+     "Plans"
+    ],
+    "navCta": "Book a tune-up",
+    "title": "Heating and cooling with a maintenance plan",
+    "subline": "No heat? Call now. Book a tune-up online and join the plan.",
+    "phoneLine": "No heat? Call now",
+    "primary": "Book a tune-up",
+    "secondary": "Maintenance plan",
+    "banner": "Join the maintenance plan",
+    "bannerNote": "Priority visits for members",
+    "rows": [
+     "Furnace repair | today",
+     "Tune-up | online booking"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "landscaping-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Greenline Landscapes",
+    "domain": "greenline.example",
+    "nav": [
+     "Projects",
+     "Services",
+     "Design"
+    ],
+    "navCta": "Book a consultation",
+    "title": "Landscape design and hardscaping",
+    "subline": "Patio and wall projects, licensed and insured, plan your spring yard.",
+    "phoneLine": "Plan your spring yard",
+    "primary": "Book a consultation",
+    "secondary": "Projects",
+    "banner": "Patio and wall projects",
+    "bannerNote": "Pavers, retaining walls, lighting",
+    "rows": [
+     "Paver patio | design",
+     "Retaining wall | quote"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "landscaping-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "landscaper near me",
+    "brand": "Greenline Landscapes",
+    "category": "Landscaper",
+    "status": "Open · Free estimates",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Evergreen Yard Co.",
+    "otherCategory": "Landscaper",
+    "question": "Who builds paver patios and does weekly lawn care nearby?",
+    "intro": "Greenline Landscapes shows it on its site:",
+    "quote": "“paver patio projects with photos, weekly lawn care plans, free estimate”",
+    "source": "greenline.example › patios"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "lawn-care-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Fairway Lawn Care",
+    "domain": "fairwaylawn.example",
+    "nav": [
+     "Programs",
+     "Pricing",
+     "Account"
+    ],
+    "navCta": "Get a price",
+    "title": "Lawn care programs, priced by address",
+    "subline": "Get a price by address, sign up for a program, autopay with a card on file.",
+    "phoneLine": "Price by address",
+    "primary": "Get a price",
+    "secondary": "Programs",
+    "banner": "Add fall aeration",
+    "bannerNote": "One click to your program",
+    "rows": [
+     "Weekly mowing | by address",
+     "Fall aeration | add-on"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-flooring-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "lvp installation near me",
+    "brand": "Plank & Board Flooring",
+    "category": "Flooring contractor",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Floor Masters",
+    "otherCategory": "Flooring store",
+    "question": "Who refinishes hardwood floors nearby?",
+    "intro": "Plank & Board Flooring says on its site:",
+    "quote": "“hardwood refinishing and LVP installation, free in-home measure, tap to call”",
+    "source": "plankandboard.example › refinishing"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-montazu-podlog",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "cyklinowanie parkietu Wola",
+    "brand": "Parkiety Deska",
+    "category": "Montaż podłóg",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Podłogi Dąb",
+    "otherCategory": "Montaż podłóg",
+    "question": "Kto na Woli układa jodełkę z deski dębowej?",
+    "intro": "Parkiety Deska podają to na stronie:",
+    "quote": "„jodełka z deski dębowej i cyklinowanie parkietu na Woli, cena za m² na stronie”",
+    "source": "parkiety-deska.example › jodelka"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-ukladki-napolnyh-pokrytiy",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "укладка паркета Варшава",
+    "brand": "Паркет «Доска»",
+    "category": "Укладка полов",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«Полы Дуб»",
+    "otherCategory": "Укладка полов",
+    "question": "Сколько стоит укладка паркета за м² в Варшаве?",
+    "intro": "«Доска» пишет на сайте:",
+    "quote": "«укладка паркета и ёлочки из дуба, цена за м² на странице, фото работ»",
+    "source": "parket-doska.example › ceny"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-moving-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "movers austin to denver",
+    "brand": "Lone Star Movers",
+    "category": "Moving company",
+    "status": "Open · Closes 7 p.m.",
+    "actions": [
+     "Free video estimate",
+     "Call",
+     "Website"
+    ],
+    "other": "Rapid Relocation",
+    "otherCategory": "Moving company",
+    "question": "Which movers do Austin to Denver with a video estimate?",
+    "intro": "Lone Star Movers says on its site:",
+    "quote": "“long-distance moves Austin to Denver, free video estimate, USDOT number on the page”",
+    "source": "lonestarmovers.example › austin-denver"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-przeprowadzkowej",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "przeprowadzki Wrocław",
+    "brand": "Przeprowadzki Tur",
+    "category": "Firma przeprowadzkowa",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Wycena",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Trans-Mebel",
+    "otherCategory": "Firma przeprowadzkowa",
+    "question": "Kto we Wrocławiu wyceni przeprowadzkę po zdjęciach?",
+    "intro": "Przeprowadzki Tur piszą na stronie:",
+    "quote": "„wycena przeprowadzki po zdjęciach w jeden dzień, opinie klientów w Google, ubezpieczenie mienia”",
+    "source": "przeprowadzki-tur.example › wycena"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-pereezdov",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "грузоперевозки Варшава",
+    "brand": "Переезды «Тур»",
+    "category": "Грузоперевозки",
+    "status": "Открыто · до 20:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«Мувер»",
+    "otherCategory": "Грузоперевозки",
+    "question": "Кто в Варшаве перевезёт квартиру с упаковкой?",
+    "intro": "«Тур» пишет на сайте:",
+    "quote": "«квартирные переезды по Варшаве с упаковкой, расчёт по фото в WhatsApp, страховка груза»",
+    "source": "pereezdy-tur.example › kvartira"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "junk-removal-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "couch removal near me",
+    "brand": "Haul Away Junk Co.",
+    "category": "Junk removal service",
+    "status": "Open · Booked for today",
+    "actions": [
+     "Text a photo",
+     "Call",
+     "Website"
+    ],
+    "other": "Junk Busters",
+    "otherCategory": "Junk removal service",
+    "question": "How much is a half truck load of junk removal?",
+    "intro": "Haul Away Junk Co. shows the price on its site:",
+    "quote": "“half truck load price on the page, text a photo for a quote, same-day pickup”",
+    "source": "haulaway.example › pricing"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-wywozu-gruzu",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "kontener na gruz Gdańsk",
+    "brand": "Wywóz Gruz-Ex",
+    "category": "Wywóz gruzu",
+    "status": "Otwarte · podstawienie jutro",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Kontenery Bałtyk",
+    "otherCategory": "Wywóz odpadów",
+    "question": "Gdzie zamówić kontener na gruz na jutro rano?",
+    "intro": "Gruz-Ex pisze na stronie:",
+    "quote": "„kontener na gruz podstawimy jutro rano, wycena po zdjęciu, cennik kontenerów na stronie”",
+    "source": "gruz-ex.example › kontenery"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-vyvoza-musora",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "вывоз мусора Варшава",
+    "brand": "Вывоз «Чисто»",
+    "category": "Вывоз мусора",
+    "status": "Открыто · приедем сегодня",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«Контейнер+»",
+    "otherCategory": "Вывоз мусора",
+    "question": "Кто в Варшаве вывезет старый диван сегодня?",
+    "intro": "«Чисто» пишет на сайте:",
+    "quote": "«вывоз мебели и мусора сегодня, расчёт по фото в WhatsApp, грузчики включены»",
+    "source": "vyvoz-chisto.example › mebel"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "pressure-washing-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "ClearJet Pressure Washing",
+    "domain": "clearjet.example",
+    "nav": [
+     "Services",
+     "Gallery",
+     "Quote"
+    ],
+    "navCta": "Get a quote",
+    "title": "House, roof and driveway washing",
+    "subline": "Before and after photos, quotes by square foot.",
+    "phoneLine": "Call · Text",
+    "primary": "Get a quote",
+    "secondary": "Gallery",
+    "banner": "Before · After",
+    "bannerNote": "Driveway, house, roof",
+    "rows": [
+     "Driveway | by sq ft",
+     "House wash | by sq ft"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-mycia-cisnieniowego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Myjemy Jet",
+    "domain": "myjemy-jet.example",
+    "nav": [
+     "Usługi",
+     "Realizacje",
+     "Wycena"
+    ],
+    "navCta": "Wycena",
+    "title": "Mycie kostki, elewacji i dachów",
+    "subline": "Zdjęcia przed i po, wycena za m².",
+    "phoneLine": "Zadzwoń · SMS",
+    "primary": "Wycena",
+    "secondary": "Realizacje",
+    "banner": "Przed · Po",
+    "bannerNote": "Kostka, elewacja, dach",
+    "rows": [
+     "Kostka brukowa | za m²",
+     "Elewacja | za m²"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-moyki-vysokim-davleniem",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Мойка «Струя»",
+    "domain": "moyka-struya.example",
+    "nav": [
+     "Услуги",
+     "Работы",
+     "Расчёт"
+    ],
+    "navCta": "Расчёт",
+    "title": "Мойка фасадов, брусчатки и кровли в Варшаве",
+    "subline": "Фото до и после, расчёт за м².",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Расчёт",
+    "secondary": "Работы",
+    "banner": "До · После",
+    "bannerNote": "Фасад, брусчатка, кровля",
+    "rows": [
+     "Брусчатка | за м²",
+     "Фасад | за м²"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "handyman-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Fix-It Frank",
+    "domain": "fixitfrank.example",
+    "nav": [
+     "Services",
+     "Prices",
+     "Reviews"
+    ],
+    "navCta": "Send a photo",
+    "title": "Home repairs, small jobs done right",
+    "subline": "Send a photo of the job, see prices from per job, insured and reviewed.",
+    "phoneLine": "Call · Text",
+    "primary": "Send a photo",
+    "secondary": "Prices",
+    "banner": "Prices from, per job",
+    "bannerNote": "Shown next to each service",
+    "rows": [
+     "TV mounting | from, per job",
+     "Door repair | from, per job"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-zlotej-raczki",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Złota Rączka Marek",
+    "domain": "zlota-raczka-marek.example",
+    "nav": [
+     "Usługi",
+     "Cennik",
+     "Opinie"
+    ],
+    "navCta": "Wyślij zdjęcie",
+    "title": "Drobne naprawy w domu i mieszkaniu",
+    "subline": "Wyślij zdjęcie usterki, ceny „od” przy usługach, OC i faktura.",
+    "phoneLine": "Zadzwoń · SMS",
+    "primary": "Wyślij zdjęcie",
+    "secondary": "Cennik",
+    "banner": "Ceny „od” przy usługach",
+    "bannerNote": "Widać je przy każdej usłudze",
+    "rows": [
+     "Montaż telewizora | od",
+     "Naprawa drzwi | od"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-mastera-na-chas",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Мастер на час Марек",
+    "domain": "master-marek.example",
+    "nav": [
+     "Услуги",
+     "Цены",
+     "Районы"
+    ],
+    "navCta": "Прислать фото",
+    "title": "Мелкий ремонт в квартире и доме в Варшаве",
+    "subline": "Пришлите фото поломки, цены «от» на работы, выезд по районам.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Прислать фото",
+    "secondary": "Цены",
+    "banner": "Цены «от» на работы",
+    "bannerNote": "Видно у каждой услуги",
+    "rows": [
+     "Повесить телевизор | от",
+     "Ремонт двери | от"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-handyman-services",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "tv mounting handyman near me",
+    "brand": "Fix-It Frank",
+    "category": "Handyman",
+    "status": "Open · Half-day bookings",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Handy Pro Services",
+    "otherCategory": "Handyman",
+    "question": "Which handyman nearby books half a day for several jobs?",
+    "intro": "Fix-It Frank says on his site:",
+    "quote": "“half-day bookings for a list of jobs, radius and minimum stated, a page for each named job”",
+    "source": "fixitfrank.example › half-day"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "home-builder-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Meadowbrook Homes",
+    "domain": "meadowbrookhomes.example",
+    "nav": [
+     "Communities",
+     "Plans",
+     "Move-in ready"
+    ],
+    "navCta": "Schedule a tour",
+    "title": "New homes in three communities",
+    "subline": "Communities, floor plans from 1,850 sq ft and move-in ready homes.",
+    "phoneLine": "Schedule a model tour",
+    "primary": "Schedule a tour",
+    "secondary": "Floor plans",
+    "banner": "Lot 14 — available",
+    "bannerNote": "Move-in ready this spring",
+    "rows": [
+     "The Madison | 4 bed",
+     "The Aspen | 3 bed"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-budujacej-domy",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Domy Łąka",
+    "domain": "domy-laka.example",
+    "nav": [
+     "Projekty",
+     "Realizacje",
+     "Etapy"
+    ],
+    "navCta": "Wycena",
+    "title": "Budowa domów od SSO do pod klucz",
+    "subline": "Wyceń swój projekt: SSO, SSZ, stan deweloperski albo pod klucz.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Wyceń projekt",
+    "secondary": "Realizacje",
+    "banner": "Dom 140 m² w Markach",
+    "bannerNote": "Stan deweloperski",
+    "rows": [
+     "SSO | wycena",
+     "Pod klucz | wycena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stroitelstva-domov",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Дома «Луг»",
+    "domain": "doma-lug.example",
+    "nav": [
+     "Проекты",
+     "Объекты",
+     "Этапы"
+    ],
+    "navCta": "Расчёт",
+    "title": "Строительство домов под Варшавой",
+    "subline": "Рассчитайте свой дом: коробка, черновая отделка или под ключ.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Рассчитать",
+    "secondary": "Объекты",
+    "banner": "Проект «Висла», 142 м²",
+    "bannerNote": "Под ключ",
+    "rows": [
+     "Коробка | расчёт",
+     "Под ключ | расчёт"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-home-builders",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "new homes north of austin",
+    "brand": "Meadowbrook Homes",
+    "category": "Home builder",
+    "status": "Sales office open today",
+    "actions": [
+     "Schedule a tour",
+     "Call",
+     "Website"
+    ],
+    "other": "Hill Country Homes",
+    "otherCategory": "Home builder",
+    "question": "Which builder has 4-bedroom new homes north of Austin?",
+    "intro": "Meadowbrook Homes lists it on its site:",
+    "quote": "“The Madison plan, 4 bedrooms, move-in ready homes north of Austin, sales office open today”",
+    "source": "meadowbrookhomes.example › madison"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-budujacej-domy",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "budowa domu pod klucz Piaseczno",
+    "brand": "Domy Łąka",
+    "category": "Firma budowlana",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Wycena",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Dom-Bud Mazowsze",
+    "otherCategory": "Firma budowlana",
+    "question": "Ile kosztuje stan surowy zamknięty pod Piasecznem?",
+    "intro": "Domy Łąka podają cennik na stronie:",
+    "quote": "„cennik stanu surowego zamkniętego i budowy pod klucz, realizacje z 2026 roku ze zdjęciami”",
+    "source": "domy-laka.example › cennik"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-stroitelstva-domov",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "строительство домов под Варшавой",
+    "brand": "Дома «Луг»",
+    "category": "Строительство домов",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«ДомСтрой»",
+    "otherCategory": "Строительство домов",
+    "question": "Сколько стоит построить дом 160 м² под Варшавой?",
+    "intro": "«Луг» пишет на сайте:",
+    "quote": "«цена за м² обновлена, дом 160 м² в Марках с фото этапов, расчёт по вашему проекту»",
+    "source": "doma-lug.example › ceny"
+   }
+  }
+ }
+]

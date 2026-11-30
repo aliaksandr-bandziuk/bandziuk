@@ -1,0 +1,1312 @@
+[
+ {
+  "lang": "en",
+  "slug": "appliance-repair-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fridge not cooling repair near me",
+    "brand": "CoolFix Appliance Repair",
+    "category": "Appliance repair service",
+    "status": "Open · Same-day slots",
+    "actions": [
+     "Call",
+     "Book",
+     "Website"
+    ],
+    "other": "Home Appliance Pros",
+    "otherCategory": "Appliance repair service",
+    "question": "Can someone fix a fridge that is not cooling today?",
+    "intro": "CoolFix says on its site:",
+    "quote": "“same-day fridge repair, the service call fee shown up front, upload a photo of the model tag”",
+    "source": "coolfix.example › fridge"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-serwisu-agd",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "naprawa pralki Gdańsk",
+    "brand": "Serwis AGD Fix",
+    "category": "Serwis AGD",
+    "status": "Otwarte · dojazd dziś",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "AGD Serwis Bałtyk",
+    "otherCategory": "Serwis AGD",
+    "question": "Ile kosztuje dojazd i diagnoza pralki Bosch?",
+    "intro": "Serwis AGD Fix podaje na stronie:",
+    "quote": "„naprawa pralek Bosch w Gdańsku, koszt dojazdu i diagnozy podany przed wizytą”",
+    "source": "serwis-fix.example › pralki"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-remonta-bytovoy-tehniki",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ремонт стиральных машин Варшава",
+    "brand": "Сервис «Фикс»",
+    "category": "Ремонт бытовой техники",
+    "status": "Открыто · выезд сегодня",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«ТехноМастер»",
+    "otherCategory": "Ремонт техники",
+    "question": "Кто в Варшаве приедет чинить стиральную машину сегодня?",
+    "intro": "Сервис «Фикс» пишет на сайте:",
+    "quote": "«выезд мастера сегодня, пришлите фото шильдика — скажем, есть ли деталь, цена диагностики заранее»",
+    "source": "servis-fix.example › stiralki"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "appliance-repair-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "CoolFix Appliance Repair",
+    "domain": "coolfix.example",
+    "nav": [
+     "Repairs",
+     "Areas",
+     "Book"
+    ],
+    "navCta": "Book a repair",
+    "title": "Fridge, washer and oven repair",
+    "subline": "Send a photo of the model plate, see the towns we cover, same-day slots.",
+    "phoneLine": "Same-day slots",
+    "primary": "Book a repair",
+    "secondary": "Call",
+    "banner": "Photo of the model plate",
+    "bannerNote": "We check the part before we drive",
+    "rows": [
+     "Fridge repair | same day",
+     "Washer repair | same day"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-serwisu-agd",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Serwis AGD Fix",
+    "domain": "serwis-fix.example",
+    "nav": [
+     "Naprawy",
+     "Obszar",
+     "Zgłoszenie"
+    ],
+    "navCta": "Zgłoś usterkę",
+    "title": "Naprawa pralek, lodówek i piekarników",
+    "subline": "Zdjęcie tabliczki znamionowej, obszar dojazdu po miastach, terminy na dziś.",
+    "phoneLine": "Terminy na dziś",
+    "primary": "Zgłoś usterkę",
+    "secondary": "Zadzwoń",
+    "banner": "Zdjęcie tabliczki znamionowej",
+    "bannerNote": "Sprawdzimy część przed dojazdem",
+    "rows": [
+     "Pralka | dziś",
+     "Lodówka | dziś"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-servisa-bytovoy-tehniki",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Сервис «Фикс»",
+    "domain": "servis-fix.example",
+    "nav": [
+     "Ремонт",
+     "География",
+     "Заявка"
+    ],
+    "navCta": "Заявка",
+    "title": "Ремонт стиральных машин, холодильников и плит",
+    "subline": "Фото шильдика, районы Варшавы списком, слоты на сегодня.",
+    "phoneLine": "Слоты на сегодня",
+    "primary": "Оставить заявку",
+    "secondary": "Позвонить",
+    "banner": "Фото шильдика",
+    "bannerNote": "Проверим деталь до выезда",
+    "rows": [
+     "Стиральная машина | сегодня",
+     "Холодильник | сегодня"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "website-development-for-beauty-professionals",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Rosewood Beauty Studio",
+    "domain": "rosewoodbeauty.example",
+    "nav": [
+     "Treatments",
+     "Prices",
+     "Team"
+    ],
+    "navCta": "Book",
+    "title": "Beauty treatments by appointment",
+    "subline": "Book a treatment, see the price list and the team. Open Saturday.",
+    "phoneLine": "Open Saturday",
+    "primary": "Book a treatment",
+    "secondary": "Price list",
+    "banner": "Our team",
+    "bannerNote": "Every specialist, every treatment",
+    "rows": [
+     "Facial | book online",
+     "Brows | book online"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-internetowych-dla-branzy-beauty",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Studio Róża",
+    "domain": "studio-roza.example",
+    "nav": [
+     "Zabiegi",
+     "Cennik",
+     "Zespół"
+    ],
+    "navCta": "Rezerwuj",
+    "title": "Zabiegi kosmetyczne na Mokotowie",
+    "subline": "Zarezerwuj zabieg, zobacz cennik i zespół. Otwarte w sobotę.",
+    "phoneLine": "Otwarte w sobotę",
+    "primary": "Zarezerwuj",
+    "secondary": "Cennik",
+    "banner": "Nasz zespół",
+    "bannerNote": "Każda specjalistka i jej zabiegi",
+    "rows": [
+     "Oczyszczanie | online",
+     "Brwi | online"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saitov-dlya-byuti-uslug",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Студия «Роза»",
+    "domain": "studio-roza-ru.example",
+    "nav": [
+     "Процедуры",
+     "Прайс",
+     "Мастера"
+    ],
+    "navCta": "Записаться",
+    "title": "Бьюти-студия в Варшаве",
+    "subline": "Запись на процедуру, прайс и мастера. Работаем в субботу.",
+    "phoneLine": "Работаем в субботу",
+    "primary": "Записаться",
+    "secondary": "Прайс",
+    "banner": "Наши мастера",
+    "bannerNote": "Каждый мастер и его услуги",
+    "rows": [
+     "Чистка лица | онлайн",
+     "Брови | онлайн"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-carpenters",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fitted wardrobes near me",
+    "brand": "Oak & Grain Joinery",
+    "category": "Carpenter",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Timber Craft Co.",
+    "otherCategory": "Carpenter",
+    "question": "Who builds fitted wardrobes and stairs in my city?",
+    "intro": "Oak & Grain Joinery says on its site:",
+    "quote": "“fitted wardrobes, kitchens, stairs and built-ins, minimum project size stated, photos of every job”",
+    "source": "oakandgrain.example › wardrobes"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "contractor-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Summit Renovations",
+    "domain": "summitreno.example",
+    "nav": [
+     "Services",
+     "Projects",
+     "Reviews"
+    ],
+    "navCta": "Free estimate",
+    "title": "Kitchen, bath and whole-home remodels",
+    "subline": "Licensed and insured, before and after photos, free estimate.",
+    "phoneLine": "Call now",
+    "primary": "Free estimate",
+    "secondary": "Projects",
+    "banner": "Before and after",
+    "bannerNote": "Photos from every job",
+    "rows": [
+     "Kitchen remodel | estimate",
+     "Bathroom remodel | estimate"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-courier-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "same day courier manchester to london",
+    "brand": "Swiftline Couriers",
+    "category": "Courier service",
+    "status": "Open 24 hours",
+    "actions": [
+     "Get a quote",
+     "Call",
+     "Website"
+    ],
+    "other": "Express Route",
+    "otherCategory": "Courier service",
+    "question": "Can someone deliver Manchester to London today by 6 p.m.?",
+    "intro": "Swiftline Couriers publishes it on its site:",
+    "quote": "“same-day Manchester to London, cut-off times published, pallets and documents only”",
+    "source": "swiftline.example › manchester-london"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-drone-service-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "thermal roof inspection drone",
+    "brand": "SkyScan Drones",
+    "category": "Drone service",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "AeroView Surveys",
+    "otherCategory": "Aerial survey",
+    "question": "Who does a thermal drone inspection of a flat roof?",
+    "intro": "SkyScan Drones says on its site:",
+    "quote": "“thermal roof inspections, orthophotos and volume reports, permissions handled for restricted sites”",
+    "source": "skyscan.example › thermal-roof"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-uslug-dronowych",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "inspekcja termowizyjna dachu dron",
+    "brand": "SkyScan Drony",
+    "category": "Usługi dronowe",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Aero-Pomiar",
+    "otherCategory": "Usługi dronowe",
+    "question": "Kto zrobi ortofotomapę i obliczy kubatury hałdy?",
+    "intro": "SkyScan Drony pisze na stronie:",
+    "quote": "„ortofotomapa i kubatury, inspekcja termowizyjna dachu, pozwolenia na trudne obiekty”",
+    "source": "skyscan-drony.example › ortofotomapa"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kompanii-uslug-dronov",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "термография кровли дроном",
+    "brand": "«СкайСкан»",
+    "category": "Услуги дронов",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Сайт",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "«АэроСъёмка»",
+    "otherCategory": "Аэросъёмка",
+    "question": "Кто сделает тепловизионную съёмку кровли с дрона?",
+    "intro": "«СкайСкан» пишет на сайте:",
+    "quote": "«термография кровли, ортофотоплан и расчёт объёмов, разрешения на сложные объекты»",
+    "source": "skyscan-ru.example › termografiya"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "ecommerce-web-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Linen & Loom",
+    "domain": "linenandloom.example",
+    "nav": [
+     "Women",
+     "Men",
+     "Home"
+    ],
+    "navCta": "Cart (2)",
+    "title": "Linen clothing, made in small batches",
+    "subline": "Size and fit guide, delivery and returns, secure checkout.",
+    "phoneLine": "Free returns in 30 days",
+    "primary": "Add to cart",
+    "secondary": "Size and fit",
+    "banner": "Delivery and returns",
+    "bannerNote": "Free returns within 30 days",
+    "rows": [
+     "Linen shirt | in stock",
+     "Wide trousers | 2 sizes left"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-sklepu-internetowego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Len i Krosno",
+    "domain": "len-i-krosno.example",
+    "nav": [
+     "Damskie",
+     "Męskie",
+     "Dom"
+    ],
+    "navCta": "Koszyk (2)",
+    "title": "Ubrania z lnu szyte w małych seriach",
+    "subline": "Tabela rozmiarów, dostawa i zwroty, płatność BLIK-iem.",
+    "phoneLine": "Zapłać BLIK-iem",
+    "primary": "Dodaj do koszyka",
+    "secondary": "Rozmiary",
+    "banner": "Dostawa i zwroty",
+    "bannerNote": "Zwrot w 30 dni",
+    "rows": [
+     "Koszula lniana | dostępna",
+     "Spodnie | ostatnie 2 rozmiary"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "razrabotka-internet-magazina",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "«Лён и станок»",
+    "domain": "len-i-stanok.example",
+    "nav": [
+     "Женское",
+     "Мужское",
+     "Дом"
+    ],
+    "navCta": "Корзина (2)",
+    "title": "Одежда из льна небольшими партиями",
+    "subline": "Таблица размеров, доставка и возврат, оплата картой.",
+    "phoneLine": "Оплата картой",
+    "primary": "В корзину",
+    "secondary": "Размеры",
+    "banner": "Доставка и возврат",
+    "bannerNote": "Возврат в течение 30 дней",
+    "rows": [
+     "Льняная рубашка | в наличии",
+     "Брюки | 2 размера"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-furniture-stores",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "left facing sectional sofa in stock",
+    "brand": "Hearth & Home Furniture",
+    "category": "Furniture store",
+    "status": "Open · Closes 8 p.m.",
+    "actions": [
+     "Directions",
+     "Call",
+     "Website"
+    ],
+    "other": "Living Space Outlet",
+    "otherCategory": "Furniture store",
+    "question": "Which store has a left-facing sectional that fits a narrow doorway?",
+    "intro": "Hearth & Home lists it on its site:",
+    "quote": "“sectional widths and doorway clearance on every product page, in-stock items and lead times shown”",
+    "source": "hearthandhome.example › sectionals"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "healthcare-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "cardiologist near me accepting new patients",
+    "brand": "Riverbend Health",
+    "category": "Medical group",
+    "status": "Open · Until 9 p.m.",
+    "actions": [
+     "Book online",
+     "Call",
+     "Directions"
+    ],
+    "other": "Lakeside Medical Group",
+    "otherCategory": "Medical group",
+    "question": "Is there a cardiologist accepting new patients open late today?",
+    "intro": "Riverbend Health says on its site:",
+    "quote": "“cardiologists accepting new patients, open today until 9 p.m., book online”",
+    "source": "riverbendhealth.example › cardiology"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "jewelry-store-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "lab grown engagement rings",
+    "brand": "Aurelia Jewelers",
+    "category": "Jewelry store",
+    "status": "Open · Closes 7 p.m.",
+    "actions": [
+     "Directions",
+     "Call",
+     "Website"
+    ],
+    "other": "Diamond District Co.",
+    "otherCategory": "Jewelry store",
+    "question": "Where can I see lab-grown engagement rings in person nearby?",
+    "intro": "Aurelia Jewelers says on its site:",
+    "quote": "“lab-grown engagement rings in store, 14k gold hoops, ring resizing while you wait”",
+    "source": "aurelia.example › lab-grown"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-sklepu-jubilerskiego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "obrączki ślubne Kraków",
+    "brand": "Jubiler Aurelia",
+    "category": "Jubiler",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Trasa",
+     "Zadzwoń",
+     "Witryna"
+    ],
+    "other": "Złotnik Rynek",
+    "otherCategory": "Jubiler",
+    "question": "Gdzie w Krakowie obrączki z grawerem na wymiar?",
+    "intro": "Jubiler Aurelia pisze na stronie:",
+    "quote": "„obrączki ślubne na wymiar z grawerem, złoto próby 585, przymiarka w salonie”",
+    "source": "jubiler-aurelia.example › obraczki"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-yuvelirnogo-magazina",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "обручальные кольца Варшава",
+    "brand": "Ювелир «Аурелия»",
+    "category": "Ювелирный магазин",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "WhatsApp",
+     "Маршрут",
+     "Сайт"
+    ],
+    "other": "«Золотой ряд»",
+    "otherCategory": "Ювелирный магазин",
+    "question": "Где в Варшаве заказать обручальные кольца с гравировкой?",
+    "intro": "«Аурелия» пишет на сайте:",
+    "quote": "«обручальные кольца на заказ с гравировкой, золото 585, примерка в салоне»",
+    "source": "aurelia-ru.example › kolca"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-land-surveyors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "boundary survey before fence",
+    "brand": "TrueLine Surveying",
+    "category": "Land surveyor",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Benchmark Surveys",
+    "otherCategory": "Land surveyor",
+    "question": "How long does a boundary survey take before building a fence?",
+    "intro": "TrueLine Surveying says on its site:",
+    "quote": "“boundary surveys before a fence, ALTA surveys for closings, topographic surveys for permits, turnaround in working days”",
+    "source": "trueline.example › boundary"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-geodety",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "mapa do celów projektowych",
+    "brand": "Geodeta Linia",
+    "category": "Geodeta",
+    "status": "Otwarte · do 16:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Geo-Pomiar",
+    "otherCategory": "Usługi geodezyjne",
+    "question": "Ile czeka się na mapę do celów projektowych?",
+    "intro": "Geodeta Linia podaje na stronie:",
+    "quote": "„mapa do celów projektowych, tyczenie przed budową i inwentaryzacja powykonawcza, termin w dniach roboczych”",
+    "source": "geodeta-linia.example › mapa"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-geodezicheskoy-kompanii",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "топосъёмка для проектирования",
+    "brand": "Геодезия «Линия»",
+    "category": "Геодезическая компания",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Сайт",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "«ГеоПлан»",
+    "otherCategory": "Геодезия",
+    "question": "Сколько делают топосъёмку для проектирования дома?",
+    "intro": "«Линия» пишет на сайте:",
+    "quote": "«топосъёмка для проектирования, вынос границ перед забором, исполнительная съёмка, сроки в рабочих днях»",
+    "source": "geo-liniya.example › toposyemka"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "website-design-for-land-surveyors",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "TrueLine Surveying",
+    "domain": "trueline.example",
+    "nav": [
+     "Surveys",
+     "Samples",
+     "Contractors"
+    ],
+    "navCta": "Request a survey",
+    "title": "Land surveys with clear turnaround",
+    "subline": "Parcel number in the first field, sample deliverables, turnaround in working days.",
+    "phoneLine": "Contractor entrance",
+    "primary": "Request a survey",
+    "secondary": "Samples",
+    "banner": "Sample deliverables",
+    "bannerNote": "What you receive, not tripods",
+    "rows": [
+     "Boundary survey | date stated",
+     "Topographic survey | date stated"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-geodety",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Geodeta Linia",
+    "domain": "geodeta-linia.example",
+    "nav": [
+     "Usługi",
+     "Przykłady",
+     "Wykonawcy"
+    ],
+    "navCta": "Zamów pomiar",
+    "title": "Usługi geodezyjne z jasnym terminem",
+    "subline": "Numer działki w pierwszym polu, przykładowe operaty, termin w dniach roboczych.",
+    "phoneLine": "Wejście dla wykonawców",
+    "primary": "Zamów pomiar",
+    "secondary": "Przykłady",
+    "banner": "Przykładowe operaty",
+    "bannerNote": "Co dostajesz, a nie statyw",
+    "rows": [
+     "Mapa do celów projektowych | termin",
+     "Tyczenie | termin"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-geodezicheskoy-kompanii",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Геодезия «Линия»",
+    "domain": "geo-liniya.example",
+    "nav": [
+     "Услуги",
+     "Образцы",
+     "Прорабам"
+    ],
+    "navCta": "Заказать",
+    "title": "Геодезические работы с понятным сроком",
+    "subline": "Номер участка в первом поле, образцы документов, срок в рабочих днях.",
+    "phoneLine": "Отдельный вход для прорабов",
+    "primary": "Заказать съёмку",
+    "secondary": "Образцы",
+    "banner": "Образцы документов",
+    "bannerNote": "Что вы получите, а не штатив",
+    "rows": [
+     "Топосъёмка | срок указан",
+     "Вынос границ | срок указан"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-contractors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "roofing contractor near me",
+    "brand": "Summit Renovations",
+    "category": "General contractor",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Call now",
+     "Website",
+     "Directions"
+    ],
+    "other": "Pro Build Services",
+    "otherCategory": "Contractor",
+    "question": "Which contractor nearby has reviews from real jobs?",
+    "intro": "Summit Renovations shows them on its site:",
+    "quote": "“reviews from real jobs that name the project, the service area mapped, call for an estimate”",
+    "source": "summitreno.example › reviews"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-dentists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "dentist open today",
+    "brand": "Bright Smile Dental",
+    "category": "Dentist",
+    "status": "Open today · until 7 p.m.",
+    "actions": [
+     "Book online",
+     "Call",
+     "Directions"
+    ],
+    "other": "Oak Street Dental",
+    "otherCategory": "Dentist",
+    "question": "Is there an emergency dental service open today nearby?",
+    "intro": "Bright Smile Dental says on its site:",
+    "quote": "“emergency dental service today, reviews from patients, book online”",
+    "source": "brightsmile.example › today"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-small-business",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "bike repair shop open now",
+    "brand": "Spoke & Chain Bikes",
+    "category": "Bicycle repair shop",
+    "status": "Open now · Closes 6 p.m.",
+    "actions": [
+     "Directions",
+     "Call",
+     "Website"
+    ],
+    "other": "City Cycle Works",
+    "otherCategory": "Bicycle shop",
+    "question": "Which bike shop nearby does same-day tune-ups?",
+    "intro": "Spoke & Chain says on its site:",
+    "quote": "“same-day tune-ups, reviews that name the repair, open until 6 p.m.”",
+    "source": "spokeandchain.example › tune-up"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-pharmacies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "pharmacy open now near me",
+    "brand": "Corner Care Pharmacy",
+    "category": "Pharmacy",
+    "status": "Open · Until 10 p.m.",
+    "actions": [
+     "Directions",
+     "Call",
+     "Website"
+    ],
+    "other": "Main Street Drug",
+    "otherCategory": "Pharmacy",
+    "question": "Which pharmacy nearby is on duty tonight?",
+    "intro": "Corner Care Pharmacy lists it on its site:",
+    "quote": "“night and duty hours this week, location and opening hours kept up to date”",
+    "source": "cornercare.example › hours"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-phone-repair-shops",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "iphone 14 screen replacement",
+    "brand": "FixPoint Phone Repair",
+    "category": "Phone repair shop",
+    "status": "Open · Closes 7 p.m.",
+    "actions": [
+     "Directions",
+     "Call",
+     "Website"
+    ],
+    "other": "Gadget Rescue",
+    "otherCategory": "Phone repair shop",
+    "question": "How much is an iPhone 14 screen replacement and how long does it take?",
+    "intro": "FixPoint shows it on its site:",
+    "quote": "“iPhone 14 screen: price and time on the model page, part in stock today, done while you wait”",
+    "source": "fixpoint.example › iphone-14"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-serwisu-gsm",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wymiana szybki iPhone 14 Warszawa",
+    "brand": "Serwis GSM Punkt",
+    "category": "Serwis telefonów",
+    "status": "Otwarte · do 19:00",
+    "actions": [
+     "Trasa",
+     "Zadzwoń",
+     "Witryna"
+    ],
+    "other": "Mobil-Fix",
+    "otherCategory": "Serwis telefonów",
+    "question": "Ile kosztuje wymiana szybki w iPhonie 14?",
+    "intro": "Serwis Punkt podaje na stronie:",
+    "quote": "„wymiana szybki w iPhonie 14: cena i czas przy modelu, część dostępna dziś, laptopy na osobnej stronie”",
+    "source": "gsm-punkt.example › iphone-14"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-servisa-remonta-telefonov",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "замена экрана iPhone 14 Варшава",
+    "brand": "Сервис «Точка»",
+    "category": "Ремонт телефонов",
+    "status": "Открыто · до 19:00",
+    "actions": [
+     "Маршрут",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«МобиФикс»",
+    "otherCategory": "Ремонт телефонов",
+    "question": "Сколько стоит замена экрана iPhone 14?",
+    "intro": "Сервис «Точка» пишет на сайте:",
+    "quote": "«замена экрана iPhone 14: цена и срок на странице модели, деталь есть сегодня»",
+    "source": "servis-tochka.example › iphone-14"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "phone-repair-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "FixPoint Phone Repair",
+    "domain": "fixpoint.example",
+    "nav": [
+     "Phones",
+     "Laptops",
+     "Visit"
+    ],
+    "navCta": "Get a price",
+    "title": "Phone and laptop repair while you wait",
+    "subline": "The price for your exact model, the part in stock today, which floor and entrance.",
+    "phoneLine": "Repair while you wait",
+    "primary": "Get a price",
+    "secondary": "Visit us",
+    "banner": "Part in stock today",
+    "bannerNote": "Check by model",
+    "rows": [
+     "iPhone 14 screen | in stock",
+     "Battery | in stock"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-serwisu-gsm",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Serwis GSM Punkt",
+    "domain": "gsm-punkt.example",
+    "nav": [
+     "Telefony",
+     "Laptopy",
+     "Dojazd"
+    ],
+    "navCta": "Sprawdź cenę",
+    "title": "Naprawa telefonów i laptopów od ręki",
+    "subline": "Cena dla twojego modelu, część na miejscu dziś, piętro i wejście.",
+    "phoneLine": "Naprawa od ręki",
+    "primary": "Sprawdź cenę",
+    "secondary": "Dojazd",
+    "banner": "Część na miejscu dziś",
+    "bannerNote": "Sprawdź po modelu",
+    "rows": [
+     "Szybka iPhone 14 | dostępna",
+     "Bateria | dostępna"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-servisa-remonta-telefonov",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Сервис «Точка»",
+    "domain": "servis-tochka.example",
+    "nav": [
+     "Телефоны",
+     "Ноутбуки",
+     "Как найти"
+    ],
+    "navCta": "Узнать цену",
+    "title": "Ремонт телефонов и ноутбуков при вас",
+    "subline": "Цена вашей модели, запчасть есть сегодня, этаж и вход.",
+    "phoneLine": "Ремонт при вас",
+    "primary": "Узнать цену",
+    "secondary": "Как найти",
+    "banner": "Запчасть есть сегодня",
+    "bannerNote": "Проверьте по модели",
+    "rows": [
+     "Экран iPhone 14 | в наличии",
+     "Батарея | в наличии"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-physiotherapists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "sciatica physio near me",
+    "brand": "Motion Physio Clinic",
+    "category": "Physical therapist",
+    "status": "Open · Closes 8 p.m.",
+    "actions": [
+     "Book",
+     "Call",
+     "Directions"
+    ],
+    "other": "Active Recovery Physio",
+    "otherCategory": "Physical therapist",
+    "question": "Is there a physio for post-op knee rehab without a referral?",
+    "intro": "Motion Physio Clinic says on its site:",
+    "quote": "“post-op knee rehab programs by week, sciatica treatment, direct access with no referral”",
+    "source": "motionphysio.example › knee-rehab"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "property-developer-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Harborview Residences",
+    "domain": "harborviewres.example",
+    "nav": [
+     "Units",
+     "Location",
+     "Payments"
+    ],
+    "navCta": "Reserve",
+    "title": "Apartments by the waterfront",
+    "subline": "Building B, floor 7. Completion Q3 2027, payment schedule online.",
+    "phoneLine": "Completion Q3 2027",
+    "primary": "Reserve this unit",
+    "secondary": "Payment schedule",
+    "banner": "Building B, floor 7",
+    "bannerNote": "2-bed, 78 m², balcony",
+    "rows": [
+     "B-704 | 2 bed",
+     "B-712 | 3 bed"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-dewelopera",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Osiedle Przystań",
+    "domain": "osiedle-przystan.example",
+    "nav": [
+     "Mieszkania",
+     "Lokalizacja",
+     "Płatności"
+    ],
+    "navCta": "Rezerwuj",
+    "title": "Mieszkania przy bulwarach",
+    "subline": "Budynek B, 7 piętro. Odbiór III kw. 2027, harmonogram płatności.",
+    "phoneLine": "Odbiór III kw. 2027",
+    "primary": "Zarezerwuj",
+    "secondary": "Harmonogram",
+    "banner": "Budynek B, 7 piętro",
+    "bannerNote": "3 pokoje, balkon",
+    "rows": [
+     "B-704 | 3 pokoje",
+     "B-712 | 2 pokoje"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-zastroishchika",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "ЖК «Пристань»",
+    "domain": "zhk-pristan.example",
+    "nav": [
+     "Квартиры",
+     "Расположение",
+     "Оплата"
+    ],
+    "navCta": "Забронировать",
+    "title": "Квартиры у набережной в Варшаве",
+    "subline": "Корпус Б, 7 этаж. Сдача III кв. 2027, график платежей.",
+    "phoneLine": "Сдача III кв. 2027",
+    "primary": "Забронировать",
+    "secondary": "График платежей",
+    "banner": "Корпус Б, 7 этаж",
+    "bannerNote": "3 комнаты, балкон",
+    "rows": [
+     "Б-704 | 3 комнаты",
+     "Б-712 | 2 комнаты"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "real-estate-agency-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Coastline Estates",
+    "domain": "coastlineestates.example",
+    "nav": [
+     "Buy",
+     "Rent",
+     "Sell"
+    ],
+    "navCta": "Book a viewing",
+    "title": "Homes for sale and rent by the coast",
+    "subline": "3 bedrooms with sea view, add to your shortlist, book a viewing.",
+    "phoneLine": "Price on request",
+    "primary": "Book a viewing",
+    "secondary": "Shortlist",
+    "banner": "3 bedrooms, sea view",
+    "bannerNote": "Add to your shortlist",
+    "rows": [
+     "3-bed villa | sea view",
+     "2-bed apartment | city"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-agencji-nieruchomosci",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Agencja Brzeg",
+    "domain": "agencja-brzeg.example",
+    "nav": [
+     "Kupno",
+     "Wynajem",
+     "Sprzedaż"
+    ],
+    "navCta": "Prezentacja",
+    "title": "Mieszkania i domy na sprzedaż i wynajem",
+    "subline": "3 pokoje z balkonem, dodaj do schowka, zamów prezentację.",
+    "phoneLine": "Cena na zapytanie",
+    "primary": "Umów oglądanie",
+    "secondary": "Schowek",
+    "banner": "3 pokoje, balkon",
+    "bannerNote": "Dodaj do schowka",
+    "rows": [
+     "3 pokoje | Mokotów",
+     "2 pokoje | Wola"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-agentstva-nedvizhimosti",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Агентство «Берег»",
+    "domain": "agentstvo-bereg.example",
+    "nav": [
+     "Купить",
+     "Снять",
+     "Продать"
+    ],
+    "navCta": "Просмотр",
+    "title": "Квартиры и дома в Варшаве на продажу и в аренду",
+    "subline": "3 комнаты с балконом, добавить в подборку, записаться на просмотр.",
+    "phoneLine": "Цена по запросу",
+    "primary": "Записаться",
+    "secondary": "В подборку",
+    "banner": "3 комнаты, балкон",
+    "bannerNote": "Добавить в подборку",
+    "rows": [
+     "3 комнаты | Мокотув",
+     "2 комнаты | Воля"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-remodeling-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "kitchen remodel cost",
+    "brand": "Summit Renovations",
+    "category": "Remodeler",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Modern Home Remodel",
+    "otherCategory": "Remodeler",
+    "question": "How much does a kitchen remodel cost and how long does it take?",
+    "intro": "Summit Renovations answers it on its site:",
+    "quote": "“kitchen and bathroom remodel cost pages, duration and disruption explained, no platform lead fees”",
+    "source": "summitreno.example › kitchen-cost"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "restoration-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "water damage restoration near me",
+    "brand": "DryPro Restoration",
+    "category": "Water damage restoration",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Rapid Dry Services",
+    "otherCategory": "Restoration service",
+    "question": "Who helps with an insurance claim after water damage?",
+    "intro": "DryPro Restoration says on its site:",
+    "quote": "“24/7 emergency line, IICRC-certified crew, help with the insurance claim”",
+    "source": "drypro.example › water-damage"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-osuszania-po-zalaniu",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "osuszanie po zalaniu Warszawa",
+    "brand": "Osuszanie DryPro",
+    "category": "Osuszanie budynków",
+    "status": "Otwarte całą dobę",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Suchy Dom",
+    "otherCategory": "Osuszanie budynków",
+    "question": "Kto przygotuje dokumenty do szkody po zalaniu?",
+    "intro": "DryPro pisze na stronie:",
+    "quote": "„osuszanie po zalaniu z dojazdem całą dobę, pomiary wilgotności i dokumenty do zgłoszenia szkody”",
+    "source": "osuszanie-drypro.example › zalanie"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-osusheniya-posle-zatopleniya",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "осушение после затопления Варшава",
+    "brand": "Осушение «Сухо»",
+    "category": "Осушение помещений",
+    "status": "Открыто круглосуточно",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«СухойДом»",
+    "otherCategory": "Осушение помещений",
+    "question": "Затопили соседи сверху — кто приедет осушать в Варшаве?",
+    "intro": "«Сухо» объясняет на сайте:",
+    "quote": "«выезд круглосуточно, замер влажности и фото для страховой, пришлите фото в WhatsApp»",
+    "source": "osushenie-suho.example › zatopili"
+   }
+  }
+ }
+]

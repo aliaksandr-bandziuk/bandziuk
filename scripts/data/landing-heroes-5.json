@@ -1,0 +1,1528 @@
+[
+ {
+  "lang": "en",
+  "slug": "accounting-firm-website",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Ledgerline CPAs",
+    "domain": "ledgerline.example",
+    "nav": [
+     "Who we serve",
+     "Fees",
+     "Portal"
+    ],
+    "navCta": "Book a call",
+    "title": "Accounting and tax for small businesses",
+    "subline": "Who we work with, fixed fees and a secure way to send documents.",
+    "phoneLine": "Book a call",
+    "primary": "Book a call",
+    "secondary": "Send documents",
+    "banner": "Fees",
+    "bannerNote": "Fixed monthly, agreed in advance",
+    "rows": [
+     "Bookkeeping | monthly fee",
+     "Tax return | fixed fee"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-biura-rachunkowego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Biuro Rachunkowe Bilans",
+    "domain": "biuro-bilans.example",
+    "nav": [
+     "Dla kogo",
+     "Cennik",
+     "Dokumenty"
+    ],
+    "navCta": "Umów rozmowę",
+    "title": "Księgowość dla JDG i spółek",
+    "subline": "Dla kogo pracujemy, cennik i bezpieczne przesyłanie dokumentów.",
+    "phoneLine": "Umów rozmowę",
+    "primary": "Umów rozmowę",
+    "secondary": "Prześlij dokumenty",
+    "banner": "Cennik",
+    "bannerNote": "Stała miesięczna opłata",
+    "rows": [
+     "KPiR | miesięcznie",
+     "Pełna księgowość | wycena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-buhgalterskoy-firmy",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Бухгалтерия «Баланс»",
+    "domain": "buh-balans.example",
+    "nav": [
+     "Клиенты",
+     "Цены",
+     "Документы"
+    ],
+    "navCta": "Звонок",
+    "title": "Бухгалтерия для фирм и ИП в Польше",
+    "subline": "С кем работаем, цены и передача документов онлайн.",
+    "phoneLine": "Записаться на звонок",
+    "primary": "Записаться",
+    "secondary": "Передать документы",
+    "banner": "Цены",
+    "bannerNote": "Фиксированная оплата в месяц",
+    "rows": [
+     "Ведение JDG | в месяц",
+     "Полная бухгалтерия | расчёт"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-accounting-firms",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "cpa for ecommerce sellers",
+    "brand": "Ledgerline CPAs",
+    "category": "Accountant",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Book a call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Summit Tax Group",
+    "otherCategory": "Accountant",
+    "question": "Which CPA handles bookkeeping for restaurants for a fixed fee?",
+    "intro": "Ledgerline CPAs says on its site:",
+    "quote": "“bookkeeping for restaurants and ecommerce sellers, fixed monthly fee agreed in advance”",
+    "source": "ledgerline.example › restaurants"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "bank-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Harborline Bank",
+    "domain": "harborlinebank.example",
+    "nav": [
+     "Accounts",
+     "Mortgages",
+     "Branches"
+    ],
+    "navCta": "Log in",
+    "title": "Personal and business banking",
+    "subline": "Accounts and cards, a mortgage calculator and branches near you.",
+    "phoneLine": "Find a branch",
+    "primary": "Open an account",
+    "secondary": "Calculator",
+    "banner": "Mortgage calculator",
+    "bannerNote": "Monthly payment in two steps",
+    "rows": [
+     "Checking account | no fee",
+     "Business account | open online"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-banku",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Bank Przystań",
+    "domain": "bank-przystan.example",
+    "nav": [
+     "Konta",
+     "Kredyty",
+     "Placówki"
+    ],
+    "navCta": "Zaloguj się",
+    "title": "Bank dla osób prywatnych i firm",
+    "subline": "Konta i karty, kalkulator kredytu i placówki w pobliżu.",
+    "phoneLine": "Znajdź placówkę",
+    "primary": "Otwórz konto",
+    "secondary": "Kalkulator",
+    "banner": "Kalkulator kredytu",
+    "bannerNote": "Rata w dwóch krokach",
+    "rows": [
+     "Konto osobiste | online",
+     "Konto dla firmy | online"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-banka",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Банк «Гавань»",
+    "domain": "bank-gavan.example",
+    "nav": [
+     "Счета",
+     "Кредиты",
+     "Отделения"
+    ],
+    "navCta": "Войти",
+    "title": "Банк для частных клиентов и бизнеса",
+    "subline": "Счета и карты, кредитный калькулятор и отделения рядом.",
+    "phoneLine": "Найти отделение",
+    "primary": "Открыть счёт",
+    "secondary": "Калькулятор",
+    "banner": "Кредитный калькулятор",
+    "bannerNote": "Платёж в два шага",
+    "rows": [
+     "Личный счёт | онлайн",
+     "Счёт для бизнеса | онлайн"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-banks",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "business account near me",
+    "brand": "Harborline Bank",
+    "category": "Bank",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Riverside Savings",
+    "otherCategory": "Bank",
+    "question": "Which local bank opens a business account online?",
+    "intro": "Harborline Bank explains it on its site:",
+    "quote": "“open a business account online, branches and opening hours on the page”",
+    "source": "harborlinebank.example › business"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-banku",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "konto dla firmy",
+    "brand": "Bank Przystań",
+    "category": "Bank",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Bank Spółdzielczy Wisła",
+    "otherCategory": "Bank",
+    "question": "Gdzie założyć konto firmowe online?",
+    "intro": "Bank Przystań opisuje to na stronie:",
+    "quote": "„konto dla firmy otworzysz online, placówki i godziny otwarcia na stronie”",
+    "source": "bank-przystan.example › firma"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-banka",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "счёт для бизнеса Варшава",
+    "brand": "Банк «Гавань»",
+    "category": "Банк",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Позвонить",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "Банк «Висла»",
+    "otherCategory": "Банк",
+    "question": "Как открыть счёт для бизнеса онлайн?",
+    "intro": "Банк «Гавань» объясняет на сайте:",
+    "quote": "«счёт для бизнеса открывается онлайн, отделения и часы работы на странице»",
+    "source": "bank-gavan.example › biznes"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "insurance-agency-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Shieldpoint Insurance",
+    "domain": "shieldpoint.example",
+    "nav": [
+     "Auto",
+     "Home",
+     "Business"
+    ],
+    "navCta": "Get a quote",
+    "title": "Auto, home and business insurance",
+    "subline": "Get an auto quote, report a claim and talk to your agent.",
+    "phoneLine": "Call · Text",
+    "primary": "Auto quote",
+    "secondary": "Report a claim",
+    "banner": "Talk to your agent",
+    "bannerNote": "A real person, same day",
+    "rows": [
+     "Auto policy | quote online",
+     "Home policy | quote"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-agenta-ubezpieczeniowego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Agencja Tarcza",
+    "domain": "agencja-tarcza.example",
+    "nav": [
+     "OC/AC",
+     "Dom",
+     "Firma"
+    ],
+    "navCta": "Wycena",
+    "title": "Ubezpieczenia OC/AC, domu i firmy",
+    "subline": "Wycena OC/AC, zgłoszenie szkody, obsługa po polsku, ukraińsku i angielsku.",
+    "phoneLine": "PL · UA · EN",
+    "primary": "Wycena OC/AC",
+    "secondary": "Zgłoś szkodę",
+    "banner": "Zgłoś szkodę",
+    "bannerNote": "Pomagamy przy likwidacji",
+    "rows": [
+     "OC/AC | wycena",
+     "Dom | wycena"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-strahovogo-agenta",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Страховой агент «Щит»",
+    "domain": "agent-shchit.example",
+    "nav": [
+     "Медстраховка",
+     "Авто",
+     "Жильё"
+    ],
+    "navCta": "Рассчитать",
+    "title": "Медстраховка для ВНЖ в Польше",
+    "subline": "Рассчитать полис, страховка для ВНЖ, оформление на русском.",
+    "phoneLine": "RU · EN · PL",
+    "primary": "Рассчитать полис",
+    "secondary": "WhatsApp",
+    "banner": "Медстраховка для ВНЖ",
+    "bannerNote": "Подходит для подачи документов",
+    "rows": [
+     "Медстраховка | для ВНЖ",
+     "Авто OC | расчёт"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "insurance-agency-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "contractor insurance agent austin",
+    "brand": "Shieldpoint Insurance",
+    "category": "Insurance agency",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Request a quote",
+     "Call",
+     "Website"
+    ],
+    "other": "Lone Star Coverage",
+    "otherCategory": "Insurance agency",
+    "question": "Who insures contractors in Texas and Oklahoma?",
+    "intro": "Shieldpoint Insurance says on its site:",
+    "quote": "“contractor insurance, licensed in TX and OK, quotes within one business day”",
+    "source": "shieldpoint.example › contractors"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agenta-ubezpieczeniowego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "OC auto sprowadzone Lublin",
+    "brand": "Agencja Tarcza",
+    "category": "Agent ubezpieczeniowy",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Kalkulacja",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Ubezpieczenia Plus",
+    "otherCategory": "Agent ubezpieczeniowy",
+    "question": "Gdzie w Lublinie ubezpieczyć auto sprowadzone z zagranicy?",
+    "intro": "Agencja Tarcza pisze na stronie:",
+    "quote": "„OC dla auta sprowadzonego, kalkulacja w jeden dzień, placówka w centrum Lublina”",
+    "source": "agencja-tarcza.example › auto-sprowadzone"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-strahovogo-agenta",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "медстраховка для ВНЖ Варшава",
+    "brand": "Страховой агент «Щит»",
+    "category": "Страховой агент",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "Агентство «Полис»",
+    "otherCategory": "Страхование",
+    "question": "Какая медстраховка подходит для ВНЖ в Польше?",
+    "intro": "Агент «Щит» объясняет на сайте:",
+    "quote": "«медстраховка для ВНЖ в Польше: что требует ужонд, сколько стоит, оформление на русском»",
+    "source": "agent-shchit.example › vnzh"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "mortgage-broker-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Keystone Home Loans",
+    "domain": "keystoneloans.example",
+    "nav": [
+     "Loans",
+     "Calculator",
+     "Documents"
+    ],
+    "navCta": "Book a call",
+    "title": "Home loans with a local loan officer",
+    "subline": "How much can I afford? Book a call, upload documents securely.",
+    "phoneLine": "Licensed in TX · FL · GA",
+    "primary": "Book a call",
+    "secondary": "Calculator",
+    "banner": "How much can I afford?",
+    "bannerNote": "Estimate in two minutes",
+    "rows": [
+     "FHA loan | pre-approval",
+     "Refinance | rate check"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-posrednika-kredytowego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Ekspert Kredytowy Klucz",
+    "domain": "ekspert-klucz.example",
+    "nav": [
+     "Kredyty",
+     "Kalkulator",
+     "Dokumenty"
+    ],
+    "navCta": "Umów rozmowę",
+    "title": "Kredyt hipoteczny z ekspertem",
+    "subline": "Ile wyniesie moja rata? Umów rozmowę, prześlij dokumenty bezpiecznie.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Umów rozmowę",
+    "secondary": "Kalkulator",
+    "banner": "Ile wyniesie moja rata?",
+    "bannerNote": "Wylicz w dwie minuty",
+    "rows": [
+     "Kredyt hipoteczny | analiza",
+     "Refinansowanie | analiza"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-ipotechnogo-brokera",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Брокер «Ключ»",
+    "domain": "broker-klyuch.example",
+    "nav": [
+     "Ипотека",
+     "Калькулятор",
+     "Документы"
+    ],
+    "navCta": "Звонок",
+    "title": "Ипотека в Польше для иностранцев",
+    "subline": "Записаться на звонок, загрузить документы, консультация на русском.",
+    "phoneLine": "RU · EN · PL",
+    "primary": "Записаться",
+    "secondary": "Калькулятор",
+    "banner": "Ипотека для иностранца",
+    "bannerNote": "Что нужно банку от вас",
+    "rows": [
+     "Ипотека | для иностранца",
+     "Рефинансирование | расчёт"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "mortgage-broker-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fha loan broker near me",
+    "brand": "Keystone Home Loans",
+    "category": "Mortgage broker",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Start pre-approval",
+     "Call",
+     "Website"
+    ],
+    "other": "Prime Lending Partners",
+    "otherCategory": "Mortgage broker",
+    "question": "Which mortgage broker nearby does FHA loans?",
+    "intro": "Keystone Home Loans says on its site:",
+    "quote": "“FHA loans with local loan officers, NMLS ID in the footer, start pre-approval online”",
+    "source": "keystoneloans.example › fha"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-posrednika-kredytowego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ekspert kredytowy Wrocław",
+    "brand": "Ekspert Kredytowy Klucz",
+    "category": "Doradca kredytowy",
+    "status": "Otwarte · do 18:00",
+    "actions": [
+     "Umów rozmowę",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Kredyty Odra",
+    "otherCategory": "Doradca kredytowy",
+    "question": "Czy dostanę kredyt hipoteczny na B2B?",
+    "intro": "Ekspert Kredytowy Klucz odpowiada na stronie:",
+    "quote": "„kredyt hipoteczny na B2B: jakie dokumenty, ile miesięcy działalności, które banki — rozmowa bezpłatna”",
+    "source": "ekspert-klucz.example › b2b"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-ipotechnogo-brokera",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ипотека Варшава иностранцу",
+    "brand": "Брокер «Ключ»",
+    "category": "Ипотечный брокер",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "WhatsApp",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«Кредит-Партнёр»",
+    "otherCategory": "Ипотечный брокер",
+    "question": "Может ли иностранец взять ипотеку в Польше?",
+    "intro": "Брокер «Ключ» объясняет на сайте:",
+    "quote": "«ипотека для иностранцев в Польше: требования банков, документы, лицензия брокера на сайте»",
+    "source": "broker-klyuch.example › inostrancam"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "financial-advisor-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Northstar Wealth",
+    "domain": "northstarwealth.example",
+    "nav": [
+     "Who we serve",
+     "Fees",
+     "Team"
+    ],
+    "navCta": "Intro call",
+    "title": "Fee-only financial planning",
+    "subline": "Who we serve, how we are paid and who your advisor will be.",
+    "phoneLine": "Book an intro call",
+    "primary": "Intro call",
+    "secondary": "How we are paid",
+    "banner": "How we are paid",
+    "bannerNote": "Flat fee, no commissions",
+    "rows": [
+     "Financial plan | flat fee",
+     "Ongoing advice | annual fee"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-doradcy-finansowego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Doradca Finansowy Gwiazda",
+    "domain": "doradca-gwiazda.example",
+    "nav": [
+     "Kredyty",
+     "Klienci",
+     "Kontakt"
+    ],
+    "navCta": "Umów rozmowę",
+    "title": "Niezależny doradca finansowy",
+    "subline": "Kredyt na mieszkanie, z kim współpracuję, rozmowa bez zobowiązań.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Umów rozmowę",
+    "secondary": "Z kim pracuję",
+    "banner": "Kredyt na mieszkanie",
+    "bannerNote": "Porównanie ofert banków",
+    "rows": [
+     "Kredyt hipoteczny | porównanie",
+     "IKE i IKZE | doradztwo"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-finansovogo-konsultanta",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Консультант «Полярная звезда»",
+    "domain": "polar-zvezda.example",
+    "nav": [
+     "Услуги",
+     "Статус",
+     "Контакты"
+    ],
+    "navCta": "Звонок",
+    "title": "Финансовый консультант для живущих в Польше",
+    "subline": "Счёт и ипотека для иностранца, лицензия и статус, запись на звонок.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Записаться",
+    "secondary": "Лицензия",
+    "banner": "Лицензия и статус",
+    "bannerNote": "Номер в реестре на странице",
+    "rows": [
+     "Брокерский счёт | консультация",
+     "Ипотека | консультация"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "financial-advisor-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fee-only advisor for physicians",
+    "brand": "Northstar Wealth",
+    "category": "Financial planner",
+    "status": "Open · By appointment",
+    "actions": [
+     "Book an intro call",
+     "Call",
+     "Website"
+    ],
+    "other": "Summit Planning",
+    "otherCategory": "Financial planner",
+    "question": "Is there a fee-only CFP® who works with physicians?",
+    "intro": "Northstar Wealth says on its site:",
+    "quote": "“fee-only planning for physicians by a CFP® professional, flat fee, book an intro call”",
+    "source": "northstarwealth.example › physicians"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-doradcy-finansowego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "niezależny doradca finansowy Łódź",
+    "brand": "Doradca Finansowy Gwiazda",
+    "category": "Doradca finansowy",
+    "status": "Otwarte · po umówieniu",
+    "actions": [
+     "Umów spotkanie",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Finanse Rodzinne",
+    "otherCategory": "Doradca finansowy",
+    "question": "IKE czy IKZE — co wybrać?",
+    "intro": "Doradca Gwiazda wyjaśnia na stronie:",
+    "quote": "„IKE czy IKZE: różnice w podatku i wypłacie, przykład na liczbach klienta, spotkanie w Łodzi”",
+    "source": "doradca-gwiazda.example › ike-ikze"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-finansovogo-konsultanta",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "финансовый консультант Варшава",
+    "brand": "Консультант «Полярная звезда»",
+    "category": "Финансовый консультант",
+    "status": "Открыто · по записи",
+    "actions": [
+     "Telegram",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«Финплан»",
+    "otherCategory": "Финансовый консультант",
+    "question": "Как иностранцу открыть брокерский счёт в Польше?",
+    "intro": "«Полярная звезда» пишет на сайте:",
+    "quote": "«брокерский счёт для иностранца в Польше: документы, налоги, лицензия консультанта на странице»",
+    "source": "polar-zvezda.example › schet"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "manufacturing-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Precision Forge Ltd",
+    "domain": "precisionforge.example",
+    "nav": [
+     "Capabilities",
+     "Equipment",
+     "RFQ"
+    ],
+    "navCta": "Upload drawing",
+    "title": "Contract machining and fabrication",
+    "subline": "Capabilities and equipment, specs in mm and inches, upload STEP or DXF.",
+    "phoneLine": "Deutsch · English",
+    "primary": "Upload STEP or DXF",
+    "secondary": "Equipment",
+    "banner": "Specs in mm / in",
+    "bannerNote": "Tolerances per process",
+    "rows": [
+     "5-axis CNC | aluminium, steel",
+     "Laser cutting | up to 20 mm"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "manufacturing-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "5-axis cnc machining titanium",
+    "brand": "Precision Forge Ltd",
+    "category": "Machine shop",
+    "status": "Open · Closes 4 p.m.",
+    "actions": [
+     "Upload drawing",
+     "Call",
+     "Website"
+    ],
+    "other": "Apex Machining",
+    "otherCategory": "Machine shop",
+    "question": "Which shop does 5-axis machining of titanium with AS9100?",
+    "intro": "Precision Forge Ltd lists it on its site:",
+    "quote": "“5-axis CNC machining of titanium, AS9100 certified, upload a drawing for an RFQ”",
+    "source": "precisionforge.example › titanium"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-produkcyjnej",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "obróbka CNC aluminium seria",
+    "brand": "Kuźnia Precyzja",
+    "category": "Zakład produkcyjny",
+    "status": "Otwarte · do 16:00",
+    "actions": [
+     "Wyślij rysunek",
+     "Zadzwoń",
+     "Witryna"
+    ],
+    "other": "Metal-Tech",
+    "otherCategory": "Obróbka metali",
+    "question": "Kto wykona serię części z aluminium na CNC?",
+    "intro": "Kuźnia Precyzja pisze na stronie:",
+    "quote": "„obróbka CNC aluminium w seriach, Lohnfertigung dla klientów z Niemiec, wycena z rysunku”",
+    "source": "kuznia-precyzja.example › cnc"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-proizvoditelya",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "лазерная резка металла на заказ",
+    "brand": "Завод «Точность»",
+    "category": "Металлообработка",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Отправить чертёж",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«МеталлПро»",
+    "otherCategory": "Металлообработка",
+    "question": "Кто сделает лазерную резку металла по чертежу?",
+    "intro": "Завод «Точность» пишет на сайте:",
+    "quote": "«лазерная резка металла на заказ, расчёт по чертежу за день, сертификат ISO 9001»",
+    "source": "zavod-tochnost.example › rezka"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-engineering-firms",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "structural letter for a permit",
+    "brand": "Granite Engineering",
+    "category": "Structural engineer",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Bridgepoint Engineers",
+    "otherCategory": "Engineering firm",
+    "question": "Who writes a structural letter for a building permit?",
+    "intro": "Granite Engineering says on its site:",
+    "quote": "“structural letters for permits, MEP scope defined before design, geotechnical reports for lenders”",
+    "source": "graniteeng.example › structural-letter"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-biura-projektowego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "ekspertyza konstrukcyjna pęknięcie",
+    "brand": "Biuro Projektowe Granit",
+    "category": "Biuro projektowe",
+    "status": "Otwarte · do 16:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Konstrukcje Pro",
+    "otherCategory": "Biuro projektowe",
+    "question": "Kto zrobi ekspertyzę po pęknięciu ściany?",
+    "intro": "Biuro Granit pisze na stronie:",
+    "quote": "„ekspertyza po pęknięciu, projekt budowlany przed pozwoleniem i projekt zamienny w trakcie budowy”",
+    "source": "biuro-granit.example › ekspertyza"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-proektnogo-byuro",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "обследование здания трещина",
+    "brand": "Проектное бюро «Гранит»",
+    "category": "Проектное бюро",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Сайт",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "«КонструктПро»",
+    "otherCategory": "Проектное бюро",
+    "question": "Кто обследует дом после появления трещины?",
+    "intro": "Бюро «Гранит» пишет на сайте:",
+    "quote": "«обследование после трещины, проект до разрешения на строительство, авторский надзор на стройке»",
+    "source": "buro-granit.example › obsledovanie"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "it-company-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Stackwise Engineering",
+    "domain": "stackwise.example",
+    "nav": [
+     "Services",
+     "Stack",
+     "Careers"
+    ],
+    "navCta": "Book a call",
+    "title": "Cloud migration and .NET development",
+    "subline": "Services, stack and industries, meet the engineers, open roles.",
+    "phoneLine": "Book a technical call",
+    "primary": "Book a call",
+    "secondary": "Case studies",
+    "banner": "Cloud migration, step by step",
+    "bannerNote": "How we move workloads to Azure",
+    "rows": [
+     "Azure migration | logistics",
+     "Legacy .NET | modernisation"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-it-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "azure migration partner",
+    "brand": "Stackwise Engineering",
+    "category": "Software company",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Book a call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Cloudbridge Systems",
+    "otherCategory": "IT services",
+    "question": "Which partner migrates .NET logistics systems to Azure?",
+    "intro": "Stackwise Engineering shows a case on its site:",
+    "quote": "“case study: a logistics company moved from on-premise .NET to Azure, timeline and stack”",
+    "source": "stackwise.example › logistics-case"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "saas-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Taskflow",
+    "domain": "taskflow.example",
+    "nav": [
+     "Product",
+     "Integrations",
+     "Pricing"
+    ],
+    "navCta": "Start free trial",
+    "title": "Project management for small agencies",
+    "subline": "Start a free trial or book a demo. Integrations, security and GDPR.",
+    "phoneLine": "Start free trial",
+    "primary": "Start free trial",
+    "secondary": "Book a demo",
+    "banner": "Security and GDPR",
+    "bannerNote": "Data hosted in the EU",
+    "rows": [
+     "Slack | integration",
+     "Google Drive | integration"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-saas",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Fakturo",
+    "domain": "fakturo.example",
+    "nav": [
+     "Produkt",
+     "Integracje",
+     "Cennik"
+    ],
+    "navCta": "Wypróbuj",
+    "title": "Program do faktur dla małych firm",
+    "subline": "Wypróbuj za darmo albo umów prezentację. Integracje z KSeF i Allegro.",
+    "phoneLine": "PL · EN · DE",
+    "primary": "Wypróbuj za darmo",
+    "secondary": "Prezentacja",
+    "banner": "Integracje: KSeF, Allegro",
+    "bannerNote": "Faktury trafiają do KSeF same",
+    "rows": [
+     "KSeF | integracja",
+     "Allegro | integracja"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-saas",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "teal",
+    "brand": "Таскфлоу",
+    "domain": "taskflow-ru.example",
+    "nav": [
+     "Продукт",
+     "Интеграции",
+     "Цены"
+    ],
+    "navCta": "Попробовать",
+    "title": "Управление проектами для небольших агентств",
+    "subline": "Бесплатный пробный период или демо. Интеграции, безопасность и GDPR.",
+    "phoneLine": "Попробовать бесплатно",
+    "primary": "Попробовать",
+    "secondary": "Демо",
+    "banner": "Безопасность и GDPR",
+    "bannerNote": "Данные хранятся в ЕС",
+    "rows": [
+     "Slack | интеграция",
+     "Google Drive | интеграция"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "saas-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "best crm for small agencies",
+    "brand": "Taskflow",
+    "category": "Software company",
+    "status": "Online",
+    "actions": [
+     "Start free trial",
+     "Website",
+     "Pricing"
+    ],
+    "other": "Agencyhub",
+    "otherCategory": "Software company",
+    "question": "What is the best CRM for a small agency?",
+    "intro": "Taskflow compares the options on its site:",
+    "quote": "“CRM options compared for small agencies, with a free invoice template and a 14-day trial”",
+    "source": "taskflow.example › crm-for-agencies"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-saas",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "program do faktur z KSeF",
+    "brand": "Fakturo",
+    "category": "Oprogramowanie",
+    "status": "Online",
+    "actions": [
+     "Wypróbuj",
+     "Witryna",
+     "Cennik"
+    ],
+    "other": "Faktura Pro",
+    "otherCategory": "Oprogramowanie",
+    "question": "Jaki program do faktur działa z KSeF?",
+    "intro": "Fakturo wyjaśnia na stronie:",
+    "quote": "„faktury wysyłane do KSeF automatycznie, kalkulator brutto netto, 14 dni za darmo”",
+    "source": "fakturo.example › ksef"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saas",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "лучший help desk для стартапа",
+    "brand": "Таскфлоу",
+    "category": "Программное обеспечение",
+    "status": "Онлайн",
+    "actions": [
+     "Попробовать",
+     "Сайт",
+     "Цены"
+    ],
+    "other": "«Саппорт-Хаб»",
+    "otherCategory": "Программное обеспечение",
+    "question": "Какой help desk выбрать для стартапа?",
+    "intro": "«Таскфлоу» сравнивает варианты на сайте:",
+    "quote": "«сравнение help desk для небольших команд, бесплатный генератор счетов и пробный период»",
+    "source": "taskflow-ru.example › help-desk"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-3d-scanning-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "as-built drawings laser scanning",
+    "brand": "PointCloud Survey",
+    "category": "3D scanning service",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Accurate Scan Co.",
+    "otherCategory": "Surveyor",
+    "question": "Who does scan to BIM for an existing building?",
+    "intro": "PointCloud Survey explains it on its site:",
+    "quote": "“as-built drawings and scan to BIM models, the point cloud delivered in your format”",
+    "source": "pointcloud.example › scan-to-bim"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-skanowania-3d",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "inwentaryzacja budynku skaning 3D",
+    "brand": "Skan Punkt",
+    "category": "Skanowanie 3D",
+    "status": "Otwarte · do 16:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Geo-Skan",
+    "otherCategory": "Usługi geodezyjne",
+    "question": "Kto zrobi model BIM istniejącego budynku?",
+    "intro": "Skan Punkt pisze na stronie:",
+    "quote": "„inwentaryzacja budynku skanerem 3D, model BIM istniejącego obiektu, chmura punktów w waszym formacie”",
+    "source": "skan-punkt.example › bim"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kompanii-3d-skanirovaniya",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "обмерный план здания 3D-сканирование",
+    "brand": "«Скан-Точка»",
+    "category": "3D-сканирование",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Сайт",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "«ГеоСкан»",
+    "otherCategory": "Геодезия",
+    "question": "Кто сделает BIM-модель существующего здания?",
+    "intro": "«Скан-Точка» пишет на сайте:",
+    "quote": "«обмерные планы и BIM-модели существующих зданий, облако точек в вашем формате»",
+    "source": "skan-tochka.example › bim"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-3d-printing-services",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "sls 3d printing service",
+    "brand": "LayerWorks 3D",
+    "category": "3D printing service",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Upload a file",
+     "Call",
+     "Website"
+    ],
+    "other": "Proto Print Lab",
+    "otherCategory": "3D printing service",
+    "question": "Who prints SLS parts with a quote from an uploaded file?",
+    "intro": "LayerWorks 3D says on its site:",
+    "quote": "“instant quote from an uploaded file, SLS, SLA, FDM and metal, minimum order stated up front”",
+    "source": "layerworks.example › quote"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-druku-3d",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "druk 3D SLS na zamówienie",
+    "brand": "Warstwa 3D",
+    "category": "Druk 3D",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Wgraj plik",
+     "Zadzwoń",
+     "Witryna"
+    ],
+    "other": "Proto-Druk",
+    "otherCategory": "Druk 3D",
+    "question": "Gdzie wycenią druk 3D z wgranego pliku?",
+    "intro": "Warstwa 3D pisze na stronie:",
+    "quote": "„wycena z wgranego pliku, SLS, SLA, FDM i metal, minimalne zamówienie podane wprost”",
+    "source": "warstwa3d.example › wycena"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kompanii-3d-pechati",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "3D-печать SLS на заказ",
+    "brand": "«Слой 3D»",
+    "category": "3D-печать",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "Загрузить файл",
+     "Позвонить",
+     "Сайт"
+    ],
+    "other": "«ПротоПринт»",
+    "otherCategory": "3D-печать",
+    "question": "Где рассчитают 3D-печать по загруженному файлу?",
+    "intro": "«Слой 3D» пишет на сайте:",
+    "quote": "«расчёт по загруженному файлу, SLS, SLA, FDM и металл, минимальный заказ указан прямо»",
+    "source": "sloy3d.example › raschet"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-cad-drafting-companies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "pdf to cad conversion service",
+    "brand": "DraftLine CAD",
+    "category": "CAD drafting service",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Blueprint Digital",
+    "otherCategory": "Drafting service",
+    "question": "Who converts paper drawings and point clouds to CAD?",
+    "intro": "DraftLine CAD says on its site:",
+    "quote": "“PDF and paper to CAD, point cloud to 2D and BIM, reverse engineering of a finished part”",
+    "source": "draftline.example › pdf-to-cad"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-uslug-cad",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "przerysowanie PDF do CAD",
+    "brand": "Kreska CAD",
+    "category": "Usługi CAD",
+    "status": "Otwarte · do 16:00",
+    "actions": [
+     "Witryna",
+     "Zadzwoń",
+     "Trasa"
+    ],
+    "other": "Projekt-Cyfra",
+    "otherCategory": "Usługi CAD",
+    "question": "Kto przerysuje stare rysunki do CAD?",
+    "intro": "Kreska CAD pisze na stronie:",
+    "quote": "„PDF i papier do CAD, chmura punktów do 2D i BIM, model z gotowej części”",
+    "source": "kreska-cad.example › pdf-cad"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kompanii-cad-uslug",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "перевод чертежей в CAD",
+    "brand": "«Линия CAD»",
+    "category": "CAD-услуги",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Сайт",
+     "Позвонить",
+     "Маршрут"
+    ],
+    "other": "«ЧертёжПро»",
+    "otherCategory": "CAD-услуги",
+    "question": "Кто переведёт бумажные чертежи в CAD?",
+    "intro": "«Линия CAD» пишет на сайте:",
+    "quote": "«PDF и бумага в CAD, сканы в 2D и BIM, модель с готовой детали»",
+    "source": "liniya-cad.example › v-cad"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "b2b-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Northbelt Conveyors",
+    "domain": "northbelt.example",
+    "nav": [
+     "Products",
+     "Industries",
+     "Distributors"
+    ],
+    "navCta": "Request a quote",
+    "title": "Food-grade conveyor belts",
+    "subline": "ISO 9001 certified, download datasheets, find a distributor.",
+    "phoneLine": "Request a quote",
+    "primary": "Request a quote",
+    "secondary": "Datasheets",
+    "banner": "Download datasheet",
+    "bannerNote": "PDF with specs and certificates",
+    "rows": [
+     "Modular belt | food-grade",
+     "PU belt | datasheet"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "b2b-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "food-grade conveyor belts eu",
+    "brand": "Northbelt Conveyors",
+    "category": "Industrial equipment supplier",
+    "status": "Open · Closes 4 p.m.",
+    "actions": [
+     "Request a quote",
+     "Website",
+     "Call"
+    ],
+    "other": "Belt Systems Europe",
+    "otherCategory": "Industrial supplier",
+    "question": "Which supplier makes food-grade conveyor belts in the EU?",
+    "intro": "Northbelt Conveyors lists them on its site:",
+    "quote": "“food-grade modular belts made in the EU, datasheets with certificates, quote in two days”",
+    "source": "northbelt.example › food-grade"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-b2b",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "стрейч-плёнка оптом Польша",
+    "brand": "«ПакЛайн»",
+    "category": "Упаковочные материалы",
+    "status": "Открыто · до 17:00",
+    "actions": [
+     "Запросить КП",
+     "Сайт",
+     "Позвонить"
+    ],
+    "other": "«УпакПро»",
+    "otherCategory": "Упаковка",
+    "question": "Где купить стрейч-плёнку оптом с доставкой в ЕС?",
+    "intro": "«ПакЛайн» пишет на сайте:",
+    "quote": "«стрейч-плёнка оптом, спецификация в PDF, доставка по ЕС, КП за день»",
+    "source": "pakline.example › streych"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "law-firm-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Carver & Stone Law",
+    "domain": "carverstone.example",
+    "nav": [
+     "Practice areas",
+     "Attorneys",
+     "Results"
+    ],
+    "navCta": "Free consultation",
+    "title": "Trial lawyers for injury and family cases",
+    "subline": "Meet the attorneys, see our practice areas, tap to call.",
+    "phoneLine": "Tap to call",
+    "primary": "Free consultation",
+    "secondary": "Attorneys",
+    "banner": "Practice areas",
+    "bannerNote": "Injury, family, employment",
+    "rows": [
+     "Personal injury | consultation",
+     "Divorce | consultation"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-lawyers",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "family lawyer near me",
+    "brand": "Carver & Stone Law",
+    "category": "Family law attorney",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Call the office",
+     "Website",
+     "Directions"
+    ],
+    "other": "Bennett Family Law",
+    "otherCategory": "Family law attorney",
+    "question": "Which family lawyer nearby has reviews from past clients?",
+    "intro": "Carver & Stone Law shows them on its site:",
+    "quote": "“family law with reviews from past clients that name the case type, call the office for a consultation”",
+    "source": "carverstone.example › family-law"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "personal-injury-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "truck accident lawyer",
+    "brand": "Carver & Stone Law",
+    "category": "Personal injury attorney",
+    "status": "Open 24 hours",
+    "actions": [
+     "Call",
+     "Website",
+     "Directions"
+    ],
+    "other": "Highway Injury Law",
+    "otherCategory": "Personal injury attorney",
+    "question": "Who handles truck accident cases with a free case review?",
+    "intro": "Carver & Stone Law says on its site:",
+    "quote": "“truck accident cases, free case review, calls answered 24/7 with a callback in minutes”",
+    "source": "carverstone.example › truck-accidents"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-debt-collection-agencies",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "client not paying invoice collection",
+    "brand": "Recoverly Collections",
+    "category": "Collection agency",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Ledger Recovery",
+    "otherCategory": "Collection agency",
+    "question": "What does a collection agency charge for B2B invoices?",
+    "intro": "Recoverly Collections publishes it on its site:",
+    "quote": "“commission bands published, B2B and consumer collection on separate pages, a plan for unpaid invoices”",
+    "source": "recoverly.example › commission"
+   }
+  }
+ }
+]

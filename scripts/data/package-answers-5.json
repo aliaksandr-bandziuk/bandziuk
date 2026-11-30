@@ -1,0 +1,422 @@
+[
+ {
+  "lang": "en",
+  "slug": "mortgage-broker-seo",
+  "old": "What you get with SEO for mortgage brokers",
+  "heading": "Which services does SEO for mortgage brokers include?",
+  "answer": "SEO for mortgage brokers covers a page for each loan program, city and county pages with a real reason to exist, wording built for compliance review with NMLS IDs and Equal Housing, and a fast path from search to application. Licensing and programs are written for ChatGPT and AI Overviews, and reports count applications and funded loans; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-posrednika-kredytowego",
+  "old": "Co obejmuje pozycjonowanie strony pośrednika kredytowego",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony pośrednika kredytowego?",
+  "answer": "Pozycjonowanie strony pośrednika kredytowego obejmuje podstronę dla każdego kredytu i sytuacji, miasta z wizytówką Google eksperta, dane z rejestru KNF z ostrożnymi sformułowaniami i wersje dla klientów z zagranicy. Do tego widoczność w odpowiedziach AI i raport we wnioskach i umowach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-ipotechnogo-brokera",
+  "old": "Что входит в продвижение и раскрутку сайта ипотечного брокера",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта ипотечного брокера?",
+  "answer": "Продвижение сайта ипотечного брокера включает страницы по странам и ситуациям клиентов, версии на языках клиентов через hreflang, лицензию с осторожными формулировками и учёт заявок из WhatsApp и Telegram. Страны, банки и языки записаны для нейросетей, а отчёт считает заявки и сделки; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "mortgage-broker-website-design",
+  "old": "What you get with mortgage broker website design",
+  "heading": "Which pages and features should a mortgage broker website have?",
+  "answer": "A mortgage broker website needs NMLS, Equal Housing and state licensing on every page from one record in the CMS, a four-question first form with a booked call, a document upload button to your secure portal, calculators with their assumptions and a page for each loan officer. A mortgage broker website costs 700–1,400 €, one with loan officer profiles, calculators, CRM and a second language from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-posrednika-kredytowego",
+  "old": "Co dostajesz ze stroną internetową dla pośrednika kredytowego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pośrednika kredytowego?",
+  "answer": "Strona internetowa pośrednika kredytowego potrzebuje numeru wpisu do rejestru KNF na każdej podstronie, krótkiego formularza z terminem rozmowy, przekazywania dokumentów bezpiecznym kanałem, kalkulatora raty z założeniami i profilu każdego eksperta. Strona kosztuje 3000–6000 zł, wersja z profilami ekspertów, kalkulatorem, CRM i wersją językową od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-ipotechnogo-brokera",
+  "old": "Что входит в создание сайта для ипотечного брокера",
+  "heading": "Какие разделы и функции нужны сайту для ипотечного брокера?",
+  "answer": "Сайту для ипотечного брокера нужны лицензия и реквизиты на каждой странице, версии на русском, английском и языке страны, короткая заявка с записью на звонок в часовом поясе клиента, документы через защищённый канал и калькулятор платежа в нужной валюте. Сайт стоит 700–1 400 €, с брокерами, калькулятором, CRM и языковыми версиями — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-musicians",
+  "old": "What SEO for a musician, band or DJ actually consists of",
+  "heading": "Which services does SEO for a musician, band or DJ include?",
+  "answer": "SEO for a musician, band or DJ puts your own site above aggregators when people search your name, adds pages for the work you are hired for, an EPK a booker can open and quote and city pages only where you take gigs. Releases stay findable after the launch week, and you are made easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-nail-salons",
+  "old": "What SEO for a nail salon actually consists of",
+  "heading": "Which services does SEO for a nail salon include?",
+  "answer": "SEO for a nail salon keeps technique terms reviewed as the vocabulary changes, puts hours and «open now» first, explains hygiene and tools and builds rebooking around the two-to-four week infill cycle. Work is shown with the technique named, and the salon is made easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "nextjs-development-services",
+  "old": "What Next.js development services include",
+  "heading": "Which tasks do Next.js development services include?",
+  "answer": "Next.js development services cover typed Next.js, React and TypeScript code in a repository that belongs to you, pages generated ahead of time and served from a CDN, SEO and languages in the code, Sanity CMS for your editors and forms, CRM and Stripe without a separate backend. A website or landing page with Sanity costs 700–1,400 €, one with integrations, languages or a WordPress migration from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strony-w-nextjs",
+  "old": "Co obejmuje tworzenie strony w Next.js",
+  "heading": "Jakie prace obejmuje tworzenie strony w Next.js?",
+  "answer": "Tworzenie strony w Next.js obejmuje kod w Next.js, React i TypeScript w repozytorium, które należy do Was, strony generowane z wyprzedzeniem i serwowane z CDN, headless CMS Sanity, SEO zapisane w kodzie oraz formularze i cookies zgodne z RODO. Strona lub landing page kosztuje 3000–6000 zł, wersja z językami, integracjami lub migracją z WordPressa od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "razrabotka-na-nextjs",
+  "old": "Что входит в разработку сайта на Next.js",
+  "heading": "Какие работы входят в разработку сайта на Next.js?",
+  "answer": "Разработка сайта на Next.js включает код на Next.js, React и TypeScript в репозитории, который принадлежит вам, несколько языков со своими адресами и hreflang, headless CMS Sanity, SEO в коде и заявки в Telegram, WhatsApp, на почту или в CRM. Сайт или лендинг стоит 700–1 400 €, с языками, интеграциями или переносом с WordPress — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "nonprofit-seo",
+  "old": "What you get with nonprofit SEO services",
+  "heading": "Which tasks do nonprofit SEO services include?",
+  "answer": "Nonprofit SEO services cover keywords around your cause, program and location pages, donation and volunteer pages that rank and earned links from partners and media. Facts about your work are written for ChatGPT and AI Overviews, and gifts and sign-ups are counted in GA4; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "en",
+  "slug": "nonprofit-website-design",
+  "old": "What you get with nonprofit website design",
+  "heading": "Which pages and features should a nonprofit website have?",
+  "answer": "A nonprofit website needs a donation page that converts on a phone, mission, impact and program pages, volunteer and event sign-ups, reports, Form 990 and Candid in one place and links to your donor CRM. It is built to WCAG 2.1 AA; a simple site costs 700–1,400 €, one with donation, program and impact pages, sign-ups and CRM from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-fundacji",
+  "old": "Co dostajecie ze stroną internetową dla fundacji",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla fundacji?",
+  "answer": "Strona internetowa fundacji potrzebuje danych z KRS i numeru do 1,5% w stopce, darowizn online i przelewem, zgłoszeń wolontariuszy, projektów z informacją o dofinansowaniu oraz klauzul RODO z dostępnością. Prosta strona kosztuje 3000–6000 zł, wersja z darowiznami, wolontariatem, projektami i sprawozdaniami od 8500 zł."
+ },
+ {
+  "lang": "en",
+  "slug": "optometrist-website-design",
+  "old": "What you get with optometrist website design",
+  "heading": "Which pages and features should an optometrist website have?",
+  "answer": "An optometrist website needs pages readable without glasses at 200% zoom, exam booking in three steps, a frame catalog from your shelves, contact lens reorders without a call and booking forms without health details. A simple site costs 700–1,400 €, one with offices, doctors, booking, a frame catalog and reorders from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-salonu-optycznego",
+  "old": "Co dostajesz ze stroną internetową dla salonu optycznego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla salonu optycznego?",
+  "answer": "Strona internetowa salonu optycznego potrzebuje dużego tekstu i kontrastu czytelnego bez okularów, zapisu na badanie wzroku, katalogu opraw z Waszych półek, ponownego zamawiania soczewek i zapisu bez danych o zdrowiu. Prosta strona kosztuje 3000–6000 zł, wersja z kilkoma salonami, zapisami, katalogiem opraw i soczewkami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-salona-optiki",
+  "old": "Что входит в сайт салона оптики",
+  "heading": "Какие разделы и функции нужны сайту салона оптики?",
+  "answer": "Сайту салона оптики нужны страницы, которые читаются без очков при увеличении до 200%, каталог оправ с ваших полок с бронью примерки, повторный заказ линз, версии на нескольких языках и цены на проверку зрения фактами для ChatGPT. Простой сайт стоит 700–1 400 €, с несколькими салонами, записью, каталогом оправ и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "optometry-seo",
+  "old": "What optometry SEO includes",
+  "heading": "Which services does optometry SEO include?",
+  "answer": "Optometry SEO covers pages for exams, contacts and myopia care, a Google Business Profile for every office, vision insurance pages with plans accepted per office, frame brand pages from your own shelves and a review routine with privacy-safe replies. Practice facts are written for ChatGPT and AI Overviews; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-optycznego",
+  "old": "Co obejmuje pozycjonowanie strony salonu optycznego",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony salonu optycznego?",
+  "answer": "Pozycjonowanie strony salonu optycznego obejmuje podstronę badania wzroku u optometrysty i okulisty, wizytówkę Google każdego salonu, marki opraw z Waszych półek, soczewki z kontrolą krótkowzroczności i opinie w Google i ZnanyLekarz. Do tego widoczność w odpowiedziach AI; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-salona-optiki",
+  "old": "Что входит в продвижение и раскрутку сайта салона оптики",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта салона оптики?",
+  "answer": "Продвижение сайта салона оптики включает карточку каждого салона в Google и 2GIS, страницы проверки зрения у оптометриста и офтальмолога, бренды оправ с ваших полок, линзы с контролем миопии у детей и отзывы без медицинских деталей. Сюда же входит видимость в ChatGPT и нейросетях; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "orthodontist-website-design",
+  "old": "What you get with orthodontist website design",
+  "heading": "Which pages and features should an orthodontist website have?",
+  "answer": "An orthodontist website needs two front doors for parents and adults, smile galleries with consent on file, cost and payment plan pages as text, an office finder for every location and a referral form for general dentists. A simple site costs 700–1,400 €, one with parent and adult paths, a gallery, offices and referrals from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-ortodonty",
+  "old": "Co dostajesz ze stroną internetową dla ortodonty",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla ortodonty?",
+  "answer": "Strona internetowa ortodonty potrzebuje dwóch wejść, dla rodziców i dla dorosłych, galerii leczenia ze zgodami, cennika w kartach z ratami i informacją o NFZ, podstrony każdej placówki i formularzy bez danych o zdrowiu. Prosta strona kosztuje 3000–6000 zł, wersja z galerią, placówkami i ścieżką dla stomatologów od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-ortodonta",
+  "old": "Что входит в сайт ортодонта",
+  "heading": "Какие разделы и функции нужны сайту ортодонта?",
+  "answer": "Сайту ортодонта нужны два входа, для родителей и для взрослых, галерея «до и после» с согласием, цены и рассрочка карточками, страница каждого филиала и запись в WhatsApp, Telegram или онлайн. Простой сайт стоит 700–1 400 €, с галереей, филиалами и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "pediatrician-website-design",
+  "old": "What a pediatrician website build covers",
+  "heading": "Which pages and features should a pediatrician website have?",
+  "answer": "A pediatrician website needs a first screen for a worried parent with today's hours and phone, navigation by the child's age, a vaccination section with your position stated once, observation plans with prices and photo rules based on written consent. Visit types and prices are written so ChatGPT and AI answers can quote them."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pediatry",
+  "old": "Co obejmuje strona internetowa dla pediatry",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla pediatry?",
+  "answer": "Strona internetowa pediatry potrzebuje pierwszego ekranu dla rodzica z godzinami i telefonem, podziału według wieku dziecka, sekcji o szczepieniach z Waszym stanowiskiem, opisu bilansów i opieki rocznej oraz zasad publikacji zdjęć dzieci. Rodzaje wizyt i ceny są zapisane tak, żeby zacytował je ChatGPT."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pediatra",
+  "old": "Что входит в создание сайта для педиатра",
+  "heading": "Какие разделы и функции нужны сайту для педиатра?",
+  "answer": "Сайту для педиатра нужны первый экран для родителя с часами и телефоном, навигация по возрасту ребёнка, раздел о прививках с вашей позицией, годовые программы наблюдения и правила для фотографий детей. Виды приёмов и цены записаны фактами для ChatGPT и обзоров ИИ."
+ },
+ {
+  "lang": "en",
+  "slug": "personal-injury-seo",
+  "old": "What you get with personal injury SEO services",
+  "heading": "Which tasks do personal injury SEO services include?",
+  "answer": "Personal injury SEO services start with a winnable niche, then add a page for each case type you take, city pages with real local content and intake that answers fast at night and on weekends. Results and fee wording stay within bar rules; an audit costs from 250 €, monthly SEO from 1,300 € in a large-city market and from 800 € in smaller towns."
+ },
+ {
+  "lang": "en",
+  "slug": "personal-trainer-website-design",
+  "old": "What you get with personal trainer website design",
+  "heading": "Which pages and features should a personal trainer website have?",
+  "answer": "A personal trainer website needs in-person and online training as two offers, packages people can compare, booking and payment on the site, programs sold with protected video and local pages for in-home training. A simple site costs 700–1,400 €, one with two formats, payments, program sales and areas from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-trenera-personalnego",
+  "old": "Co dostajesz ze stroną internetową dla trenera personalnego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla trenera personalnego?",
+  "answer": "Strona internetowa trenera personalnego potrzebuje osobnych ofert dla klubu, dojazdu i online, pakietów, które łatwo porównać, zapisów i płatności na stronie, planów online z chronionym wideo oraz klubu i dzielnic zapisanych tekstem. Prosta strona kosztuje 3000–6000 zł, wersja z klubem i online, płatnościami i planami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fitnes-trenera",
+  "old": "Что входит в сайт для фитнес-тренера",
+  "heading": "Какие разделы и функции нужны сайту для фитнес-тренера?",
+  "answer": "Сайту для фитнес-тренера нужны два предложения, очно и онлайн, пакеты, которые легко сравнить, запись в WhatsApp и Telegram, программы с защищённым видео и зал с районами текстом. Простой сайт стоит 700–1 400 €, с очным и онлайн-форматом, оплатой, программами и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "pest-control-seo",
+  "old": "What you get with pest control SEO services",
+  "heading": "Which tasks do pest control SEO services include?",
+  "answer": "Pest control SEO services cover search data for every pest you treat, a page for each pest and treatment, recurring plan and commercial pages and Google Maps with the towns your routes cover. License, plans and safety facts are written for ChatGPT and AI Overviews, and reports count calls and booked services; an audit costs from 250 €, monthly SEO from 800 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-ddd",
+  "old": "Co obejmuje pozycjonowanie strony firmy DDD",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony firmy DDD?",
+  "answer": "Pozycjonowanie strony firmy DDD obejmuje frazy z nazwą miasta, podstronę dla każdego szkodnika, ofertę dla gastronomii i wspólnot z dokumentacją pod HACCP oraz wizytówkę Google z obszarem działania. Do tego widoczność w odpowiedziach AI i raport w telefonach i zleceniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-dezinsekcii",
+  "old": "Что входит в продвижение и раскрутку сайта дезинсекции",
+  "heading": "Какие работы входят в продвижение и раскрутку сайта дезинсекции?",
+  "answer": "Продвижение сайта дезинсекции включает запросы по вашим вредителям и городам, страницу на каждого вредителя, раздел для бизнеса и ОСИ и карточки в 2GIS и Google Картах. Препараты, гарантия и районы записаны фактами для нейросетей, а заявки из WhatsApp и Telegram учитываются по страницам; аудит стоит от 250 €, продвижение от 800 € в месяц."
+ },
+ {
+  "lang": "en",
+  "slug": "pest-control-website-design",
+  "old": "What you get with pest control website design",
+  "heading": "Which pages and features should a pest control website have?",
+  "answer": "A pest control website needs a pest finder on the first screen, plan pages laid out like subscriptions, license, products and re-entry times as text beside the buttons, photos of your own technicians and booking from your field software. A simple site costs 700–1,400 €, one with a pest finder, plans, sign-up, a commercial section and local SEO from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-ddd",
+  "old": "Co dostajesz ze stroną internetową dla firmy DDD",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy DDD?",
+  "answer": "Strona internetowa firmy DDD potrzebuje wyboru szkodnika jednym dotknięciem, formularza ze zdjęciem owada, osobnego wejścia dla firm i wspólnot, informacji o środkach, OC i dyskrecji przy przyciskach oraz telefonu i WhatsApp na każdej podstronie. Prosta strona kosztuje 3000–6000 zł, wersja z sekcją B2B, formularzem ze zdjęciem i SEO lokalnym od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-sluzhby-dezinsekcii",
+  "old": "Что входит в сайт для службы дезинсекции",
+  "heading": "Какие разделы и функции нужны сайту для службы дезинсекции?",
+  "answer": "Сайту для службы дезинсекции нужны выбор вредителя в одно касание, WhatsApp, Telegram и звонок на каждом экране, отдельный вход для бизнеса и ОСИ, препараты, гарантия и реквизиты у кнопок и версии на русском и языке страны. Простой сайт стоит 700–1 400 €, с выбором вредителя, разделом для бизнеса, языками и локальным SEO — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-pharmacies",
+  "old": "What SEO for a pharmacy actually consists of",
+  "heading": "Which services does SEO for a pharmacy include?",
+  "answer": "SEO for a pharmacy starts with checking what your market's advertising rules allow. It then covers location and opening hours, night and duty hours, the technical state of the site and being named by AI assistants, with a written note of what was left out and which rule excluded it."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-photographers",
+  "old": "What SEO for a photographer actually consists of",
+  "heading": "Which services does SEO for a photographer include?",
+  "answer": "SEO for a photographer covers a page per genre you want more of, venue and location pages where you have shot, galleries that keep full quality without slowing the site and packages with a starting price on the page. Pages are published ahead of the booking season, and you are made easy for AI assistants to name."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-fotografa",
+  "old": "Co obejmuje pozycjonowanie strony fotografa",
+  "heading": "Jakie prace obejmuje pozycjonowanie strony fotografa?",
+  "answer": "Pozycjonowanie strony fotografa obejmuje frazy z gatunkiem, okazją i miastem, podstrony gatunków i miejsc, zdjęcia opisane tak, żeby rozumiał je Google, oraz wizytówkę Google z opiniami, także bez studia. Raport liczy zapytania o termin; audyt kosztuje od 1000 zł, jednorazowe prace SEO od 1000 do 3000 zł bez stałej umowy."
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-physiotherapists",
+  "old": "What SEO for a physiotherapy clinic actually consists of",
+  "heading": "Which services does SEO for a physiotherapy clinic include?",
+  "answer": "SEO for a physiotherapy clinic covers a page per condition you treat, local search for each location, pages for how patients arrive, such as self-referral, insurer or post-op, and reviews and outcomes written carefully. Booking works on a phone screen, and the clinic is made easy for AI assistants to name."
+ },
+ {
+  "lang": "en",
+  "slug": "plastic-surgeon-website-design",
+  "old": "What you get with plastic surgeon website design",
+  "heading": "Which pages and features should a plastic surgeon website have?",
+  "answer": "A plastic surgeon website needs surgeon profiles with certification stated exactly, procedure pages with one clear layout, before-and-after galleries built on consent, consultation requests with secure photo upload and pages for patients who travel to you. A simple site costs 700–1,400 €, one with surgeons, procedures, galleries, secure requests and languages from 2,000 €."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-chirurga-plastycznego",
+  "old": "Co dostajesz ze stroną internetową dla chirurga plastycznego",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla chirurga plastycznego?",
+  "answer": "Strona internetowa chirurga plastycznego potrzebuje profili chirurgów z kwalifikacjami tekstem, jednego układu dla każdej podstrony operacji, galerii przed i po opartej na zgodzie, konsultacji online bez zdjęć w mailu i wersji dla pacjentów z zagranicy. Prosta strona kosztuje 3000–6000 zł, klinika z chirurgami, operacjami, galerią i językami od 8500 zł."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-plasticheskogo-hirurga",
+  "old": "Что входит в сайт пластического хирурга",
+  "heading": "Какие разделы и функции нужны сайту пластического хирурга?",
+  "answer": "Сайту пластического хирурга нужны страница хирурга с дипломами и лицензией, один макет для всех страниц операций, галерея «до и после» на основе согласия, онлайн-консультация без фото в мессенджере и версии для пациентов из других стран. Простой сайт стоит 700–1 400 €, клиника с хирургами, операциями, галереей и языками — от 2 000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "plumbing-website-design",
+  "old": "What you get with plumbing website design",
+  "heading": "Which pages and features should a plumbing website have?",
+  "answer": "A plumbing website needs a call button that never leaves the screen, two paths for calling now or booking later, license, insurance and guarantees by the button, photos of your own vans and plumbers and service pages laid out from problem to call. A simple site costs 700–1,400 €, one with emergency, service and area pages, booking and local SEO from 2,000 €."
+ },
+ {
+  "lang": "en",
+  "slug": "podiatrist-website-design",
+  "old": "What a podiatry clinic website build covers",
+  "heading": "Which pages and features should a podiatry clinic website have?",
+  "answer": "A podiatry clinic website needs the earliest free slot visible at once, prices listed per procedure, a before-and-after gallery with consent and context, a page on diabetic foot and referrals and custom orthoses explained as two appointments. Problems treated and prices are written so ChatGPT and AI answers can quote them."
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-podologa",
+  "old": "Co obejmuje wykonanie strony dla podologa",
+  "heading": "Jakie podstrony i funkcje powinna mieć strona internetowa dla podologa?",
+  "answer": "Strona internetowa podologa potrzebuje najbliższego wolnego terminu widocznego od razu, cennika podanego za zabieg, galerii przed i po ze zgodą, podstrony o stopie cukrzycowej i wkładek opisanych jako dwie wizyty. Problemy i ceny są zapisane tak, żeby zacytował je ChatGPT."
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-podologa",
+  "old": "Что входит в создание сайта для подолога",
+  "heading": "Какие разделы и функции нужны сайту для подолога?",
+  "answer": "Сайту для подолога нужны ближайшее свободное время на виду, цены за каждую процедуру, галерея до и после с согласием, страница о диабетической стопе и стельки, описанные как два визита. Проблемы и цены записаны фактами для ChatGPT и обзоров ИИ."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-bialystok",
+  "old": "Co obejmuje pozycjonowanie stron w Białymstoku",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Białymstoku?",
+  "answer": "Pozycjonowanie stron w Białymstoku obejmuje audyt na tle wyników z Białegostoku, podstrony usług dla miasta, gmin i całego Podlasia, wersje litewską, angielską lub ukraińską oraz wizytówkę Google. Do tego obecność w odpowiedziach AI i comiesięczny raport z telefonów i zapytań; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-bydgoszcz",
+  "old": "Co obejmuje pozycjonowanie stron w Bydgoszczy",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Bydgoszczy?",
+  "answer": "Pozycjonowanie stron w Bydgoszczy obejmuje audyt na tle bydgoskich wyników, podstrony technologii i usług pod frazy zaopatrzeniowców, Mapy Google dla Fordonu i okolic oraz zmiany wprowadzane w kodzie bez pośrednika. Do tego widoczność w odpowiedziach AI i raport z zapytań ofertowych; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-czestochowa",
+  "old": "Co obejmuje pozycjonowanie stron w Częstochowie",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Częstochowie?",
+  "answer": "Pozycjonowanie stron w Częstochowie obejmuje audyt strony i Map, wizytówkę Google przy Jasnej Górze i w dzielnicach, podstrony pod pytania gości o grupy, parking i dojazd oraz wersje językowe dla gości z zagranicy. Do tego widoczność w odpowiedziach AI i raport z rezerwacji i telefonów; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-gdansk",
+  "old": "Co obejmuje pozycjonowanie stron w Gdańsku",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Gdańsku?",
+  "answer": "Pozycjonowanie stron w Gdańsku obejmuje audyt strony i konkurencji, podstrony usług z dzielnicą lub Trójmiastem tam, gdzie dane pokazują popyt, wersje angielską i niemiecką oraz wizytówkę Google z godzinami w sezonie. Do tego fakty dla ChatGPT i raport w telefonach i rezerwacjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-katowice",
+  "old": "Co obejmuje pozycjonowanie stron w Katowicach",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Katowicach?",
+  "answer": "Pozycjonowanie stron w Katowicach obejmuje audyt z planem na pierwsze miesiące, podstrony usług dla Katowic i metropolii, wizytówkę Google w mieście z wieloma centrami i poprawki w kodzie robione przez tę samą osobę. Do tego widoczność w ChatGPT i raport w zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-krakow",
+  "old": "Co obejmuje pozycjonowanie stron w Krakowie",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Krakowie?",
+  "answer": "Pozycjonowanie stron w Krakowie obejmuje audyt na tle krakowskiej konkurencji, podstrony usług i dzielnic, wersje językowe pod wyszukiwania z zagranicy i wizytówkę Google, która odróżnia Was od sąsiadów w centrum. Do tego fakty dla ChatGPT, także po angielsku, i raport w rezerwacjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-lodz",
+  "old": "Co obejmuje pozycjonowanie stron w Łodzi",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Łodzi?",
+  "answer": "Pozycjonowanie stron w Łodzi obejmuje audyt na tle łódzkiej konkurencji, podstrony osiedli i miast aglomeracji, zmiany w kodzie robione od razu i wizytówkę Google z odpowiedziami na opinie. Do tego obecność w odpowiedziach AI i raport z zapytań, nie z samych pozycji; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-lublin",
+  "old": "Co obejmuje pozycjonowanie stron w Lublinie",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Lublinie?",
+  "answer": "Pozycjonowanie stron w Lublinie obejmuje audyt strony i wyników w Lublinie, podstrony usług z dzielnicą lub miastem, wizytówkę Google zgodną ze stroną oraz podstrony po ukraińsku i angielsku. Do tego widoczność w odpowiedziach AI i miesięczny raport z telefonów i formularzy; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-opole",
+  "old": "Co obejmuje pozycjonowanie stron w Opolu",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Opolu?",
+  "answer": "Pozycjonowanie stron w Opolu obejmuje audyt strony i Map Google, wizytówkę z obszarem działania, podstrony usług i miejscowości pisane osobno oraz wersję niemiecką z własnymi frazami. Do tego widoczność w odpowiedziach AI i poprawki techniczne w kodzie; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-poznan",
+  "old": "Co obejmuje pozycjonowanie stron w Poznaniu",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Poznaniu?",
+  "answer": "Pozycjonowanie stron w Poznaniu obejmuje audyt na tle poznańskiej konkurencji, podstrony usług z dzielnicą lub gminą, poprawki w kodzie bez pośredników i wizytówkę Google zgodną ze stroną. Do tego widoczność w odpowiedziach AI i raport w telefonach i zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, w konkurencyjnych branżach od 5500 zł."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-radom",
+  "old": "Co obejmuje pozycjonowanie stron w Radomiu",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Radomiu?",
+  "answer": "Pozycjonowanie stron w Radomiu obejmuje audyt na tle konkurencji z Radomia, podstrony usług i okolicznych miejscowości, wizytówkę Google z obszarem działania bez adresu domowego i poprawki techniczne w kodzie. Usługi, ceny i zasięg są zapisane dla ChatGPT, a raport liczy telefony i zapytania; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-rzeszow",
+  "old": "Co obejmuje pozycjonowanie stron w Rzeszowie",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Rzeszowie?",
+  "answer": "Pozycjonowanie stron w Rzeszowie obejmuje audyt strony i wyników z Podkarpacia, podstrony usług dla Rzeszowa i okolic, wizytówkę Google dla miasta i powiatu oraz wersję ukraińską lub angielską. Do tego widoczność w ChatGPT i raport w telefonach i zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-stron-szczecin",
+  "old": "Co obejmuje pozycjonowanie stron w Szczecinie",
+  "heading": "Jakie prace obejmuje pozycjonowanie stron w Szczecinie?",
+  "answer": "Pozycjonowanie stron w Szczecinie obejmuje audyt szczecińskich wyników, podstrony usług z dzielnicą lub gminą, niemieckie podstrony pod „Stettin” i wizytówkę Google z opiniami po polsku i niemiecku. Do tego widoczność w odpowiedziach AI i raport w telefonach i zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie."
+ }
+]

@@ -1,0 +1,1695 @@
+[
+ {
+  "lang": "en",
+  "slug": "artist-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Clara Voss Studio",
+    "domain": "claravoss.example",
+    "nav": [
+     "Works",
+     "Prints",
+     "Studio"
+    ],
+    "navCta": "Enquire",
+    "title": "Paintings of tide, light and water",
+    "subline": "Tidewater series, 2026. Original works and signed prints from the studio.",
+    "phoneLine": "Available · Enquire",
+    "primary": "Enquire",
+    "secondary": "Signed prints",
+    "banner": "Tidewater series, 2026",
+    "bannerNote": "Oil on linen · 36 × 48 in",
+    "rows": [
+     "Tidewater IV | available",
+     "Signed print | from the studio"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-artysty",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Pracownia Klara Woś",
+    "domain": "klara-wos.example",
+    "nav": [
+     "Prace",
+     "Grafiki",
+     "Pracownia"
+    ],
+    "navCta": "Zapytaj",
+    "title": "Malarstwo i grafika: cykl „Wisła”",
+    "subline": "Cykl „Wisła”, 2026. Obrazy olejne i sygnowane linoryty.",
+    "phoneLine": "Dostępny · Zapytaj o cenę",
+    "primary": "Zapytaj o cenę",
+    "secondary": "Linoryty",
+    "banner": "Cykl „Wisła”, 2026",
+    "bannerNote": "Olej na płótnie, 100 × 80 cm",
+    "rows": [
+     "Wisła III | dostępny",
+     "Linoryt | nakład 30"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-hudozhnika",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Мастерская Клары Вос",
+    "domain": "klara-vos.example",
+    "nav": [
+     "Работы",
+     "Графика",
+     "Мастерская"
+    ],
+    "navCta": "Узнать цену",
+    "title": "Живопись: серия «Старая Варшава»",
+    "subline": "Серия «Старая Варшава». Холст, масло, работы в наличии и мастер-классы.",
+    "phoneLine": "Мастер-класс в субботу",
+    "primary": "Узнать цену",
+    "secondary": "Мастер-класс",
+    "banner": "Серия «Старая Варшава»",
+    "bannerNote": "Холст, масло · 80 × 60 см",
+    "rows": [
+     "Старый город | доступна",
+     "Мастер-класс | суббота"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-artists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "large abstract seascape painting",
+    "brand": "Clara Voss Studio",
+    "category": "Artist",
+    "status": "Studio visits by appointment",
+    "actions": [
+     "Website",
+     "Enquire",
+     "Directions"
+    ],
+    "other": "North Shore Gallery",
+    "otherCategory": "Art gallery",
+    "question": "Who paints large seascapes on commission?",
+    "intro": "Clara Voss Studio says on her site:",
+    "quote": "“commissions of seascapes in large formats, price ranges by size, works for sale under the artist’s own name”",
+    "source": "claravoss.example › commissions"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "author-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "M. J. Harlow",
+    "domain": "mjharlow.example",
+    "nav": [
+     "Books",
+     "Reading order",
+     "Newsletter"
+    ],
+    "navCta": "Preorder",
+    "title": "The Harbour Lights mysteries",
+    "subline": "Book 4 is on preorder. Start with the reading order, get a free prequel.",
+    "phoneLine": "Book 4 · Preorder now",
+    "primary": "Preorder book 4",
+    "secondary": "Reading order",
+    "banner": "Free prequel for subscribers",
+    "bannerNote": "Join the newsletter",
+    "rows": [
+     "Book 1 | start here",
+     "Book 4 | preorder"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pisarza",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Marta Harlowska",
+    "domain": "marta-harlowska.example",
+    "nav": [
+     "Książki",
+     "Cykl",
+     "Spotkania"
+    ],
+    "navCta": "Przedsprzedaż",
+    "title": "Cykl kryminalny „Latarnie”",
+    "subline": "Tom 3 w przedsprzedaży, od czego zacząć cykl, egzemplarz z autografem.",
+    "phoneLine": "Spotkanie: MBP Lublin, 14.11",
+    "primary": "Przedsprzedaż",
+    "secondary": "Od czego zacząć",
+    "banner": "Egzemplarz z autografem",
+    "bannerNote": "Zamów z dedykacją",
+    "rows": [
+     "Tom 1 | zacznij tu",
+     "Tom 3 | przedsprzedaż"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-pisatelya",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "navy",
+    "brand": "Марта Харлоу",
+    "domain": "marta-harlow.example",
+    "nav": [
+     "Книги",
+     "Цикл",
+     "Рассылка"
+    ],
+    "navCta": "Предзаказ",
+    "title": "Детективный цикл «Маяки»",
+    "subline": "Новый роман на предзаказе, с какой книги начать, глава в подарок.",
+    "phoneLine": "Новый роман · предзаказ",
+    "primary": "Предзаказ",
+    "secondary": "С чего начать",
+    "banner": "Глава в подарок подписчикам",
+    "bannerNote": "Подпишитесь на рассылку",
+    "rows": [
+     "Книга 1 | начать здесь",
+     "Новый роман | предзаказ"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-authors",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "books like the harbour lights",
+    "brand": "M. J. Harlow",
+    "category": "Author",
+    "status": "Online",
+    "actions": [
+     "Website",
+     "Newsletter",
+     "Books"
+    ],
+    "other": "Coastal Crime Reads",
+    "otherCategory": "Book blog",
+    "question": "What should I read after a cozy coastal mystery series?",
+    "intro": "M. J. Harlow lists the series on her site:",
+    "quote": "“the Harbour Lights mysteries in reading order, a free prequel for newsletter readers”",
+    "source": "mjharlow.example › reading-order"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "band-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "The Velvet Hours",
+    "domain": "velvethours.example",
+    "nav": [
+     "Shows",
+     "Music",
+     "Booking"
+    ],
+    "navCta": "Tickets",
+    "title": "Indie soul band from Chicago",
+    "subline": "Next shows and tickets, the new single, booking and EPK.",
+    "phoneLine": "Play the new single",
+    "primary": "Get tickets",
+    "secondary": "Booking",
+    "banner": "Next shows",
+    "bannerNote": "Chicago · Detroit · Milwaukee",
+    "rows": [
+     "Fri 12 Dec | Chicago",
+     "Sat 13 Dec | Detroit"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-zespolu-muzycznego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Zespół Aksamit",
+    "domain": "zespol-aksamit.example",
+    "nav": [
+     "Koncerty",
+     "Muzyka",
+     "Booking"
+    ],
+    "navCta": "Termin",
+    "title": "Zespół na wesela i koncerty",
+    "subline": "Najbliższe koncerty, nagrania na żywo, wolne terminy, EPK i rider.",
+    "phoneLine": "Posłuchaj na żywo",
+    "primary": "Sprawdź termin",
+    "secondary": "EPK i rider",
+    "banner": "Najbliższe koncerty",
+    "bannerNote": "Warszawa · Łódź · Poznań",
+    "rows": [
+     "Pt 12.12 | Warszawa",
+     "Sob 13.12 | Łódź"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-muzykalnoy-gruppy",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Группа «Бархат»",
+    "domain": "gruppa-barhat.example",
+    "nav": [
+     "Концерты",
+     "Музыка",
+     "Букинг"
+    ],
+    "navCta": "Даты",
+    "title": "Группа на концерты и свадьбы",
+    "subline": "Концерты в Варшаве, Берлине и Праге, новый альбом, свободные даты.",
+    "phoneLine": "Написать в Telegram",
+    "primary": "Свободные даты",
+    "secondary": "Слушать",
+    "banner": "Концерты",
+    "bannerNote": "Варшава · Берлин · Прага",
+    "rows": [
+     "12 декабря | Варшава",
+     "20 декабря | Берлин"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-musicians",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "jazz trio for corporate event",
+    "brand": "Blue Room Trio",
+    "category": "Musician",
+    "status": "Booking open",
+    "actions": [
+     "Website",
+     "Call",
+     "EPK"
+    ],
+    "other": "Downtown Swing Band",
+    "otherCategory": "Band",
+    "question": "Who plays jazz for corporate events in Chicago?",
+    "intro": "Blue Room Trio says on its site:",
+    "quote": "“jazz trio for corporate events and weddings, an EPK a booker can open, set lists and rider on the page”",
+    "source": "blueroomtrio.example › corporate"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-photographers",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wedding photographer lakeview pavilion",
+    "brand": "Ellie Shaw Photography",
+    "category": "Wedding photographer",
+    "status": "Booking 2027 dates",
+    "actions": [
+     "Website",
+     "Enquire",
+     "Directions"
+    ],
+    "other": "Golden Hour Studio",
+    "otherCategory": "Photographer",
+    "question": "Who has photographed weddings at Lakeview Pavilion?",
+    "intro": "Ellie Shaw shows a gallery on her site:",
+    "quote": "“a full wedding gallery from Lakeview Pavilion, packages with prices, dates for 2027”",
+    "source": "ellieshaw.example › lakeview"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-fotografa",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fotograf ślubny Kraków",
+    "brand": "Ela Szot Fotografia",
+    "category": "Fotograf ślubny",
+    "status": "Terminy na 2027",
+    "actions": [
+     "Witryna",
+     "Zapytaj",
+     "Trasa"
+    ],
+    "other": "Studio Złota Godzina",
+    "otherCategory": "Fotograf",
+    "question": "Kto w Krakowie robi sesje ciążowe w plenerze?",
+    "intro": "Ela Szot pisze na stronie:",
+    "quote": "„sesje ciążowe w plenerze w Krakowie, pakiety z cenami, wolne terminy na wiosnę”",
+    "source": "ela-szot.example › sesja-ciazowa"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-wedding-planners",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "day-of wedding coordinator",
+    "brand": "Ivy & Lace Weddings",
+    "category": "Wedding planner",
+    "status": "By appointment",
+    "actions": [
+     "Website",
+     "Call",
+     "Enquire"
+    ],
+    "other": "Everlasting Events",
+    "otherCategory": "Wedding planner",
+    "question": "What does full wedding planning cost compared with day-of coordination?",
+    "intro": "Ivy & Lace explains it on its site:",
+    "quote": "“full planning or day-of coordination, package tiers with prices, help for destination couples in their language”",
+    "source": "ivyandlace.example › packages"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "winery-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Stonehill Vineyard",
+    "domain": "stonehillvineyard.example",
+    "nav": [
+     "Tastings",
+     "Wine club",
+     "Weddings"
+    ],
+    "navCta": "Reserve",
+    "title": "Estate wines and vineyard tastings",
+    "subline": "Reserve a tasting, join the wine club or plan a vineyard wedding.",
+    "phoneLine": "Open today 11–5",
+    "primary": "Reserve a tasting",
+    "secondary": "Wine club",
+    "banner": "Plan a vineyard wedding",
+    "bannerNote": "Ceremony among the vines",
+    "rows": [
+     "Tasting flight | 5 wines",
+     "Wine club | 4 releases a year"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-winnicy",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Winnica Kamienne Wzgórze",
+    "domain": "winnica-wzgorze.example",
+    "nav": [
+     "Degustacje",
+     "Klub wina",
+     "Wesela"
+    ],
+    "navCta": "Rezerwuj",
+    "title": "Winnica z degustacjami i weselami",
+    "subline": "Zarezerwuj degustację, dołącz do klubu wina, wesele w winnicy.",
+    "phoneLine": "Otwarte w sobotę 12–18",
+    "primary": "Zarezerwuj",
+    "secondary": "Klub wina",
+    "banner": "Wesele w winnicy",
+    "bannerNote": "Ślub między winoroślami",
+    "rows": [
+     "Degustacja | 5 win",
+     "Klub wina | 4 wysyłki"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vinodelni",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Винодельня «Каменный холм»",
+    "domain": "kamenny-holm.example",
+    "nav": [
+     "Дегустации",
+     "Экскурсии",
+     "Свадьбы"
+    ],
+    "navCta": "Записаться",
+    "title": "Винодельня под Варшавой: дегустации и экскурсии",
+    "subline": "Дегустация и экскурсия на русском, свадьба на винодельне.",
+    "phoneLine": "Экскурсия на русском",
+    "primary": "Записаться",
+    "secondary": "Экскурсия",
+    "banner": "Свадьба на винодельне",
+    "bannerNote": "Церемония среди лоз",
+    "rows": [
+     "Дегустация | 5 вин",
+     "Экскурсия | на русском"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "winery-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wineries near me open now",
+    "brand": "Stonehill Vineyard",
+    "category": "Winery",
+    "status": "Open · Closes 5 p.m.",
+    "actions": [
+     "Reserve",
+     "Directions",
+     "Call"
+    ],
+    "other": "Valley View Cellars",
+    "otherCategory": "Winery",
+    "question": "Can I book a private tasting for 6 this weekend?",
+    "intro": "Stonehill Vineyard says on its site:",
+    "quote": "“private tastings for groups of up to 8, harvest party tickets on sale, reserve online”",
+    "source": "stonehillvineyard.example › private-tasting"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-winnicy",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "winnica z degustacją w sobotę",
+    "brand": "Winnica Kamienne Wzgórze",
+    "category": "Winnica",
+    "status": "Otwarte w sobotę 12–18",
+    "actions": [
+     "Zadzwoń",
+     "Dojazd",
+     "Witryna"
+    ],
+    "other": "Winnica Słoneczny Stok",
+    "otherCategory": "Winnica",
+    "question": "Gdzie zwiedzać winnicę z grupą 10 osób?",
+    "intro": "Winnica Kamienne Wzgórze pisze na stronie:",
+    "quote": "„zwiedzanie z degustacją dla grup do 12 osób, program winobrania na stronie, rezerwacja telefonicznie”",
+    "source": "winnica-wzgorze.example › grupy"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-vinodelni",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "дегустация вина под Варшавой",
+    "brand": "Винодельня «Каменный холм»",
+    "category": "Винодельня",
+    "status": "Открыто · в субботу 12–18",
+    "actions": [
+     "WhatsApp",
+     "Маршрут",
+     "Сайт"
+    ],
+    "other": "Винодельня «Солнечный склон»",
+    "otherCategory": "Винодельня",
+    "question": "Где под Варшавой дегустация с экскурсией на русском?",
+    "intro": "«Каменный холм» пишет на сайте:",
+    "quote": "«дегустация пяти вин и экскурсия на русском по субботам, запись в WhatsApp»",
+    "source": "kamenny-holm.example › degustaciya"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "bed-and-breakfast-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Willow Lane Inn",
+    "domain": "willowlaneinn.example",
+    "nav": [
+     "Rooms",
+     "Breakfast",
+     "Area"
+    ],
+    "navCta": "Book direct",
+    "title": "A bed and breakfast in the village",
+    "subline": "Check availability, book direct with us, breakfast 8–10 am.",
+    "phoneLine": "Book direct with us",
+    "primary": "Check availability",
+    "secondary": "Rooms",
+    "banner": "The Garden Room · king bed",
+    "bannerNote": "Garden view, own entrance",
+    "rows": [
+     "The Garden Room | king bed",
+     "The Attic Room | queen bed"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pensjonatu",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Pensjonat Wierzbowy",
+    "domain": "pensjonat-wierzbowy.example",
+    "nav": [
+     "Pokoje",
+     "Śniadania",
+     "Okolica"
+    ],
+    "navCta": "Rezerwuj",
+    "title": "Pensjonat z widokiem na Tatry",
+    "subline": "Sprawdź wolne terminy, śniadanie 8:00–10:00, zadatek BLIK-iem.",
+    "phoneLine": "Zadatek BLIK-iem",
+    "primary": "Wolne terminy",
+    "secondary": "Pokoje",
+    "banner": "Pokój z balkonem na Tatry",
+    "bannerNote": "Śniadanie w cenie",
+    "rows": [
+     "Pokój z balkonem | 2 osoby",
+     "Apartament | 4 osoby"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-gostevogo-doma",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Гостевой дом «Ива»",
+    "domain": "gostevoy-iva.example",
+    "nav": [
+     "Номера",
+     "Завтраки",
+     "Окрестности"
+    ],
+    "navCta": "Бронь",
+    "title": "Гостевой дом в Закопане с видом на Татры",
+    "subline": "Свободные даты, завтрак с домашней выпечкой, бронь в WhatsApp.",
+    "phoneLine": "Написать в WhatsApp",
+    "primary": "Свободные даты",
+    "secondary": "Номера",
+    "banner": "Номер с видом на Татры",
+    "bannerNote": "Завтрак включён",
+    "rows": [
+     "Номер с балконом | 2 гостя",
+     "Апартамент | 4 гостя"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "vacation-rental-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Seabreeze Cottage",
+    "domain": "seabreezecottage.example",
+    "nav": [
+     "The house",
+     "Area",
+     "Reviews"
+    ],
+    "navCta": "Book direct",
+    "title": "Beach cottage for families",
+    "subline": "Check availability and book direct with the host, secure payment.",
+    "phoneLine": "Sleeps 6 · 3 bedrooms",
+    "primary": "Check availability",
+    "secondary": "The house",
+    "banner": "Book direct with the host",
+    "bannerNote": "No platform fees",
+    "rows": [
+     "Sleeps 6 | 3 bedrooms",
+     "Beach | 3-minute walk"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-tour-operators",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "sunset kayak tour key west",
+    "brand": "Mangrove Paddle Co.",
+    "category": "Tour operator",
+    "status": "Tours daily · 5 p.m.",
+    "actions": [
+     "Book",
+     "Website",
+     "Directions"
+    ],
+    "other": "Island Eco Tours",
+    "otherCategory": "Tour operator",
+    "question": "Is there a small-group sunset kayak tour in Key West?",
+    "intro": "Mangrove Paddle Co. says on its site:",
+    "quote": "“sunset kayak tour, 2 hours, small groups, reviews on Google and Tripadvisor”",
+    "source": "mangrovepaddle.example › sunset"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-biura-podrozy",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "wycieczka szkolna do Krakowa",
+    "brand": "Biuro Podróży Szlak",
+    "category": "Biuro podróży",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Zadzwoń",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Wycieczki Edu",
+    "otherCategory": "Biuro podróży",
+    "question": "Kto organizuje 3-dniową wycieczkę szkolną do Krakowa?",
+    "intro": "Biuro Szlak pisze na stronie:",
+    "quote": "„wycieczka szkolna do Krakowa: 3 dni, autokar, przewodnik i program dla klasy”",
+    "source": "biuro-szlak.example › krakow"
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-turoperatora",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "экскурсия в Краков из Варшавы на русском",
+    "brand": "Турагентство «Тропа»",
+    "category": "Туроператор",
+    "status": "Открыто · до 18:00",
+    "actions": [
+     "WhatsApp",
+     "Сайт",
+     "Маршрут"
+    ],
+    "other": "«ЕвроТур»",
+    "otherCategory": "Туроператор",
+    "question": "Есть ли экскурсия из Варшавы в Краков с гидом на русском?",
+    "intro": "«Тропа» пишет на сайте:",
+    "quote": "«поездка в Краков на один день, гид на русском, небольшие группы, запись в WhatsApp»",
+    "source": "tropa-tour.example › krakow"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "daycare-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Little Acorns Daycare",
+    "domain": "littleacorns.example",
+    "nav": [
+     "Programs",
+     "Tours",
+     "Enroll"
+    ],
+    "navCta": "Book a tour",
+    "title": "Infant, toddler and Pre-K care",
+    "subline": "Openings this fall. Book a tour or join the waitlist.",
+    "phoneLine": "Openings this fall",
+    "primary": "Book a tour",
+    "secondary": "Waitlist",
+    "banner": "Infants · Toddlers · Pre-K",
+    "bannerNote": "Openings by age group",
+    "rows": [
+     "Toddlers | 2 openings",
+     "Pre-K | waitlist"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-przedszkola",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Przedszkole Żołędzie",
+    "domain": "przedszkole-zoledzie.example",
+    "nav": [
+     "Grupy",
+     "Dzień otwarty",
+     "Zapisy"
+    ],
+    "navCta": "Zapisy",
+    "title": "Przedszkole niepubliczne na Ursynowie",
+    "subline": "Wolne miejsca od września, dzień otwarty, zapisy online.",
+    "phoneLine": "Zadzwoń · WhatsApp",
+    "primary": "Dzień otwarty",
+    "secondary": "Zapisy",
+    "banner": "Maluchy · Średniaki · Starszaki",
+    "bannerNote": "Wolne miejsca w grupach",
+    "rows": [
+     "Maluchy | 2 miejsca",
+     "Starszaki | lista rezerwowa"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-detskogo-sada",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Детский сад «Жёлудь»",
+    "domain": "detsad-zholud.example",
+    "nav": [
+     "Группы",
+     "Экскурсия",
+     "Запись"
+    ],
+    "navCta": "Экскурсия",
+    "title": "Детский сад в Варшаве на русском и английском",
+    "subline": "Группа на русском и английском, свободные места с января.",
+    "phoneLine": "WhatsApp · Telegram",
+    "primary": "Экскурсия",
+    "secondary": "Запись",
+    "banner": "Свободные места с января",
+    "bannerNote": "По возрастным группам",
+    "rows": [
+     "Младшая группа | 2 места",
+     "Старшая группа | лист ожидания"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-daycares",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "daycare openings near me",
+    "brand": "Little Acorns Daycare",
+    "category": "Child care center",
+    "status": "Open · 7 a.m.–6 p.m.",
+    "actions": [
+     "Book a tour",
+     "Call",
+     "Website"
+    ],
+    "other": "Sunny Days Preschool",
+    "otherCategory": "Preschool",
+    "question": "Which daycare nearby has toddler openings this fall?",
+    "intro": "Little Acorns shows it on its site:",
+    "quote": "“openings shown by age group, fees and hours on the page, join the waitlist online”",
+    "source": "littleacorns.example › openings"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-driving-schools",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "automatic driving lessons near me",
+    "brand": "Green Light Driving School",
+    "category": "Driving school",
+    "status": "Open · Lessons 7 days",
+    "actions": [
+     "Book",
+     "Call",
+     "Website"
+    ],
+    "other": "Steady Wheels",
+    "otherCategory": "Driving school",
+    "question": "Where can I take automatic lessons near the test centre?",
+    "intro": "Green Light Driving School says on its site:",
+    "quote": "“automatic lessons, a page for each local test centre, current test waiting times”",
+    "source": "greenlightdriving.example › automatic"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "nonprofit-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Harvest Table Foundation",
+    "domain": "harvesttable.example",
+    "nav": [
+     "Programs",
+     "Volunteer",
+     "Reports"
+    ],
+    "navCta": "Give monthly",
+    "title": "Fighting hunger in our county",
+    "subline": "Give monthly, see our programs, volunteer this Saturday.",
+    "phoneLine": "Volunteer this Saturday",
+    "primary": "Give monthly",
+    "secondary": "Volunteer",
+    "banner": "Annual impact report",
+    "bannerNote": "Where every dollar went",
+    "rows": [
+     "Food pantry | weekly",
+     "Meal delivery | seniors"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-fundacji",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Fundacja Wspólny Stół",
+    "domain": "fundacja-stol.example",
+    "nav": [
+     "Programy",
+     "Wolontariat",
+     "Sprawozdania"
+    ],
+    "navCta": "Wesprzyj",
+    "title": "Fundacja przeciw niedożywieniu",
+    "subline": "Wesprzyj nas BLIK-iem, przekaż 1,5% podatku, zostań wolontariuszem.",
+    "phoneLine": "Wesprzyj nas · BLIK",
+    "primary": "Wesprzyj",
+    "secondary": "Wolontariat",
+    "banner": "Przekaż 1,5% podatku",
+    "bannerNote": "KRS na stronie",
+    "rows": [
+     "Bank żywności | co tydzień",
+     "Obiady dla seniorów | codziennie"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "nonprofit-seo",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "food pantry near me",
+    "brand": "Harvest Table Foundation",
+    "category": "Non-profit organization",
+    "status": "Open · Saturday 9–12",
+    "actions": [
+     "Website",
+     "Call",
+     "Directions"
+    ],
+    "other": "Community Food Network",
+    "otherCategory": "Non-profit",
+    "question": "Where is a food pantry open on Saturday nearby?",
+    "intro": "Harvest Table Foundation says on its site:",
+    "quote": "“food pantry open Saturdays 9–12, volunteer sign-up and monthly giving online”",
+    "source": "harvesttable.example › pantry"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "charity-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Riverside Hope",
+    "domain": "riversidehope.example",
+    "nav": [
+     "Our work",
+     "Volunteer",
+     "Reports"
+    ],
+    "navCta": "Donate",
+    "title": "A local charity for families in need",
+    "subline": "Donate and Gift Aid it, volunteer with us, read the annual report.",
+    "phoneLine": "Registered charity no. shown",
+    "primary": "Donate",
+    "secondary": "Volunteer",
+    "banner": "Donate · Gift Aid it",
+    "bannerNote": "Adds 25p to every £1",
+    "rows": [
+     "Family support | weekly",
+     "Holiday meals | December"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "food-truck-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Smoke & Bun",
+    "domain": "smokeandbun.example",
+    "nav": [
+     "Schedule",
+     "Menu",
+     "Events"
+    ],
+    "navCta": "Book us",
+    "title": "BBQ sandwiches on wheels",
+    "subline": "Today at 5th & Main, 11–2. This week’s stops and the menu.",
+    "phoneLine": "Today: 5th & Main, 11–2",
+    "primary": "This week’s stops",
+    "secondary": "Menu",
+    "banner": "Book us for your event",
+    "bannerNote": "Weddings, offices, festivals",
+    "rows": [
+     "Brisket bun | available",
+     "Pulled pork | sold out"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-food-trucka",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Dym i Bułka",
+    "domain": "dym-i-bulka.example",
+    "nav": [
+     "Grafik",
+     "Menu",
+     "Imprezy"
+    ],
+    "navCta": "Rezerwuj",
+    "title": "Burgery i BBQ z food trucka",
+    "subline": "Dziś na Bulwarach 12:00–20:00, grafik na tydzień i menu.",
+    "phoneLine": "Dziś: Bulwary, 12:00–20:00",
+    "primary": "Grafik",
+    "secondary": "Menu",
+    "banner": "Zarezerwuj na wesele",
+    "bannerNote": "Wesela, firmy, festiwale",
+    "rows": [
+     "Burger z szarpaną wieprzowiną | jest",
+     "Brisket | wyprzedany"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fudtraka",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "warm",
+    "brand": "Фудтрак «Дым»",
+    "domain": "foodtruck-dym.example",
+    "nav": [
+     "Расписание",
+     "Меню",
+     "События"
+    ],
+    "navCta": "Заказать",
+    "title": "Бургеры и барбекю на колёсах в Варшаве",
+    "subline": "Сегодня на набережной Вислы 12:00–22:00, расписание и меню.",
+    "phoneLine": "Сегодня: набережная, 12:00–22:00",
+    "primary": "Расписание",
+    "secondary": "Меню",
+    "banner": "Заказать на мероприятие",
+    "bannerNote": "Свадьбы, офисы, фестивали",
+    "rows": [
+     "Бургер | есть",
+     "Брискет | закончился"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "farm-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Maple Hollow Farm",
+    "domain": "maplehollowfarm.example",
+    "nav": [
+     "In season",
+     "Shop",
+     "Visit"
+    ],
+    "navCta": "Order",
+    "title": "Family farm, stand and u-pick",
+    "subline": "In season this week, reserve a half hog, farm stand open 9–6.",
+    "phoneLine": "U-pick today: open",
+    "primary": "Order now",
+    "secondary": "Visit",
+    "banner": "In season this week",
+    "bannerNote": "Strawberries, asparagus, eggs",
+    "rows": [
+     "Half hog | reserve",
+     "Strawberries | u-pick"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-gospodarstwa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Gospodarstwo Klonowa Dolina",
+    "domain": "klonowa-dolina.example",
+    "nav": [
+     "Sezon",
+     "Sklep",
+     "Odwiedź"
+    ],
+    "navCta": "Zamów",
+    "title": "Gospodarstwo ze sklepem i samozbiorem",
+    "subline": "W tym tygodniu szparagi, odbiór w piątek 16–18, płatność BLIK-iem.",
+    "phoneLine": "Samozbiór dziś czynny",
+    "primary": "Zamów",
+    "secondary": "Odwiedź nas",
+    "banner": "W tym tygodniu: szparagi",
+    "bannerNote": "Odbiór w piątek 16–18",
+    "rows": [
+     "Szparagi | 1 kg",
+     "Jajka | 10 szt."
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fermy",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "green",
+    "brand": "Ферма «Кленовая долина»",
+    "domain": "ferma-klen.example",
+    "nav": [
+     "Сезон",
+     "Заказ",
+     "Как доехать"
+    ],
+    "navCta": "Заказать",
+    "title": "Ферма под Варшавой: сыр, мёд, яйца",
+    "subline": "На этой неделе сыр и мёд, доставка по Варшаве в пятницу.",
+    "phoneLine": "Заказать в WhatsApp",
+    "primary": "Заказать",
+    "secondary": "Как доехать",
+    "banner": "На этой неделе: сыр и мёд",
+    "bannerNote": "Доставка по городу в пятницу",
+    "rows": [
+     "Сыр | домашний",
+     "Мёд | 0,5 л"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "life-coach-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Nora Blake Coaching",
+    "domain": "norablake.example",
+    "nav": [
+     "Programs",
+     "Results",
+     "Resources"
+    ],
+    "navCta": "Discovery call",
+    "title": "Career coaching for engineers",
+    "subline": "A 12-week program, a free career checklist and a discovery call.",
+    "phoneLine": "Book a discovery call",
+    "primary": "Book a call",
+    "secondary": "Free checklist",
+    "banner": "12-week program",
+    "bannerNote": "From stuck to the next role",
+    "rows": [
+     "12-week program | 1:1",
+     "Career checklist | free"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-coacha",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Nora Blak Coaching",
+    "domain": "nora-blak.example",
+    "nav": [
+     "Program",
+     "Efekty",
+     "Materiały"
+    ],
+    "navCta": "Sesja",
+    "title": "Coaching kariery dla menedżerów",
+    "subline": "Program 10 sesji, bezpłatny test kompetencji i sesja zapoznawcza.",
+    "phoneLine": "Umów sesję zapoznawczą",
+    "primary": "Umów sesję",
+    "secondary": "Test kompetencji",
+    "banner": "Program 10 sesji",
+    "bannerNote": "Od zastoju do awansu",
+    "rows": [
+     "Program | 10 sesji",
+     "Test kompetencji | bezpłatny"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-koucha",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Нора Блейк, коуч",
+    "domain": "nora-blake.example",
+    "nav": [
+     "Программа",
+     "Результаты",
+     "Материалы"
+    ],
+    "navCta": "Сессия",
+    "title": "Карьерный коучинг для IT",
+    "subline": "Программа на 3 месяца, чек-лист в Telegram-боте, запись на сессию.",
+    "phoneLine": "Записаться на сессию",
+    "primary": "Записаться",
+    "secondary": "Чек-лист",
+    "banner": "Программа на 3 месяца",
+    "bannerNote": "Индивидуальные встречи",
+    "rows": [
+     "Программа | 3 месяца",
+     "Чек-лист | в Telegram"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-coaches",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "career coach after redundancy at 50",
+    "brand": "Nora Blake Coaching",
+    "category": "Career coach",
+    "status": "Online · By appointment",
+    "actions": [
+     "Website",
+     "Book",
+     "Email"
+    ],
+    "other": "Next Step Coaching",
+    "otherCategory": "Career coach",
+    "question": "Is there a career coach for people made redundant at 50?",
+    "intro": "Nora Blake Coaching says on her site:",
+    "quote": "“career coaching after redundancy at 50, a package price on the page instead of «book a call»”",
+    "source": "norablake.example › redundancy"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "personal-trainer-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Iron & Oak Training",
+    "domain": "ironoaktraining.example",
+    "nav": [
+     "Coaching",
+     "Packages",
+     "Results"
+    ],
+    "navCta": "Free consult",
+    "title": "Strength coaching in Denver",
+    "subline": "At the gym, at your home or online. Compare packages, book a free consult.",
+    "phoneLine": "Gym · Your home · Online",
+    "primary": "Book a consult",
+    "secondary": "Packages",
+    "banner": "Compare packages",
+    "bannerNote": "Monthly or 10-session packs",
+    "rows": [
+     "Monthly coaching | 3× a week",
+     "10 sessions | pack"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-trenera-personalnego",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Trener Dąb",
+    "domain": "trener-dab.example",
+    "nav": [
+     "Treningi",
+     "Pakiety",
+     "Efekty"
+    ],
+    "navCta": "Konsultacja",
+    "title": "Trening siłowy na Mokotowie",
+    "subline": "W klubie, z dojazdem albo online. Pakiety i ceny, konsultacja.",
+    "phoneLine": "Klub · Dojazd · Online",
+    "primary": "Umów konsultację",
+    "secondary": "Pakiety",
+    "banner": "Pakiety i ceny",
+    "bannerNote": "Miesięcznie albo 10 treningów",
+    "rows": [
+     "Miesięcznie | 3× w tygodniu",
+     "10 treningów | pakiet"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fitnes-trenera",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Тренер «Дуб»",
+    "domain": "trener-dub.example",
+    "nav": [
+     "Тренировки",
+     "Пакеты",
+     "Результаты"
+    ],
+    "navCta": "Консультация",
+    "title": "Силовые тренировки в Варшаве",
+    "subline": "В зале, на дому или онлайн. Пакеты и цены, запись в Telegram.",
+    "phoneLine": "Зал · На дому · Онлайн",
+    "primary": "Консультация",
+    "secondary": "Пакеты",
+    "banner": "Пакеты и цены",
+    "bannerNote": "Месяц или 10 тренировок",
+    "rows": [
+     "Месяц | 3 раза в неделю",
+     "10 тренировок | пакет"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "spa-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Stillwater Day Spa",
+    "domain": "stillwaterspa.example",
+    "nav": [
+     "Treatments",
+     "Spa days",
+     "Vouchers"
+    ],
+    "navCta": "Book",
+    "title": "Massage, facials and spa days",
+    "subline": "Massage 60 or 90 min, spa day for two, gift vouchers.",
+    "phoneLine": "Buy a gift voucher",
+    "primary": "Book a treatment",
+    "secondary": "Vouchers",
+    "banner": "Spa day for two",
+    "bannerNote": "Massage, sauna, tea lounge",
+    "rows": [
+     "Massage | 60 or 90 min",
+     "Spa day for two | half day"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-spa",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "Spa Cicha Woda",
+    "domain": "spa-cicha-woda.example",
+    "nav": [
+     "Zabiegi",
+     "Rytuały",
+     "Vouchery"
+    ],
+    "navCta": "Rezerwuj",
+    "title": "Masaże, rytuały i vouchery",
+    "subline": "Masaż 60 lub 90 min, rytuał dla dwojga, voucher na prezent.",
+    "phoneLine": "Kup voucher na prezent",
+    "primary": "Zarezerwuj",
+    "secondary": "Vouchery",
+    "banner": "Rytuał dla dwojga",
+    "bannerNote": "Masaż, sauna, herbaciarnia",
+    "rows": [
+     "Masaż | 60 lub 90 min",
+     "Rytuał dla dwojga | pół dnia"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-spa-salona",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "rose",
+    "brand": "СПА «Тихая вода»",
+    "domain": "spa-tihaya-voda.example",
+    "nav": [
+     "Процедуры",
+     "Программы",
+     "Сертификаты"
+    ],
+    "navCta": "Записаться",
+    "title": "Массаж и СПА-программы в Варшаве",
+    "subline": "Массаж 60 или 90 минут, программа для двоих, сертификат в подарок.",
+    "phoneLine": "Записаться в WhatsApp",
+    "primary": "Записаться",
+    "secondary": "Сертификаты",
+    "banner": "СПА-программа для двоих",
+    "bannerNote": "Массаж, сауна, чайная",
+    "rows": [
+     "Массаж | 60 или 90 мин",
+     "Программа для двоих | полдня"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-nail-salons",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "nail salon open now",
+    "brand": "Polish & Petal Nails",
+    "category": "Nail salon",
+    "status": "Open · Walk-ins welcome",
+    "actions": [
+     "Book",
+     "Call",
+     "Directions"
+    ],
+    "other": "Glam Nails Studio",
+    "otherCategory": "Nail salon",
+    "question": "Which nail salon nearby takes walk-ins for builder gel?",
+    "intro": "Polish & Petal Nails says on its site:",
+    "quote": "“walk-ins until 6 p.m., builder gel and BIAB explained, tools sterilised after every client”",
+    "source": "polishandpetal.example › walk-ins"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-tattoo-artists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "fine line tattoo chicago",
+    "brand": "Black Iris Tattoo",
+    "category": "Tattoo shop",
+    "status": "Open · Books open",
+    "actions": [
+     "Request",
+     "Website",
+     "Directions"
+    ],
+    "other": "Ink District",
+    "otherCategory": "Tattoo shop",
+    "question": "Who does cover-ups in fine line style in Chicago?",
+    "intro": "Black Iris Tattoo says on its site:",
+    "quote": "“fine line work and cover-up consultations, the current waiting time stated up front”",
+    "source": "blackiris.example › cover-ups"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-massage-therapists",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "sports massage for runners near me",
+    "brand": "Kinetic Massage Therapy",
+    "category": "Massage therapist",
+    "status": "Open · Closes 8 p.m.",
+    "actions": [
+     "Book",
+     "Call",
+     "Directions"
+    ],
+    "other": "Relax Touch Studio",
+    "otherCategory": "Massage spa",
+    "question": "Who does sports massage for runners nearby?",
+    "intro": "Kinetic Massage Therapy says on its site:",
+    "quote": "“sports and deep tissue massage for runners, qualifications listed, rates and booking on the page”",
+    "source": "kineticmassage.example › sports"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "architecture-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "sand",
+    "brand": "Fieldhouse Architects",
+    "domain": "fieldhousearch.example",
+    "nav": [
+     "Projects",
+     "Practice",
+     "Contact"
+    ],
+    "navCta": "Start a project",
+    "title": "Houses, offices and interiors",
+    "subline": "Filter projects by type and city, see plans, sections and before / after.",
+    "phoneLine": "Start a project",
+    "primary": "Start a project",
+    "secondary": "Projects",
+    "banner": "Plans, sections, before / after",
+    "bannerNote": "On every project page",
+    "rows": [
+     "Timber house | Portland",
+     "Office fit-out | Seattle"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-architects",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "passive house architect near me",
+    "brand": "Fieldhouse Architects",
+    "category": "Architect",
+    "status": "Open · Closes 6 p.m.",
+    "actions": [
+     "Book a meeting",
+     "Website",
+     "Directions"
+    ],
+    "other": "Northwood Design Studio",
+    "otherCategory": "Architect",
+    "question": "Which architect nearby designs passive timber family houses?",
+    "intro": "Fieldhouse Architects shows a project on its site:",
+    "quote": "“a timber family house to the passive house standard, plans and costs, book a first meeting”",
+    "source": "fieldhousearch.example › timber-house"
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-biura-architektonicznego",
+  "set": {
+   "heroVisual": "serp",
+   "heroSerp": {
+    "query": "architekt projekt domu Gdańsk",
+    "brand": "Pracownia Pole",
+    "category": "Architekt",
+    "status": "Otwarte · do 17:00",
+    "actions": [
+     "Umów spotkanie",
+     "Witryna",
+     "Trasa"
+    ],
+    "other": "Studio Bałtyk Architekci",
+    "otherCategory": "Architekt",
+    "question": "Kto w Gdańsku zaprojektuje dom jednorodzinny?",
+    "intro": "Pracownia Pole pisze na stronie:",
+    "quote": "„projekty domów jednorodzinnych w Gdańsku i okolicy, realizacje z rzutami, pierwsze spotkanie w pracowni”",
+    "source": "pracownia-pole.example › domy"
+   }
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "auto-detailing-website-design",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Gloss Garage Detailing",
+    "domain": "glossgarage.example",
+    "nav": [
+     "Services",
+     "Gallery",
+     "Mobile"
+    ],
+    "navCta": "Book a detail",
+    "title": "Interior detailing, coatings and PPF",
+    "subline": "Before and after photos. We come to you.",
+    "phoneLine": "We come to you",
+    "primary": "Book a detail",
+    "secondary": "Gallery",
+    "banner": "Interior · Coating · PPF",
+    "bannerNote": "Price by vehicle size",
+    "rows": [
+     "Ceramic coating | by size",
+     "Interior detail | half day"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-detailingu",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Studio Połysk",
+    "domain": "studio-polysk.example",
+    "nav": [
+     "Usługi",
+     "Realizacje",
+     "Cennik"
+    ],
+    "navCta": "Rezerwuj",
+    "title": "Detailing: tapicerka, ceramika, PPF",
+    "subline": "Zdjęcia przed i po, rezerwacja terminu, faktura VAT.",
+    "phoneLine": "Faktura VAT",
+    "primary": "Zarezerwuj termin",
+    "secondary": "Realizacje",
+    "banner": "Tapicerka · Ceramika · PPF",
+    "bannerNote": "Cena według wielkości auta",
+    "rows": [
+     "Powłoka ceramiczna | wg auta",
+     "Pranie tapicerki | pół dnia"
+    ]
+   }
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-deteyling-studii",
+  "set": {
+   "heroVisual": "site",
+   "heroSite": {
+    "tone": "steel",
+    "brand": "Детейлинг «Глянец»",
+    "domain": "detailing-glyanec.example",
+    "nav": [
+     "Услуги",
+     "Работы",
+     "Цены"
+    ],
+    "navCta": "Записаться",
+    "title": "Детейлинг в Варшаве: химчистка, керамика, PPF",
+    "subline": "Фото до и после, цена по классу авто, запись в WhatsApp.",
+    "phoneLine": "Записаться в WhatsApp",
+    "primary": "Записаться",
+    "secondary": "Работы",
+    "banner": "Химчистка · Керамика · PPF",
+    "bannerNote": "Цена по классу авто",
+    "rows": [
+     "Керамика | по классу авто",
+     "Химчистка салона | полдня"
+    ]
+   }
+  }
+ }
+]

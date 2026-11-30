@@ -45,9 +45,9 @@ export type LandingSnippetData = {
 };
 
 const UI: Record<string, { example: string; reply: string; attached: string; optional: string; via: string; open: string[] }> = {
-  en: { example: "example", reply: "Owner’s reply", attached: "Photo attached", optional: "optional", via: "form on the site", open: ["open", "open now", "open 24 hours"] },
-  pl: { example: "przykład", reply: "Odpowiedź właściciela", attached: "Zdjęcie dodane", optional: "opcjonalnie", via: "formularz na stronie", open: ["otwarte", "czynne", "otwarte całą dobę"] },
-  ru: { example: "пример", reply: "Ответ владельца", attached: "Фото прикреплено", optional: "необязательно", via: "форма на сайте", open: ["открыто", "открыто сейчас", "круглосуточно"] },
+  en: { example: "example", reply: "Owner’s reply", attached: "Photo attached", optional: "optional", via: "form on the site", open: ["open"] },
+  pl: { example: "przykład", reply: "Odpowiedź właściciela", attached: "Zdjęcie dodane", optional: "opcjonalnie", via: "formularz na stronie", open: ["otwarte", "czynne"] },
+  ru: { example: "пример", reply: "Ответ владельца", attached: "Фото прикреплено", optional: "необязательно", via: "форма на сайте", open: ["открыто", "круглосуточно"] },
 };
 
 const TONES = ["warm", "rose", "navy", "teal", "steel", "green", "sand"];
@@ -85,7 +85,9 @@ export default function LandingSnippet({ data, lang }: { data: LandingSnippetDat
 function Profile({ data, ui }: { data: LandingSnippetData; ui: (typeof UI)["en"] }) {
   const labels = data.photoLabels || [];
   const [first, ...rest] = (data.status || "").split(" · ");
-  const isOpen = ui.open.includes(first.trim().toLowerCase());
+  const lower = first.trim().toLowerCase();
+  // "Open", "Open 24 hours", "Открыто круглосуточно" are green; "Opens 8 a.m." is not.
+  const isOpen = ui.open.some((w) => lower === w || lower.startsWith(`${w} `));
   const sections = (data.sections || []).slice(0, 3);
 
   return (

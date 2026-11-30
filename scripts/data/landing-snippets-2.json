@@ -1,0 +1,1286 @@
+[
+ {
+  "lang": "en",
+  "slug": "car-rental-seo",
+  "h2": "Google Business Profile and reviews for car rental",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A car rental location’s Google Business Profile with category, pickup hours, photos of the cars and reviews",
+   "tone": "steel",
+   "brand": "Runway Car Rental",
+   "photoLabels": [
+    "Our cars",
+    "Meeting point"
+   ],
+   "categories": [
+    "Car rental agency"
+   ],
+   "status": "Open 24 hours",
+   "actions": [
+    "Book direct",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Pickup",
+     "type": "chips",
+     "items": [
+      "Airport desk",
+      "Late arrivals"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Deposit released right after the return, no extra charges.",
+     "reply": "Thank you for renting with us again."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-wypozyczalni-samochodow",
+  "h2": "Wizytówka Google wypożyczalni",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google wypożyczalni samochodów: kategoria, wydania poza godzinami, zdjęcia aut i opinie",
+   "tone": "steel",
+   "brand": "Wypożyczalnia Pas",
+   "photoLabels": [
+    "Nasze auta"
+   ],
+   "categories": [
+    "Wypożyczalnia samochodów"
+   ],
+   "status": "Otwarte całą dobę",
+   "actions": [
+    "Rezerwuj",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Wydanie auta",
+     "type": "chips",
+     "items": [
+      "Lotnisko Modlin",
+      "Wydania po godzinach biura"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Kaucja zwolniona zaraz po zwrocie, auto czyste i zatankowane.",
+     "reply": "Dziękujemy, zapraszamy ponownie."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-prokata-avtomobiley",
+  "h2": "Google Карты, 2GIS и отзывы проката",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка проката автомобилей в Google Картах: рубрика, ночная выдача, фото своих машин и отзывы",
+   "tone": "steel",
+   "brand": "Прокат «Полоса»",
+   "photoLabels": [
+    "Наши машины"
+   ],
+   "categories": [
+    "Прокат автомобилей"
+   ],
+   "status": "Открыто круглосуточно",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Выдача",
+     "type": "chips",
+     "items": [
+      "Аэропорт Шопена",
+      "Ночная выдача"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Залог вернули сразу после сдачи машины.",
+     "reply": "Спасибо, что выбрали нас!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "carpet-cleaning-seo",
+  "h2": "Local SEO for carpet cleaning",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A carpet cleaner’s Google Business Profile as a service-area business, with categories, towns and job photos",
+   "tone": "teal",
+   "brand": "FreshFiber Carpet Care",
+   "photoLabels": [
+    "This week’s job"
+   ],
+   "categories": [
+    "Carpet cleaning service",
+    "Upholstery cleaning service",
+    "Rug cleaning service"
+   ],
+   "status": "Open · Booking this week",
+   "actions": [
+    "Book a time",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Oak Park",
+      "Riverside",
+      "Elmwood"
+     ]
+    },
+    {
+     "label": "Updates",
+     "type": "post",
+     "text": "Before and after: pet stain on a wool rug",
+     "note": "Weekly job photo"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-prania-dywanow",
+  "h2": "Wizytówka Google firmy prania",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy prania dywanów z obszarem działania, kategoriami i zdjęciami z realizacji",
+   "tone": "teal",
+   "brand": "Pralnia Puch",
+   "photoLabels": [
+    "Z realizacji"
+   ],
+   "categories": [
+    "Pranie tapicerki",
+    "Pralnia dywanów"
+   ],
+   "status": "Otwarte · odbiór w 2 dni",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Podgórze",
+      "Nowa Huta",
+      "Bronowice"
+     ]
+    },
+    {
+     "label": "Aktualności",
+     "type": "post",
+     "text": "Kanapa przed i po praniu",
+     "note": "Zdjęcie z realizacji z tego tygodnia"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-himchistki-kovrov",
+  "h2": "2GIS и Google Карты для химчистки",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка химчистки ковров в Google Картах: зона выезда, районы и фото работ",
+   "tone": "teal",
+   "brand": "Химчистка «Пух»",
+   "photoLabels": [
+    "С заказа"
+   ],
+   "categories": [
+    "Химчистка ковров"
+   ],
+   "status": "Открыто · вывоз за 2 дня",
+   "actions": [
+    "WhatsApp",
+    "Сайт",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Районы выезда",
+     "type": "chips",
+     "items": [
+      "Мокотув",
+      "Вилянув",
+      "Белоленка"
+     ]
+    },
+    {
+     "label": "Новости",
+     "type": "post",
+     "text": "Ковёр до и после чистки",
+     "note": "Фото работы за эту неделю"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "catering-seo",
+  "h2": "Google Business Profile for a catering",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A caterer’s Google Business Profile with category, event services, photos from events and a review",
+   "tone": "warm",
+   "brand": "Table & Thyme Catering",
+   "photoLabels": [
+    "Buffet before guests",
+    "Boxed lunches",
+    "Our team"
+   ],
+   "categories": [
+    "Caterer"
+   ],
+   "status": "Open · Quotes within a day",
+   "actions": [
+    "Request a quote",
+    "Menus",
+    "Call"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Weddings",
+      "Office lunches",
+      "Corporate events"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Event organizer",
+     "text": "Boxed lunches for our office launch at Riverside Hall arrived on time."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-cateringowej",
+  "h2": "Wizytówka Google firmy cateringowej",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google cateringu: kategoria, rodzaje przyjęć, zdjęcia z realizacji i opinia",
+   "tone": "warm",
+   "brand": "Catering Tymianek",
+   "photoLabels": [
+    "Bufet przed gośćmi",
+    "Lunche do dostawy",
+    "Ekipa"
+   ],
+   "categories": [
+    "Catering"
+   ],
+   "status": "Otwarte · wycena w 1 dzień",
+   "actions": [
+    "Wycena",
+    "Menu",
+    "Zadzwoń"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Wesela",
+      "Komunie",
+      "Lunche do biura"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Organizatorka",
+     "text": "Komunia w sali na Podgórzu, wszystko na czas i pięknie podane."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-keiteringa",
+  "h2": "2GIS, Google Карты и отзывы кейтеринговой",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка кейтеринга в Google Картах: рубрика, типы мероприятий, фото с событий и отзыв",
+   "tone": "warm",
+   "brand": "Кейтеринг «Тимьян»",
+   "photoLabels": [
+    "Сервировка",
+    "Обеды к доставке",
+    "Команда"
+   ],
+   "categories": [
+    "Кейтеринг"
+   ],
+   "status": "Открыто · расчёт за день",
+   "actions": [
+    "Расчёт",
+    "Меню",
+    "WhatsApp"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Фуршеты",
+      "Кофе-брейки",
+      "Обеды в офис"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Организатор",
+     "text": "Кофе-брейк на конференции в офисе на Мокотуве — всё вовремя."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "florist-seo",
+  "h2": "Google Maps for florists",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A florist’s Google Business Profile with category, delivery, this week’s photos, products and a review",
+   "tone": "rose",
+   "brand": "Petal & Stem",
+   "photoLabels": [
+    "This week’s bouquets",
+    "Shop front",
+    "Counter"
+   ],
+   "categories": [
+    "Florist"
+   ],
+   "status": "Open · Delivery until 9 p.m.",
+   "actions": [
+    "Order online",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Products",
+     "type": "list",
+     "items": [
+      "Mother’s Day bouquets",
+      "Seasonal collection"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Mother’s Day flowers reached my mom in Riverside the same day."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kwiaciarni",
+  "h2": "Wizytówka Google kwiaciarni",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google kwiaciarni: kategoria, godziny w święta, zdjęcia kompozycji i opinia",
+   "tone": "rose",
+   "brand": "Kwiaciarnia Piwonia",
+   "photoLabels": [
+    "Kompozycje tygodnia",
+    "Witryna",
+    "Dostawa"
+   ],
+   "categories": [
+    "Kwiaciarnia"
+   ],
+   "status": "Otwarte · dostawa do 21:00",
+   "actions": [
+    "Zamów online",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Aktualności",
+     "type": "post",
+     "text": "Godziny otwarcia przed Dniem Matki",
+     "note": "Zaktualizowane przez właściciela"
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klientka",
+     "text": "Bukiet na Dzień Matki dotarł na Mokotów jeszcze tego dnia."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-cvetochnogo-magazina",
+  "h2": "2GIS, Google Карты и отзывы цветочного",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка цветочного магазина в Google Картах: рубрика, праздничные часы, фото букетов и отзыв",
+   "tone": "rose",
+   "brand": "Цветочная «Пион»",
+   "photoLabels": [
+    "Букеты недели",
+    "Витрина",
+    "Доставка"
+   ],
+   "categories": [
+    "Цветочный магазин"
+   ],
+   "status": "Открыто · доставка до 21:00",
+   "actions": [
+    "Заказать",
+    "WhatsApp",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Новости",
+     "type": "post",
+     "text": "Часы работы перед 8 Марта",
+     "note": "Обновил владелец"
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Покупатель",
+     "text": "Букет на 8 Марта привезли на Вилянув в тот же день."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "gym-seo",
+  "h2": "Local SEO for gyms",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A gym’s Google Business Profile with categories, keycard hours, amenities, photos and a post",
+   "tone": "steel",
+   "brand": "Ironside Gym",
+   "photoLabels": [
+    "Gym floor",
+    "Studio",
+    "Locker rooms"
+   ],
+   "categories": [
+    "Gym",
+    "Boxing gym"
+   ],
+   "status": "Open · Keycard access 24/7",
+   "actions": [
+    "Directions",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Amenities",
+     "type": "chips",
+     "items": [
+      "Childcare",
+      "Parking",
+      "Wheelchair accessible"
+     ]
+    },
+    {
+     "label": "Updates",
+     "type": "post",
+     "text": "Beginner boxing is back on the schedule",
+     "note": "Post from the gym"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-silowni",
+  "h2": "Wizytówka Google siłowni",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google siłowni: kategoria, dostęp 24h, udogodnienia, zdjęcia i post o zajęciach",
+   "tone": "steel",
+   "brand": "Siłownia Kuźnia",
+   "photoLabels": [
+    "Sala",
+    "Studio"
+   ],
+   "categories": [
+    "Siłownia"
+   ],
+   "status": "Otwarte · dostęp 24h",
+   "actions": [
+    "Trasa",
+    "Zadzwoń",
+    "Witryna"
+   ],
+   "sections": [
+    {
+     "label": "Udogodnienia",
+     "type": "chips",
+     "items": [
+      "Parking",
+      "Sauna",
+      "Strefa damska",
+      "Dostęp dla osób na wózku"
+     ]
+    },
+    {
+     "label": "Aktualności",
+     "type": "post",
+     "text": "Nowe zajęcia: zdrowy kręgosłup",
+     "note": "Post w wizytówce"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-fitnes-kluba",
+  "h2": "Google Карты и 2GIS для фитнес-клуба",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка фитнес-клуба в Google Картах: рубрики, часы, удобства и фото зала",
+   "tone": "steel",
+   "brand": "Фитнес-клуб «Кузня»",
+   "photoLabels": [
+    "Зал",
+    "Студия"
+   ],
+   "categories": [
+    "Фитнес-клуб",
+    "Студия пилатеса"
+   ],
+   "status": "Открыто · до 23:00",
+   "actions": [
+    "WhatsApp",
+    "Маршрут",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Удобства",
+     "type": "chips",
+     "items": [
+      "Парковка",
+      "Сауна",
+      "Женская зона",
+      "Детская комната"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hotel-seo",
+  "h2": "Local SEO for hotels",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A hotel’s Google Business Profile with category, check-in time, amenities, photos and an answered review",
+   "tone": "sand",
+   "brand": "Harbor House Hotel",
+   "photoLabels": [
+    "Sea view suite",
+    "Entrance"
+   ],
+   "categories": [
+    "Hotel"
+   ],
+   "status": "Check-in from 3 p.m.",
+   "actions": [
+    "Check availability",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Amenities",
+     "type": "chips",
+     "items": [
+      "Parking",
+      "Breakfast",
+      "Pets allowed"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Guest",
+     "text": "Quiet suite with a sea view, five minutes from the old town.",
+     "reply": "Thank you! We hope to welcome you back."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-hotelu",
+  "h2": "Wizytówka Google hotelu",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google pensjonatu: kategoria, zameldowanie, udogodnienia, zdjęcia i opinia z odpowiedzią",
+   "tone": "sand",
+   "brand": "Pensjonat Smrekowy",
+   "photoLabels": [
+    "Pokój z widokiem",
+    "Wejście"
+   ],
+   "categories": [
+    "Pensjonat"
+   ],
+   "status": "Zameldowanie od 15:00",
+   "actions": [
+    "Sprawdź dostępność",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Udogodnienia",
+     "type": "chips",
+     "items": [
+      "Bezpłatny parking",
+      "Śniadanie",
+      "Widok na góry"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Gość",
+     "text": "Pokój z widokiem na Giewont i parking pod domem.",
+     "reply": "Dziękujemy, do zobaczenia zimą!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-otelya",
+  "h2": "2GIS и Google Карты для отеля",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка отеля в Google Картах: рубрика, время заезда, удобства, фото и отзыв с ответом",
+   "tone": "sand",
+   "brand": "Отель «Бриз»",
+   "photoLabels": [
+    "Номер с видом на Вислу",
+    "Вход"
+   ],
+   "categories": [
+    "Гостиница"
+   ],
+   "status": "Заезд с 14:00",
+   "actions": [
+    "Проверить номера",
+    "Сайт",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Удобства",
+     "type": "chips",
+     "items": [
+      "Парковка",
+      "Завтрак",
+      "Можно с животными"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Гость",
+     "text": "Пять минут до Старого города, тихий номер с видом на Вислу.",
+     "reply": "Спасибо! Будем рады видеть вас снова."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "food-truck-website-design",
+  "h2": "Private event and festival booking form",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Food truck event booking form, and the request that reaches your inbox",
+   "tone": "warm",
+   "brand": "Smoke & Bun",
+   "domain": "smokeandbun.example",
+   "formTitle": "Book us for your event",
+   "fields": [
+    {
+     "label": "Event date and address",
+     "type": "text",
+     "value": "Saturday · Riverside Park"
+    },
+    {
+     "label": "Type of event",
+     "type": "choice",
+     "value": "Office lunch",
+     "options": [
+      "Wedding",
+      "Birthday",
+      "Office lunch",
+      "School event"
+     ]
+    },
+    {
+     "label": "Who pays",
+     "type": "choice",
+     "value": "Host covers a set menu",
+     "options": [
+      "Guests at the window",
+      "Host covers a set menu"
+     ]
+    },
+    {
+     "label": "Power",
+     "type": "choice",
+     "value": "Outlet on site",
+     "options": [
+      "Outlet on site",
+      "Bring a generator"
+     ]
+    },
+    {
+     "label": "Email",
+     "type": "text",
+     "value": "events@company.example"
+    }
+   ],
+   "button": "Send request",
+   "messageTitle": "New event request"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-food-trucka",
+  "h2": "Food truck na wesele",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz rezerwacji food trucka na imprezę i zapytanie, które trafia do skrzynki",
+   "tone": "warm",
+   "brand": "Dym i Bułka",
+   "domain": "dym-i-bulka.example",
+   "formTitle": "Zarezerwuj na imprezę",
+   "fields": [
+    {
+     "label": "Data i adres",
+     "type": "text",
+     "value": "Sobota · Bulwary Wiślane"
+    },
+    {
+     "label": "Rodzaj imprezy",
+     "type": "choice",
+     "value": "Piknik firmowy",
+     "options": [
+      "Wesele",
+      "Komunia",
+      "Piknik firmowy",
+      "Osiemnastka"
+     ]
+    },
+    {
+     "label": "Kto płaci",
+     "type": "choice",
+     "value": "Gospodarz za ustalone menu",
+     "options": [
+      "Goście sami",
+      "Gospodarz za ustalone menu"
+     ]
+    },
+    {
+     "label": "Prąd",
+     "type": "choice",
+     "value": "Jest gniazdo",
+     "options": [
+      "Jest gniazdo",
+      "Przywozicie agregat"
+     ]
+    },
+    {
+     "label": "E-mail",
+     "type": "text",
+     "value": "biuro@firma.example"
+    }
+   ],
+   "button": "Wyślij zapytanie",
+   "messageTitle": "Nowe zapytanie o imprezę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fudtraka",
+  "h2": "Фудтрак на свадьбу",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки на фудтрак для мероприятия и заявка, которая приходит в WhatsApp",
+   "tone": "warm",
+   "brand": "Фудтрак «Дым»",
+   "domain": "foodtruck-dym.example",
+   "formTitle": "Заказать на мероприятие",
+   "fields": [
+    {
+     "label": "Дата и адрес",
+     "type": "text",
+     "value": "Суббота · набережная Вислы"
+    },
+    {
+     "label": "Событие",
+     "type": "choice",
+     "value": "Корпоратив",
+     "options": [
+      "Свадьба",
+      "Юбилей",
+      "Корпоратив",
+      "Фестиваль"
+     ]
+    },
+    {
+     "label": "Кто платит",
+     "type": "choice",
+     "value": "Хозяин за меню",
+     "options": [
+      "Каждый гость сам",
+      "Хозяин за меню"
+     ]
+    },
+    {
+     "label": "Электричество",
+     "type": "choice",
+     "value": "Есть розетка",
+     "options": [
+      "Есть розетка",
+      "Нужен генератор"
+     ]
+    },
+    {
+     "label": "Куда ответить",
+     "type": "choice",
+     "value": "WhatsApp",
+     "options": [
+      "WhatsApp",
+      "Telegram",
+      "Почта"
+     ]
+    }
+   ],
+   "button": "Отправить заявку",
+   "messageTitle": "Новая заявка на мероприятие"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "tattoo-website-design",
+  "h2": "A tattoo booking request form",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Tattoo request form with idea, placement, references, color and artist, and the request the studio receives",
+   "tone": "rose",
+   "brand": "Black Iris Tattoo",
+   "domain": "blackiris.example",
+   "formTitle": "Request a tattoo",
+   "fields": [
+    {
+     "label": "Your idea",
+     "type": "text",
+     "value": "Small fine line peony"
+    },
+    {
+     "label": "Type of work",
+     "type": "choice",
+     "value": "New work",
+     "options": [
+      "New work",
+      "Cover-up",
+      "Touch-up"
+     ]
+    },
+    {
+     "label": "Placement",
+     "type": "text",
+     "value": "Inner forearm"
+    },
+    {
+     "label": "Reference images",
+     "type": "photo",
+     "value": "Reference images"
+    },
+    {
+     "label": "Color",
+     "type": "choice",
+     "value": "Black and grey",
+     "options": [
+      "Color",
+      "Black and grey"
+     ]
+    },
+    {
+     "label": "Artist",
+     "type": "choice",
+     "value": "Mia",
+     "options": [
+      "Mia",
+      "Ken"
+     ]
+    }
+   ],
+   "button": "Send request",
+   "messageTitle": "New tattoo request"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-tatuazu",
+  "h2": "Formularz zapytania o tatuaż",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz zapytania o tatuaż: pomysł, miejsce, inspiracje, kolor i tatuator, oraz zapytanie, które dostaje studio",
+   "tone": "rose",
+   "brand": "Studio Czarny Irys",
+   "domain": "czarny-irys.example",
+   "formTitle": "Zapytaj o tatuaż",
+   "fields": [
+    {
+     "label": "Pomysł",
+     "type": "text",
+     "value": "Drobna piwonia, fine line"
+    },
+    {
+     "label": "Rodzaj pracy",
+     "type": "choice",
+     "value": "Nowy tatuaż",
+     "options": [
+      "Nowy tatuaż",
+      "Cover-up",
+      "Poprawka"
+     ]
+    },
+    {
+     "label": "Miejsce na ciele",
+     "type": "text",
+     "value": "Wewnętrzna strona przedramienia"
+    },
+    {
+     "label": "Zdjęcia inspiracji",
+     "type": "photo",
+     "value": "Zdjęcia inspiracji"
+    },
+    {
+     "label": "Kolor",
+     "type": "choice",
+     "value": "Czerń",
+     "options": [
+      "Kolor",
+      "Czerń"
+     ]
+    },
+    {
+     "label": "Tatuator",
+     "type": "choice",
+     "value": "Ola",
+     "options": [
+      "Ola",
+      "Kuba"
+     ]
+    }
+   ],
+   "button": "Wyślij zapytanie",
+   "messageTitle": "Nowe zapytanie o tatuaż"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-tatu-salona",
+  "h2": "Заявка на татуировку через сайт",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки на татуировку: идея, место, референсы, цвет и мастер, и заявка, которую получает студия",
+   "tone": "rose",
+   "brand": "Тату-студия «Ирис»",
+   "domain": "iris-tattoo.example",
+   "formTitle": "Заявка на тату",
+   "fields": [
+    {
+     "label": "Идея",
+     "type": "text",
+     "value": "Тонкий пион, fine line"
+    },
+    {
+     "label": "Тип работы",
+     "type": "choice",
+     "value": "Новая работа",
+     "options": [
+      "Новая работа",
+      "Перекрытие",
+      "Коррекция"
+     ]
+    },
+    {
+     "label": "Место на теле",
+     "type": "text",
+     "value": "Внутренняя сторона предплечья"
+    },
+    {
+     "label": "Референсы",
+     "type": "photo",
+     "value": "Фото-референсы"
+    },
+    {
+     "label": "Цвет",
+     "type": "choice",
+     "value": "Чёрно-серая",
+     "options": [
+      "Цвет",
+      "Чёрно-серая"
+     ]
+    },
+    {
+     "label": "Мастер",
+     "type": "choice",
+     "value": "Оля",
+     "options": [
+      "Оля",
+      "Кирилл"
+     ]
+    }
+   ],
+   "button": "Отправить заявку",
+   "messageTitle": "Новая заявка на тату"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-cateringowej",
+  "h2": "Formularz wyceny cateringu",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz wyceny cateringu: rodzaj przyjęcia, miejsce, podanie i diety, oraz zapytanie, które trafia do skrzynki",
+   "tone": "warm",
+   "brand": "Catering Tymianek",
+   "domain": "tymianek.example",
+   "formTitle": "Wycena przyjęcia",
+   "fields": [
+    {
+     "label": "Rodzaj przyjęcia",
+     "type": "choice",
+     "value": "Komunia",
+     "options": [
+      "Wesele",
+      "Komunia",
+      "Impreza firmowa",
+      "Urodziny"
+     ]
+    },
+    {
+     "label": "Termin",
+     "type": "text",
+     "value": "Sobota w maju"
+    },
+    {
+     "label": "Sala lub adres",
+     "type": "text",
+     "value": "Sala na Podgórzu, Kraków"
+    },
+    {
+     "label": "Forma podania",
+     "type": "choice",
+     "value": "Bufet",
+     "options": [
+      "Bufet",
+      "Serwowane",
+      "Finger food"
+     ]
+    },
+    {
+     "label": "Diety",
+     "type": "select",
+     "value": "Wegetariańska, bezglutenowa"
+    },
+    {
+     "label": "Kontakt",
+     "type": "choice",
+     "value": "WhatsApp",
+     "options": [
+      "Telefon",
+      "Mail",
+      "WhatsApp"
+     ]
+    }
+   ],
+   "button": "Poproś o wycenę",
+   "messageTitle": "Nowe zapytanie o wycenę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-keiteringa",
+  "h2": "Форма заявки на кейтеринг",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки на кейтеринг: тип мероприятия, площадка, подача и диеты, и заявка, которая приходит к вам",
+   "tone": "warm",
+   "brand": "Кейтеринг «Тимьян»",
+   "domain": "timyan-catering.example",
+   "formTitle": "Расчёт мероприятия",
+   "fields": [
+    {
+     "label": "Мероприятие",
+     "type": "choice",
+     "value": "Корпоратив",
+     "options": [
+      "Свадьба",
+      "Корпоратив",
+      "Конференция",
+      "День рождения"
+     ]
+    },
+    {
+     "label": "Дата",
+     "type": "text",
+     "value": "Пятница в мае"
+    },
+    {
+     "label": "Площадка или адрес",
+     "type": "text",
+     "value": "Офис на Мокотуве"
+    },
+    {
+     "label": "Формат подачи",
+     "type": "choice",
+     "value": "Фуршет",
+     "options": [
+      "Фуршет",
+      "Банкет",
+      "Кофе-брейк"
+     ]
+    },
+    {
+     "label": "Диеты",
+     "type": "select",
+     "value": "Вегетарианское, без глютена"
+    },
+    {
+     "label": "Связь",
+     "type": "choice",
+     "value": "WhatsApp",
+     "options": [
+      "Звонок",
+      "Почта",
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Получить расчёт",
+   "messageTitle": "Новая заявка на расчёт"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-ddd",
+  "h2": "Wybór szkodnika",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz firmy DDD: wybór szkodnika i zdjęcie z telefonu, oraz zgłoszenie, które dostaje biuro",
+   "tone": "green",
+   "brand": "DDD Czysty Dom",
+   "domain": "czysty-dom.example",
+   "formTitle": "Co znaleźliście?",
+   "fields": [
+    {
+     "label": "Szkodnik",
+     "type": "choice",
+     "value": "Nie wiem, co to",
+     "options": [
+      "Pluskwy",
+      "Prusaki",
+      "Mrówki",
+      "Osy i szerszenie",
+      "Myszy i szczury",
+      "Nie wiem, co to"
+     ]
+    },
+    {
+     "label": "Zdjęcie z telefonu",
+     "type": "photo",
+     "value": "Zdjęcie owada"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    }
+   ],
+   "button": "Wyślij zdjęcie",
+   "messageTitle": "Nowe zgłoszenie ze zdjęciem"
+  }
+ }
+]

@@ -146,7 +146,7 @@ export function componentsFor(lang: string): PortableTextComponents {
     ...RichText,
     types: {
       ...RichText.types,
-      pageSnippet: ({ value }: any) => <PageSnippet kind={value?.kind} lang={lang} />,
+      pageSnippet: ({ value }: any) => <PageSnippet kind={value?.kind} lang={lang} data={value} />,
       chapterPrices: ({ value }: any) => (
         <div className={styles.prices}>
           {(value.rows as PriceRow[]).map((r, i) => (

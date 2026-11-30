@@ -1,13 +1,14 @@
 import React from "react";
 import styles from "./PageSnippet.module.scss";
 import GrowOnView from "./GrowOnView";
+import LandingSnippet, { type LandingSnippetData } from "./LandingSnippet";
 import { Brand } from "./brands";
 import { SNIPPET_TEXTS, type SnippetKind, type DockIcon, type PayLogo } from "./texts";
 import { SEO_TEXTS, TRAFFIC_PATH, type SeoKind } from "./texts-seo";
 import { GEO_TEXTS, type GeoKind, type AssistantIcon } from "./texts-geo";
 import { DEV_TEXTS, WF_BEFORE, WF_AFTER, SITE, type DevKind, type WfRow, type WfType } from "./texts-dev";
 
-type Props = { kind: SnippetKind | SeoKind | GeoKind | DevKind | string; lang: string };
+type Props = { kind: SnippetKind | SeoKind | GeoKind | DevKind | string; lang: string; data?: LandingSnippetData };
 
 // A fragment of the work itself, placed inside a chapter of a long service
 // text (contentBlock → pageSnippet, 2026-11). Mockups: cro-proto/text2.html
@@ -15,7 +16,10 @@ type Props = { kind: SnippetKind | SeoKind | GeoKind | DevKind | string; lang: s
 // no invented figures, real brand icons, motion only on the funnel bars.
 // The words are per language in texts.ts; a language without them renders
 // nothing rather than Polish on an English page.
-const PageSnippet = ({ kind, lang }: Props) => {
+const PageSnippet = ({ kind, lang, data }: Props) => {
+  // Landing fragments carry their own words (one example business per page).
+  if (kind === "profileCard" || kind === "bookingForm") return <LandingSnippet data={{ ...data, kind }} lang={lang} />;
+
   const t = SNIPPET_TEXTS[lang];
   const seo = SEO_TEXTS[lang];
   const geo = GEO_TEXTS[lang];

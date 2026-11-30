@@ -1,0 +1,928 @@
+[
+ {
+  "lang": "en",
+  "slug": "cafe-seo",
+  "h2": "Google Business Profile for a cafe",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A cafe’s Google Business Profile with category, menu items and attributes filled in",
+   "tone": "warm",
+   "brand": "Grain & Co. Coffee",
+   "categories": [
+    "Coffee shop",
+    "Brunch restaurant"
+   ],
+   "status": "Open · Closes 7 p.m. · Brunch until 3",
+   "actions": [
+    "Directions",
+    "Menu",
+    "Order pickup"
+   ],
+   "sections": [
+    {
+     "label": "Menu",
+     "type": "list",
+     "items": [
+      "Cortado",
+      "Matcha latte",
+      "Flat white"
+     ]
+    },
+    {
+     "label": "Attributes",
+     "type": "chips",
+     "items": [
+      "Wi-Fi",
+      "Outdoor seating",
+      "Dogs allowed",
+      "Step-free entrance"
+     ]
+    },
+    {
+     "label": "Updates",
+     "type": "post",
+     "text": "The seasonal drink is back",
+     "note": "Post from the owner"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "bakery-seo",
+  "h2": "Google Business Profile for a bakery",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A bakery’s Google Business Profile with categories, products, morning photos and reviews",
+   "tone": "warm",
+   "brand": "Rise Bakehouse",
+   "photoLabels": [
+    "Full shelves in the morning"
+   ],
+   "categories": [
+    "Bakery",
+    "Cake shop"
+   ],
+   "status": "Open now · Closes 2 p.m.",
+   "actions": [
+    "Directions",
+    "Order a cake",
+    "Call"
+   ],
+   "sections": [
+    {
+     "label": "Products",
+     "type": "list",
+     "items": [
+      "Sourdough loaf",
+      "Croissants",
+      "Birthday cakes"
+     ]
+    },
+    {
+     "label": "From the description",
+     "type": "post",
+     "text": "We close early when the bread is sold out",
+     "note": "Written by the owner"
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "The gluten-free birthday cupcakes for my son’s party were perfect."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-beauty-salons",
+  "h2": "Google Business Profile and the map pack decide",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A beauty salon’s Google Business Profile with treatments, evening hours, photos of the work and answered reviews",
+   "tone": "rose",
+   "brand": "Atelier Nova",
+   "photoLabels": [
+    "Interior",
+    "Balayage",
+    "Lash lift"
+   ],
+   "categories": [
+    "Beauty salon"
+   ],
+   "status": "Open · Saturday until 8 p.m.",
+   "actions": [
+    "Book",
+    "Directions",
+    "Call"
+   ],
+   "sections": [
+    {
+     "label": "Treatments",
+     "type": "list",
+     "items": [
+      "Balayage",
+      "Lash lift"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Client",
+     "text": "Anna’s balayage on my dark hair came out exactly like the photos.",
+     "reply": "Thank you! Anna will be glad to read this."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "appliance-repair-seo",
+  "h2": "Local SEO for appliance repair",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "An appliance repair company’s Google Business Profile as a service-area business, with towns and reviews",
+   "tone": "teal",
+   "brand": "CoolFix Appliance Repair",
+   "photoLabels": [
+    "From a job"
+   ],
+   "categories": [
+    "Appliance repair service"
+   ],
+   "status": "Open · Same-day slots",
+   "actions": [
+    "Call",
+    "Book",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Northside",
+      "Riverside",
+      "Lakeview"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Fixed our Bosch washer in Riverside the same day."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-auto-repair-shop",
+  "h2": "The map pack decides before your website does",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "An auto repair shop’s Google Business Profile with category, services, photos of the bays and hours",
+   "tone": "steel",
+   "brand": "Northside Auto Repair",
+   "photoLabels": [
+    "Bays",
+    "Lifts"
+   ],
+   "categories": [
+    "Auto repair shop"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Book",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Transmission repair",
+      "Clutch replacement",
+      "Diagnostics"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "car-dealer-seo",
+  "h2": "Local SEO for car dealers",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A car dealer lot’s Google Business Profile, with sales and service listed separately",
+   "tone": "steel",
+   "brand": "Ridgeline Motors",
+   "photoLabels": [
+    "The lot",
+    "Building"
+   ],
+   "categories": [
+    "Used car dealer"
+   ],
+   "status": "Open · Closes 8 p.m.",
+   "actions": [
+    "Inventory",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Separate profiles",
+     "type": "list",
+     "items": [
+      "Sales",
+      "Service department",
+      "Second lot"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kawiarni",
+  "h2": "Wizytówka Google kawiarni",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google kawiarni: kategoria, menu, zdjęcia sali, atrybuty i opinie",
+   "tone": "warm",
+   "brand": "Kawiarnia Ziarno",
+   "photoLabels": [
+    "Stoliki",
+    "Gniazdka",
+    "Ogródek"
+   ],
+   "categories": [
+    "Kawiarnia"
+   ],
+   "status": "Otwarte · do 19:00 · śniadania do 13:00",
+   "actions": [
+    "Trasa",
+    "Menu",
+    "Kawa na wynos"
+   ],
+   "sections": [
+    {
+     "label": "Menu",
+     "type": "list",
+     "items": [
+      "Flat white",
+      "Matcha latte",
+      "Szakszuka"
+     ]
+    },
+    {
+     "label": "Atrybuty",
+     "type": "chips",
+     "items": [
+      "Wi-Fi",
+      "Ogródek",
+      "Zwierzęta mile widziane",
+      "Wejście bez schodów"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Stały gość",
+     "text": "Miejsce przy oknie i szybkie Wi-Fi, idealne do pracy."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-piekarni",
+  "h2": "Wizytówka Google piekarni",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google piekarni: kategorie, produkty, poranne zdjęcia i opinie",
+   "tone": "warm",
+   "brand": "Piekarnia Zakwas",
+   "photoLabels": [
+    "Rano, pełne półki"
+   ],
+   "categories": [
+    "Piekarnia",
+    "Cukiernia"
+   ],
+   "status": "Otwarte · od 6:00",
+   "actions": [
+    "Trasa",
+    "Zadzwoń",
+    "Zamów tort"
+   ],
+   "sections": [
+    {
+     "label": "Produkty",
+     "type": "list",
+     "items": [
+      "Chleb dnia",
+      "Drożdżówki",
+      "Sernik"
+     ]
+    },
+    {
+     "label": "Z opisu",
+     "type": "post",
+     "text": "Pieczywo bywa wyprzedane przed zamknięciem",
+     "note": "Napisane przez właściciela"
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klientka",
+     "text": "Tort komunijny z malinami, dokładnie taki, jak zamawialiśmy."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-serwisu-agd",
+  "h2": "Wizytówka Google serwisu AGD",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google serwisu AGD z obszarem działania i opiniami",
+   "tone": "teal",
+   "brand": "Serwis AGD Fix",
+   "photoLabels": [
+    "Z naprawy"
+   ],
+   "categories": [
+    "Serwis AGD"
+   ],
+   "status": "Otwarte · dojazd dziś",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Gdańsk",
+      "Sopot",
+      "Gdynia"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Naprawa pralki Bosch na Przymorzu tego samego dnia."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-warsztatu-samochodowego",
+  "h2": "Wizytówka Google decyduje",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google warsztatu: kategoria, usługi, zdjęcia hali i godziny",
+   "tone": "steel",
+   "brand": "Warsztat Tłok",
+   "photoLabels": [
+    "Hala",
+    "Podnośniki"
+   ],
+   "categories": [
+    "Warsztat samochodowy"
+   ],
+   "status": "Otwarte · do 18:00",
+   "actions": [
+    "Umów",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Naprawa skrzyni biegów",
+      "Wymiana sprzęgła",
+      "Diagnostyka"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-kafe",
+  "h2": "Карточка кафе в Google Картах",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка кофейни в Google Картах: рубрика, меню, фото зала и отзыв",
+   "tone": "warm",
+   "brand": "Кофейня «Зерно»",
+   "photoLabels": [
+    "Зал",
+    "Розетки",
+    "Терраса"
+   ],
+   "categories": [
+    "Кофейня"
+   ],
+   "status": "Открыто · с 7:30 · завтраки весь день",
+   "actions": [
+    "Маршрут",
+    "Меню",
+    "WhatsApp"
+   ],
+   "sections": [
+    {
+     "label": "Меню",
+     "type": "list",
+     "items": [
+      "Раф",
+      "Флэт уайт",
+      "Сырники"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Постоянный гость",
+     "text": "Место у окна, быстрый Wi-Fi, бариста помнит мой заказ.",
+     "reply": "Спасибо! Ваш стол у окна ждёт вас утром."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-pekarni",
+  "h2": "Пекарня рядом в 2GIS и Google Картах",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка пекарни в Google Картах: рубрики, товары, фото витрины и отзывы",
+   "tone": "warm",
+   "brand": "Пекарня «Закваска»",
+   "photoLabels": [
+    "Витрина утром"
+   ],
+   "categories": [
+    "Пекарня",
+    "Кондитерская"
+   ],
+   "status": "Открыто · с 7:00",
+   "actions": [
+    "Маршрут",
+    "WhatsApp",
+    "Заказать торт"
+   ],
+   "sections": [
+    {
+     "label": "Товары",
+     "type": "list",
+     "items": [
+      "Хлеб дня",
+      "Круассаны",
+      "Медовик"
+     ]
+    },
+    {
+     "label": "Из описания",
+     "type": "post",
+     "text": "Хлеб может закончиться раньше закрытия",
+     "note": "Написал владелец"
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Покупательница",
+     "text": "Медовик на день рождения мамы — как в детстве."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-salona-krasoty",
+  "h2": "Раскрутка сайта салона красоты в Google Картах",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка салона красоты в Google Картах: процедуры, вечерние часы, фото работ и отзывы с ответами",
+   "tone": "rose",
+   "brand": "Салон «Нова»",
+   "photoLabels": [
+    "Интерьер",
+    "Окрашивание",
+    "Ламинирование"
+   ],
+   "categories": [
+    "Салон красоты"
+   ],
+   "status": "Открыто · в субботу до 20:00",
+   "actions": [
+    "Записаться",
+    "Маршрут",
+    "Позвонить"
+   ],
+   "sections": [
+    {
+     "label": "Процедуры",
+     "type": "list",
+     "items": [
+      "Окрашивание",
+      "Ламинирование ресниц"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиентка",
+     "text": "Анна сделала окрашивание на мои тёмные волосы точно как на фото.",
+     "reply": "Спасибо! Передадим Анне."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-remonta-bytovoy-tehniki",
+  "h2": "2GIS, Google Карты и отзывы",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка сервиса бытовой техники в Google Картах: зона выезда, районы и отзывы",
+   "tone": "teal",
+   "brand": "Сервис «Фикс»",
+   "photoLabels": [
+    "С заказа"
+   ],
+   "categories": [
+    "Ремонт бытовой техники"
+   ],
+   "status": "Открыто · выезд сегодня",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Районы выезда",
+     "type": "chips",
+     "items": [
+      "Мокотув",
+      "Вола",
+      "Урсынув"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Починили стиральную машину Bosch на Мокотуве в тот же день."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "appliance-repair-website-design",
+  "h2": "The appliance repair booking form",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Appliance repair booking form with four fields, and the request it sends you",
+   "tone": "teal",
+   "brand": "CoolFix Appliance Repair",
+   "domain": "coolfix.example",
+   "formTitle": "Book a repair",
+   "fields": [
+    {
+     "label": "Appliance",
+     "type": "select",
+     "value": "Washing machine"
+    },
+    {
+     "label": "Fault",
+     "type": "choice",
+     "value": "Won’t drain",
+     "options": [
+      "Won’t start",
+      "Won’t drain",
+      "Leaking",
+      "Noisy spin",
+      "Error code"
+     ]
+    },
+    {
+     "label": "Photo of the model plate",
+     "type": "photo",
+     "value": "Model plate"
+    },
+    {
+     "label": "Address",
+     "type": "text",
+     "value": "Elm Street"
+    },
+    {
+     "label": "Time",
+     "type": "choice",
+     "value": "Morning",
+     "options": [
+      "Morning",
+      "Afternoon",
+      "Evening"
+     ]
+    },
+    {
+     "label": "Email",
+     "type": "text",
+     "optional": true
+    }
+   ],
+   "button": "Book a repair",
+   "messageTitle": "New repair request"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-serwisu-agd",
+  "h2": "Formularz zgłoszenia na stronie serwisu AGD",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz zgłoszenia serwisu AGD: cztery pola i zgłoszenie, które do Was trafia",
+   "tone": "teal",
+   "brand": "Serwis AGD Fix",
+   "domain": "serwis-fix.example",
+   "formTitle": "Zgłoś usterkę",
+   "fields": [
+    {
+     "label": "Urządzenie",
+     "type": "select",
+     "value": "Pralka"
+    },
+    {
+     "label": "Usterka",
+     "type": "choice",
+     "value": "Nie odpompowuje wody",
+     "options": [
+      "Nie włącza się",
+      "Nie odpompowuje wody",
+      "Cieknie",
+      "Hałasuje",
+      "Kod błędu"
+     ]
+    },
+    {
+     "label": "Zdjęcie tabliczki znamionowej",
+     "type": "photo",
+     "value": "Tabliczka znamionowa"
+    },
+    {
+     "label": "Adres",
+     "type": "text",
+     "value": "Przymorze, Gdańsk"
+    },
+    {
+     "label": "Termin",
+     "type": "choice",
+     "value": "Rano",
+     "options": [
+      "Rano",
+      "Po południu",
+      "Wieczorem"
+     ]
+    },
+    {
+     "label": "E-mail",
+     "type": "text",
+     "optional": true
+    }
+   ],
+   "button": "Zgłoś usterkę",
+   "messageTitle": "Nowe zgłoszenie naprawy"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-servisa-bytovoy-tehniki",
+  "h2": "Форма заявки на сайте сервиса бытовой техники",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки сервиса бытовой техники: четыре поля и заявка, которая к вам приходит",
+   "tone": "teal",
+   "brand": "Сервис «Фикс»",
+   "domain": "servis-fix.example",
+   "formTitle": "Заявка на ремонт",
+   "fields": [
+    {
+     "label": "Техника",
+     "type": "select",
+     "value": "Стиральная машина"
+    },
+    {
+     "label": "Поломка",
+     "type": "choice",
+     "value": "Не сливает воду",
+     "options": [
+      "Не включается",
+      "Не сливает воду",
+      "Течёт",
+      "Шумит",
+      "Код ошибки"
+     ]
+    },
+    {
+     "label": "Фото шильдика",
+     "type": "photo",
+     "value": "Шильдик"
+    },
+    {
+     "label": "Адрес",
+     "type": "text",
+     "value": "Мокотув"
+    },
+    {
+     "label": "Время",
+     "type": "choice",
+     "value": "Утро",
+     "options": [
+      "Утро",
+      "День",
+      "Вечер"
+     ]
+    },
+    {
+     "label": "Почта",
+     "type": "text",
+     "optional": true
+    }
+   ],
+   "button": "Оставить заявку",
+   "messageTitle": "Новая заявка на ремонт"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "band-website-design",
+  "h2": "Booking form on a band or musician website",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Band booking form with date, city, type of event and sound, and the request you receive",
+   "tone": "rose",
+   "brand": "The Velvet Hours",
+   "domain": "velvethours.example",
+   "formTitle": "Booking request",
+   "fields": [
+    {
+     "label": "Date",
+     "type": "text",
+     "value": "Sat 13 Dec"
+    },
+    {
+     "label": "City",
+     "type": "text",
+     "value": "Detroit"
+    },
+    {
+     "label": "Type of event",
+     "type": "choice",
+     "value": "Wedding",
+     "options": [
+      "Club show",
+      "Festival",
+      "Wedding",
+      "Corporate party"
+     ]
+    },
+    {
+     "label": "Sound and backline",
+     "type": "choice",
+     "value": "Provided",
+     "options": [
+      "Provided",
+      "Not provided"
+     ]
+    },
+    {
+     "label": "Your email",
+     "type": "text",
+     "value": "planner@events.example"
+    }
+   ],
+   "button": "Send request",
+   "messageTitle": "New booking request"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "tworzenie-stron-dla-warsztatow-samochodowych",
+  "h2": "Zapis online: o co formularz ma pytać",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz zapisu do warsztatu: cztery pola i zgłoszenie, które trafia do kalendarza",
+   "tone": "steel",
+   "brand": "Warsztat Tłok",
+   "domain": "tlok-serwis.example",
+   "formTitle": "Umów naprawę",
+   "fields": [
+    {
+     "label": "Co się dzieje z autem",
+     "type": "text",
+     "value": "Stuka przy skręcaniu"
+    },
+    {
+     "label": "Marka i rocznik",
+     "type": "text",
+     "value": "Skoda Octavia III"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Dogodny termin",
+     "type": "choice",
+     "value": "Jutro rano",
+     "options": [
+      "Jutro rano",
+      "Jutro po południu",
+      "W sobotę"
+     ]
+    }
+   ],
+   "button": "Umów naprawę",
+   "messageTitle": "Nowy zapis na naprawę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sozdanie-saita-dlya-avtoservisa",
+  "h2": "Онлайн-запись: что она должна спрашивать",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма записи в автосервис: четыре поля и заявка, которая попадает в календарь",
+   "tone": "steel",
+   "brand": "Автосервис «Поршень»",
+   "domain": "porshen-auto.example",
+   "formTitle": "Запись на ремонт",
+   "fields": [
+    {
+     "label": "Что с машиной",
+     "type": "text",
+     "value": "Стучит при повороте"
+    },
+    {
+     "label": "Марка и год",
+     "type": "text",
+     "value": "Skoda Octavia III"
+    },
+    {
+     "label": "Телефон",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Удобное время",
+     "type": "choice",
+     "value": "Завтра утром",
+     "options": [
+      "Завтра утром",
+      "Завтра днём",
+      "В субботу"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись на ремонт"
+  }
+ }
+]

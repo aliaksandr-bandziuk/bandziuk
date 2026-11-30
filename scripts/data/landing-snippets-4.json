@@ -1,0 +1,847 @@
+[
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-studia-detailingu",
+  "h2": "Rezerwacja i zadatek",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Rezerwacja w studiu detailingu z zadatkiem: usługa, wielkość auta i termin, oraz rezerwacja, która do Ciebie trafia",
+   "tone": "steel",
+   "brand": "Studio Połysk",
+   "domain": "studio-polysk.example",
+   "formTitle": "Zarezerwuj termin",
+   "fields": [
+    {
+     "label": "Usługa",
+     "type": "choice",
+     "value": "Powłoka ceramiczna",
+     "options": [
+      "Powłoka ceramiczna",
+      "Pranie tapicerki",
+      "PPF"
+     ]
+    },
+    {
+     "label": "Wielkość auta",
+     "type": "choice",
+     "value": "SUV",
+     "options": [
+      "Małe",
+      "Średnie",
+      "SUV"
+     ]
+    },
+    {
+     "label": "Termin",
+     "type": "text",
+     "value": "Wtorek rano"
+    },
+    {
+     "label": "Zadatek",
+     "type": "choice",
+     "value": "BLIK",
+     "options": [
+      "BLIK",
+      "Przelewy24"
+     ]
+    }
+   ],
+   "button": "Zarezerwuj i wpłać zadatek",
+   "messageTitle": "Nowa rezerwacja z zadatkiem"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-deteyling-studii",
+  "h2": "Запись и предоплата на сайте детейлинг",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма записи в детейлинг-студию: услуга, класс авто и дата, и заявка, которая приходит в мессенджер уже заполненной",
+   "tone": "steel",
+   "brand": "Детейлинг «Глянец»",
+   "domain": "detailing-glyanec.example",
+   "formTitle": "Записаться",
+   "fields": [
+    {
+     "label": "Услуга",
+     "type": "choice",
+     "value": "Керамика",
+     "options": [
+      "Керамика",
+      "Химчистка салона"
+     ]
+    },
+    {
+     "label": "Класс авто",
+     "type": "choice",
+     "value": "Кроссовер",
+     "options": [
+      "Седан",
+      "Кроссовер",
+      "Внедорожник"
+     ]
+    },
+    {
+     "label": "Дата",
+     "type": "text",
+     "value": "Суббота"
+    },
+    {
+     "label": "Куда отправить",
+     "type": "choice",
+     "value": "WhatsApp",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись на детейлинг"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-pensjonatu",
+  "h2": "Rezerwacje bezpośrednie na stronie pensjonatu",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Rezerwacja bezpośrednia na stronie pensjonatu: termin i pokój, oraz rezerwacja bez prowizji portalu",
+   "tone": "sand",
+   "brand": "Pensjonat Wierzbowy",
+   "domain": "pensjonat-wierzbowy.example",
+   "formTitle": "Sprawdź wolne terminy",
+   "fields": [
+    {
+     "label": "Termin",
+     "type": "text",
+     "value": "Długi weekend majowy"
+    },
+    {
+     "label": "Pokój",
+     "type": "choice",
+     "value": "Pokój z balkonem",
+     "options": [
+      "Pokój z balkonem",
+      "Apartament"
+     ]
+    },
+    {
+     "label": "E-mail",
+     "type": "text",
+     "value": "gosc@poczta.example"
+    }
+   ],
+   "button": "Rezerwuj bezpośrednio",
+   "messageTitle": "Nowa rezerwacja bezpośrednia"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-gostevogo-doma",
+  "h2": "Модуль бронирования на сайте гостевого дома",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Бронирование на сайте гостевого дома: даты, номер и предоплата, и бронь, которая приходит вам",
+   "tone": "sand",
+   "brand": "Гостевой дом «Ива»",
+   "domain": "gostevoy-iva.example",
+   "formTitle": "Свободные даты",
+   "fields": [
+    {
+     "label": "Даты",
+     "type": "text",
+     "value": "Майские выходные"
+    },
+    {
+     "label": "Номер",
+     "type": "choice",
+     "value": "Апартамент",
+     "options": [
+      "Номер с балконом",
+      "Апартамент"
+     ]
+    },
+    {
+     "label": "Предоплата",
+     "type": "choice",
+     "value": "Картой",
+     "options": [
+      "Картой",
+      "BLIK"
+     ]
+    }
+   ],
+   "button": "Забронировать",
+   "messageTitle": "Новое бронирование"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-samochodowego",
+  "h2": "Wizytówka Google salonu samochodowego",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google komisu samochodowego: kategoria, zdjęcia prawdziwego placu i osobny profil dla każdego placu",
+   "tone": "steel",
+   "brand": "Auto Komis Grań",
+   "photoLabels": [
+    "Plac",
+    "Biuro"
+   ],
+   "categories": [
+    "Komis samochodowy"
+   ],
+   "status": "Otwarte · do 18:00",
+   "actions": [
+    "Oferty",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Osobne wizytówki",
+     "type": "list",
+     "items": [
+      "Plac główny",
+      "Drugi plac"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-avtosalona",
+  "h2": "Google Карты и 2GIS для автосалона",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка автосалона в Google Картах: категория, фото настоящей площадки и своя карточка у каждой площадки",
+   "tone": "steel",
+   "brand": "Автосалон «Хребет»",
+   "photoLabels": [
+    "Площадка",
+    "Офис"
+   ],
+   "categories": [
+    "Автосалон"
+   ],
+   "status": "Открыто · до 19:00",
+   "actions": [
+    "Каталог",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Отдельные карточки",
+     "type": "list",
+     "items": [
+      "Основная площадка",
+      "Вторая площадка"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-komisu-samochodowego",
+  "h2": "Formularz kredytu i leasingu",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótki formularz kredytu i leasingu przy aucie w komisie, oraz zgłoszenie, które dostaje handlowiec",
+   "tone": "steel",
+   "brand": "Auto Komis Grań",
+   "domain": "komis-gran.example",
+   "formTitle": "Leasing: Skoda Superb 2020",
+   "fields": [
+    {
+     "label": "Kupujesz jako",
+     "type": "choice",
+     "value": "Firma",
+     "options": [
+      "Osoba prywatna",
+      "Firma"
+     ]
+    },
+    {
+     "label": "Finansowanie",
+     "type": "choice",
+     "value": "Leasing",
+     "options": [
+      "Kredyt",
+      "Leasing"
+     ]
+    },
+    {
+     "label": "Wpłata własna",
+     "type": "text",
+     "value": "Około jednej trzeciej ceny"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    }
+   ],
+   "button": "Zapytaj o leasing",
+   "messageTitle": "Nowe zapytanie o leasing"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-avtosalona",
+  "h2": "Заявка на автокредит",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая заявка на автокредит у машины в салоне, и заявка, которая приходит менеджеру",
+   "tone": "steel",
+   "brand": "Автосалон «Хребет»",
+   "domain": "hrebet-auto.example",
+   "formTitle": "Кредит: Toyota Camry 2021",
+   "fields": [
+    {
+     "label": "Первый взнос",
+     "type": "text",
+     "value": "Около трети стоимости"
+    },
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Андрей"
+    },
+    {
+     "label": "Телефон",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Мессенджер",
+     "type": "choice",
+     "value": "Telegram",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Отправить заявку",
+   "messageTitle": "Новая заявка на кредит"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kardiologa",
+  "h2": "Pozycjonowanie lokalne kardiologa",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google kardiologa z każdym badaniem jako osobną usługą, zdjęciami gabinetu i odpowiedzią na opinię",
+   "tone": "teal",
+   "brand": "Gabinet Kardiologiczny Rytm",
+   "photoLabels": [
+    "Gabinet",
+    "Aparat EKG"
+   ],
+   "categories": [
+    "Kardiolog"
+   ],
+   "status": "Otwarte · do 18:00",
+   "actions": [
+    "Zapisz się",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Holter EKG",
+      "Echo serca",
+      "Próba wysiłkowa"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Pacjent",
+     "text": "Holter założony od ręki, wynik omówiony spokojnie.",
+     "reply": "Dziękujemy za opinię."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "carpentry-website-design",
+  "h2": "Local search for carpenters",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A joinery workshop’s Google Business Profile with the workshop address, categories and types of work",
+   "tone": "sand",
+   "brand": "Oak & Grain Joinery",
+   "photoLabels": [
+    "Workshop",
+    "Oak kitchen"
+   ],
+   "categories": [
+    "Carpenter",
+    "Cabinet maker"
+   ],
+   "status": "Open · Workshop visits welcome",
+   "actions": [
+    "Send photos",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Oak kitchens",
+      "Built-in wardrobes",
+      "Staircases"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-stolarza",
+  "h2": "Formularz wyceny mebli na wymiar",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz wyceny mebli na wymiar ze zdjęciami i rzutem, oraz zapytanie z załącznikami, które dostaje stolarz",
+   "tone": "sand",
+   "brand": "Stolarnia Dąb",
+   "domain": "stolarnia-dab.example",
+   "formTitle": "Wyślij wymiary",
+   "fields": [
+    {
+     "label": "Mebel",
+     "type": "choice",
+     "value": "Szafa wnękowa",
+     "options": [
+      "Kuchnia",
+      "Szafa wnękowa",
+      "Schody"
+     ]
+    },
+    {
+     "label": "Zdjęcia pomieszczenia",
+     "type": "photo",
+     "value": "Zdjęcia wnęki"
+    },
+    {
+     "label": "Rzut mieszkania lub projekt",
+     "type": "photo",
+     "value": "Rzut mieszkania"
+    },
+    {
+     "label": "Miejscowość",
+     "type": "text",
+     "value": "Wilanów"
+    }
+   ],
+   "button": "Wyślij do wyceny",
+   "messageTitle": "Nowe zapytanie o meble na wymiar"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stolyarnoi-masterskoi",
+  "h2": "Заявка на расчёт мебели на заказ",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Заявка на расчёт мебели на заказ с фото и проектом, и заявка с вложениями, которая приходит мастерской",
+   "tone": "sand",
+   "brand": "Мастерская «Дуб»",
+   "domain": "masterskaya-dub.example",
+   "formTitle": "Прислать размеры",
+   "fields": [
+    {
+     "label": "Что сделать",
+     "type": "choice",
+     "value": "Кухня",
+     "options": [
+      "Кухня",
+      "Встроенный шкаф",
+      "Лестница"
+     ]
+    },
+    {
+     "label": "Фото помещения",
+     "type": "photo",
+     "value": "Фото кухни"
+    },
+    {
+     "label": "Проект дизайнера",
+     "type": "photo",
+     "value": "Проект"
+    },
+    {
+     "label": "Район",
+     "type": "text",
+     "value": "Вилянув"
+    }
+   ],
+   "button": "Отправить на расчёт",
+   "messageTitle": "Новая заявка на расчёт мебели"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-budowlanej",
+  "h2": "Formularz wyceny prac budowlanych",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz wyceny prac budowlanych: rodzaj inwestycji, miejsce, etap i zdjęcia, oraz zapytanie dla kosztorysanta",
+   "tone": "steel",
+   "brand": "Budmax Kamień",
+   "domain": "budmax-kamien.example",
+   "formTitle": "Wycena",
+   "fields": [
+    {
+     "label": "Rodzaj inwestycji",
+     "type": "choice",
+     "value": "Rozbudowa domu",
+     "options": [
+      "Rozbudowa domu",
+      "Poddasze",
+      "Budowa domu"
+     ]
+    },
+    {
+     "label": "Miejsce",
+     "type": "text",
+     "value": "Marki"
+    },
+    {
+     "label": "Etap",
+     "type": "choice",
+     "value": "Mam projekt",
+     "options": [
+      "Pomysł",
+      "Mam projekt",
+      "Mam pozwolenie"
+     ]
+    },
+    {
+     "label": "Termin rozpoczęcia",
+     "type": "text",
+     "value": "Wiosna"
+    },
+    {
+     "label": "Zdjęcia działki i projekt",
+     "type": "photo",
+     "value": "Projekt i zdjęcia"
+    }
+   ],
+   "button": "Poproś o wycenę",
+   "messageTitle": "Nowe zapytanie o wycenę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stroitelnoi-kompanii",
+  "h2": "Форма заявки на расчёт с фото и чертежами",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки на расчёт строительных работ: вид работ, место, стадия и фото, и заявка для сметчика",
+   "tone": "steel",
+   "brand": "Стройфирма «Камень»",
+   "domain": "stroy-kamen.example",
+   "formTitle": "Расчёт",
+   "fields": [
+    {
+     "label": "Вид работ",
+     "type": "choice",
+     "value": "Пристройка",
+     "options": [
+      "Пристройка",
+      "Мансарда",
+      "Дом"
+     ]
+    },
+    {
+     "label": "Место",
+     "type": "text",
+     "value": "Марки"
+    },
+    {
+     "label": "Стадия",
+     "type": "choice",
+     "value": "Есть проект",
+     "options": [
+      "Идея",
+      "Есть проект",
+      "Есть разрешение"
+     ]
+    },
+    {
+     "label": "Начало работ",
+     "type": "text",
+     "value": "Весна"
+    },
+    {
+     "label": "Фото участка и чертежи",
+     "type": "photo",
+     "value": "Проект и фото"
+    }
+   ],
+   "button": "Получить расчёт",
+   "messageTitle": "Новая заявка на расчёт"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "dizain-saita-stroitelnoi-kompanii",
+  "h2": "Форма заявки на расчёт, с которой может работать",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки на расчёт, с которой может работать сметчик: вид работ, стадия, срок и чертежи",
+   "tone": "steel",
+   "brand": "«Железное дерево»",
+   "domain": "zhelezo-derevo.example",
+   "formTitle": "Рассчитать",
+   "fields": [
+    {
+     "label": "Вид работ",
+     "type": "choice",
+     "value": "Частный дом",
+     "options": [
+      "Офис",
+      "Частный дом",
+      "Пристройка"
+     ]
+    },
+    {
+     "label": "Адрес или район",
+     "type": "text",
+     "value": "Вилянув"
+    },
+    {
+     "label": "Стадия",
+     "type": "choice",
+     "value": "Есть проект",
+     "options": [
+      "Идея",
+      "Есть проект",
+      "Есть разрешение",
+      "Можно начинать"
+     ]
+    },
+    {
+     "label": "Срок начала",
+     "type": "text",
+     "value": "Весна"
+    },
+    {
+     "label": "Фото участка или чертежи",
+     "type": "photo",
+     "value": "Чертежи"
+    }
+   ],
+   "button": "Отправить",
+   "messageTitle": "Новая заявка на расчёт"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-detskogo-sada",
+  "h2": "Запись на экскурсию и в лист ожидания",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма листа ожидания детского сада без медицинских данных, и заявка, которая приходит саду",
+   "tone": "green",
+   "brand": "Детский сад «Жёлудь»",
+   "domain": "detsad-zholud.example",
+   "formTitle": "Лист ожидания",
+   "fields": [
+    {
+     "label": "Имя родителя",
+     "type": "text",
+     "value": "Мария"
+    },
+    {
+     "label": "Как связаться",
+     "type": "choice",
+     "value": "WhatsApp",
+     "options": [
+      "WhatsApp",
+      "Telegram",
+      "Почта"
+     ]
+    },
+    {
+     "label": "Группа",
+     "type": "choice",
+     "value": "Младшая группа",
+     "options": [
+      "Младшая группа",
+      "Старшая группа"
+     ]
+    },
+    {
+     "label": "С какого месяца",
+     "type": "text",
+     "value": "С сентября"
+    }
+   ],
+   "button": "Встать в лист ожидания",
+   "messageTitle": "Новая заявка в лист ожидания"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-gabinetu-dermatologicznego",
+  "h2": "Zapis według rodzaju wizyty",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Zapis do dermatologa zaczynający się od rodzaju wizyty, oraz zgłoszenie, które trafia do rejestracji",
+   "tone": "teal",
+   "brand": "Dermatologia Skóra",
+   "domain": "derm-skora.example",
+   "formTitle": "Umów wizytę",
+   "fields": [
+    {
+     "label": "Rodzaj wizyty",
+     "type": "choice",
+     "value": "Badanie znamion",
+     "options": [
+      "Nowy problem skórny",
+      "Badanie znamion",
+      "Wizyta kontrolna",
+      "Dermatologia estetyczna",
+      "Usunięcie zmiany"
+     ]
+    },
+    {
+     "label": "Termin",
+     "type": "choice",
+     "value": "Środa",
+     "options": [
+      "Wtorek",
+      "Środa",
+      "Piątek"
+     ]
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    }
+   ],
+   "button": "Umów wizytę",
+   "messageTitle": "Nowy zapis: badanie znamion"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-dermatologa",
+  "h2": "Запись к дерматологу по типу приёма",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Запись к дерматологу, которая начинается с типа приёма, и заявка, которая приходит администратору",
+   "tone": "teal",
+   "brand": "Дерматология «Кожа»",
+   "domain": "derm-kozha.example",
+   "formTitle": "Записаться",
+   "fields": [
+    {
+     "label": "Тип приёма",
+     "type": "choice",
+     "value": "Осмотр родинок",
+     "options": [
+      "Новая проблема кожи",
+      "Осмотр родинок",
+      "Повторный приём",
+      "Косметолог",
+      "Удаление новообразования"
+     ]
+    },
+    {
+     "label": "День",
+     "type": "choice",
+     "value": "Среда",
+     "options": [
+      "Вторник",
+      "Среда",
+      "Пятница"
+     ]
+    },
+    {
+     "label": "Телефон",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись: осмотр родинок"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-gospodarstwa",
+  "h2": "Dojazd do gospodarstwa",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google gospodarstwa z tymi samymi danymi co strona: nazwa, pinezka przy wjeździe, płatności i targi",
+   "tone": "green",
+   "brand": "Gospodarstwo Klonowa Dolina",
+   "photoLabels": [
+    "Brama z tablicą",
+    "Sklepik"
+   ],
+   "categories": [
+    "Gospodarstwo rolne"
+   ],
+   "status": "Otwarte · sklepik w sobotę",
+   "actions": [
+    "Trasa",
+    "Zamów",
+    "Zadzwoń"
+   ],
+   "sections": [
+    {
+     "label": "Płatność na miejscu",
+     "type": "chips",
+     "items": [
+      "Gotówka",
+      "Karta",
+      "BLIK"
+     ]
+    },
+    {
+     "label": "Targi",
+     "type": "list",
+     "items": [
+      "Sobota · bazarek w mieście"
+     ]
+    }
+   ]
+  }
+ }
+]

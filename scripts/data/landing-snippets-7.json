@@ -1,0 +1,953 @@
+[
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-trenera-personalnego",
+  "h2": "Zapisy i płatności na stronie trenera",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótki formularz zapisu do trenera personalnego bez pytań o zdrowie, oraz zgłoszenie, które do Ciebie trafia",
+   "tone": "steel",
+   "brand": "Trener Dąb",
+   "domain": "trener-dab.example",
+   "formTitle": "Umów konsultację",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Paweł"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Cel",
+     "type": "text",
+     "value": "Wrócić do formy po przerwie"
+    },
+    {
+     "label": "Klub czy online",
+     "type": "choice",
+     "value": "Klub",
+     "options": [
+      "Klub",
+      "Online"
+     ]
+    },
+    {
+     "label": "Pasujące dni",
+     "type": "choice",
+     "value": "Wtorek i czwartek",
+     "options": [
+      "Poniedziałek i środa",
+      "Wtorek i czwartek",
+      "Weekend"
+     ]
+    }
+   ],
+   "button": "Umów konsultację",
+   "messageTitle": "Nowy zapis na konsultację"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fitnes-trenera",
+  "h2": "Запись и оплата на сайте фитнес-тренера",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая форма записи к фитнес-тренеру рядом с кнопками мессенджеров, и заявка, которая к вам приходит",
+   "tone": "steel",
+   "brand": "Тренер «Дуб»",
+   "domain": "trener-dub.example",
+   "formTitle": "Консультация",
+   "fields": [
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Дмитрий"
+    },
+    {
+     "label": "Формат",
+     "type": "choice",
+     "value": "Онлайн",
+     "options": [
+      "Онлайн",
+      "В зале"
+     ]
+    },
+    {
+     "label": "Цель",
+     "type": "text",
+     "value": "Вернуться в форму"
+    },
+    {
+     "label": "Куда ответить",
+     "type": "choice",
+     "value": "Telegram",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись на консультацию"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-serwisu-gsm",
+  "h2": "Wizytówka Google serwisu GSM",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google serwisu GSM z tymi samymi godzinami i usługami co strona, prawdziwymi zdjęciami lady i odpowiedzią na opinię",
+   "tone": "steel",
+   "brand": "Serwis GSM Punkt",
+   "photoLabels": [
+    "Lada",
+    "Stanowisko"
+   ],
+   "categories": [
+    "Serwis telefonów"
+   ],
+   "status": "Otwarte · do 19:00",
+   "actions": [
+    "Trasa",
+    "Zadzwoń",
+    "Witryna"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Wymiana szybki",
+      "Wymiana baterii"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Wymiana szybki w iPhonie, czekałem na miejscu.",
+     "reply": "Dziękujemy, zapraszamy ponownie!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-fotografa",
+  "h2": "Wizytówka Google fotografa",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google fotografa: kategorie według gatunków, zdjęcia z różnych sesji i opinia z nazwą sesji",
+   "tone": "rose",
+   "brand": "Ela Szot Fotografia",
+   "photoLabels": [
+    "Reportaż ze ślubu",
+    "Sesja ciążowa"
+   ],
+   "categories": [
+    "Fotograf ślubny",
+    "Fotograf"
+   ],
+   "status": "Terminy na 2027",
+   "actions": [
+    "Witryna",
+    "Zapytaj",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Para młoda",
+     "text": "Reportaż ze ślubu — zdjęcia, do których wciąż wracamy.",
+     "reply": "Dziękuję, to była piękna uroczystość!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-chirurga-plastycznego",
+  "h2": "Formularz konsultacji i zdjęcia od pacjenta",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótki formularz konsultacji u chirurga plastycznego bez zdjęć i opisu dolegliwości, oraz zgłoszenie dla kliniki",
+   "tone": "rose",
+   "brand": "Klinika Hale",
+   "domain": "klinika-hale.example",
+   "formTitle": "Konsultacja",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Agnieszka"
+    },
+    {
+     "label": "Telefon lub e-mail",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Operacja",
+     "type": "choice",
+     "value": "Plastyka nosa",
+     "options": [
+      "Plastyka nosa",
+      "Plastyka brzucha"
+     ]
+    },
+    {
+     "label": "Preferowany termin",
+     "type": "text",
+     "value": "Przyszły tydzień"
+    }
+   ],
+   "button": "Umów konsultację",
+   "messageTitle": "Nowa prośba o konsultację"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "pressure-washing-website-design",
+  "h2": "Local SEO for a pressure washing website",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A pressure washing company’s Google Business Profile with towns instead of an address and before-and-after photos",
+   "tone": "teal",
+   "brand": "ClearJet Pressure Washing",
+   "photoLabels": [
+    "Before",
+    "After"
+   ],
+   "categories": [
+    "Pressure washing service"
+   ],
+   "status": "Open · Free quotes",
+   "actions": [
+    "Get a quote",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Oak Park",
+      "Riverside",
+      "Elmwood"
+     ]
+    },
+    {
+     "label": "Updates",
+     "type": "post",
+     "text": "Before and after: driveway in Riverside",
+     "note": "Job photo"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-mycia-cisnieniowego",
+  "h2": "Pozycjonowanie lokalne firmy mycia",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy mycia ciśnieniowego z miejscowościami zamiast adresu i zdjęciami przed i po",
+   "tone": "teal",
+   "brand": "Myjemy Jet",
+   "photoLabels": [
+    "Przed",
+    "Po"
+   ],
+   "categories": [
+    "Mycie ciśnieniowe"
+   ],
+   "status": "Otwarte · bezpłatna wycena",
+   "actions": [
+    "Wycena",
+    "Zadzwoń",
+    "Witryna"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Pruszków",
+      "Piastów",
+      "Ożarów Mazowiecki"
+     ]
+    },
+    {
+     "label": "Aktualności",
+     "type": "post",
+     "text": "Kostka brukowa przed i po myciu",
+     "note": "Zdjęcie z realizacji"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-moyki-vysokim-davleniem",
+  "h2": "Локальное продвижение сайта мойки",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка мойки высоким давлением в Google Картах: выезд без адреса, районы и фото до и после",
+   "tone": "teal",
+   "brand": "Мойка «Струя»",
+   "photoLabels": [
+    "До",
+    "После"
+   ],
+   "categories": [
+    "Мойка высоким давлением"
+   ],
+   "status": "Открыто · бесплатный расчёт",
+   "actions": [
+    "Расчёт",
+    "Позвонить",
+    "WhatsApp"
+   ],
+   "sections": [
+    {
+     "label": "Районы",
+     "type": "chips",
+     "items": [
+      "Вилянув",
+      "Урсынув",
+      "Пясечно"
+     ]
+    },
+    {
+     "label": "Новости",
+     "type": "post",
+     "text": "Брусчатка до и после мойки",
+     "note": "Фото с объекта"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-agentstva-nedvizhimosti",
+  "h2": "Подключение к CRM",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки по объекту на сайте агентства недвижимости, и заявка, которая приходит в CRM с объектом и источником",
+   "tone": "navy",
+   "brand": "Агентство «Берег»",
+   "domain": "agentstvo-bereg.example",
+   "formTitle": "Записаться на просмотр",
+   "fields": [
+    {
+     "label": "Объект",
+     "type": "text",
+     "value": "3 комнаты, Мокотув"
+    },
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Наталья"
+    },
+    {
+     "label": "Телефон",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Когда удобно",
+     "type": "choice",
+     "value": "В выходные",
+     "options": [
+      "В будни",
+      "В выходные"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая заявка на просмотр"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-agenta-nieruchomosci",
+  "h2": "Formularz wyceny mieszkania",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz wyceny mieszkania bez automatycznej „wyceny w 30 sekund”, oraz zgłoszenie, które dostaje agent",
+   "tone": "navy",
+   "brand": "Klucz Nieruchomości",
+   "domain": "klucz-nieruchomosci.example",
+   "formTitle": "Wycena mieszkania",
+   "fields": [
+    {
+     "label": "Adres",
+     "type": "text",
+     "value": "Wilanów"
+    },
+    {
+     "label": "Stan mieszkania",
+     "type": "choice",
+     "value": "Do odświeżenia",
+     "options": [
+      "Do zamieszkania",
+      "Do odświeżenia",
+      "Do remontu"
+     ]
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    }
+   ],
+   "button": "Poproś o wycenę",
+   "messageTitle": "Nowe zapytanie o wycenę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-rieltora",
+  "h2": "Заявки с сайта риелтора",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая форма риелтора для готовых покупателей: сроки и цель покупки, и заявка, которая приходит в рабочий чат",
+   "tone": "navy",
+   "brand": "Агентство «Ключ»",
+   "domain": "kluch-realty.example",
+   "formTitle": "Подборка объектов",
+   "fields": [
+    {
+     "label": "Сроки",
+     "type": "choice",
+     "value": "В этом году",
+     "options": [
+      "В этом году",
+      "В следующем году"
+     ]
+    },
+    {
+     "label": "Цель покупки",
+     "type": "choice",
+     "value": "Сдавать",
+     "options": [
+      "Жить",
+      "Сдавать",
+      "Переезд"
+     ]
+    },
+    {
+     "label": "Мессенджер",
+     "type": "choice",
+     "value": "WhatsApp",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Получить подборку",
+   "messageTitle": "Новая заявка на подборку"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "roofing-seo",
+  "h2": "Local SEO for roofing companies",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A roofing contractor’s Google Business Profile with category, services, job photos and an answered question",
+   "tone": "steel",
+   "brand": "Peak Roofing Co.",
+   "photoLabels": [
+    "Roof replacement"
+   ],
+   "categories": [
+    "Roofing contractor"
+   ],
+   "status": "Open · Free inspections",
+   "actions": [
+    "Call",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Roof replacement",
+      "Storm damage repair",
+      "Inspections"
+     ]
+    },
+    {
+     "label": "Questions and answers",
+     "type": "post",
+     "text": "Do you help with insurance claims? Yes.",
+     "note": "Answered by the owner"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "senior-living-seo",
+  "h2": "Local SEO for senior living communities",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A senior living community’s Google Business Profile with its category, tour hours, real photos and services",
+   "tone": "sand",
+   "brand": "Maple Grove Senior Living",
+   "photoLabels": [
+    "Apartment",
+    "Dining room",
+    "Garden"
+   ],
+   "categories": [
+    "Assisted living facility"
+   ],
+   "status": "Open · Tours daily",
+   "actions": [
+    "Schedule a tour",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Assisted living",
+      "Memory care"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-domu-opieki",
+  "h2": "Wizytówka Google domu opieki",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google domu opieki: godziny odwiedzin, zdjęcia pokoi i ogrodu, rodzaje opieki i odpowiedź bez danych mieszkańca",
+   "tone": "sand",
+   "brand": "Dom Seniora Klon",
+   "photoLabels": [
+    "Pokój",
+    "Jadalnia",
+    "Ogród"
+   ],
+   "categories": [
+    "Dom opieki"
+   ],
+   "status": "Otwarte · wizyty codziennie",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Rodzaje opieki",
+     "type": "list",
+     "items": [
+      "Pobyt stały",
+      "Pobyt krótkoterminowy"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Rodzina",
+     "text": "Spokojne miejsce i życzliwy personel.",
+     "reply": "Dziękujemy. Zapraszamy do rozmowy z kierownikiem domu."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-pansionata-dlya-pozhilyh",
+  "h2": "Карточки пансионата в Google Картах",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка пансионата в Google Картах: часы визитов, настоящие фото комнат и двора, список услуг",
+   "tone": "sand",
+   "brand": "Пансионат «Клён»",
+   "photoLabels": [
+    "Комната",
+    "Столовая",
+    "Двор"
+   ],
+   "categories": [
+    "Пансионат для пожилых"
+   ],
+   "status": "Открыто · визиты ежедневно",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Постоянное проживание",
+      "Кратковременный уход"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-domu-opieki",
+  "h2": "Umówienie wizyty w domu opieki",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz umówienia wizyty w domu opieki bez pytań o choroby i leki, oraz zgłoszenie dla kierownika",
+   "tone": "sand",
+   "brand": "Dom Seniora Klon",
+   "domain": "dom-klon.example",
+   "formTitle": "Umów wizytę",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Joanna"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Rodzaj opieki",
+     "type": "choice",
+     "value": "Pobyt stały",
+     "options": [
+      "Pobyt stały",
+      "Pobyt krótkoterminowy"
+     ]
+    },
+    {
+     "label": "Forma wizyty",
+     "type": "choice",
+     "value": "Rozmowa wideo",
+     "options": [
+      "Wizyta w domu",
+      "Rozmowa wideo"
+     ]
+    }
+   ],
+   "button": "Umów wizytę",
+   "messageTitle": "Nowa prośba o wizytę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-pansionata-dlya-pozhilyh",
+  "h2": "Заявка и визит в пансионат",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма заявки на визит в пансионат без диагнозов и лекарств, и заявка, которая приходит администратору",
+   "tone": "sand",
+   "brand": "Пансионат «Клён»",
+   "domain": "pansionat-klen.example",
+   "formTitle": "Посетить пансионат",
+   "fields": [
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Виктория"
+    },
+    {
+     "label": "Телефон",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Вид ухода",
+     "type": "choice",
+     "value": "Постоянное проживание",
+     "options": [
+      "Постоянное проживание",
+      "Кратковременный уход"
+     ]
+    },
+    {
+     "label": "Формат визита",
+     "type": "choice",
+     "value": "Видеоэкскурсия",
+     "options": [
+      "Приехать",
+      "Видеоэкскурсия"
+     ]
+    }
+   ],
+   "button": "Отправить",
+   "messageTitle": "Новая заявка на визит"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-architects",
+  "h2": "Local SEO for architects",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "An architecture studio’s Google Business Profile with category, project photos by town and a review answered by name",
+   "tone": "sand",
+   "brand": "Fieldhouse Architects",
+   "photoLabels": [
+    "House extension · Oak Park"
+   ],
+   "categories": [
+    "Architect"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Book a meeting",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Sarah",
+     "text": "Our extension design got through the planning office first time.",
+     "reply": "Thank you, Sarah!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-biura-architektonicznego",
+  "h2": "Wizytówka Google pracowni architektonicznej",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google pracowni architektonicznej: kategorie, usługi jak podstrony, zdjęcia realizacji i opinia z rodzajem projektu",
+   "tone": "sand",
+   "brand": "Pracownia Pole",
+   "photoLabels": [
+    "Dom pod Piasecznem"
+   ],
+   "categories": [
+    "Architekt",
+    "Projektant wnętrz"
+   ],
+   "status": "Otwarte · do 17:00",
+   "actions": [
+    "Umów spotkanie",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Projekt domu",
+      "Adaptacja projektu",
+      "Wnętrza mieszkania"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Inwestor",
+     "text": "Projekt domu w Piasecznie, sprawnie przez urząd."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-chiropractors",
+  "h2": "Local SEO for chiropractors",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A chiropractic office’s Google Business Profile with category, linked services, Saturday hours and photos",
+   "tone": "teal",
+   "brand": "Alignment Chiropractic",
+   "photoLabels": [
+    "Front desk",
+    "Adjusting room",
+    "Team"
+   ],
+   "categories": [
+    "Chiropractor"
+   ],
+   "status": "Open Saturday · 9 a.m.–1 p.m.",
+   "actions": [
+    "Book",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Adjustments",
+      "Spinal decompression",
+      "Prenatal care",
+      "Sports injuries"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-fizjoterapii",
+  "h2": "Wizytówka Google gabinetu fizjoterapii",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google gabinetu fizjoterapii: kategorie, usługi z linkami, aktualne godziny i zdjęcia sali",
+   "tone": "teal",
+   "brand": "Fizjo Oś",
+   "photoLabels": [
+    "Sala",
+    "Stoły terapeutyczne",
+    "Zespół"
+   ],
+   "categories": [
+    "Fizjoterapeuta",
+    "Osteopata"
+   ],
+   "status": "Otwarte · do 20:00",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Pierwsza wizyta",
+      "Terapia manualna"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-osteopata",
+  "h2": "Продвижение кабинета остеопата",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка кабинета остеопата в Google Картах: точная категория, услуги со ссылками, график и фото кабинета",
+   "tone": "teal",
+   "brand": "Остеопат Анна Ось",
+   "photoLabels": [
+    "Кабинет",
+    "Кушетка"
+   ],
+   "categories": [
+    "Остеопат"
+   ],
+   "status": "Открыто · по записи",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Первый приём",
+      "Повторный приём"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-dermatologists",
+  "h2": "Local SEO for dermatologists",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A dermatology location’s Google Business Profile with medical and cosmetic services listed separately and new-patient openings",
+   "tone": "teal",
+   "brand": "ClearSkin Dermatology",
+   "photoLabels": [
+    "Waiting room",
+    "Treatment room"
+   ],
+   "categories": [
+    "Dermatologist"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Book",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Medical",
+     "type": "list",
+     "items": [
+      "Skin cancer checks",
+      "Acne treatment"
+     ]
+    },
+    {
+     "label": "Cosmetic",
+     "type": "list",
+     "items": [
+      "Botox",
+      "Chemical peels"
+     ]
+    },
+    {
+     "label": "Updates",
+     "type": "post",
+     "text": "New patients: same-week spot checks",
+     "note": "Post from the practice"
+    }
+   ]
+  }
+ }
+]

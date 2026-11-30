@@ -1,0 +1,921 @@
+[
+ {
+  "lang": "en",
+  "slug": "landscaping-seo",
+  "h2": "Local SEO for landscaping companies",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A landscaping company’s Google Business Profile with categories, suburbs as the service area, project photos and a review",
+   "tone": "green",
+   "brand": "Greenline Landscapes",
+   "photoLabels": [
+    "Patio project",
+    "Lawn"
+   ],
+   "categories": [
+    "Landscaper",
+    "Lawn care service",
+    "Landscape designer"
+   ],
+   "status": "Open · Free estimates",
+   "actions": [
+    "Call",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Oak Park",
+      "Riverside",
+      "Elmwood"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Homeowner",
+     "text": "New patio and planting in Elmwood, handed over on schedule."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-adwokata",
+  "h2": "Formularz kontaktowy kancelarii",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz kontaktowy kancelarii bez szczegółów sprawy, z polem na drugą stronę, oraz zgłoszenie, które trafia do kancelarii",
+   "tone": "navy",
+   "brand": "Kancelaria Wierzba",
+   "domain": "kancelaria-wierzba.example",
+   "formTitle": "Konsultacja",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Katarzyna"
+    },
+    {
+     "label": "Telefon lub e-mail",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Rodzaj sprawy",
+     "type": "choice",
+     "value": "Prawo rodzinne",
+     "options": [
+      "Prawo rodzinne",
+      "Prawo pracy"
+     ]
+    },
+    {
+     "label": "Krótka wiadomość",
+     "type": "text",
+     "value": "Proszę o termin konsultacji"
+    },
+    {
+     "label": "Druga strona",
+     "type": "text",
+     "optional": true
+    }
+   ],
+   "button": "Wyślij",
+   "messageTitle": "Nowa prośba o konsultację"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-contractors",
+  "h2": "Google Business Profile for contractors",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A contractor’s Google Business Profile with the job it wants most as the primary category, services and an answered question",
+   "tone": "steel",
+   "brand": "Summit Renovations",
+   "photoLabels": [
+    "Kitchen job",
+    "Bathroom job"
+   ],
+   "categories": [
+    "Kitchen remodeler",
+    "General contractor"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Call now",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Kitchen remodeling",
+      "Bathroom remodeling",
+      "Home additions"
+     ]
+    },
+    {
+     "label": "Questions and answers",
+     "type": "post",
+     "text": "Do you handle permits? Yes, on every job.",
+     "note": "Answered by the owner"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "local-seo-for-plumbers",
+  "h2": "How the Google map pack works",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A plumber’s Google Business Profile with 24-hour hours, a services list that matches searches and a recent review",
+   "tone": "steel",
+   "brand": "Main Line Plumbing",
+   "photoLabels": [
+    "Service van"
+   ],
+   "categories": [
+    "Plumber"
+   ],
+   "status": "Open 24 hours",
+   "actions": [
+    "Call now",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Burst pipes",
+      "Water heaters",
+      "Drain cleaning"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Homeowner",
+     "text": "Came at 11 pm for a burst pipe and fixed it fast."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "makeup-artist-website-design",
+  "h2": "Local SEO for wedding makeup artists",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A wedding makeup artist’s Google Business Profile with regions served and the home address hidden",
+   "tone": "rose",
+   "brand": "Sofia Lane Makeup",
+   "photoLabels": [
+    "Bride",
+    "Trial session"
+   ],
+   "categories": [
+    "Make-up artist"
+   ],
+   "status": "Open · By appointment",
+   "actions": [
+    "Check my date",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Hudson Valley",
+      "Westchester",
+      "Long Island"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Bride",
+     "text": "Bridal makeup at our vineyard wedding lasted all night."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "med-spa-seo",
+  "h2": "Local SEO for med spas",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A med spa’s Google Business Profile with category, services, real photos of the rooms and team, and a booking link",
+   "tone": "rose",
+   "brand": "Lumen Aesthetics",
+   "photoLabels": [
+    "Treatment room",
+    "Our team"
+   ],
+   "categories": [
+    "Medical spa"
+   ],
+   "status": "Open · Closes 7 p.m.",
+   "actions": [
+    "Book",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Botox",
+      "Dermal fillers",
+      "Laser treatments"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kliniki-medycyny-estetycznej",
+  "h2": "Wizytówka Google kliniki medycyny estetycznej",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google kliniki medycyny estetycznej: kategoria, usługi z opisami, zdjęcia gabinetów i link do rezerwacji",
+   "tone": "rose",
+   "brand": "Klinika Lumen",
+   "photoLabels": [
+    "Gabinet",
+    "Zespół"
+   ],
+   "categories": [
+    "Klinika medycyny estetycznej"
+   ],
+   "status": "Otwarte · do 19:00",
+   "actions": [
+    "Rezerwuj",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Wypełnianie ust",
+      "Laser frakcyjny"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-kliniki-kosmetologii",
+  "h2": "Google Карты, 2GIS и отзывы: продвижение клиники косметологии",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка клиники косметологии в Google Картах: процедуры, фото кабинетов и ответ на отзыв без названия процедуры",
+   "tone": "rose",
+   "brand": "Клиника «Люмен»",
+   "photoLabels": [
+    "Кабинет",
+    "Команда"
+   ],
+   "categories": [
+    "Косметология"
+   ],
+   "status": "Открыто · до 19:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Процедуры",
+     "type": "list",
+     "items": [
+      "Чистка лица",
+      "Биоревитализация",
+      "Лазер"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиентка",
+     "text": "Очень аккуратно и спокойно, всё объяснили.",
+     "reply": "Спасибо за тёплые слова!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "medical-seo",
+  "h2": "Local SEO for medical practices",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A medical practice location’s Google Business Profile with category, services, hours and real photos",
+   "tone": "teal",
+   "brand": "Riverbend Family Medicine",
+   "photoLabels": [
+    "Reception",
+    "Exam room"
+   ],
+   "categories": [
+    "Medical clinic"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Book online",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Family medicine",
+      "Pediatrics",
+      "Vaccinations"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-medicinskogo-saita",
+  "h2": "Продвижение сайта клиники в Google Картах и 2GIS",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка филиала клиники в Google Картах: основная и дополнительные категории, услуги, фото и свой график",
+   "tone": "teal",
+   "brand": "Клиника «Здоровье»",
+   "photoLabels": [
+    "Клиника",
+    "Кабинет"
+   ],
+   "categories": [
+    "Медицинский центр",
+    "Гинекологическая клиника",
+    "Диагностический центр"
+   ],
+   "status": "Открыто · до 20:00",
+   "actions": [
+    "Записаться",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Гинеколог",
+      "МРТ",
+      "Педиатр"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-lekarza",
+  "h2": "RODO i dane o zdrowiu w formularzach",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz zapisu do lekarza bez opisu objawów, oraz zgłoszenie, które trafia do rejestracji",
+   "tone": "teal",
+   "brand": "Przychodnia Zdrowie",
+   "domain": "przychodnia-zdrowie.example",
+   "formTitle": "Umów wizytę",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Tomasz"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Specjalizacja",
+     "type": "choice",
+     "value": "Internista",
+     "options": [
+      "Internista",
+      "Pediatra"
+     ]
+    },
+    {
+     "label": "Preferowany termin",
+     "type": "text",
+     "value": "Jutro po południu"
+    }
+   ],
+   "button": "Umów wizytę",
+   "messageTitle": "Nowa prośba o wizytę"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "mortgage-broker-seo",
+  "h2": "Local SEO for mortgage brokers",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A mortgage broker’s Google Business Profile with category, office hours and a review that names the loan type",
+   "tone": "navy",
+   "brand": "Keystone Home Loans",
+   "photoLabels": [
+    "Office"
+   ],
+   "categories": [
+    "Mortgage broker"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Start pre-approval",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Client",
+     "text": "Closed our FHA loan in time for the move."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-posrednika-kredytowego",
+  "h2": "Pozycjonowanie lokalne pośrednika kredytowego",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google eksperta kredytowego z kategorią, adresem biura i opinią po podpisaniu umowy",
+   "tone": "navy",
+   "brand": "Ekspert Kredytowy Klucz",
+   "photoLabels": [
+    "Biuro"
+   ],
+   "categories": [
+    "Doradca kredytowy"
+   ],
+   "status": "Otwarte · do 18:00",
+   "actions": [
+    "Umów rozmowę",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Kredyt hipoteczny na mieszkanie na Woli podpisany bez stresu."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-ipotechnogo-brokera",
+  "h2": "Личный бренд ипотечного брокера",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка ипотечного брокера в Google Картах с отзывом о закрытой сделке, где клиент называет свою ситуацию",
+   "tone": "navy",
+   "brand": "Брокер «Ключ»",
+   "photoLabels": [
+    "Офис"
+   ],
+   "categories": [
+    "Ипотечный брокер"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Помог получить ипотеку в Польше иностранцу с доходом из-за рубежа."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-posrednika-kredytowego",
+  "h2": "Krótki formularz na stronie pośrednika",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótki formularz pośrednika kredytowego bez PESEL i dochodów, oraz zgłoszenie z podstroną, z której przyszło",
+   "tone": "navy",
+   "brand": "Ekspert Kredytowy Klucz",
+   "domain": "ekspert-klucz.example",
+   "formTitle": "Umów rozmowę",
+   "fields": [
+    {
+     "label": "Cel kredytu",
+     "type": "choice",
+     "value": "Kredyt hipoteczny",
+     "options": [
+      "Kredyt hipoteczny",
+      "Refinansowanie"
+     ]
+    },
+    {
+     "label": "Miasto",
+     "type": "text",
+     "value": "Warszawa"
+    },
+    {
+     "label": "Termin",
+     "type": "text",
+     "value": "W ciągu kwartału"
+    },
+    {
+     "label": "Kontakt",
+     "type": "choice",
+     "value": "Telefon",
+     "options": [
+      "Telefon",
+      "E-mail"
+     ]
+    }
+   ],
+   "button": "Wybierz termin rozmowy",
+   "messageTitle": "Nowe zgłoszenie: kredyt hipoteczny"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-ipotechnogo-brokera",
+  "h2": "Первая заявка на сайте ипотечного брокера",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая форма ипотечного брокера без паспортных данных и выписок, и заявка, которая приходит в CRM",
+   "tone": "navy",
+   "brand": "Брокер «Ключ»",
+   "domain": "broker-klyuch.example",
+   "formTitle": "Записаться на звонок",
+   "fields": [
+    {
+     "label": "Страна покупки",
+     "type": "text",
+     "value": "Польша"
+    },
+    {
+     "label": "Страна дохода",
+     "type": "text",
+     "value": "Германия"
+    },
+    {
+     "label": "Валюта дохода",
+     "type": "choice",
+     "value": "EUR",
+     "options": [
+      "EUR",
+      "PLN",
+      "USD"
+     ]
+    },
+    {
+     "label": "Связь",
+     "type": "choice",
+     "value": "Telegram",
+     "options": [
+      "WhatsApp",
+      "Telegram",
+      "Звонок"
+     ]
+    }
+   ],
+   "button": "Выбрать время звонка",
+   "messageTitle": "Новая заявка на ипотеку"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "nonprofit-seo",
+  "h2": "Google Business Profile for nonprofits",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A food bank’s Google Business Profile with the most specific category, seasonal hours, real photos and programs as services",
+   "tone": "green",
+   "brand": "Harvest Table Foundation",
+   "photoLabels": [
+    "Pantry",
+    "Volunteers"
+   ],
+   "categories": [
+    "Food bank"
+   ],
+   "status": "Open · Saturday 9–12",
+   "actions": [
+    "Website",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Programs",
+     "type": "list",
+     "items": [
+      "Weekly food pantry",
+      "Holiday meals"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "optometrist-website-design",
+  "h2": "A frame catalog on an optical shop website",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Reserve-to-try form in an optical shop’s frame catalog, and the reservation your staff receive",
+   "tone": "teal",
+   "brand": "Brightview Optometry",
+   "domain": "brightview.example",
+   "formTitle": "Reserve to try in store",
+   "fields": [
+    {
+     "label": "Frame",
+     "type": "select",
+     "value": "Round acetate, tortoise"
+    },
+    {
+     "label": "Office",
+     "type": "choice",
+     "value": "Downtown",
+     "options": [
+      "Downtown",
+      "Westside"
+     ]
+    },
+    {
+     "label": "Your name",
+     "type": "text",
+     "value": "Jordan"
+    },
+    {
+     "label": "Email",
+     "type": "text",
+     "value": "jordan@mail.example"
+    }
+   ],
+   "button": "Reserve",
+   "messageTitle": "New frame reservation"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "optometry-seo",
+  "h2": "Local SEO for optometrists",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "An optometry office’s Google Business Profile with categories, services, evening hours and photos of the exam lane and frame wall",
+   "tone": "teal",
+   "brand": "Brightview Optometry",
+   "photoLabels": [
+    "Exam lane",
+    "Frame wall"
+   ],
+   "categories": [
+    "Optometrist",
+    "Optician"
+   ],
+   "status": "Open · Closes 7 p.m.",
+   "actions": [
+    "Book an eye exam",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Eye exams",
+      "Contact lens fitting",
+      "Frame repairs"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-salonu-optycznego",
+  "h2": "Pozycjonowanie lokalne salonu optycznego",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google salonu optycznego: kategorie, usługi, godziny z sobotami i zdjęcia gabinetu badań",
+   "tone": "teal",
+   "brand": "Optyk Soczewka",
+   "photoLabels": [
+    "Gabinet badań",
+    "Ściana z oprawkami"
+   ],
+   "categories": [
+    "Optyk",
+    "Optometrysta"
+   ],
+   "status": "Otwarte · do 19:00",
+   "actions": [
+    "Zapisz się",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Badanie wzroku",
+      "Dobór soczewek",
+      "Regulacja oprawek"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-salona-optiki",
+  "h2": "Салон оптики в Google Картах и 2GIS",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка салона оптики в Google Картах: категории, услуги, часы с выходными и фото кабинета проверки зрения",
+   "tone": "teal",
+   "brand": "Оптика «Линза»",
+   "photoLabels": [
+    "Кабинет проверки",
+    "Стена с оправами"
+   ],
+   "categories": [
+    "Оптика",
+    "Оптометрист"
+   ],
+   "status": "Открыто · до 19:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Проверка зрения",
+      "Подбор линз",
+      "Ремонт оправ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-ortodonty",
+  "h2": "Rejestracja na konsultację ortodontyczną",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótki formularz zapisu na konsultację ortodontyczną, oraz zgłoszenie, które dostaje rejestracja",
+   "tone": "teal",
+   "brand": "Ortodoncja Prosto",
+   "domain": "ortodoncja-prosto.example",
+   "formTitle": "Konsultacja",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Marta"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Wiek pacjenta",
+     "type": "choice",
+     "value": "Dziecko",
+     "options": [
+      "Dziecko",
+      "Nastolatek",
+      "Dorosły"
+     ]
+    },
+    {
+     "label": "Placówka",
+     "type": "choice",
+     "value": "Mokotów",
+     "options": [
+      "Mokotów",
+      "Wola"
+     ]
+    }
+   ],
+   "button": "Zapisz się",
+   "messageTitle": "Nowy zapis na konsultację"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-ortodonta",
+  "h2": "Запись на консультацию ортодонта",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая форма записи к ортодонту, и заявка, которая приходит администратору",
+   "tone": "teal",
+   "brand": "Ортодонтия «Прямо»",
+   "domain": "ortodontiya-pryamo.example",
+   "formTitle": "Консультация",
+   "fields": [
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Светлана"
+    },
+    {
+     "label": "Телефон",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Возраст пациента",
+     "type": "choice",
+     "value": "Ребёнок",
+     "options": [
+      "Ребёнок",
+      "Подросток",
+      "Взрослый"
+     ]
+    },
+    {
+     "label": "Филиал",
+     "type": "choice",
+     "value": "Мокотув",
+     "options": [
+      "Мокотув",
+      "Вола"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись на консультацию"
+  }
+ }
+]

@@ -10,8 +10,9 @@
 // same kind already in that chapter (its words are replaced, its place kept).
 // Pages with an open draft are skipped.
 //
-//   node scripts/landing-snippets.cjs 1
-//   node scripts/landing-snippets.cjs 1 --apply
+//   node scripts/landing-snippets.cjs 1            (one batch, dry run)
+//   node scripts/landing-snippets.cjs 3 4 5        (several batches)
+//   node scripts/landing-snippets.cjs all --apply  (every batch; done ones are skipped)
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
@@ -19,12 +20,18 @@ const { createClient } = require("@sanity/client");
 require("dotenv").config({ path: path.resolve(__dirname, "../.env.local") });
 
 const APPLY = process.argv.includes("--apply");
-const BATCH = process.argv.slice(2).find((a) => /^\d+$/.test(a));
-if (!BATCH) {
-  console.log("Usage: node scripts/landing-snippets.cjs <batch number> [--apply]");
+// Batches: one or more numbers, or "all" for every data/landing-snippets-<N>.json.
+const ARGS = process.argv.slice(2).filter((a) => a !== "--apply");
+const DIR = path.join(__dirname, "data");
+const FILES = ARGS.includes("all")
+  ? fs.readdirSync(DIR).filter((f) => /^landing-snippets-\d+\.json$/.test(f)).sort((a, b) => parseInt(a.match(/\d+/)) - parseInt(b.match(/\d+/)))
+  : ARGS.filter((a) => /^\d+$/.test(a)).map((n) => `landing-snippets-${n}.json`);
+if (!FILES.length) {
+  console.log("Usage: node scripts/landing-snippets.cjs <batch number …|all> [--apply]");
   process.exit(1);
 }
-const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, `data/landing-snippets-${BATCH}.json`), "utf8"));
+const DATA = FILES.flatMap((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")));
+const CHUNK = 20; // pages per transaction
 
 const client = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
@@ -57,7 +64,7 @@ const strip = (n) => {
 
 (async () => {
   let written = 0, same = 0, skipped = 0;
-  const tx = client.transaction();
+  const patches = [];
 
   for (const e of DATA) {
     const where = `${e.lang}/${e.slug}`;
@@ -105,14 +112,19 @@ const strip = (n) => {
       console.log(`+ ${where}: ${e.snippet.kind} in “${e.h2}…” (after ${e.after})`);
     }
 
-    tx.patch(doc._id, (p) => p.set({ [`contentBlocks[_key=="${block._key}"].content`]: content }));
+    patches.push({ id: doc._id, path: `contentBlocks[_key=="${block._key}"].content`, content });
     written++;
   }
 
   console.log(`\n${APPLY ? "Written" : "Would write"}: ${written} pages. Already up to date: ${same}. Skipped: ${skipped}.`);
   if (!written) return;
   if (!APPLY) return console.log("Dry run. Add --apply to write.");
-  await tx.commit();
+  for (let i = 0; i < patches.length; i += CHUNK) {
+    const tx = client.transaction();
+    for (const p of patches.slice(i, i + CHUNK)) tx.patch(p.id, (q) => q.set({ [p.path]: p.content }));
+    await tx.commit();
+    console.log(`  written ${Math.min(i + CHUNK, patches.length)} of ${patches.length}`);
+  }
   console.log("Done.");
 })().catch((err) => {
   console.error(err.message || err);

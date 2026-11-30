@@ -1,0 +1,1135 @@
+[
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-dermatologicznego",
+  "h2": "Wizytówka Google i ZnanyLekarz w pozycjonowaniu",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google gabinetu dermatologicznego: usługi lecznicze i estetyczne osobno oraz odpowiedź bez danych pacjenta",
+   "tone": "teal",
+   "brand": "Dermatologia Skóra",
+   "photoLabels": [
+    "Gabinet"
+   ],
+   "categories": [
+    "Dermatolog"
+   ],
+   "status": "Otwarte · do 19:00",
+   "actions": [
+    "Zapisz się",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi lecznicze",
+     "type": "list",
+     "items": [
+      "Badanie znamion",
+      "Leczenie trądziku"
+     ]
+    },
+    {
+     "label": "Usługi estetyczne",
+     "type": "list",
+     "items": [
+      "Laser",
+      "Peelingi"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Opinia",
+     "text": "Szybki termin i wszystko jasno wyjaśnione.",
+     "reply": "Dziękujemy za opinię i zapraszamy."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-dermatologicheskoy-kliniki",
+  "h2": "Google Карты и 2GIS для дерматологической",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка дерматологической клиники в Google Картах: рубрика, услуги и нейтральный ответ на отзыв",
+   "tone": "teal",
+   "brand": "Дерматология «Кожа»",
+   "photoLabels": [
+    "Кабинет"
+   ],
+   "categories": [
+    "Дерматолог"
+   ],
+   "status": "Открыто · до 19:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Осмотр родинок",
+      "Лечение акне",
+      "Косметология"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Отзыв",
+     "text": "Быстро записали, всё подробно объяснили.",
+     "reply": "Спасибо за отзыв, будем рады помочь."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-doctors",
+  "h2": "Local SEO for doctors",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A doctor’s own Google Business Profile at the practice, with the specialty, clinic days at this office and a booking link",
+   "tone": "teal",
+   "brand": "Dr. Hannah Reyes, Dermatology",
+   "photoLabels": [
+    "Exam room"
+   ],
+   "categories": [
+    "Dermatologist"
+   ],
+   "status": "Open · Closes 5 p.m.",
+   "actions": [
+    "Book online",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Clinic days at this office",
+     "type": "chips",
+     "items": [
+      "Tuesday",
+      "Thursday"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-flooring-companies",
+  "h2": "Local SEO for flooring companies",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A flooring installer’s Google Business Profile with a service area instead of an address, floor photos and a review",
+   "tone": "steel",
+   "brand": "Plank & Board Flooring",
+   "photoLabels": [
+    "Oak floor · Riverside"
+   ],
+   "categories": [
+    "Flooring contractor",
+    "Floor refinishing service"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Call",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Oak Park",
+      "Riverside",
+      "Elmwood"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Homeowner",
+     "text": "Oak floor in our living room, laid perfectly."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-montazu-podlog",
+  "h2": "Wizytówka Google firmy montażu podłóg",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google ekipy montażu podłóg z obszarem działania, zdjęciami podłóg i opinią z materiałem",
+   "tone": "steel",
+   "brand": "Parkiety Deska",
+   "photoLabels": [
+    "Dąb · Białołęka"
+   ],
+   "categories": [
+    "Montaż podłóg",
+    "Cyklinowanie"
+   ],
+   "status": "Otwarte · do 18:00",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Białołęka",
+      "Targówek",
+      "Ząbki"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Parkiet dębowy w salonie, cyklinowanie bez kurzu."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-ukladki-napolnyh-pokrytiy",
+  "h2": "2GIS, Google Карты и OLX: карточка компании по укладке",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка компании по укладке полов в Google Картах: зона выезда, фото готовых полов и отзыв с материалом",
+   "tone": "steel",
+   "brand": "Паркет «Доска»",
+   "photoLabels": [
+    "Дубовый паркет"
+   ],
+   "categories": [
+    "Укладка полов"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Зона выезда",
+     "type": "chips",
+     "items": [
+      "Вилянув",
+      "Мокотув",
+      "Урсынув"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Уложили дубовый паркет в гостиной, всё ровно."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-hair-transplant-clinics",
+  "h2": "Local SEO for a hair transplant clinic",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A hair transplant clinic’s Google Business Profile with procedures as services and real photos of the clinic and team",
+   "tone": "navy",
+   "brand": "Crown Hair Clinic",
+   "photoLabels": [
+    "Clinic",
+    "Our team"
+   ],
+   "categories": [
+    "Hair transplantation clinic"
+   ],
+   "status": "Open · Consultations online",
+   "actions": [
+    "Consultation",
+    "WhatsApp",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Hair transplant",
+      "Eyebrow transplant",
+      "Online consultation"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-kliniki-przeszczepu-wlosow",
+  "h2": "Wizytówka Google, ZnanyLekarz i opinie pacjentów kliniki",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google kliniki włosów: zabiegi jako usługi, zdjęcia kliniki i zespołu, odpowiedź bez nazwy zabiegu",
+   "tone": "navy",
+   "brand": "Klinika Korona",
+   "photoLabels": [
+    "Klinika",
+    "Zespół"
+   ],
+   "categories": [
+    "Przeszczep włosów"
+   ],
+   "status": "Otwarte · konsultacje online",
+   "actions": [
+    "Konsultacja",
+    "Zadzwoń",
+    "Witryna"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Przeszczep włosów",
+      "Przeszczep brwi",
+      "Konsultacja online"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Opinia",
+     "text": "Wszystko jasno wyjaśnione od pierwszej rozmowy.",
+     "reply": "Dziękujemy za opinię, zapraszamy do kontaktu."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kliniki-peresadki-volos",
+  "h2": "Карточки клиники в Google Картах и 2GIS",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка клиники пересадки волос в Google Картах: операции как услуги, фото клиники и ответ без названия операции",
+   "tone": "navy",
+   "brand": "Клиника «Корона»",
+   "photoLabels": [
+    "Клиника",
+    "Команда"
+   ],
+   "categories": [
+    "Пересадка волос"
+   ],
+   "status": "Открыто · онлайн-консультации",
+   "actions": [
+    "Консультация",
+    "WhatsApp",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Пересадка волос",
+      "Пересадка бровей",
+      "Онлайн-консультация"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Отзыв",
+     "text": "Всё понятно объяснили ещё на консультации.",
+     "reply": "Спасибо за отзыв, будем рады помочь."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-home-builders",
+  "h2": "Local SEO for home builders",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A home builder sales office’s Google Business Profile with staffed hours, community photos and an answered homeowner review",
+   "tone": "sand",
+   "brand": "Meadowbrook Homes",
+   "photoLabels": [
+    "Community",
+    "Model home",
+    "Finished home"
+   ],
+   "categories": [
+    "Home builder"
+   ],
+   "status": "Sales office open today",
+   "actions": [
+    "Schedule a tour",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Homeowner",
+     "text": "Closed on time, and the warranty walkthrough was thorough.",
+     "reply": "Thank you, enjoy your new home!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-budujacej-domy",
+  "h2": "Pozycjonowanie lokalne firmy budującej domy",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy budującej domy z powiatami jako obszarem działania, zdjęciami z budów i odpowiedzią na opinię",
+   "tone": "sand",
+   "brand": "Domy Łąka",
+   "photoLabels": [
+    "Budowa · Łomianki"
+   ],
+   "categories": [
+    "Firma budowlana"
+   ],
+   "status": "Otwarte · do 17:00",
+   "actions": [
+    "Wycena",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Powiat warszawski zachodni",
+      "Powiat piaseczyński"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Inwestor",
+     "text": "Dom oddany z niewielkim opóźnieniem, wszystko uczciwie wyjaśnione.",
+     "reply": "Dziękujemy za cierpliwość i opinię."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-stroitelstva-domov",
+  "h2": "Google Карты, 2GIS, Krisha.kz",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка строительной компании в Google Картах: зона по посёлкам, фото с объектов и ответ на отзыв о сроках",
+   "tone": "sand",
+   "brand": "Дома «Луг»",
+   "photoLabels": [
+    "Стройка · Ломянки"
+   ],
+   "categories": [
+    "Строительство домов"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Зона работы",
+     "type": "chips",
+     "items": [
+      "Пясечно",
+      "Ломянки",
+      "Констанцин"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Заказчик",
+     "text": "Сдали дом с небольшой задержкой, но всё честно объяснили.",
+     "reply": "Спасибо за терпение и отзыв."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-home-inspectors",
+  "h2": "Local SEO for home inspectors",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A home inspector’s Google Business Profile with counties as the service area and photos from inspections",
+   "tone": "steel",
+   "brand": "Keyline Inspections",
+   "photoLabels": [
+    "Attic",
+    "Electrical panel",
+    "Roof drone"
+   ],
+   "categories": [
+    "Home inspector"
+   ],
+   "status": "Open · Book online",
+   "actions": [
+    "Book online",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Travis County",
+      "Williamson County"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-odbiorow-mieszkan",
+  "h2": "Wizytówka Google firmy odbiorów",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy odbiorów mieszkań z obszarem działania, zdjęciami z odbiorów i opinią z miastem",
+   "tone": "steel",
+   "brand": "Odbiory Klucz",
+   "photoLabels": [
+    "Z odbioru"
+   ],
+   "categories": [
+    "Inspektor budowlany"
+   ],
+   "status": "Otwarte · wolny termin w czwartek",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Warszawa",
+      "Piaseczno",
+      "Ząbki"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Kupujący",
+     "text": "Odbiór mieszkania na Białołęce, znaleźli usterki, których sam bym nie zauważył."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-priemki-kvartir",
+  "h2": "2GIS, Google Карты и отзывы покупателей новостроек",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка специалиста по приёмке квартир в Google Картах: зона выезда, фото с объектов и отзыв покупателя",
+   "tone": "steel",
+   "brand": "Приёмка «Ключ»",
+   "photoLabels": [
+    "С объекта"
+   ],
+   "categories": [
+    "Приёмка квартир"
+   ],
+   "status": "Открыто · есть окна",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Районы",
+     "type": "chips",
+     "items": [
+      "Вилянув",
+      "Белоленка",
+      "Урсынув"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Покупатель",
+     "text": "Приёмка квартиры в новостройке на Белоленке, нашли много дефектов."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-interior-designers",
+  "h2": "Local SEO for interior designers",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "An interior designer’s Google Business Profile with the studio name as invoiced, project photos by town and an answered review",
+   "tone": "sand",
+   "brand": "Hollis Interiors",
+   "photoLabels": [
+    "Living room · Westlake"
+   ],
+   "categories": [
+    "Interior designer"
+   ],
+   "status": "Open · By appointment",
+   "actions": [
+    "Website",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Client",
+     "text": "Our living room came out better than the renderings.",
+     "reply": "Thank you, it was a joy to work on!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-projektanta-wnetrz",
+  "h2": "Pozycjonowanie lokalne projektanta wnętrz",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google projektanta wnętrz: nazwa jak na fakturze, zdjęcia realizacji z miejscowością i odpowiedź na opinię",
+   "tone": "sand",
+   "brand": "Pracownia Hollis",
+   "photoLabels": [
+    "Salon · Wilanów"
+   ],
+   "categories": [
+    "Projektant wnętrz"
+   ],
+   "status": "Otwarte · po umówieniu",
+   "actions": [
+    "Witryna",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klientka",
+     "text": "Mieszkanie wyszło lepiej niż na wizualizacjach.",
+     "reply": "Dziękuję, to była przyjemność!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-dizainera-interera",
+  "h2": "Google Карты и 2GIS для дизайнера интерьера",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка студии дизайна интерьера в Google Картах: название как в документах, фото проектов и ответ на отзыв",
+   "tone": "sand",
+   "brand": "Студия «Холлис»",
+   "photoLabels": [
+    "Гостиная · Вилянув"
+   ],
+   "categories": [
+    "Дизайнер интерьеров"
+   ],
+   "status": "Открыто · по записи",
+   "actions": [
+    "Сайт",
+    "Telegram",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Заказчица",
+     "text": "Квартира получилась лучше, чем на визуализациях.",
+     "reply": "Спасибо, было приятно работать!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "seo-dla-kancelarii-prawnych",
+  "h2": "Wizytówka Google kancelarii",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google kancelarii dla biura, w którym przyjmuje klientów, z kategorią i odpowiedzią na opinię bez szczegółów sprawy",
+   "tone": "navy",
+   "brand": "Kancelaria Wierzba",
+   "photoLabels": [
+    "Biuro"
+   ],
+   "categories": [
+    "Adwokat"
+   ],
+   "status": "Otwarte · do 17:00",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Opinia",
+     "text": "Profesjonalnie i spokojnie.",
+     "reply": "Dziękujemy za opinię."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-dlya-yuridicheskogo-sayta",
+  "h2": "2GIS и Google Карты для юридической компании",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка офиса юридической компании в Google Картах: рубрика по главной практике и отдельные карточки других офисов",
+   "tone": "navy",
+   "brand": "Юридическое бюро «Право»",
+   "photoLabels": [
+    "Офис"
+   ],
+   "categories": [
+    "Юрист"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "Telegram",
+    "Сайт",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Отдельные карточки",
+     "type": "list",
+     "items": [
+      "Офис на Мокотуве",
+      "Офис на Воле"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-ortodontycznego",
+  "h2": "Wizytówka Google, ZnanyLekarz i opinie dla każdej placówki",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google placówki gabinetu ortodontycznego z dniami przyjęć i odpowiedzią na opinię bez danych o leczeniu",
+   "tone": "teal",
+   "brand": "Ortodoncja Prosto",
+   "photoLabels": [
+    "Gabinet"
+   ],
+   "categories": [
+    "Ortodonta"
+   ],
+   "status": "Otwarte · do 19:00",
+   "actions": [
+    "Zapisz się",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Dni przyjęć w tej placówce",
+     "type": "chips",
+     "items": [
+      "Poniedziałek",
+      "Czwartek"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Rodzic",
+     "text": "Miła atmosfera, wszystko spokojnie wytłumaczone.",
+     "reply": "Dziękujemy za opinię i zapraszamy."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-ortodonta",
+  "h2": "Карточки ортодонтической клиники",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка филиала ортодонтии в Google Картах с днями приёма и ответом на отзыв без подробностей лечения",
+   "tone": "teal",
+   "brand": "Ортодонтия «Прямо»",
+   "photoLabels": [
+    "Кабинет"
+   ],
+   "categories": [
+    "Ортодонт"
+   ],
+   "status": "Открыто · до 19:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Дни приёма в этом филиале",
+     "type": "chips",
+     "items": [
+      "Понедельник",
+      "Четверг"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Родитель",
+     "text": "Спокойная атмосфера, всё понятно объяснили.",
+     "reply": "Спасибо за отзыв, будем рады видеть."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-painting-contractors",
+  "h2": "Local SEO for painting contractors",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A painting contractor’s Google Business Profile with category, service area, project photos and a review about the job",
+   "tone": "steel",
+   "brand": "Brightcoat Painting",
+   "photoLabels": [
+    "Living room repaint"
+   ],
+   "categories": [
+    "Painter"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Estimate",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Oak Park",
+      "Riverside",
+      "Elmwood"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Homeowner",
+     "text": "Painted our living room and left everything spotless."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-plastic-surgeons",
+  "h2": "Local SEO for plastic surgeons",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A plastic surgery practice’s Google Business Profile with procedures as services and real photos of the office and team",
+   "tone": "rose",
+   "brand": "Hale Plastic Surgery",
+   "photoLabels": [
+    "Office",
+    "Our team"
+   ],
+   "categories": [
+    "Plastic surgeon"
+   ],
+   "status": "Open · By appointment",
+   "actions": [
+    "Request a consultation",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Procedures",
+     "type": "list",
+     "items": [
+      "Rhinoplasty",
+      "Breast augmentation",
+      "Tummy tuck"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-chirurga-plastycznego",
+  "h2": "Wizytówka Google, ZnanyLekarz i opinie pacjentów chirurga",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google kliniki chirurgii plastycznej z listą operacji i prawdziwymi zdjęciami gabinetu i zespołu",
+   "tone": "rose",
+   "brand": "Klinika Hale",
+   "photoLabels": [
+    "Gabinet",
+    "Zespół"
+   ],
+   "categories": [
+    "Chirurg plastyczny"
+   ],
+   "status": "Otwarte · po umówieniu",
+   "actions": [
+    "Konsultacja",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Operacje",
+     "type": "list",
+     "items": [
+      "Plastyka nosa",
+      "Plastyka brzucha"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-plasticheskogo-hirurga",
+  "h2": "Google Карты и 2GIS для клиники пластической",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка клиники пластической хирургии в Google Картах: операции, фото клиники и ответ без упоминания операции",
+   "tone": "rose",
+   "brand": "Клиника «Хейл»",
+   "photoLabels": [
+    "Клиника",
+    "Команда"
+   ],
+   "categories": [
+    "Пластический хирург"
+   ],
+   "status": "Открыто · по записи",
+   "actions": [
+    "Консультация",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Операции",
+     "type": "list",
+     "items": [
+      "Ринопластика",
+      "Абдоминопластика"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Отзыв",
+     "text": "Спокойная консультация, ответили на все вопросы.",
+     "reply": "Спасибо за отзыв."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-realtors",
+  "h2": "Local SEO for realtors",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A real estate agent’s own Google Business Profile with areas served and a reply that gives away nothing about the deal",
+   "tone": "navy",
+   "brand": "Jenna Cole, Realtor",
+   "photoLabels": [
+    "Jenna Cole"
+   ],
+   "categories": [
+    "Real estate agent"
+   ],
+   "status": "Open · By appointment",
+   "actions": [
+    "Call",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Westlake",
+      "Barton Hills"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Buyer",
+     "text": "Jenna helped us buy our first home.",
+     "reply": "Thank you, it was a pleasure!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agenta-nieruchomosci",
+  "h2": "Wizytówka Google agenta nieruchomości",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google agentki nieruchomości z obszarem działania i odpowiedzią bez szczegółów transakcji",
+   "tone": "navy",
+   "brand": "Agentka Anna Lis",
+   "photoLabels": [
+    "Anna Lis"
+   ],
+   "categories": [
+    "Agent nieruchomości"
+   ],
+   "status": "Otwarte · po umówieniu",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Mokotów",
+      "Wilanów"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Sprzedaż mieszkania sprawnie i bez nerwów.",
+     "reply": "Dziękuję za zaufanie!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-rieltora",
+  "h2": "Google Карты, 2GIS и отзывы клиентов риелтора",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка риелтора в Google Картах с зоной обслуживания и ответом на отзыв без подробностей сделки",
+   "tone": "navy",
+   "brand": "Риелтор Анна Лис",
+   "photoLabels": [
+    "Анна Лис"
+   ],
+   "categories": [
+    "Агент по недвижимости"
+   ],
+   "status": "Открыто · по записи",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Районы",
+     "type": "chips",
+     "items": [
+      "Мокотув",
+      "Вилянув"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Помогла купить квартиру, всё спокойно.",
+     "reply": "Спасибо за доверие!"
+    }
+   ]
+  }
+ }
+]

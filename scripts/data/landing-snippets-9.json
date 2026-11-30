@@ -1,0 +1,675 @@
+[
+ {
+  "lang": "en",
+  "slug": "seo-for-recruitment-agencies",
+  "h2": "Local SEO for recruitment agencies",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A recruitment agency office’s Google Business Profile with category, sectors, walk-in registration and a review answered without personal details",
+   "tone": "navy",
+   "brand": "Talentbridge Recruiting",
+   "photoLabels": [
+    "Office"
+   ],
+   "categories": [
+    "Employment agency"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Website",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Sectors",
+     "type": "list",
+     "items": [
+      "Warehouse",
+      "Healthcare",
+      "Office support"
+     ]
+    },
+    {
+     "label": "For candidates",
+     "type": "chips",
+     "items": [
+      "Walk-in registration"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Candidate",
+     "text": "Placed in a warehouse role within the week, clear communication.",
+     "reply": "Thank you, glad it worked out!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agencji-pracy",
+  "h2": "Wizytówka Google agencji pracy tymczasowej",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google oddziału agencji pracy z kategorią, godzinami dla kandydatów i zdjęciami prawdziwego biura",
+   "tone": "navy",
+   "brand": "Agencja Pracy Most",
+   "photoLabels": [
+    "Biuro oddziału"
+   ],
+   "categories": [
+    "Agencja pracy tymczasowej"
+   ],
+   "status": "Otwarte · do 17:00",
+   "actions": [
+    "Witryna",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Dla kandydatów",
+     "type": "chips",
+     "items": [
+      "Rejestracja na miejscu"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-kadrovogo-agentstva",
+  "h2": "Google Карты и 2GIS: карточка для каждого офиса",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка офиса кадрового агентства в Google Картах: рубрика, часы приёма соискателей и фото офиса",
+   "tone": "navy",
+   "brand": "Кадровое агентство «Мост»",
+   "photoLabels": [
+    "Офис"
+   ],
+   "categories": [
+    "Кадровое агентство"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "Telegram",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Для соискателей",
+     "type": "chips",
+     "items": [
+      "Приём без записи"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-therapists",
+  "h2": "Local SEO for therapists",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A therapist’s Google Business Profile with the category that matches the license, the office address and video sessions",
+   "tone": "sand",
+   "brand": "Maya Brooks Counseling",
+   "photoLabels": [
+    "Office entrance"
+   ],
+   "categories": [
+    "Psychotherapist"
+   ],
+   "status": "Accepting new clients",
+   "actions": [
+    "Website",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Sessions",
+     "type": "chips",
+     "items": [
+      "In the office",
+      "By video"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-psychologa",
+  "h2": "Pozycjonowanie lokalne gabinetu psychologicznego",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google gabinetu psychologicznego z właściwą kategorią, adresem gabinetu i spotkaniami online",
+   "tone": "sand",
+   "brand": "Maja Brzoza",
+   "photoLabels": [
+    "Wejście do budynku"
+   ],
+   "categories": [
+    "Psychoterapeuta"
+   ],
+   "status": "Przyjmuje nowe osoby",
+   "actions": [
+    "Witryna",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Spotkania",
+     "type": "chips",
+     "items": [
+      "W gabinecie",
+      "Online"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-psihologa",
+  "h2": "Продвижение кабинета психолога",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка кабинета психолога в Google Картах с категорией, адресом кабинета и онлайн-встречами",
+   "tone": "sand",
+   "brand": "Психолог Майя Берёза",
+   "photoLabels": [
+    "Вход в здание"
+   ],
+   "categories": [
+    "Психолог"
+   ],
+   "status": "Принимает новых клиентов",
+   "actions": [
+    "Telegram",
+    "Сайт",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Встречи",
+     "type": "chips",
+     "items": [
+      "В кабинете",
+      "Онлайн"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-tour-operators",
+  "h2": "Google reviews, Tripadvisor and the Google Business Profile",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A tour operator’s Google Business Profile marking the meeting point at the dock, with an answered review",
+   "tone": "green",
+   "brand": "Mangrove Paddle Co.",
+   "photoLabels": [
+    "Meeting point at the dock"
+   ],
+   "categories": [
+    "Tour operator"
+   ],
+   "status": "Tours daily · 5 p.m.",
+   "actions": [
+    "Book",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Traveler",
+     "text": "Sunset paddle through the mangroves with a great guide.",
+     "reply": "Thanks for paddling with us!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-turoperatora",
+  "h2": "Google Карты, 2GIS, отзывы и лицензия",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка туроператора в Google Картах с точкой сбора и ответом на отзыв",
+   "tone": "green",
+   "brand": "Турагентство «Тропа»",
+   "photoLabels": [
+    "Точка сбора"
+   ],
+   "categories": [
+    "Туроператор"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "WhatsApp",
+    "Сайт",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Турист",
+     "text": "Отличная поездка, гид всё рассказал по-русски.",
+     "reply": "Спасибо, что поехали с нами!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-fotowoltaicznej",
+  "h2": "Pozycjonowanie lokalne strony firmy fotowoltaicznej",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google instalatora fotowoltaiki z powiatami jako obszarem działania i opinią klienta z okolicy",
+   "tone": "green",
+   "brand": "SunPole Fotowoltaika",
+   "photoLabels": [
+    "Instalacja na dachu"
+   ],
+   "categories": [
+    "Firma fotowoltaiczna"
+   ],
+   "status": "Otwarte · do 17:00",
+   "actions": [
+    "Witryna",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Powiat pruszkowski",
+      "Powiat grodziski"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Instalacja na dachu w Grodzisku, przyłączenie bez problemów."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-solnechnyh-panelei",
+  "h2": "Локальное продвижение сайта солнечных панелей",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка установщика солнечных панелей в Google Картах с зоной обслуживания и отзывом клиента из района",
+   "tone": "green",
+   "brand": "«Солнечный дом»",
+   "photoLabels": [
+    "Станция на крыше"
+   ],
+   "categories": [
+    "Солнечные электростанции"
+   ],
+   "status": "Открыто · до 17:00",
+   "actions": [
+    "Telegram",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Зона обслуживания",
+     "type": "chips",
+     "items": [
+      "Пясечно",
+      "Констанцин"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Поставили станцию на крыше дома в Пясечно, подключение прошло спокойно."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-spa",
+  "h2": "Rezerwacja zabiegów na stronie spa",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótki formularz zapytania o pakiet spa wymagający ustaleń, oraz zapytanie, które trafia do recepcji",
+   "tone": "rose",
+   "brand": "Spa Cicha Woda",
+   "domain": "spa-cicha-woda.example",
+   "formTitle": "Zapytaj o pakiet",
+   "fields": [
+    {
+     "label": "Pakiet",
+     "type": "choice",
+     "value": "Rytuał dla dwojga",
+     "options": [
+      "Rytuał dla dwojga",
+      "Dzień w spa"
+     ]
+    },
+    {
+     "label": "Termin",
+     "type": "text",
+     "value": "Sobota po południu"
+    },
+    {
+     "label": "Okazja",
+     "type": "text",
+     "value": "Prezent na rocznicę"
+    },
+    {
+     "label": "E-mail",
+     "type": "text",
+     "value": "gosc@poczta.example"
+    }
+   ],
+   "button": "Wyślij zapytanie",
+   "messageTitle": "Nowe zapytanie o pakiet"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "veterinary-seo",
+  "h2": "Local SEO for veterinarians",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A veterinary clinic’s Google Business Profile with category, up-to-date hours, services and a booking link",
+   "tone": "teal",
+   "brand": "Riverside Animal Hospital",
+   "photoLabels": [
+    "Clinic",
+    "Team"
+   ],
+   "categories": [
+    "Animal hospital"
+   ],
+   "status": "Open now · 24 hours",
+   "actions": [
+    "Call",
+    "Book",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Wellness exams",
+      "Vaccinations",
+      "Emergency care"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-veterinarnoy-kliniki",
+  "h2": "Продвижение ветклиники в Google Картах",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка ветклиники в Google Картах: категория, точные часы, фото снаружи и внутри, услуги и запись",
+   "tone": "teal",
+   "brand": "Ветклиника «Лапа»",
+   "photoLabels": [
+    "Клиника снаружи",
+    "Приёмная",
+    "Врачи"
+   ],
+   "categories": [
+    "Ветеринарная клиника"
+   ],
+   "status": "Открыто круглосуточно",
+   "actions": [
+    "Позвонить",
+    "Записаться",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Приём терапевта",
+      "Вакцинация",
+      "Стационар"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-dla-psychologow-terapeutow",
+  "h2": "Kalendarz ZnanyLekarz, system gabinetowy czy formularz",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótka wiadomość do psychologa przed pierwszym spotkaniem, oraz wiadomość, którą dostajesz",
+   "tone": "sand",
+   "brand": "Maja Brzoza",
+   "domain": "maja-brzoza.example",
+   "formTitle": "Napisz do mnie",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Ola"
+    },
+    {
+     "label": "Telefon lub e-mail",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Krótka wiadomość",
+     "type": "text",
+     "value": "Chcę sprawdzić, czy możemy pracować razem"
+    },
+    {
+     "label": "Forma spotkań",
+     "type": "choice",
+     "value": "Online",
+     "options": [
+      "W gabinecie",
+      "Online"
+     ]
+    }
+   ],
+   "button": "Wyślij",
+   "messageTitle": "Nowa wiadomość"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-psihologov-terapevtov",
+  "h2": "Запись с сайта психолога",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма для тех, кто не хочет писать психологу в мессенджер со своего номера, и сообщение, которое вы получаете",
+   "tone": "sand",
+   "brand": "Психолог Майя Берёза",
+   "domain": "maya-bereza.example",
+   "formTitle": "Написать",
+   "fields": [
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Анна"
+    },
+    {
+     "label": "Почта",
+     "type": "text",
+     "value": "anna@mail.example"
+    },
+    {
+     "label": "Коротко о запросе",
+     "type": "text",
+     "value": "Хочу понять, подходим ли мы друг другу"
+    },
+    {
+     "label": "Формат",
+     "type": "choice",
+     "value": "Онлайн",
+     "options": [
+      "В кабинете",
+      "Онлайн"
+     ]
+    }
+   ],
+   "button": "Отправить",
+   "messageTitle": "Новое сообщение"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "winery-seo",
+  "h2": "Google Maps for wineries",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A winery’s Google Business Profile with categories, tasting room hours, attributes, seasonal photos and a review",
+   "tone": "rose",
+   "brand": "Stonehill Vineyard",
+   "photoLabels": [
+    "Tasting room",
+    "Vines in autumn",
+    "Event"
+   ],
+   "categories": [
+    "Winery",
+    "Wine bar"
+   ],
+   "status": "Open · Closes 5 p.m.",
+   "actions": [
+    "Reserve",
+    "Directions",
+    "Call"
+   ],
+   "sections": [
+    {
+     "label": "Attributes",
+     "type": "chips",
+     "items": [
+      "Outdoor seating",
+      "Dogs allowed"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Guest",
+     "text": "The reserve tasting on the terrace was the highlight of our trip."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-winnicy",
+  "h2": "Wizytówka Google winnicy",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google winnicy z godzinami w sezonie, dokładnym punktem dojazdu, zdjęciami przez cały rok i opinią",
+   "tone": "rose",
+   "brand": "Winnica Kamienne Wzgórze",
+   "photoLabels": [
+    "Krzewy",
+    "Piwnica",
+    "Winobranie"
+   ],
+   "categories": [
+    "Winnica"
+   ],
+   "status": "Otwarte w sobotę 12–18",
+   "actions": [
+    "Zadzwoń",
+    "Dojazd",
+    "Witryna"
+   ],
+   "sections": [
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Gość",
+     "text": "Degustacja pięciu win z widokiem na krzewy."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-vinodelni",
+  "h2": "Google Карты и 2GIS для винодельни",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка винодельни в Google Картах: часы дегустаций, точка въезда, фото по сезонам и отзыв",
+   "tone": "rose",
+   "brand": "Винодельня «Каменный холм»",
+   "photoLabels": [
+    "Виноградник",
+    "Погреб",
+    "Гости за столом"
+   ],
+   "categories": [
+    "Винодельня"
+   ],
+   "status": "Открыто · в субботу 12–18",
+   "actions": [
+    "WhatsApp",
+    "Маршрут",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Гость",
+     "text": "Дегустация пяти вин и экскурсия на русском — очень рекомендуем."
+    }
+   ]
+  }
+ }
+]

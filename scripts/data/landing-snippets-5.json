@@ -1,0 +1,1141 @@
+[
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fermy",
+  "h2": "Как найти ферму",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка фермы в Google Картах с теми же данными, что на сайте: название, точка у въезда, часы лавки и рынок",
+   "tone": "green",
+   "brand": "Ферма «Кленовая долина»",
+   "photoLabels": [
+    "Синие ворота с вывеской",
+    "Лавка"
+   ],
+   "categories": [
+    "Ферма"
+   ],
+   "status": "Открыто · лавка по субботам",
+   "actions": [
+    "Маршрут",
+    "Заказать",
+    "WhatsApp"
+   ],
+   "sections": [
+    {
+     "label": "Где ещё нас найти",
+     "type": "list",
+     "items": [
+      "Суббота · рынок в городе"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "financial-advisor-seo",
+  "h2": "Local SEO for financial advisors",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A financial planner’s Google Business Profile for the office where clients are met, with category and meeting options",
+   "tone": "navy",
+   "brand": "Northstar Wealth",
+   "photoLabels": [
+    "Office"
+   ],
+   "categories": [
+    "Financial planner"
+   ],
+   "status": "Open · By appointment",
+   "actions": [
+    "Book an intro call",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Meetings",
+     "type": "chips",
+     "items": [
+      "In the office",
+      "Virtual meetings"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-doradcy-finansowego",
+  "h2": "Pozycjonowanie lokalne doradcy finansowego",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google doradcy finansowego pod adresem, w którym przyjmuje klientów, z kategorią i spotkaniami online",
+   "tone": "navy",
+   "brand": "Doradca Finansowy Gwiazda",
+   "photoLabels": [
+    "Biuro"
+   ],
+   "categories": [
+    "Doradca finansowy"
+   ],
+   "status": "Otwarte · po umówieniu",
+   "actions": [
+    "Umów spotkanie",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Spotkania",
+     "type": "chips",
+     "items": [
+      "W biurze",
+      "Online"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-finansovogo-konsultanta",
+  "h2": "Google Карты и 2GIS для финансового консультанта",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка финансового консультанта в Google Картах на адресе, где он принимает клиентов, со встречами онлайн",
+   "tone": "navy",
+   "brand": "Консультант «Полярная звезда»",
+   "photoLabels": [
+    "Офис"
+   ],
+   "categories": [
+    "Финансовый консультант"
+   ],
+   "status": "Открыто · по записи",
+   "actions": [
+    "Telegram",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Встречи",
+     "type": "chips",
+     "items": [
+      "В офисе",
+      "Онлайн"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-doradcy-finansowego",
+  "h2": "Formularz kontaktowy i umawianie spotkań",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz doradcy finansowego bez PESEL i danych o dochodach, oraz zgłoszenie, które do Ciebie trafia",
+   "tone": "navy",
+   "brand": "Doradca Finansowy Gwiazda",
+   "domain": "doradca-gwiazda.example",
+   "formTitle": "Umów rozmowę",
+   "fields": [
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Anna"
+    },
+    {
+     "label": "Telefon lub e-mail",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    },
+    {
+     "label": "Temat",
+     "type": "choice",
+     "value": "Kredyt hipoteczny",
+     "options": [
+      "Kredyt hipoteczny",
+      "IKE i IKZE"
+     ]
+    },
+    {
+     "label": "Forma spotkania",
+     "type": "choice",
+     "value": "Online",
+     "options": [
+      "W biurze",
+      "Telefon",
+      "Online"
+     ]
+    }
+   ],
+   "button": "Umów rozmowę",
+   "messageTitle": "Nowa prośba o rozmowę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-finansovogo-konsultanta",
+  "h2": "Заявки в WhatsApp и Telegram без лишних данных",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма финансового консультанта без паспортных данных и сумм, и заявка, которая к вам приходит",
+   "tone": "navy",
+   "brand": "Консультант «Полярная звезда»",
+   "domain": "polar-zvezda.example",
+   "formTitle": "Записаться",
+   "fields": [
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Ольга"
+    },
+    {
+     "label": "Как связаться",
+     "type": "choice",
+     "value": "Telegram",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    },
+    {
+     "label": "Страна",
+     "type": "text",
+     "value": "Польша"
+    },
+    {
+     "label": "Задача",
+     "type": "choice",
+     "value": "Ипотека",
+     "options": [
+      "Брокерский счёт",
+      "Ипотека"
+     ]
+    }
+   ],
+   "button": "Отправить",
+   "messageTitle": "Новая заявка на консультацию"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-fitnes-studii",
+  "h2": "Запись на пробную тренировку",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая форма записи на пробную тренировку рядом с кнопками мессенджеров, и заявка, которая приходит студии",
+   "tone": "teal",
+   "brand": "Студия «Пульс»",
+   "domain": "puls-studio.example",
+   "formTitle": "Пробная тренировка",
+   "fields": [
+    {
+     "label": "Занятие",
+     "type": "choice",
+     "value": "Пилатес",
+     "options": [
+      "Пилатес",
+      "Растяжка"
+     ]
+    },
+    {
+     "label": "День",
+     "type": "text",
+     "value": "Вторник"
+    },
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Ирина"
+    },
+    {
+     "label": "Куда ответить",
+     "type": "choice",
+     "value": "WhatsApp",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись на пробную"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-kwiaciarni",
+  "h2": "Formularz zapytań o florystykę ślubną",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz zapytania o florystykę ślubną i komunijną, oraz zapytanie, które kwiaciarnia dostaje przed rozmową",
+   "tone": "rose",
+   "brand": "Kwiaciarnia Piwonia",
+   "domain": "piwonia.example",
+   "formTitle": "Florystyka na uroczystość",
+   "fields": [
+    {
+     "label": "Uroczystość",
+     "type": "choice",
+     "value": "Ślub",
+     "options": [
+      "Ślub",
+      "Komunia"
+     ]
+    },
+    {
+     "label": "Data i miejsce",
+     "type": "text",
+     "value": "Sobota w czerwcu, Jabłonna"
+    },
+    {
+     "label": "Zakres",
+     "type": "choice",
+     "value": "Dekoracje stołów",
+     "options": [
+      "Bukiet",
+      "Butonierki",
+      "Dekoracje stołów",
+      "Kościół",
+      "Auto"
+     ]
+    },
+    {
+     "label": "Zdjęcia inspiracji",
+     "type": "photo",
+     "value": "Inspiracje"
+    },
+    {
+     "label": "E-mail",
+     "type": "text",
+     "value": "para@slub.example"
+    }
+   ],
+   "button": "Wyślij zapytanie",
+   "messageTitle": "Nowe zapytanie o florystykę ślubną"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-zlotej-raczki",
+  "h2": "Formularz ze zdjęciami usterki",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz złotej rączki ze zdjęciami usterki, oraz zgłoszenie, które widzisz przed oddzwonieniem",
+   "tone": "steel",
+   "brand": "Złota Rączka Marek",
+   "domain": "zlota-raczka-marek.example",
+   "formTitle": "Wyślij zdjęcie usterki",
+   "fields": [
+    {
+     "label": "Co trzeba zrobić",
+     "type": "choice",
+     "value": "Naprawa drzwi",
+     "options": [
+      "Montaż telewizora",
+      "Naprawa drzwi",
+      "Inne"
+     ]
+    },
+    {
+     "label": "Zdjęcia usterki",
+     "type": "photo",
+     "value": "Krzywe drzwi"
+    },
+    {
+     "label": "Adres",
+     "type": "text",
+     "value": "Bemowo"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    }
+   ],
+   "button": "Wyślij",
+   "messageTitle": "Nowe zgłoszenie ze zdjęciami"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-mastera-na-chas",
+  "h2": "Локальное продвижение сайта мастера на час",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка мастера на час в Google Картах: выезд к клиенту без адреса, районы и услуги, как на сайте",
+   "tone": "steel",
+   "brand": "Мастер на час Марек",
+   "photoLabels": [
+    "С заказа"
+   ],
+   "categories": [
+    "Мастер на час"
+   ],
+   "status": "Открыто · выезд по районам",
+   "actions": [
+    "Позвонить",
+    "WhatsApp",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Районы",
+     "type": "chips",
+     "items": [
+      "Мокотув",
+      "Вола",
+      "Охота"
+     ]
+    },
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Повесить телевизор",
+      "Ремонт двери",
+      "Сборка шкафа"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-firmy-budujacej-domy",
+  "h2": "Formularz wyceny budowy domu",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz wyceny budowy domu: projekt, działka, pozwolenie, zakres i termin, oraz zapytanie z rzutami",
+   "tone": "sand",
+   "brand": "Domy Łąka",
+   "domain": "domy-laka.example",
+   "formTitle": "Wyceń projekt",
+   "fields": [
+    {
+     "label": "Projekt",
+     "type": "photo",
+     "value": "Rzuty PDF"
+    },
+    {
+     "label": "Miejscowość działki",
+     "type": "text",
+     "value": "Łomianki"
+    },
+    {
+     "label": "Pozwolenie",
+     "type": "choice",
+     "value": "Jest pozwolenie",
+     "options": [
+      "Jest pozwolenie",
+      "Zgłoszenie",
+      "Jeszcze nie"
+     ]
+    },
+    {
+     "label": "Zakres",
+     "type": "choice",
+     "value": "Deweloperski",
+     "options": [
+      "Stan surowy",
+      "Deweloperski",
+      "Pod klucz"
+     ]
+    },
+    {
+     "label": "Start",
+     "type": "text",
+     "value": "Wiosna"
+    },
+    {
+     "label": "Na kredyt",
+     "type": "choice",
+     "value": "Tak",
+     "options": [
+      "Tak",
+      "Nie"
+     ]
+    }
+   ],
+   "button": "Wyślij do wyceny",
+   "messageTitle": "Nowe zapytanie o budowę domu"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-stroitelstva-domov",
+  "h2": "Расчёт стоимости дома на сайте",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая форма для тех, у кого уже есть проект дома, и заявка с планировками, которая приходит вам",
+   "tone": "sand",
+   "brand": "Дома «Луг»",
+   "domain": "doma-lug.example",
+   "formTitle": "Расчёт по проекту",
+   "fields": [
+    {
+     "label": "Планировки",
+     "type": "photo",
+     "value": "Проект"
+    },
+    {
+     "label": "Где участок",
+     "type": "text",
+     "value": "Пясечно"
+    },
+    {
+     "label": "Разрешение",
+     "type": "choice",
+     "value": "Есть",
+     "options": [
+      "Есть",
+      "В работе",
+      "Пока нет"
+     ]
+    },
+    {
+     "label": "Когда начать",
+     "type": "text",
+     "value": "Весной"
+    }
+   ],
+   "button": "Отправить на расчёт",
+   "messageTitle": "Новая заявка на расчёт дома"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "hvac-seo",
+  "h2": "Local SEO for HVAC contractors",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "An HVAC contractor’s Google Business Profile with categories, emergency hours, install photos and an answered review",
+   "tone": "steel",
+   "brand": "Polar Comfort HVAC",
+   "photoLabels": [
+    "Install",
+    "Technician’s van"
+   ],
+   "categories": [
+    "HVAC contractor",
+    "Air conditioning contractor",
+    "Heating contractor"
+   ],
+   "status": "Open now · Same day",
+   "actions": [
+    "Book a technician",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Homeowner",
+     "text": "Mike fixed our AC the same day and explained the repair.",
+     "reply": "Thank you! We’ll pass it on to Mike."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "insurance-agency-seo",
+  "h2": "Local SEO for insurance agencies",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "An insurance agency office’s Google Business Profile with category, lines as services and real photos",
+   "tone": "navy",
+   "brand": "Shieldpoint Insurance",
+   "photoLabels": [
+    "Office"
+   ],
+   "categories": [
+    "Insurance agency"
+   ],
+   "status": "Open · Closes 6 p.m.",
+   "actions": [
+    "Request a quote",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Auto insurance",
+      "Home insurance",
+      "Business insurance"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-agenta-ubezpieczeniowego",
+  "h2": "Wizytówka Google agencji ubezpieczeniowej",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google placówki agencji ubezpieczeniowej z kategorią, rodzajami ubezpieczeń jako usługami i zdjęciami",
+   "tone": "navy",
+   "brand": "Agencja Tarcza",
+   "photoLabels": [
+    "Placówka"
+   ],
+   "categories": [
+    "Agencja ubezpieczeniowa"
+   ],
+   "status": "Otwarte · do 17:00",
+   "actions": [
+    "Kalkulacja",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "OC/AC",
+      "Ubezpieczenie domu",
+      "Ubezpieczenie firmy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-strahovogo-agenta",
+  "h2": "Google Карты и 2GIS для страхового агента",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка страхового агента в Google Картах: офис, фото и ответ на отзыв без подробностей о клиенте",
+   "tone": "navy",
+   "brand": "Страховой агент «Щит»",
+   "photoLabels": [
+    "Офис"
+   ],
+   "categories": [
+    "Страховой агент"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Помогли быстро и спокойно, всё объяснили.",
+     "reply": "Спасибо за отзыв!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-agenta-ubezpieczeniowego",
+  "h2": "Formularz wyceny ubezpieczenia",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Krótki formularz wyceny ubezpieczenia bez PESEL, oraz zgłoszenie, które trafia do agencji",
+   "tone": "teal",
+   "brand": "Agencja Tarcza",
+   "domain": "agencja-tarcza.example",
+   "formTitle": "Wycena OC/AC",
+   "fields": [
+    {
+     "label": "Rodzaj ubezpieczenia",
+     "type": "choice",
+     "value": "OC/AC",
+     "options": [
+      "OC/AC",
+      "Dom"
+     ]
+    },
+    {
+     "label": "Koniec obecnej polisy",
+     "type": "text",
+     "value": "Koniec marca"
+    },
+    {
+     "label": "Imię",
+     "type": "text",
+     "value": "Piotr"
+    },
+    {
+     "label": "Telefon",
+     "type": "text",
+     "value": "+48 ··· ··· ···"
+    }
+   ],
+   "button": "Poproś o wycenę",
+   "messageTitle": "Nowe zapytanie o wycenę"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-strahovogo-agenta",
+  "h2": "Форма заявки на расчёт страховки",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая форма расчёта страховки без паспортных данных и сведений о здоровье, и заявка, которая приходит агенту",
+   "tone": "teal",
+   "brand": "Страховой агент «Щит»",
+   "domain": "agent-shchit.example",
+   "formTitle": "Рассчитать полис",
+   "fields": [
+    {
+     "label": "Вид страхования",
+     "type": "choice",
+     "value": "Медстраховка для ВНЖ",
+     "options": [
+      "Медстраховка для ВНЖ",
+      "Авто OC"
+     ]
+    },
+    {
+     "label": "Страна",
+     "type": "text",
+     "value": "Польша"
+    },
+    {
+     "label": "Окончание полиса",
+     "type": "text",
+     "value": "Конец марта"
+    },
+    {
+     "label": "Имя",
+     "type": "text",
+     "value": "Елена"
+    },
+    {
+     "label": "Мессенджер",
+     "type": "choice",
+     "value": "Telegram",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Рассчитать",
+   "messageTitle": "Новая заявка на расчёт"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-projektanta-wnetrz",
+  "h2": "Formularz zapytania o projekt wnętrz",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz zapytania o projekt wnętrz: nieruchomość, stan, zakres, termin i źródło, oraz zapytanie dla pracowni",
+   "tone": "sand",
+   "brand": "Pracownia Hollis",
+   "domain": "pracownia-hollis.example",
+   "formTitle": "Zapytaj o termin",
+   "fields": [
+    {
+     "label": "Nieruchomość",
+     "type": "choice",
+     "value": "Mieszkanie",
+     "options": [
+      "Mieszkanie",
+      "Dom"
+     ]
+    },
+    {
+     "label": "Stan",
+     "type": "choice",
+     "value": "Deweloperski",
+     "options": [
+      "Deweloperski",
+      "Do remontu",
+      "Zamieszkane"
+     ]
+    },
+    {
+     "label": "Zakres",
+     "type": "choice",
+     "value": "Pełny projekt",
+     "options": [
+      "Koncepcja",
+      "Pełny projekt",
+      "Nadzór",
+      "Projekt online"
+     ]
+    },
+    {
+     "label": "Planowany termin",
+     "type": "text",
+     "value": "Jesień"
+    },
+    {
+     "label": "Skąd o mnie wiesz",
+     "type": "choice",
+     "value": "Instagram",
+     "options": [
+      "Instagram",
+      "Homebook",
+      "Polecenie",
+      "Google"
+     ]
+    }
+   ],
+   "button": "Wyślij zapytanie",
+   "messageTitle": "Nowe zapytanie o projekt"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dizainera-interera",
+  "h2": "Заявки дизайнеру интерьера",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Короткая анкета дизайнера интерьера: город, объект, состояние и что нужно, и заявка, которая приходит в мессенджер",
+   "tone": "sand",
+   "brand": "Студия «Холлис»",
+   "domain": "hollis-design.example",
+   "formTitle": "Обсудить проект",
+   "fields": [
+    {
+     "label": "Город",
+     "type": "text",
+     "value": "Варшава"
+    },
+    {
+     "label": "Тип объекта",
+     "type": "choice",
+     "value": "Квартира",
+     "options": [
+      "Квартира",
+      "Дом",
+      "Коммерция"
+     ]
+    },
+    {
+     "label": "Состояние",
+     "type": "choice",
+     "value": "Новостройка без отделки",
+     "options": [
+      "Новостройка без отделки",
+      "Вторичка под ремонт",
+      "Жилое"
+     ]
+    },
+    {
+     "label": "Что нужно",
+     "type": "choice",
+     "value": "Полный проект",
+     "options": [
+      "Планировка",
+      "Полный проект",
+      "Комплектация",
+      "Надзор"
+     ]
+    }
+   ],
+   "button": "Отправить в WhatsApp",
+   "messageTitle": "Новая заявка на дизайн"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "jewelry-store-seo",
+  "h2": "Jewelry store local SEO",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A jewelry store’s Google Business Profile with categories for its real services, showroom photos and an answered review",
+   "tone": "rose",
+   "brand": "Aurelia Jewelers",
+   "photoLabels": [
+    "Showroom",
+    "Workshop"
+   ],
+   "categories": [
+    "Jewelry store",
+    "Jewelry repair service",
+    "Engraver"
+   ],
+   "status": "Open · Closes 7 p.m.",
+   "actions": [
+    "Directions",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Repair",
+      "Ring resizing",
+      "Engraving"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Resized my grandmother’s ring perfectly.",
+     "reply": "Thank you, it was a pleasure!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-sklepu-jubilerskiego",
+  "h2": "Jubiler w Mapach Google",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google jubilera: kategorie zgodne z usługami, zdjęcia salonu i pracowni, opinia z odpowiedzią",
+   "tone": "rose",
+   "brand": "Jubiler Aurelia",
+   "photoLabels": [
+    "Salon",
+    "Pracownia"
+   ],
+   "categories": [
+    "Jubiler",
+    "Grawerowanie"
+   ],
+   "status": "Otwarte · do 19:00",
+   "actions": [
+    "Trasa",
+    "Zadzwoń",
+    "Witryna"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Naprawa biżuterii",
+      "Zmiana rozmiaru",
+      "Grawerowanie"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klientka",
+     "text": "Grawer na obrączkach zrobiony starannie, tak jak chcieliśmy.",
+     "reply": "Dziękujemy i gratulujemy!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-yuvelirnogo-magazina",
+  "h2": "Ювелирный магазин в 2GIS и Google",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка ювелирного магазина в Google Картах: рубрики под услуги, фото мастерской и отзыв с ответом",
+   "tone": "rose",
+   "brand": "Ювелир «Аурелия»",
+   "photoLabels": [
+    "Магазин",
+    "Мастерская"
+   ],
+   "categories": [
+    "Ювелирный магазин",
+    "Ювелирная мастерская"
+   ],
+   "status": "Открыто · до 19:00",
+   "actions": [
+    "WhatsApp",
+    "Маршрут",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Ремонт цепочек",
+      "Изменение размера",
+      "Гравировка"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Покупательница",
+     "text": "Уменьшили кольцо аккуратно, следов не видно.",
+     "reply": "Спасибо, рады были помочь!"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-land-surveyors",
+  "h2": "Local SEO and the Google Business Profile of a surveying",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A surveying company’s Google Business Profile with counties as the service area and a review from a referring attorney",
+   "tone": "green",
+   "brand": "TrueLine Surveying",
+   "photoLabels": [
+    "Field crew"
+   ],
+   "categories": [
+    "Land surveyor"
+   ],
+   "status": "Open · Closes 5 p.m.",
+   "actions": [
+    "Website",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Travis County",
+      "Williamson County",
+      "Hays County"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Real estate attorney",
+     "text": "Boundary survey delivered before our closing, clear and complete."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-geodety",
+  "h2": "Pozycjonowanie lokalne i wizytówka Google firmy geodezyjnej",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy geodezyjnej z powiatami jako obszarem działania i opinią od projektanta",
+   "tone": "green",
+   "brand": "Geodeta Linia",
+   "photoLabels": [
+    "Pomiar w terenie"
+   ],
+   "categories": [
+    "Geodeta"
+   ],
+   "status": "Otwarte · do 16:00",
+   "actions": [
+    "Witryna",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Powiat piaseczyński",
+      "Powiat pruszkowski",
+      "Warszawa"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Projektant",
+     "text": "Mapa do celów projektowych na czas, bez poprawek."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-geodety",
+  "h2": "Tworzenie strony dla geodety zaczyna się od formularza",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz zlecenia dla geodety: działka, rodzaj pracy, termin i kto zażądał opracowania, oraz zlecenie do wyceny",
+   "tone": "green",
+   "brand": "Geodeta Linia",
+   "domain": "geodeta-linia.example",
+   "formTitle": "Zamów pomiar",
+   "fields": [
+    {
+     "label": "Numer działki i obręb",
+     "type": "text",
+     "value": "dz. ··· / obręb ···"
+    },
+    {
+     "label": "Rodzaj pracy",
+     "type": "choice",
+     "value": "Mapa do celów projektowych",
+     "options": [
+      "Mapa do celów projektowych",
+      "Tyczenie"
+     ]
+    },
+    {
+     "label": "Kto zażądał",
+     "type": "choice",
+     "value": "Projektant",
+     "options": [
+      "Projektant",
+      "Urząd",
+      "Bank",
+      "Kierownik budowy"
+     ]
+    },
+    {
+     "label": "Termin",
+     "type": "choice",
+     "value": "W tym miesiącu",
+     "options": [
+      "Pilnie",
+      "W tym miesiącu",
+      "Bez pośpiechu"
+     ]
+    }
+   ],
+   "button": "Wyślij do wyceny",
+   "messageTitle": "Nowe zlecenie pomiaru"
+  }
+ }
+]

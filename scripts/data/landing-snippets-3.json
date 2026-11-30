@@ -1,0 +1,1157 @@
+[
+ {
+  "lang": "en",
+  "slug": "local-seo-for-dentists",
+  "h2": "Google Business Profile for dentists",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A dental practice’s Google Business Profile with “Dentist” as the primary category and specialty categories",
+   "tone": "teal",
+   "brand": "Bright Smile Dental",
+   "photoLabels": [
+    "Treatment room"
+   ],
+   "categories": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Emergency dental service"
+   ],
+   "status": "Open today · until 7 p.m.",
+   "actions": [
+    "Book online",
+    "Call",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Whitening",
+      "Veneers",
+      "Same-day emergencies"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-gabinetu-stomatologicznego",
+  "h2": "Wizytówka Google gabinetu stomatologicznego",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google gabinetu stomatologicznego: kategoria, godziny przyjęć, zdjęcia gabinetu i zespołu, usługi",
+   "tone": "teal",
+   "brand": "Gabinet Uśmiech",
+   "photoLabels": [
+    "Gabinet",
+    "Zespół"
+   ],
+   "categories": [
+    "Stomatolog"
+   ],
+   "status": "Otwarte · do 19:00",
+   "actions": [
+    "Rejestracja",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Leczenie zachowawcze",
+      "Higienizacja",
+      "Leczenie kanałowe"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "seo-prodvizhenie-stomatologii",
+  "h2": "2GIS и Google Карты в продвижении",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка стоматологии в Google Картах: рубрика, часы, услуги и фото клиники и команды",
+   "tone": "teal",
+   "brand": "Стоматология «Улыбка»",
+   "photoLabels": [
+    "Клиника",
+    "Кабинет",
+    "Команда"
+   ],
+   "categories": [
+    "Стоматологическая клиника"
+   ],
+   "status": "Открыто · до 20:00",
+   "actions": [
+    "Онлайн-запись",
+    "Позвонить",
+    "Маршрут"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Имплантация",
+      "Консультация на русском"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "garage-door-seo",
+  "h2": "Local SEO for garage door",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A garage door company’s Google Business Profile with services listed one by one, job photos and a review",
+   "tone": "steel",
+   "brand": "Summit Garage Doors",
+   "photoLabels": [
+    "Installed door"
+   ],
+   "categories": [
+    "Garage door supplier"
+   ],
+   "status": "Open · Same-day repairs",
+   "actions": [
+    "Call",
+    "Book a quote",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Spring replacement",
+      "Opener installation",
+      "New doors",
+      "Commercial doors"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "New insulated door installed in Oak Park in one morning."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-bram-garazowych",
+  "h2": "Wizytówka Google firmy bram",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy bram garażowych: usługi wpisane osobno, zdjęcia montaży i opinia",
+   "tone": "steel",
+   "brand": "Bramy Szczyt",
+   "photoLabels": [
+    "Montaż"
+   ],
+   "categories": [
+    "Bramy garażowe"
+   ],
+   "status": "Otwarte · do 17:00",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Bramy segmentowe",
+      "Napędy",
+      "Serwis bram"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Brama segmentowa z napędem zamontowana w Piasecznie w jeden dzień."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-avtomaticheskih-vorot",
+  "h2": "2GIS и Google Карты для компании по установке",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка компании по установке ворот в Google Картах: услуги по отдельности, фото с объектов и отзыв",
+   "tone": "steel",
+   "brand": "Ворота «Вершина»",
+   "photoLabels": [
+    "С объекта"
+   ],
+   "categories": [
+    "Автоматические ворота"
+   ],
+   "status": "Открыто · до 18:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Откатные ворота",
+      "Приводы",
+      "Шлагбаумы"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Поставили откатные ворота с приводом в Вилянуве."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "junk-removal-seo",
+  "h2": "Service areas and Google Business Profile",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A junk removal company’s Google Business Profile with each service listed, job photos and a review",
+   "tone": "steel",
+   "brand": "Haul Away Junk Co.",
+   "photoLabels": [
+    "Loaded truck",
+    "Cleared garage"
+   ],
+   "categories": [
+    "Junk removal service"
+   ],
+   "status": "Open · Booked for today",
+   "actions": [
+    "Text a photo",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Furniture",
+      "Appliances",
+      "Cleanouts",
+      "Debris"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Hauled an old couch and a fridge from our garage in Oak Park."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-wywozu-gruzu",
+  "h2": "Wizytówka Google firmy wywozu",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy wywozu gruzu: usługi wpisane osobno, zdjęcia kontenerów i opinia",
+   "tone": "steel",
+   "brand": "Wywóz Gruz-Ex",
+   "photoLabels": [
+    "Kontener na posesji"
+   ],
+   "categories": [
+    "Wywóz gruzu"
+   ],
+   "status": "Otwarte · podstawienie jutro",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Kontenery",
+      "BIG BAG",
+      "Opróżnianie mieszkań",
+      "Wywóz mebli"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Kontener na gruz podstawiony w Oliwie następnego dnia."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-vyvoza-musora",
+  "h2": "Google Карты и 2GIS для компании по вывозу",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка компании по вывозу мусора в Google Картах: услуги, фото машин и отзыв",
+   "tone": "steel",
+   "brand": "Вывоз «Чисто»",
+   "photoLabels": [
+    "Загруженная машина"
+   ],
+   "categories": [
+    "Вывоз мусора"
+   ],
+   "status": "Открыто · приедем сегодня",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Услуги",
+     "type": "list",
+     "items": [
+      "Строительный мусор",
+      "Мебель",
+      "Расхламление"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Вывезли старый диван с Урсынува в тот же день."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "seo-for-moving-companies",
+  "h2": "Local SEO for movers",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A moving company’s Google Business Profile with category, photos of its own trucks and crew, and a review",
+   "tone": "steel",
+   "brand": "Lone Star Movers",
+   "photoLabels": [
+    "Our trucks",
+    "Crew",
+    "Warehouse"
+   ],
+   "categories": [
+    "Moving company"
+   ],
+   "status": "Open · Closes 7 p.m.",
+   "actions": [
+    "Free video estimate",
+    "Call",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Moved us from Austin to Denver, everything arrived intact."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-przeprowadzkowej",
+  "h2": "Wizytówka Google firmy przeprowadzkowej",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy przeprowadzkowej: kategoria, zdjęcia własnych aut i ekipy, opinia",
+   "tone": "steel",
+   "brand": "Przeprowadzki Tur",
+   "photoLabels": [
+    "Nasze auta",
+    "Ekipa",
+    "Magazyn"
+   ],
+   "categories": [
+    "Firma przeprowadzkowa"
+   ],
+   "status": "Otwarte · do 18:00",
+   "actions": [
+    "Wycena",
+    "Zadzwoń",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klientka",
+     "text": "Przeprowadzka mieszkania z Krzyków na Psie Pole bez jednej rysy."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-pereezdov",
+  "h2": "Google Карты и 2GIS для компании по переездам",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка компании по переездам в Google Картах: рубрика, фото своих машин и бригады, отзыв",
+   "tone": "steel",
+   "brand": "Переезды «Тур»",
+   "photoLabels": [
+    "Наши машины",
+    "Бригада"
+   ],
+   "categories": [
+    "Грузоперевозки"
+   ],
+   "status": "Открыто · до 20:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиентка",
+     "text": "Квартирный переезд с Мокотува на Волю, всё упаковали."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "pest-control-seo",
+  "h2": "Local SEO for pest control",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A pest control company’s Google Business Profile with pests listed as services, job photos and a review",
+   "tone": "green",
+   "brand": "ClearHome Pest Control",
+   "photoLabels": [
+    "Technician",
+    "Sealed entry point"
+   ],
+   "categories": [
+    "Pest control service"
+   ],
+   "status": "Open · Same-week visits",
+   "actions": [
+    "Call",
+    "Book online",
+    "Website"
+   ],
+   "sections": [
+    {
+     "label": "Services",
+     "type": "list",
+     "items": [
+      "Termites",
+      "Bed bugs",
+      "Rodents"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Termite inspection in Riverside this week, clear explanation."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-ddd",
+  "h2": "Wizytówka Google firmy DDD",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy DDD: usługi, zdjęcia z pracy bez martwych szkodników i dyskretna opinia",
+   "tone": "green",
+   "brand": "DDD Czysty Dom",
+   "photoLabels": [
+    "Technik",
+    "Stacja deratyzacyjna"
+   ],
+   "categories": [
+    "Usługi DDD"
+   ],
+   "status": "Otwarte · termin w 48 h",
+   "actions": [
+    "Zadzwoń",
+    "WhatsApp",
+    "Witryna"
+   ],
+   "sections": [
+    {
+     "label": "Usługi",
+     "type": "list",
+     "items": [
+      "Dezynsekcja",
+      "Deratyzacja",
+      "Umowy dla gastronomii"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klientka",
+     "text": "Szybko i dyskretnie."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-dezinsekcii",
+  "h2": "2GIS, Google Карты и отзывы службы",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка службы дезинсекции в Google Картах: настоящее название, районы выезда и деликатный отзыв",
+   "tone": "green",
+   "brand": "Служба «Чистый дом»",
+   "photoLabels": [
+    "С выезда"
+   ],
+   "categories": [
+    "Дезинсекция"
+   ],
+   "status": "Открыто · выезд за 48 часов",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Районы выезда",
+     "type": "chips",
+     "items": [
+      "Мокотув",
+      "Прага",
+      "Бемово"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиентка",
+     "text": "Приехали на следующий день, всё аккуратно."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "restoration-seo",
+  "h2": "Local SEO for restoration",
+  "after": "para:1",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A water damage restoration company’s Google Business Profile with categories, real 24-hour hours and job photos",
+   "tone": "steel",
+   "brand": "DryPro Restoration",
+   "photoLabels": [
+    "Drying equipment",
+    "From a job"
+   ],
+   "categories": [
+    "Water damage restoration service",
+    "Fire damage restoration service",
+    "Mold remediation service"
+   ],
+   "status": "Open 24 hours",
+   "actions": [
+    "Call",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Updates",
+     "type": "post",
+     "text": "Job photo: basement dried in Oak Park",
+     "note": "Added this week"
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-osuszania-po-zalaniu",
+  "h2": "Wizytówka Google firmy osuszania",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy osuszania: kategorie, dyżur całodobowy, zdjęcia sprzętu i opinia po zakończeniu",
+   "tone": "steel",
+   "brand": "Osuszanie DryPro",
+   "photoLabels": [
+    "Sprzęt",
+    "Z realizacji"
+   ],
+   "categories": [
+    "Osuszanie budynków",
+    "Odgrzybianie",
+    "Usuwanie skutków pożaru"
+   ],
+   "status": "Otwarte całą dobę",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Osuszanie po zalaniu na Ochocie, dokumenty dla ubezpieczyciela gotowe."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-osusheniya-posle-zatopleniya",
+  "h2": "Google Карты и 2GIS для компании по осушению",
+  "after": "para:2",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка компании по осушению в Google Картах: рубрики, круглосуточный выезд, фото оборудования и отзыв",
+   "tone": "steel",
+   "brand": "Осушение «Сухо»",
+   "photoLabels": [
+    "Оборудование",
+    "С объекта"
+   ],
+   "categories": [
+    "Осушение помещений",
+    "Удаление плесени",
+    "Уборка после пожара"
+   ],
+   "status": "Открыто круглосуточно",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиентка",
+     "text": "Осушили квартиру на Праге после соседей сверху, документы для страховой готовы."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "tree-service-seo",
+  "h2": "Local SEO for tree service",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "A tree service’s Google Business Profile as a service-area business, with towns, job photos and a review",
+   "tone": "green",
+   "brand": "Timberline Tree Care",
+   "photoLabels": [
+    "Before",
+    "Rigging",
+    "Clean lawn after"
+   ],
+   "categories": [
+    "Tree service"
+   ],
+   "status": "Open 24 hours",
+   "actions": [
+    "Call",
+    "Website",
+    "Directions"
+   ],
+   "sections": [
+    {
+     "label": "Service area",
+     "type": "chips",
+     "items": [
+      "Oak Park",
+      "Riverside",
+      "Elmwood"
+     ]
+    },
+    {
+     "label": "Reviews",
+     "type": "review",
+     "author": "Customer",
+     "text": "Removed a storm-damaged oak in Riverside and left the lawn clean."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "pozycjonowanie-strony-firmy-wycinki-drzew",
+  "h2": "Wizytówka Google firmy wycinki",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Wizytówka Google firmy wycinki drzew: obszar działania, zdjęcia z realizacji i opinia",
+   "tone": "green",
+   "brand": "Wycinka Dąb",
+   "photoLabels": [
+    "Drzewo przed",
+    "Praca na linach",
+    "Teren po"
+   ],
+   "categories": [
+    "Usługi arborystyczne"
+   ],
+   "status": "Otwarte · do 18:00",
+   "actions": [
+    "Zadzwoń",
+    "Witryna",
+    "Trasa"
+   ],
+   "sections": [
+    {
+     "label": "Obszar działania",
+     "type": "chips",
+     "items": [
+      "Piaseczno",
+      "Konstancin-Jeziorna",
+      "Lesznowola"
+     ]
+    },
+    {
+     "label": "Opinie",
+     "type": "review",
+     "author": "Klient",
+     "text": "Wycinka alpinistyczna świerka w Piasecznie, teren posprzątany."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "prodvizhenie-saita-spila-derevev",
+  "h2": "2GIS, Google Карты и OLX",
+  "after": "list",
+  "snippet": {
+   "kind": "profileCard",
+   "frameTitle": "Карточка службы спила деревьев в Google Картах: районы выезда, фото работ и отзыв с ответом",
+   "tone": "green",
+   "brand": "Спил «Дуб»",
+   "photoLabels": [
+    "До",
+    "Работа альпинистов",
+    "После"
+   ],
+   "categories": [
+    "Спил деревьев"
+   ],
+   "status": "Открыто · до 19:00",
+   "actions": [
+    "WhatsApp",
+    "Позвонить",
+    "Сайт"
+   ],
+   "sections": [
+    {
+     "label": "Районы выезда",
+     "type": "chips",
+     "items": [
+      "Вилянув",
+      "Констанцин",
+      "Пясечно"
+     ]
+    },
+    {
+     "label": "Отзывы",
+     "type": "review",
+     "author": "Клиент",
+     "text": "Спилили аварийное дерево у дома, всё убрали.",
+     "reply": "Спасибо! Обращайтесь."
+    }
+   ]
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-winnicy",
+  "h2": "Rezerwacja degustacji",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Rezerwacja degustacji na stronie winnicy: forma wizyty, termin i przedpłata, oraz rezerwacja, która do Was trafia",
+   "tone": "rose",
+   "brand": "Winnica Kamienne Wzgórze",
+   "domain": "winnica-wzgorze.example",
+   "formTitle": "Zarezerwuj degustację",
+   "fields": [
+    {
+     "label": "Forma wizyty",
+     "type": "choice",
+     "value": "Degustacja klasyczna",
+     "options": [
+      "Degustacja klasyczna",
+      "Kolacja z winiarzem"
+     ]
+    },
+    {
+     "label": "Termin",
+     "type": "text",
+     "value": "Sobota"
+    },
+    {
+     "label": "Przedpłata",
+     "type": "choice",
+     "value": "BLIK",
+     "options": [
+      "BLIK",
+      "Przelewy24"
+     ]
+    },
+    {
+     "label": "E-mail",
+     "type": "text",
+     "value": "gosc@poczta.example"
+    }
+   ],
+   "button": "Zarezerwuj",
+   "messageTitle": "Nowa rezerwacja degustacji"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vinodelni",
+  "h2": "Запись на дегустацию",
+  "after": "list",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма записи на дегустацию в винодельне: формат, дата и язык, и заявка, которая приходит вам в мессенджер",
+   "tone": "rose",
+   "brand": "Винодельня «Каменный холм»",
+   "domain": "kamenny-holm.example",
+   "formTitle": "Записаться на дегустацию",
+   "fields": [
+    {
+     "label": "Формат",
+     "type": "choice",
+     "value": "Экскурсия на русском",
+     "options": [
+      "Дегустация",
+      "Экскурсия на русском",
+      "Ужин у винодела"
+     ]
+    },
+    {
+     "label": "Дата",
+     "type": "text",
+     "value": "Суббота"
+    },
+    {
+     "label": "Язык",
+     "type": "choice",
+     "value": "Русский",
+     "options": [
+      "Русский",
+      "Польский",
+      "Английский"
+     ]
+    },
+    {
+     "label": "Куда ответить",
+     "type": "choice",
+     "value": "Telegram",
+     "options": [
+      "WhatsApp",
+      "Telegram"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись на дегустацию"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-wizazystki",
+  "h2": "Rezerwacja terminu",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Formularz rezerwacji makijażu ślubnego: data, miejscowość, kto do makijażu i na kiedy, oraz zapytanie, które dostajesz",
+   "tone": "rose",
+   "brand": "Zofia Lis Makijaż",
+   "domain": "zofia-lis.example",
+   "formTitle": "Sprawdź termin",
+   "fields": [
+    {
+     "label": "Data ślubu",
+     "type": "text",
+     "value": "Sobota w czerwcu"
+    },
+    {
+     "label": "Miejscowość",
+     "type": "text",
+     "value": "Konstancin-Jeziorna"
+    },
+    {
+     "label": "Kto do makijażu",
+     "type": "choice",
+     "value": "Panna młoda i mama",
+     "options": [
+      "Panna młoda",
+      "Panna młoda i mama",
+      "Panna młoda i świadkowa"
+     ]
+    },
+    {
+     "label": "Gotowe na",
+     "type": "text",
+     "value": "Sesję zdjęciową przed ceremonią"
+    }
+   ],
+   "button": "Sprawdź termin",
+   "messageTitle": "Nowe zapytanie o makijaż ślubny"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-vizazhista",
+  "h2": "Запись к визажисту",
+  "after": "para:1",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Форма записи на свадебный макияж: дата, место, кому макияж и к какому времени, и заявка, которая приходит вам",
+   "tone": "rose",
+   "brand": "Визажист Софья Лис",
+   "domain": "sofia-lis.example",
+   "formTitle": "Проверить дату",
+   "fields": [
+    {
+     "label": "Дата свадьбы",
+     "type": "text",
+     "value": "Суббота в июне"
+    },
+    {
+     "label": "Место",
+     "type": "text",
+     "value": "Вилянув"
+    },
+    {
+     "label": "Кому макияж",
+     "type": "choice",
+     "value": "Невесте и маме",
+     "options": [
+      "Невесте",
+      "Невесте и маме",
+      "Невесте и подружке"
+     ]
+    },
+    {
+     "label": "Готовы к",
+     "type": "text",
+     "value": "Началу фотосессии"
+    }
+   ],
+   "button": "Проверить дату",
+   "messageTitle": "Новая заявка на свадебный макияж"
+  }
+ },
+ {
+  "lang": "pl",
+  "slug": "strona-internetowa-dla-coacha",
+  "h2": "Sesja zapoznawcza",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Zapis na sesję zapoznawczą u coacha: trzy pytania i termin, oraz zgłoszenie, które do Ciebie trafia",
+   "tone": "sand",
+   "brand": "Nora Blak Coaching",
+   "domain": "nora-blak.example",
+   "formTitle": "Umów sesję zapoznawczą",
+   "fields": [
+    {
+     "label": "Co chcesz zmienić",
+     "type": "text",
+     "value": "Awans na stanowisko dyrektora"
+    },
+    {
+     "label": "Który program",
+     "type": "choice",
+     "value": "Program 10 sesji",
+     "options": [
+      "Program 10 sesji",
+      "Test kompetencji"
+     ]
+    },
+    {
+     "label": "Skąd o mnie wiesz",
+     "type": "choice",
+     "value": "LinkedIn",
+     "options": [
+      "Google",
+      "LinkedIn",
+      "Polecenie"
+     ]
+    },
+    {
+     "label": "Termin",
+     "type": "choice",
+     "value": "Środa",
+     "options": [
+      "Wtorek",
+      "Środa",
+      "Czwartek"
+     ]
+    }
+   ],
+   "button": "Umów sesję",
+   "messageTitle": "Nowy zapis na sesję zapoznawczą"
+  }
+ },
+ {
+  "lang": "ru",
+  "slug": "sait-dlya-koucha",
+  "h2": "Запись на диагностическую",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Запись на диагностическую сессию к коучу: три вопроса и время, и заявка, которая к вам приходит",
+   "tone": "sand",
+   "brand": "Нора Блейк, коуч",
+   "domain": "nora-blake.example",
+   "formTitle": "Записаться на сессию",
+   "fields": [
+    {
+     "label": "Что хотите изменить",
+     "type": "text",
+     "value": "Перейти в тимлиды"
+    },
+    {
+     "label": "Какая программа",
+     "type": "choice",
+     "value": "Программа на 3 месяца",
+     "options": [
+      "Программа на 3 месяца",
+      "Чек-лист"
+     ]
+    },
+    {
+     "label": "Откуда узнали",
+     "type": "choice",
+     "value": "Telegram",
+     "options": [
+      "Google",
+      "Telegram",
+      "Рекомендация"
+     ]
+    },
+    {
+     "label": "День сессии",
+     "type": "choice",
+     "value": "Среда",
+     "options": [
+      "Вторник",
+      "Среда",
+      "Четверг"
+     ]
+    }
+   ],
+   "button": "Записаться",
+   "messageTitle": "Новая запись на сессию"
+  }
+ },
+ {
+  "lang": "en",
+  "slug": "senior-living-website-design",
+  "h2": "Tour booking and inquiry forms",
+  "after": "para:2",
+  "snippet": {
+   "kind": "bookingForm",
+   "frameTitle": "Senior living tour request form without health questions, and the inquiry your sales team receives",
+   "tone": "sand",
+   "brand": "Maple Grove",
+   "domain": "maplegrove.example",
+   "formTitle": "Schedule a tour",
+   "fields": [
+    {
+     "label": "Family member’s name",
+     "type": "text",
+     "value": "Margaret"
+    },
+    {
+     "label": "Your email or phone",
+     "type": "text",
+     "value": "daughter@family.example"
+    },
+    {
+     "label": "Level of care",
+     "type": "choice",
+     "value": "Memory care",
+     "options": [
+      "Assisted living",
+      "Memory care"
+     ]
+    },
+    {
+     "label": "Preferred time",
+     "type": "choice",
+     "value": "Weekday afternoon",
+     "options": [
+      "Weekday morning",
+      "Weekday afternoon",
+      "Weekend"
+     ]
+    }
+   ],
+   "button": "Request a tour",
+   "messageTitle": "New tour request"
+  }
+ }
+]

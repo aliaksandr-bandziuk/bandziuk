@@ -524,7 +524,7 @@ const SinglePage = async (props: Props) => {
       case "priceFitBlock":
         return <PriceFit key={block._key} block={block as PriceFitBlock} />;
       case "pricePickerBlock":
-        return <PricePickerBlock key={block._key} block={block as PricePickerBlockType} />;
+        return <PricePickerBlock key={block._key} block={block as PricePickerBlockType} lang={lang} />;
       case "quoteFormBlock":
         return <QuoteFormBlock key={block._key} block={block} lang={lang} pageKey={page._id} />;
       case "serviceFeaturesBlock":

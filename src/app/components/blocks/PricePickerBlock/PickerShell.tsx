@@ -104,6 +104,11 @@ const PickerShell: FC<Props> = ({ children, className }) => {
         } else if (!on) {
           card.removeAttribute("data-on");
         }
+        // A folded row the visitor opened folds again when the answers change.
+        if (card.hasAttribute("data-open")) {
+          card.removeAttribute("data-open");
+          card.querySelector("[data-expand]")?.setAttribute("aria-expanded", "false");
+        }
       });
       let any = false;
       panel.querySelectorAll<HTMLElement>("[data-push]").forEach((li) => {
@@ -125,6 +130,18 @@ const PickerShell: FC<Props> = ({ children, className }) => {
         const id = tab.dataset.tab as string;
         window.history.replaceState(null, "", `#${id}`);
         activate(id);
+        return;
+      }
+
+      // A folded option row opens into its full card, and closes again.
+      const expand = node.closest<HTMLButtonElement>("[data-expand]");
+      if (expand) {
+        const card = expand.closest<HTMLElement>("[data-option]");
+        if (card && !card.hasAttribute("data-on")) {
+          const open = !card.hasAttribute("data-open");
+          card.toggleAttribute("data-open", open);
+          expand.setAttribute("aria-expanded", String(open));
+        }
         return;
       }
 

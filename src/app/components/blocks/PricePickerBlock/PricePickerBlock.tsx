@@ -4,7 +4,9 @@ import styles from "./PricePickerBlock.module.scss";
 import PickerShell from "./PickerShell";
 import type { PricePickerBlock as PricePickerBlockType } from "@/types/blog";
 
-type Props = { block: PricePickerBlockType };
+type Props = { block: PricePickerBlockType; lang?: string };
+
+const OTHER: Record<string, string> = { en: "Other options", pl: "Inne warianty", ru: "Другие варианты" };
 
 const Check = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -15,6 +17,12 @@ const Check = () => (
 const Up = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <path d="m6 15 6-6 6 6" />
+  </svg>
+);
+
+const Chevron = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="m6 9 6 6 6-6" />
   </svg>
 );
 
@@ -35,9 +43,12 @@ const Arrow = () => (
 // and every figure was typed into the block by hand.
 //
 // Layout (pricing page v2, 2026-11-30): segmented tabs; in each panel the
-// questions on the left and every option card on the right, the ones the
-// answers select lit, the rest dimmed; the disclaimer once, under all tabs.
-const PricePickerBlock: FC<Props> = ({ block }) => {
+// questions on the left and the options on the right. The options the answers
+// select are full cards; the rest fold into short rows (name, price, term)
+// under «Other options», and a row opens into its full card on click. All
+// cards are complete in the HTML either way; only CSS folds them. The
+// disclaimer stands once, under all tabs.
+const PricePickerBlock: FC<Props> = ({ block, lang = "en" }) => {
   const tracks = block.tracks ?? [];
   if (!tracks.length) return null;
 
@@ -115,12 +126,24 @@ const PricePickerBlock: FC<Props> = ({ block }) => {
 
               <div className={styles.out}>
                 <div className={styles.options}>
+                  <span className={styles.otherLabel}>{block.otherLabel || OTHER[lang] || OTHER.en}</span>
                   {(t.options ?? []).map((o) => (
                     <article key={o._key} className={styles.option} data-option={o.id}>
-                      <h4 className={styles.optionName}>{o.name}</h4>
-                      <div className={styles.optionRow}>
-                        <span className={styles.optionPrice}>{o.price}</span>
-                        {o.term && <span className={styles.optionTerm}>{o.term}</span>}
+                      <div className={styles.optionHead}>
+                        <h4 className={styles.optionName}>{o.name}</h4>
+                        <div className={styles.optionRow}>
+                          <span className={styles.optionPrice}>{o.price}</span>
+                          {o.term && <span className={styles.optionTerm}>{o.term}</span>}
+                        </div>
+                        <button
+                          type="button"
+                          className={styles.expand}
+                          data-expand
+                          aria-expanded="false"
+                          aria-label={`${o.name}: ${block.coversLabel || "Included in the price"}`}
+                        >
+                          <Chevron />
+                        </button>
                       </div>
                       <span className={styles.colTitle}>{block.coversLabel || "Included in the price"}</span>
                       <ul className={styles.includes}>

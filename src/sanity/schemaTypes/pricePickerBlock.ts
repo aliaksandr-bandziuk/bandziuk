@@ -109,6 +109,12 @@ export default defineType({
 
     defineField({ name: "coversLabel", title: "Label above «what it covers»", type: "string" }),
     defineField({ name: "movesLabel", title: "Label above «what moves it»", type: "string" }),
+    defineField({
+      name: "otherLabel",
+      title: "Label above the other options",
+      description: "Options the answers do not select are folded into short rows under this label. Empty: “Other options” in the page’s language.",
+      type: "string",
+    }),
     defineField({ name: "noPushText", title: "Text when nothing moves the figure", type: "string" }),
     defineField({ name: "ctaLabel", title: "Button text", type: "string" }),
     defineField({ name: "ctaHref", title: "Button link", type: "string", description: "Usually the anchor of the form on the same page" }),

@@ -429,6 +429,7 @@ export type PricePickerBlock = {
   intro?: string;
   tracks: PickerTrack[];
   coversLabel?: string;
+  otherLabel?: string;
   movesLabel?: string;
   noPushText?: string;
   ctaLabel?: string;

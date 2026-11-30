@@ -55,8 +55,9 @@ export const seoForRecruitmentAgenciesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for recruitment agencies",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for recruitment agencies include?",
+      answer: "SEO for recruitment agencies covers sector and city pages written for hiring managers, jobs that show in Google for Jobs, closed vacancies handled by rule and salary guides from your own placements. The agency is described for ChatGPT, and reports count client inquiries and applications apart; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "users", title: "Pages that win employer searches", text: "Sector and city pages written for hiring managers" },
         { _key: k("o"), iconName: "code", title: "Jobs that show in Google for Jobs", text: "JobPosting data with salary, location and closing date" },

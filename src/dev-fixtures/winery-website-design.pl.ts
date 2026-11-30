@@ -52,8 +52,9 @@ export const wineryWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla winnicy",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla winnicy?",
+      answer: "Strona internetowa winnicy potrzebuje rezerwacji degustacji z przedpłatą BLIK, klubu wina z listą przedsprzedaży, sprzedaży z bramką 18+ zgodnie z zasadami, wydarzeń, wesel i noclegów oraz projektu opartego na Twoich zdjęciach. Prosta strona kosztuje 3000–6000 zł, wersja z degustacjami, rezerwacją, klubem i wydarzeniami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "plug", title: "Rezerwacja degustacji i zwiedzania", text: "Kalendarz, limity miejsc, przedpłata BLIK" },
         { _key: k("o"), iconName: "layers", title: "Klub wina i lista przedsprzedaży", text: "Zapis, warunki, powiadomienie o roczniku" },

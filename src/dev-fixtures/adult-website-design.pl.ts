@@ -53,8 +53,9 @@ export const adultWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla branży adult",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla branży adult?",
+      answer: "Strona internetowa dla branży adult potrzebuje bramki wiekowej dopasowanej do rynków, płatności przez operatora akceptującego treści 18+, szybkiego wideo na hostingu, który dopuszcza adult, strony SFW do social mediów oraz miejsca na regulamin, RODO i zgody. Prosta strona twórcy lub agencji kosztuje 3000–6000 zł, wersja z płatnościami, strefą członkowską i wideo od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Bramka wiekowa dopasowana do rynków", text: "Od oświadczenia po zewnętrzną weryfikację" },
         { _key: k("o"), iconName: "plug", title: "Płatności, które przejdą weryfikację", text: "Operator akceptujący treści 18+" },

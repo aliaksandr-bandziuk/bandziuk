@@ -52,8 +52,9 @@ export const pozycjonowanieStronPoznanPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Poznaniu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Poznaniu?",
+      answer: "Pozycjonowanie stron w Poznaniu obejmuje audyt na tle poznańskiej konkurencji, podstrony usług z dzielnicą lub gminą, poprawki w kodzie bez pośredników i wizytówkę Google zgodną ze stroną. Do tego widoczność w odpowiedziach AI i raport w telefonach i zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, w konkurencyjnych branżach od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony na tle poznańskiej konkurencji", text: "Co blokuje stronę i które frazy są realne do zdobycia" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług z dzielnicą lub gminą", text: "Jeżyce, Rataje, Swarzędz, Luboń — tam, gdzie pracujecie" },

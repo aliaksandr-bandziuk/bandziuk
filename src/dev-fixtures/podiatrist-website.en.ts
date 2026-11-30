@@ -51,8 +51,9 @@ export const podiatristWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I build",
-      title: "What a podiatry clinic website build covers",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a podiatry clinic website have?",
+      answer: "A podiatry clinic website needs the earliest free slot visible at once, prices listed per procedure, a before-and-after gallery with consent and context, a page on diabetic foot and referrals and custom orthoses explained as two appointments. Problems treated and prices are written so ChatGPT and AI answers can quote them.",
       items: [
         { _key: k("o"), iconName: "clock", title: "The earliest free slot, visible at once", text: "One line your front desk can edit" },
         { _key: k("o"), iconName: "list-checks", title: "Prices listed per procedure", text: "Not one figure for a consultation" },

@@ -52,8 +52,9 @@ export const tattooWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla studia tatuażu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla studia tatuażu?",
+      answer: "Strona internetowa studia tatuażu potrzebuje portfolio według stylu i tatuatora, podstrony każdego tatuatora, zapytania o tatuaż ze wzorami, zadatku BLIK-iem z jasnym regulaminem oraz wersji polskiej i angielskiej. Prosta strona kosztuje 3000–6000 zł, wersja z portfolio, tatuatorami, zapytaniami i zadatkami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Portfolio według stylu i tatuatora", text: "Fine line, blackwork, realizm, prace wygojone" },
         { _key: k("o"), iconName: "users", title: "Podstrona każdego tatuatora", text: "Rezydenci i goście, zapisy otwarte lub zamknięte" },

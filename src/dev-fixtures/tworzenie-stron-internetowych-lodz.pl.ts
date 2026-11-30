@@ -50,8 +50,9 @@ export const tworzenieStronInternetowychLodzPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Łodzi",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Łodzi?",
+      answer: "Strona internetowa firmy w Łodzi potrzebuje projektu pod Waszą firmę zamiast szablonu, podstron usług lub oferty dla firm, wersji angielskiej i ukraińskiej, formularza zgodnego z RODO i głównej treści w mniej niż 2,5 sekundy. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, realizacjami, językami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Projekt pod Waszą firmę, nie szablon", text: "Typografia, zdjęcia i układ dobrane do branży" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług lub oferty dla firm", text: "Zakres, ceny lub minimum zamówienia, realizacje" },

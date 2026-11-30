@@ -53,8 +53,9 @@ export const pozycjonowanieStronSzczecinPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Szczecinie",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Szczecinie?",
+      answer: "Pozycjonowanie stron w Szczecinie obejmuje audyt szczecińskich wyników, podstrony usług z dzielnicą lub gminą, niemieckie podstrony pod „Stettin” i wizytówkę Google z opiniami po polsku i niemiecku. Do tego widoczność w odpowiedziach AI i raport w telefonach i zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony i szczecińskich wyników", text: "Co blokuje stronę i kto zajmuje Wasze frazy w mieście" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług z dzielnicą lub gminą", text: "Pogodno, Prawobrzeże, Mierzyn, Police — tam, gdzie pracujecie" },

@@ -58,8 +58,9 @@ export const websitePerformanceAndCodeAuditEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What is measured",
-      title: "What a website performance audit covers",
+      eyebrow: "Scope of work",
+      title: "Which checks does a website performance audit include?",
+      answer: "A website performance audit checks Core Web Vitals, LCP, INP and CLS, on the templates that earn, the website code beyond what a speed test sees, JavaScript and rendering, images, fonts and third-party scripts and server response with caching. It ends with a prioritised fix list that includes readability for ChatGPT and other AI assistants.",
       items: [
         { _key: k("o"), iconName: "gauge", title: "Core Web Vitals on real pages", text: "LCP, INP and CLS on the templates that earn" },
         { _key: k("o"), iconName: "code", title: "Website code audit", text: "What the code does that a speed test cannot see" },

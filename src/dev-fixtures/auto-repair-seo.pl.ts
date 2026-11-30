@@ -49,8 +49,9 @@ export const autoRepairSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony warsztatu samochodowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony warsztatu samochodowego?",
+      answer: "Pozycjonowanie strony warsztatu samochodowego obejmuje podstronę pod każdą naprawę, wizytówkę Google ze zdjęciami hali, widełki cenowe zamiast „zadzwoń” i frazy według napraw i marek z prawdziwych danych wyszukiwań. Do tego widoczność w ChatGPT, Perplexity, Gemini i podsumowaniach AI w Google oraz raport w telefonach i zapisach, a nie tylko w pozycjach.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona pod każdą naprawę", text: "Sprzęgło, skrzynia, diagnostyka, zawieszenie, blacharka" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google, która trafia do map", text: "Kategoria, usługi, zdjęcia hali, godziny, telefon" },

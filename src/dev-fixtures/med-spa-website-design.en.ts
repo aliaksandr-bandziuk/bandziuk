@@ -51,8 +51,9 @@ export const medSpaWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with med spa website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a med spa website have?",
+      answer: "A med spa website needs a treatment menu that works on a phone, booking connected to your system, membership and price pages in plain text, before-and-after galleries with consent and forms that keep health details off the site. A simple site costs 700–1,400 €, one with treatments, providers, galleries, memberships and booking from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A treatment menu that works on a phone", text: "By treatment and by concern, one template for all" },
         { _key: k("o"), iconName: "plug", title: "Booking connected to your system", text: "Boulevard, Mangomint, Vagaro or a request form" },

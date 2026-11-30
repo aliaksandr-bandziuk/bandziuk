@@ -39,8 +39,9 @@ export const contractorWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with contractor website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a contractor website have?",
+      answer: "A contractor website needs call and estimate buttons that stay on screen, before-and-after project galleries, an estimate form that takes photos, licences, insurance and reviews next to the button, and pages for each service and service area. A simple site costs 700–1,400 €, one with galleries, service areas, an estimate form and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "phone", title: "Call and estimate buttons that stay on screen", text: "Two taps from any page to a call or a request" },
         { _key: k("o"), iconName: "image", title: "Before-and-after project galleries", text: "Real photos, the job and the town named" },

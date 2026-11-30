@@ -57,8 +57,9 @@ export const realEstateAgencyWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What a real estate agency website build includes",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a real estate agency website have?",
+      answer: "A real estate agency website needs a property catalogue with filters people actually use, listing import from your feed or CRM, enquiries that land in your CRM, second and third languages with their own keyword work and fast pages despite heavy photography. The structure gives direct answers AI assistants can read.",
       items: [
         { _key: k("o"), iconName: "database", title: "A property catalogue with filters that work", text: "Price, location, type, rooms, and nothing nobody filters by" },
         { _key: k("o"), iconName: "refresh-cw", title: "Listing import and updates", text: "From your feed, your CRM or by hand — whichever you actually have" },

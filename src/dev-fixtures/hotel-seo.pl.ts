@@ -48,8 +48,9 @@ export const hotelSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony hotelu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony hotelu?",
+      answer: "Pozycjonowanie strony hotelu obejmuje frazy „noclegi + miejscowość”, podstronę dla każdego typu pokoju, wizytówkę Google i Google Hotels oraz wersje językowe dla gości z zagranicy. Do tego widoczność w odpowiedziach AI i raport w rezerwacjach bezpośrednich; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy „noclegi + miejscowość” z danymi", text: "Miejsce, termin i udogodnienia, które wpisują goście" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego typu pokoju", text: "Pokoje rodzinne, apartamenty, sale, wesela" },

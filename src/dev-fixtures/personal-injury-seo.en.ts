@@ -54,8 +54,9 @@ export const personalInjurySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with personal injury SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do personal injury SEO services include?",
+      answer: "Personal injury SEO services start with a winnable niche, then add a page for each case type you take, city pages with real local content and intake that answers fast at night and on weekends. Results and fee wording stay within bar rules; an audit costs from 250 €, monthly SEO from 1,300 € in a large-city market and from 800 € in smaller towns.",
       items: [
         { _key: k("o"), iconName: "search", title: "A winnable starting niche", text: "One case type or suburb before the big-city terms" },
         { _key: k("o"), iconName: "layers", title: "A page for each case type you take", text: "Car, truck, motorcycle, slip and fall, dog bite" },

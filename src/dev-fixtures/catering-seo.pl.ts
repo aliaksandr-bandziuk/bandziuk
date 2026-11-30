@@ -53,8 +53,9 @@ export const cateringSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy cateringowej",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy cateringowej?",
+      answer: "Pozycjonowanie strony firmy cateringowej obejmuje frazy, którymi szuka się cateringu, podstronę dla każdego rodzaju przyjęcia, podstrony miast i sal oraz menu z ceną za osobę zapisane tekstem. Obszar, liczba gości i terminy są opisane jako fakty dla asystentów AI, a raport liczy zapytania i przyjęcia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, którymi szuka się cateringu", text: "Firmy, wesela, komunie, lunche — z nazwą miasta" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego rodzaju przyjęcia", text: "Konferencje, wigilie firmowe, wesela, urodziny" },

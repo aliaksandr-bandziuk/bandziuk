@@ -47,8 +47,9 @@ export const optometrySeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony salonu optycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony salonu optycznego?",
+      answer: "Pozycjonowanie strony salonu optycznego obejmuje podstronę badania wzroku u optometrysty i okulisty, wizytówkę Google każdego salonu, marki opraw z Waszych półek, soczewki z kontrolą krótkowzroczności i opinie w Google i ZnanyLekarz. Do tego widoczność w odpowiedziach AI; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Podstrona badania wzroku", text: "U optometrysty i u okulisty — osobno, z ceną i zapisem" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google każdego salonu", text: "Kategoria, godziny, zdjęcia i link do podstrony salonu" },

@@ -57,8 +57,9 @@ export const pozycjonowanieStronOpolePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Opolu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Opolu?",
+      answer: "Pozycjonowanie stron w Opolu obejmuje audyt strony i Map Google, wizytówkę z obszarem działania, podstrony usług i miejscowości pisane osobno oraz wersję niemiecką z własnymi frazami. Do tego widoczność w odpowiedziach AI i poprawki techniczne w kodzie; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony i Map Google w Opolu", text: "Lista poprawek ułożona według wpływu" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google i obszar działania", text: "Opole, Brzeg, Nysa, Krapkowice — tam, gdzie jeździcie" },

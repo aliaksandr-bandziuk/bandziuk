@@ -51,8 +51,9 @@ export const tworzenieStronInternetowychLublinPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Lublinie",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Lublinie?",
+      answer: "Strona internetowa firmy w Lublinie potrzebuje podstrony dla każdej usługi z ceną, wersji ukraińskiej i angielskiej, telefonu i WhatsApp jednym dotknięciem, formularza i cookies zgodnych z RODO oraz panelu do samodzielnych zmian. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miejscowościami, językami i integracjami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej usługi", text: "Z ceną lub widełkami i zdjęciami z Waszej pracy" },
         { _key: k("o"), iconName: "message-circle", title: "Wersje ukraińska i angielska", text: "Dla klientów, którzy w Lublinie szukają w swoim języku" },

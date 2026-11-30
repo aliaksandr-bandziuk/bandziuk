@@ -41,8 +41,9 @@ export const autoRepairWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje tworzenie strony dla warsztatu samochodowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla warsztatu samochodowego?",
+      answer: "Strona internetowa dla warsztatu samochodowego potrzebuje podstrony pod każdą naprawę, widełek cenowych z wyjaśnieniem, od czego zależą, zapisu online z czterema polami podłączonego do kalendarza, szybkości na telefonie i struktury czytelnej dla AI. Kod i domena zostają u Was, bez blokowania eksportu.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona pod każdą naprawę", text: "Sprzęgło, skrzynia, diagnostyka, zawieszenie, blacharka, opony" },
         { _key: k("o"), iconName: "file-text", title: "Widełki cenowe i od czego zależą", text: "Zamiast „ceny po telefonie” i cennika na grafice" },

@@ -54,8 +54,9 @@ export const nonprofitSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with nonprofit SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do nonprofit SEO services include?",
+      answer: "Nonprofit SEO services cover keywords around your cause, program and location pages, donation and volunteer pages that rank and earned links from partners and media. Facts about your work are written for ChatGPT and AI Overviews, and gifts and sign-ups are counted in GA4; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Keywords around your cause", text: "Searches for help, volunteering and giving" },
         { _key: k("o"), iconName: "map-pin", title: "Program and location pages", text: "Each program and site with its own page" },

@@ -54,8 +54,9 @@ export const courierSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a courier company actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a courier company include?",
+      answer: "SEO for a courier company covers a page per route you run, cargo types as separate pages, cut-off times stated plainly and worked price examples. Tracking, insurance and proof of delivery are explained for first-time senders, and the company is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A page per route you genuinely run", text: "From this city to that one, same day" },
         { _key: k("o"), iconName: "layers", title: "Cargo types as separate pages", text: "Pallets, documents, fragile, oversized" },

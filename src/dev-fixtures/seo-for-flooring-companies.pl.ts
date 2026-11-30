@@ -52,8 +52,9 @@ export const seoForFlooringCompaniesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy montażu podłóg",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy montażu podłóg?",
+      answer: "Pozycjonowanie strony firmy montażu podłóg obejmuje frazy według materiału, usługi i miasta, podstronę dla każdej podłogi z Twoimi realizacjami, cennik za m² z wyjaśnieniem i realizacje z nazwą materiału i wzoru. Do tego wizytówka Google salonu lub ekipy i porównania materiałów dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy według materiału, usługi i miasta", text: "Panele, deska, parkiet, winyl, cyklinowanie" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej podłogi", text: "Z Twoimi realizacjami, nie z katalogu producenta" },

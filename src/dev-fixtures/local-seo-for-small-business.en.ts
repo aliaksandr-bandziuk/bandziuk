@@ -49,8 +49,9 @@ export const localSeoForSmallBusinessEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with local SEO services for small business",
+      eyebrow: "Scope of work",
+      title: "Which tasks do local SEO services for small business include?",
+      answer: "Local SEO services for small business cover a Google Business Profile set up to rank, a review routine your staff can keep, listings on Yelp, BBB, Apple and Bing and location and service pages that confirm the profile. Calls and directions from the map are counted; an audit costs from 250 €, monthly local SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile set up to rank", text: "Categories, services, hours, photos, the right link" },
         { _key: k("o"), iconName: "message-circle", title: "A review routine your staff can keep", text: "A short link or QR code, every review answered" },

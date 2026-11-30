@@ -50,8 +50,9 @@ export const applianceRepairSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with appliance repair SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do appliance repair SEO services include?",
+      answer: "Appliance repair SEO covers search data by appliance, brand and zip code, pages for each appliance and brand, service call fee and warranty pages, and a Google Business Profile with the towns your technicians reach. Brands, areas and fees are written so ChatGPT and AI Overviews can quote them, and reports count booked repairs; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data by appliance, brand and zip code", text: "What people in your area type when something breaks" },
         { _key: k("o"), iconName: "layers", title: "Appliance and brand pages", text: "Refrigerators, washers, ovens; Samsung, LG, Whirlpool, Sub-Zero" },

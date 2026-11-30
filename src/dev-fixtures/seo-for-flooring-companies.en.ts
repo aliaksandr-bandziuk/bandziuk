@@ -48,8 +48,9 @@ export const seoForFlooringCompaniesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for flooring companies",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for flooring companies include?",
+      answer: "SEO for flooring companies covers search data by material and job, a page for each floor type written from your jobs, price per square foot explained and project photos named by product and room. It also covers Google Maps for a showroom or a van and material comparisons ChatGPT can repeat; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data by material and job", text: "Hardwood, LVP, tile, carpet — install or refinish" },
         { _key: k("o"), iconName: "layers", title: "A page for each floor type", text: "Written from your jobs, not the manufacturer’s brochure" },

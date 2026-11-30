@@ -60,8 +60,9 @@ export const makeupArtistWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla wizażystki",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla wizażystki?",
+      answer: "Strona internetowa wizażystki potrzebuje portfolio według rodzaju makijażu, cennika z kosztem dojazdu, rezerwacji daty z zadatkiem, podstron poza sezonem ślubnym i zdjęć klientek publikowanych za zgodą. Prosta strona kosztuje 3000–6000 zł, wersja z ofertą ślubną, dojazdami, zadatkiem i kursem online od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Portfolio według rodzaju makijażu", text: "Ślubny, okolicznościowy, sesyjny, charakteryzacja" },
         { _key: k("o"), iconName: "file-text", title: "Cennik i koszt dojazdu tekstem", text: "Strefy, start przed świtem, świadkowa i mamy" },

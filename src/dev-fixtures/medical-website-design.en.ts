@@ -56,8 +56,9 @@ export const medicalWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with medical website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a medical website have?",
+      answer: "A medical website needs doctor profiles with real photos and credentials, service and condition pages with a named reviewer, booking, patient portal and telehealth in one place, forms that keep health details off email and a design built to WCAG for older patients. A simple site costs 700–1,400 €, one with doctors, locations, services, booking and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Doctor profiles with real photos and credentials", text: "Specialty, board certification, languages, a book button" },
         { _key: k("o"), iconName: "file-text", title: "Service and condition pages with a named reviewer", text: "Plain language, a review date, no medical advice" },

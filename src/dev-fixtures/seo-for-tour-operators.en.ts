@@ -54,8 +54,9 @@ export const seoForTourOperatorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for tour operators",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for tour operators include?",
+      answer: "SEO for tour operators covers the searches travelers make before booking, tour pages grouped by place and activity, a booking widget checked for speed and tracking and tour pages in your guests' languages. Tour facts are written for ChatGPT, and reports count direct and OTA bookings by page; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "The searches travelers make before booking", text: "Destination, activity, length and “things to do in…”" },
         { _key: k("o"), iconName: "layers", title: "Tour pages grouped by place and activity", text: "One page per tour, hubs that tie them together" },

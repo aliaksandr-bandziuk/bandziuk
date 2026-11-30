@@ -55,8 +55,9 @@ export const bakerySeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony piekarni",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony piekarni?",
+      answer: "Pozycjonowanie strony piekarni obejmuje podstrony tortów na zamówienie z ceną i terminem, podstrony na tłusty czwartek, Wielkanoc i komunie gotowe przed szczytem, wizytówkę Google oraz zdjęcia tortów w Grafice Google. Ceny, terminy i składniki są zapisane tekstem dla AI, a raport liczy zamówienia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony tortów na zamówienie", text: "Cena za kilogram, termin, prawdziwe realizacje" },
         { _key: k("o"), iconName: "file-text", title: "Tłusty czwartek, Wielkanoc, komunie", text: "Podstrony gotowe przed szczytem" },

@@ -52,8 +52,9 @@ export const floristWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla kwiaciarni",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla kwiaciarni?",
+      answer: "Strona internetowa kwiaciarni potrzebuje sklepu ułożonego wokół stref i godzin dostawy, zdjęć Waszych bukietów, zamówienia pomyślanego jako prezent z bilecikiem i BLIK-iem, subskrypcji kwiatów oraz zapytań o śluby i komunie. Prosta strona kosztuje 3000–6000 zł, wersja ze sklepem, strefami dostawy, subskrypcjami i ślubami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Sklep z kwiatami ułożony wokół dostawy", text: "Strefy, ceny dostawy, godziny i limit zamówień" },
         { _key: k("o"), iconName: "image", title: "Zdjęcia Waszych bukietów", text: "Jeden styl zdjęć, widoczny rozmiar, bez cudzych fotek" },

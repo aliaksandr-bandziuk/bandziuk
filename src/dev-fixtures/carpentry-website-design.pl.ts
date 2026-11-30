@@ -52,8 +52,9 @@ export const carpentryWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla stolarza",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla stolarza?",
+      answer: "Strona internetowa stolarza potrzebuje realizacji według rodzaju prac, wyceny z wymiarami i rzutem mieszkania, materiałów opisanych po ludzku z cenami, podstrony dla architektów wnętrz oraz adresu warsztatu i obszaru montażu. Prosta strona kosztuje 3000–6000 zł, wersja z realizacjami, wyceną z rzutem i podstroną dla architektów od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Realizacje według rodzaju prac", text: "Kuchnie, szafy, garderoby, schody, drzwi, meble" },
         { _key: k("o"), iconName: "file-text", title: "Wycena z wymiarami i rzutem mieszkania", text: "Zdjęcia, PDF od dewelopera lub architekta" },

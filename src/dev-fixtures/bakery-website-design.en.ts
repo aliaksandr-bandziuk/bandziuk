@@ -54,8 +54,9 @@ export const bakeryWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with bakery website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a bakery website have?",
+      answer: "A bakery website needs a catalog of breads, pastries and cakes with prices and baking days, a custom cake order form, deposits paid online, pre-orders with pickup slots and a page for each shop with hours and delivery area. A simple site costs 700–1,400 €, one with cake orders, deposits and pickup slots from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A catalog of breads, pastries and cakes", text: "Your photos, prices and the days each item is baked" },
         { _key: k("o"), iconName: "file-text", title: "A custom cake order form", text: "Servings, date, flavor, inscription, reference photo" },

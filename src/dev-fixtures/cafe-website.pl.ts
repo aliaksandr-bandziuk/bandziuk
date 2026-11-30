@@ -56,8 +56,9 @@ export const cafeWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla kawiarni",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla kawiarni?",
+      answer: "Strona internetowa kawiarni potrzebuje menu zapisanego tekstem, godzin z dojazdem, własnych zamówień z odbiorem obok Pyszne.pl, Glovo i Wolt, małego sklepu z kawą i voucherami oraz zapisów na warsztaty i wynajem. Prosta strona kosztuje 3000–6000 zł, wersja z zamówieniami, sklepem i warsztatami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Menu kawiarni zapisane tekstem", text: "Rozmiary, mleko roślinne i ceny, zmieniane z telefonu" },
         { _key: k("o"), iconName: "map-pin", title: "Godziny, święta i dojazd", text: "„Otwarte teraz”, trasa, parking i wejście" },

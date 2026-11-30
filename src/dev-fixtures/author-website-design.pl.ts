@@ -51,8 +51,9 @@ export const authorWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje strona internetowa dla pisarza",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla pisarza?",
+      answer: "Strona internetowa dla pisarza potrzebuje osobnej podstrony każdej książki, linków do księgarń i aplikacji, cyklu w kolejności czytania, newslettera z darmowym rozdziałem zgodnego z RODO i kalendarza spotkań autorskich. Prosta strona kosztuje 3000–6000 zł, wersja z cyklami, newsletterem, sklepem z autografami i spotkaniami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Osobna podstrona każdej książki", text: "Okładka, opis, fragment, ISBN, formaty" },
         { _key: k("o"), iconName: "plug", title: "Linki do księgarń i aplikacji", text: "Empik, Legimi, Storytel, Audioteka, Woblink" },

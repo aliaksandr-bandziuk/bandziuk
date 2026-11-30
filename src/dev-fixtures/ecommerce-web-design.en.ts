@@ -52,8 +52,9 @@ export const ecommerceWebDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I build",
-      title: "What I build for online stores",
+      eyebrow: "Scope of work",
+      title: "Which online store projects can you order?",
+      answer: "You can order an online store built from scratch with catalogue, cart, payments, delivery and returns, a store in several languages and currencies, a redesign of a store that already sells without losing rankings, a migration to another platform with redirects kept, or a one-product page with payment. In each case catalogue, delivery and prices are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "shopping-cart", title: "A store from scratch", text: "Catalogue, cart, payments, delivery, returns" },
         { _key: k("o"), iconName: "globe", title: "A store in several languages", text: "Languages, currencies, delivery per country" },

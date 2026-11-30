@@ -47,8 +47,9 @@ export const hvacWebsitesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a website for your HVAC company",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an HVAC company website have?",
+      answer: "An HVAC company website needs no-heat and no-AC pages that end in a call, a page for each heating and cooling service, maintenance plans sold on the site, and rebates with end dates that disappear by themselves. The code, content and domain are yours; a simple site costs 700–1,400 €, one with emergency, service and area pages, plan sign-up and booking from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "phone", title: "No-heat and no-AC pages that end in a call", text: "Safety line, quick checks, then your number" },
         { _key: k("o"), iconName: "layers", title: "A page for each heating and cooling service", text: "Repair, replacement, heat pumps, ductless, air quality" },

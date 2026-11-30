@@ -58,8 +58,9 @@ export const seoForRealtorsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony agenta nieruchomości",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony agenta nieruchomości?",
+      answer: "Pozycjonowanie strony agenta nieruchomości obejmuje Twoje nazwisko na górze wyników Google, podstrony dzielnic pisane z Twoich transakcji, artykuły na pytania sprzedających i zaufanie zapisane tekstem: OC, firma i zasady współpracy. Do tego widoczność w odpowiedziach AI i raport w wycenach i telefonach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Twoje nazwisko na górze wyników Google", text: "Strona „O mnie”, profile i wizytówka mówią to samo" },
         { _key: k("o"), iconName: "map-pin", title: "Podstrony dzielnic i osiedli", text: "Pisane z Twoich transakcji, z własnymi zdjęciami" },

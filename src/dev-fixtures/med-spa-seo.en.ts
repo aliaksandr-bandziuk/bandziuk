@@ -52,8 +52,9 @@ export const medSpaSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for a med spa",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a med spa include?",
+      answer: "SEO for a med spa covers a page for each treatment you want booked, a Google Business Profile for each location, provider and medical director pages and galleries shown with consent. Treatments, providers and prices are written for ChatGPT and AI Overviews, and reports count consultations and bookings; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each treatment you want booked", text: "Lip filler, Botox by area, laser hair removal, contouring" },
         { _key: k("o"), iconName: "map-pin", title: "Google Business Profile for each location", text: "“Medical spa” category, services, real photos, booking link" },

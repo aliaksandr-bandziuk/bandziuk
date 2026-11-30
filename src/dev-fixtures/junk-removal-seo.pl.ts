@@ -52,8 +52,9 @@ export const junkRemovalSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy wywozu gruzu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy wywozu gruzu?",
+      answer: "Pozycjonowanie strony firmy wywozu gruzu obejmuje podstrony kontenerów i worków BIG BAG, cennik gruzu czystego i zmieszanego, opróżnianie mieszkań ze zdjęciami przed i po oraz wizytówkę Google na Twoje miasta. Ceny i zasady są opisane dla ChatGPT, a raport liczy telefony i zamówienia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony kontenerów i worków BIG BAG", text: "Pojemność, co wolno wrzucić, termin podstawienia" },
         { _key: k("o"), iconName: "file-text", title: "Cennik gruzu czystego i zmieszanego", text: "Jasne zasady zamiast „cena do uzgodnienia”" },

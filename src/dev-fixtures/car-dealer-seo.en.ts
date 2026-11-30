@@ -55,8 +55,9 @@ export const carDealerSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for car dealers",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for car dealers include?",
+      answer: "SEO for car dealers covers vehicle pages Google can index, make, model and price pages built from your stock, Car and AutoDealer structured data generated from the feed, and a Google profile for each lot. Facts and reviews are written for ChatGPT and AI Overviews, and reports count calls and test drives; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Vehicle pages Google can index", text: "Stable addresses, real titles, a sitemap fresh from the feed" },
         { _key: k("o"), iconName: "layers", title: "Make, model and price pages", text: "Built from your stock, endless filters kept out of the index" },

@@ -67,8 +67,9 @@ export const websiteDesignForModelsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with model portfolio website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a model portfolio website have?",
+      answer: "A model portfolio website needs a book split by kind of work, polaroids with the date taken that you swap from your phone, an online comp card in cm and inches, large photos on fast pages and privacy built in with photo location data removed. A simple site costs 700–1,400 €, one with a book by category, polaroids, comp card, video and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A book split by kind of work", text: "Editorial, commercial, fitness and runway" },
         { _key: k("o"), iconName: "layers", title: "Polaroids with the date taken", text: "Swap in a new set from your phone" },

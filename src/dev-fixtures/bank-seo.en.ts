@@ -55,8 +55,9 @@ export const bankSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What SEO for a bank actually covers",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a bank include?",
+      answer: "SEO for a bank covers a page for each product and condition, a page for every branch, text written to pass compliance, fast calculators and one domain instead of campaign microsites. Conditions are written as text, not images, so AI assistants can quote them.",
       items: [
         { _key: k("o"), iconName: "credit-card", title: "Product pages that rank", text: "One page per product and condition" },
         { _key: k("o"), iconName: "map-pin", title: "A page for every branch", text: "Hours, services, people, structured data" },

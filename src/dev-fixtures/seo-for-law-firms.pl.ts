@@ -54,8 +54,9 @@ export const seoForLawFirmsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony kancelarii prawnej",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony kancelarii prawnej?",
+      answer: "Pozycjonowanie strony kancelarii prawnej obejmuje audyt strony i wizytówek, podstronę dla każdego rodzaju sprawy z miastem, wizytówkę Google dla każdego biura i treści w granicach zasad etyki, bez superlatywów. Do tego widoczność w odpowiedziach AI i raport w telefonach i konsultacjach bez danych o klientach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony i wizytówek kancelarii", text: "Lista poprawek ułożona według wpływu na zapytania" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego rodzaju sprawy", text: "Rozwód, spadek, obrona karna, obsługa firm — z miastem" },

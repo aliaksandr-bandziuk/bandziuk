@@ -57,8 +57,9 @@ export const foodTruckWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with food truck website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a food truck website have?",
+      answer: "A food truck website needs today's stop on the first screen, a schedule you edit from your phone, a menu as text with sold-out marks, event and festival bookings and light pages that open on a weak festival signal. A simple site costs 700–1,400 €, one with schedule, menu, event bookings and deposits from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Today’s stop on the first screen", text: "Address, service hours and directions in one tap" },
         { _key: k("o"), iconName: "layers", title: "A schedule you edit from your phone", text: "Regular stops, events and rain cancellations" },

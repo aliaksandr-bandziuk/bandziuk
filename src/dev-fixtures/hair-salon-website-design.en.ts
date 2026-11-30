@@ -48,8 +48,9 @@ export const hairSalonWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a hair salon website",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a hair salon website have?",
+      answer: "A hair salon website needs a price list by service and hair length, stylist pages with a color gallery, booking from your current app, walk-in hours for a barbershop and a section for courses and products. A simple site costs 700–1,400 €, one with stylists, galleries, price tables, booking and courses from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Price list by service and length", text: "Short, medium and long hair, stylist level where it differs" },
         { _key: k("o"), iconName: "image", title: "Stylist pages and a color gallery", text: "Work filtered by service and by stylist" },

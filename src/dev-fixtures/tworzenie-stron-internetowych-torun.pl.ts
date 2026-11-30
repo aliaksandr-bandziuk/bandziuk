@@ -44,8 +44,9 @@ export const tworzenieStronInternetowychTorunPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Toruniu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Toruniu?",
+      answer: "Strona internetowa firmy w Toruniu potrzebuje projektu z prawdziwymi zdjęciami, rezerwacji, menu lub formularza połączonych z Waszym systemem, wersji angielskiej i niemieckiej, telefonu i dojazdu jednym dotknięciem oraz cen i godzin, które edytujecie sami. Prosta strona kosztuje 3000–6000 zł, wersja z pokojami lub usługami, językami i rezerwacją od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Projekt z prawdziwymi zdjęciami", text: "Wasze wnętrza, potrawy i realizacje zamiast pocztówek" },
         { _key: k("o"), iconName: "plug", title: "Rezerwacja, menu lub formularz", text: "Połączone z systemem, którego już używacie" },

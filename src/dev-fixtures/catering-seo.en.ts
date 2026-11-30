@@ -51,8 +51,9 @@ export const cateringSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for catering companies",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for catering companies include?",
+      answer: "SEO for catering companies covers search data by event type and area, a page for each kind of event, service-area and venue pages and menus with price-per-person ranges written as text. Headcounts, area and lead times are written for ChatGPT and AI Overviews, and reports count quote requests and booked events; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data by event type and area", text: "Corporate, office lunch, weddings — in your towns" },
         { _key: k("o"), iconName: "layers", title: "A page for each kind of event", text: "Conferences, office lunches, weddings, private parties" },

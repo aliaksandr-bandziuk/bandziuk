@@ -62,12 +62,13 @@ export const massageTherapySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a massage practice actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a massage practice include?",
+      answer: "SEO for a massage practice covers wording that filters the wrong enquiries, searches by modality and purpose, a clear line between describing the session and promising an outcome, and booking that shows real availability. It makes the second appointment easy, and the practice easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Wording that filters the wrong enquiries", text: "Clinical framing, stated qualifications" },
         { _key: k("o"), iconName: "search", title: "Searches by modality and by purpose", text: "Sports, deep tissue, prenatal, desk work" },
-        { _key: k("o"), iconName: "file-text", title: "What may be said and what may not", text: "Describing the session, not promising an outcome" },
+        { _key: k("o"), iconName: "file-text", title: "Which wording is allowed on a massage website?", text: "Describing the session, not promising an outcome" },
         { _key: k("o"), iconName: "calendar", title: "Booking that shows real availability", text: "One practitioner, a fixed number of hours" },
         { _key: k("o"), iconName: "refresh-cw", title: "Making the second appointment easy", text: "The first visit is what search buys" },
         { _key: k("o"), iconName: "bot", title: "Being named by AI assistants", text: "«Sports massage near me, evenings, qualified»" },

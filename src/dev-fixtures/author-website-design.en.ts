@@ -55,8 +55,9 @@ export const authorWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What author website design includes",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an author website have?",
+      answer: "An author website needs one page per book with cover, blurb, sample chapter and ISBNs, series in reading order, links to every retailer, a newsletter sign-up with a reader magnet and a media kit ready to download. A simple site costs 700–1,400 €, one with series, newsletter, ARCs, media kit and events from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "One page per book", text: "Cover, blurb, sample chapter, formats, ISBNs" },
         { _key: k("o"), iconName: "layers", title: "Series in reading order", text: "Numbered, with “read next” on every book" },

@@ -51,8 +51,9 @@ export const floristSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony kwiaciarni",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony kwiaciarni?",
+      answer: "Pozycjonowanie strony kwiaciarni obejmuje frazy z nazwą dzielnicy, podstrony dostawy tam, dokąd naprawdę jeździ kierowca, strony okazji przez cały rok oraz śluby, komunie i kwiaty dla firm. Dostawa, godziny i ceny są opisane tak, by cytowało je AI, a raport liczy zamówienia i telefony; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, którymi szuka się kwiatów", text: "Dostawa, okazje, śluby — z nazwą dzielnicy" },
         { _key: k("o"), iconName: "map-pin", title: "Podstrony dostawy kwiatów", text: "Tylko tam, dokąd naprawdę jeździ Twój kierowca" },

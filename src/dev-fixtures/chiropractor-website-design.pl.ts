@@ -49,8 +49,9 @@ export const chiropractorWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla fizjoterapeuty",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla fizjoterapeuty?",
+      answer: "Strona internetowa fizjoterapeuty potrzebuje zdjęć Waszej sali i zespołu, podstrony dla każdej terapii, rezerwacji z Waszego kalendarza, cennika i pakietów zapisanych tekstem oraz formularzy bez danych o zdrowiu. Prosta strona kosztuje 3000–6000 zł, wersja z terapeutami, terapiami, rezerwacją i wideo od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Zdjęcia Waszej sali i zespołu", text: "Stoły, sprzęt, terapeuci przy pracy" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej terapii", text: "Fizjoterapia, osteopatia, terapia manualna, masaż" },

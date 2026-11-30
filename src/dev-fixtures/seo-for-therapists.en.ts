@@ -49,8 +49,9 @@ export const seoForTherapistsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for therapists",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for therapists include?",
+      answer: "SEO for therapists covers a page for each issue and modality, location and telehealth pages for the states you are licensed in, a site and directory profiles that say the same and wording that respects your ethics code. Plain facts are written for ChatGPT, and reports count consultation requests; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each issue and modality", text: "Anxiety, couples, trauma, EMDR — chosen by search data" },
         { _key: k("o"), iconName: "map-pin", title: "Location and telehealth pages", text: "Your office towns and the states you are licensed in" },

@@ -55,8 +55,9 @@ export const realEstateSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What SEO for a real estate website includes",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a real estate website include?",
+      answer: "SEO for a real estate website covers a catalogue search engines can crawl in full, location and neighbourhood pages, pages for each property type and languages with hreflang set up properly. It also covers speed on image-heavy pages and visibility in ChatGPT, Perplexity and Google AI Overviews.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A catalogue search engines can crawl", text: "Filters and pagination that stop splitting ranking signals" },
         { _key: k("o"), iconName: "map-pin", title: "Location and neighbourhood pages", text: "The questions a portal listing never answers" },

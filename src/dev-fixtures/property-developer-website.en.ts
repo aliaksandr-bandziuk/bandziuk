@@ -62,8 +62,9 @@ export const propertyDeveloperWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What a property developer website build includes",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a property developer website have?",
+      answer: "A property developer website needs a page for every development with completion date and prices, an availability board per building where sold units stay marked, floor plans that open on a phone, dated construction progress and enquiries routed to each project's sales team in the CRM. Units, stages and prices are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for every development", text: "Location, completion date, unit types, prices or ranges" },
         { _key: k("o"), iconName: "grid", title: "An availability board per building", text: "Sold units marked sold, not quietly removed" },

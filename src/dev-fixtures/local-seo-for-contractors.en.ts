@@ -35,8 +35,9 @@ export const localSeoForContractorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with local SEO for contractors",
+      eyebrow: "Scope of work",
+      title: "Which services does local SEO for contractors include?",
+      answer: "Local SEO for contractors covers a complete Google Business Profile, a review routine after every job, consistent listings and directories and area pages with projects and reviews from each town. Facts are written for local AI answers, and calls from the map are counted separately; an audit costs from 250 €, monthly local SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A complete Google Business Profile", text: "Categories, services, service area, photos of real jobs" },
         { _key: k("o"), iconName: "message-circle", title: "A review routine after every job", text: "A text with a direct link, answers within days" },

@@ -60,8 +60,9 @@ export const makeupArtistWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with makeup artist website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a makeup artist website have?",
+      answer: "A makeup artist website needs a portfolio sorted by kind of work, courses sold online, prices and travel fees as text, a date check with a deposit and the cities and regions you travel to for weddings. A simple site costs 700–1,400 €, one with categories, bridal packages, deposits and courses from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A portfolio sorted by kind of work", text: "Bridal, events, editorial and SFX apart" },
         { _key: k("o"), iconName: "shield-check", title: "Courses sold online", text: "Paid video with a private, expiring link" },

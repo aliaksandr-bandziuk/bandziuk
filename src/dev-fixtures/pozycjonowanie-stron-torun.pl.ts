@@ -50,8 +50,9 @@ export const pozycjonowanieStronTorunPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Toruniu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Toruniu?",
+      answer: "Pozycjonowanie stron w Toruniu obejmuje audyt na tle toruńskiej konkurencji, wizytówkę Google przy Starówce i na osiedlach, podstrony usług i okolicznych miejscowości oraz wersje dla turystów i studentów z zagranicy. Do tego widoczność w odpowiedziach AI i raport z podziałem na sezon i resztę roku; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt na tle toruńskiej konkurencji", text: "Lista poprawek według wpływu na telefony i rezerwacje" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google przy Starówce i na osiedlach", text: "Kategoria, zdjęcia, godziny, obszar działania" },

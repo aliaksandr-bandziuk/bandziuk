@@ -53,8 +53,9 @@ export const pozycjonowanieStronWroclawPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron we Wrocławiu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron we Wrocławiu?",
+      answer: "Pozycjonowanie stron we Wrocławiu obejmuje audyt na tle wrocławskiej konkurencji, podstrony usług, osiedli i gmin, wersje językowe tam, gdzie uzasadniają je dane, oraz wizytówkę Google zgodną ze stroną. Do tego widoczność w odpowiedziach AI i raport w zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, w konkurencyjnych branżach od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt na tle wrocławskiej konkurencji", text: "Które frazy są realne i co blokuje stronę" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług, osiedli i gmin", text: "Krzyki, Psie Pole, Smolec, Długołęka — tam, gdzie pracujecie" },

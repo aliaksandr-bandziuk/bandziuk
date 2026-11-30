@@ -57,8 +57,9 @@ export const itCompanyWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with IT company website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an IT company website have?",
+      answer: "An IT company website needs diagrams instead of stock photos, service and technology page templates, case study pages buyers can scan, the certifications and partner status you hold with proof, and engineers and careers sections. Text is server-rendered for ChatGPT and AI Overviews; a simple site costs 700–1,400 €, one with templates, diagrams and careers from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Diagrams instead of “people at laptops”", text: "Architecture schemes, flows, before/after systems" },
         { _key: k("o"), iconName: "layers", title: "Service and technology page templates", text: "One layout per service, stack and industry" },

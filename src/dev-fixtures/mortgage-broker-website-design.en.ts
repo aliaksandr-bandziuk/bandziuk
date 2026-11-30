@@ -61,8 +61,9 @@ export const mortgageBrokerWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with mortgage broker website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a mortgage broker website have?",
+      answer: "A mortgage broker website needs NMLS, Equal Housing and state licensing on every page from one record in the CMS, a four-question first form with a booked call, a document upload button to your secure portal, calculators with their assumptions and a page for each loan officer. A mortgage broker website costs 700–1,400 €, one with loan officer profiles, calculators, CRM and a second language from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "NMLS, Equal Housing and state licensing on every page", text: "One record in the CMS, updated everywhere" },
         { _key: k("o"), iconName: "file-text", title: "A four-question first form, then a booked call", text: "No Social Security number or income data on the site" },

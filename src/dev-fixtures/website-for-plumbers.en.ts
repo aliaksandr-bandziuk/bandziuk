@@ -39,8 +39,9 @@ export const websiteForPlumbersEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a website for your plumbing business",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a plumber website have?",
+      answer: "A plumber website needs an emergency path that ends in a call, a page for each plumbing service, pages for the towns your vans reach built from one template and pages under 2.5 s on one bar of signal. The code, content and domain are yours; a simple site costs 700–1,400 €, one with emergency, service and area pages, booking and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "phone", title: "An emergency path to your phone", text: "Burst pipe and no-hot-water pages that end in a call" },
         { _key: k("o"), iconName: "layers", title: "A page for each plumbing service", text: "Drains, water heaters, sewer lines, repiping, leaks" },

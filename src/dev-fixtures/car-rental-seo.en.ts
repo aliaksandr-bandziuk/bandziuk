@@ -51,8 +51,9 @@ export const carRentalSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with car rental SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does car rental SEO include?",
+      answer: "Car rental SEO covers search data for your city, airport and fleet, fleet and car-class pages that work without dates, location and airport pickup pages, and answers on deposit, insurance and driver age. Rental terms are written for ChatGPT and AI Overviews, and reports count direct bookings; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for your city, airport and fleet", text: "Automatics, SUVs, vans, one-way and monthly rentals" },
         { _key: k("o"), iconName: "layers", title: "Fleet and car-class pages that work without dates", text: "Real cars, seats, luggage, transmission, deposit" },

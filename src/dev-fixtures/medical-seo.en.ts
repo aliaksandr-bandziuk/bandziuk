@@ -49,8 +49,9 @@ export const medicalSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for medical practices",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for medical practices include?",
+      answer: "SEO for medical practices covers a page for each procedure you want more of, a Google Business Profile for each location, a review routine that respects privacy, booking and insurance in two taps and pages reviewed by your clinicians. Practice facts are written for ChatGPT and AI Overviews; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each procedure you want more of", text: "Botox, mole checks, back pain, knee rehab — by search data" },
         { _key: k("o"), iconName: "map-pin", title: "Google Business Profile for each location", text: "Right category, services, hours and the matching page" },

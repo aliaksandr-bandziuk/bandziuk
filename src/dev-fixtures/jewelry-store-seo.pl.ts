@@ -56,8 +56,9 @@ export const jewelryStoreSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony sklepu jubilerskiego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony sklepu jubilerskiego?",
+      answer: "Pozycjonowanie strony sklepu jubilerskiego obejmuje frazy według rodzaju, kruszcu i kamienia, kategorie i filtry z popytem, karty produktów z próbą, wagą i certyfikatem oraz salon w Mapach Google. Kruszec, certyfikaty i zwroty są opisane wprost dla AI, a raport liczy sprzedaż i wizyty; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy według rodzaju, kruszcu i kamienia", text: "Tak, jak klienci naprawdę wpisują biżuterię" },
         { _key: k("o"), iconName: "layers", title: "Kategorie i filtry, które mają szansę w Google", text: "Indeksowane tylko połączenia z popytem" },

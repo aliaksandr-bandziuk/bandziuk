@@ -49,8 +49,9 @@ export const tworzenieStronInternetowychKrakowPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową z Krakowa",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Krakowa?",
+      answer: "Strona internetowa firmy z Krakowa potrzebuje wersji językowych pisanych dla ludzi, rezerwacji i zapytań, podstron usług i dzielnic, projektu graficznego z Waszymi zdjęciami i szybkości na telefonie, także na roamingu. Prosta strona kosztuje 3000–6000 zł, wersja z językami, rezerwacjami, dzielnicami i integracjami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "message-circle", title: "Wersje językowe pisane dla ludzi", text: "Angielska dla gości i obcokrajowców, ukraińska i inne w razie potrzeby" },
         { _key: k("o"), iconName: "plug", title: "Rezerwacje i zapytania", text: "Integracja z systemem rezerwacji lub formularz z datą i liczbą osób" },

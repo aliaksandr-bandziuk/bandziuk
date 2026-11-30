@@ -57,8 +57,9 @@ export const physiotherapySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a physiotherapy clinic actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a physiotherapy clinic include?",
+      answer: "SEO for a physiotherapy clinic covers a page per condition you treat, local search for each location, pages for how patients arrive, such as self-referral, insurer or post-op, and reviews and outcomes written carefully. Booking works on a phone screen, and the clinic is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "activity", title: "A page per condition you treat", text: "Sciatica, frozen shoulder, ACL rehab, plantar fasciitis" },
         { _key: k("o"), iconName: "map-pin", title: "Local search for each location", text: "Profile, districts, parking, opening hours" },

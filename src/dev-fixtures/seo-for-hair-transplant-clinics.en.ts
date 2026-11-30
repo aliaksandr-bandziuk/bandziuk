@@ -84,8 +84,9 @@ export const seoForHairTransplantClinicsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for a hair transplant clinic",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a hair transplant clinic include?",
+      answer: "SEO for a hair transplant clinic covers a page for each technique, FUE, FUT and DHI, cost pages that answer the price question with a graft table, the operating surgeon named with credentials and galleries dated at three, six and twelve months with consent. It also covers the Google Business Profile and a measured baseline of what ChatGPT and Perplexity say about the clinic; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each technique patients name themselves", text: "FUE, FUT and DHI, with the full term beside each abbreviation" },
         { _key: k("o"), iconName: "file-text", title: "Cost pages that answer the plain price question", text: "A range, what moves it, and the graft table inside one page" },

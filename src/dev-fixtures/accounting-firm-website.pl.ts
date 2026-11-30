@@ -43,8 +43,9 @@ export const accountingFirmWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co powstaje",
-      title: "Co wchodzi w stronę internetową biura rachunkowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa biura rachunkowego?",
+      answer: "Strona internetowa biura rachunkowego potrzebuje podstrony dla każdego typu klienta, cennika w formie kwoty miesięcznej albo widełek, przekazywania dokumentów przez portal programu, który już prowadzisz, oraz informacji, kto podpisuje i ma uprawnienia. Do tego treści o KSeF i JPK oraz usługi, ceny i obszar zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "users", title: "Podstrona na każdy typ klienta", text: "JDG, spółki, e-commerce, budowlanka" },
         { _key: k("o"), iconName: "tag", title: "Cennik na tyle, na ile jesteś gotów", text: "Kwota miesięczna albo widełki, nie «zapytaj»" },

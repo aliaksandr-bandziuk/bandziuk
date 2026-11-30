@@ -51,8 +51,9 @@ export const interiorDesignerWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla projektanta wnętrz",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla projektanta wnętrz?",
+      answer: "Strona internetowa projektanta wnętrz potrzebuje dużych zdjęć realizacji bez czekania, podstrony dla każdej realizacji, zakresu usług ze sposobem wyceny, formularza, który odsiewa zapytania, oraz miasta i obszaru pracy zapisanych tekstem. Prosta strona kosztuje 3000–6000 zł, wersja z realizacjami, usługami, projektem online i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Duże zdjęcia realizacji bez czekania", text: "Przycięte pod ekran, ostre na dużym monitorze" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej realizacji", text: "Założenia, ograniczenia, rozwiązanie, autorzy zdjęć" },

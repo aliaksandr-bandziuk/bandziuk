@@ -56,8 +56,9 @@ export const cafeWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with cafe website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a cafe website have?",
+      answer: "A cafe website needs your brand carried from cup to screen, photography planned for the layout, a menu that reads at a glance, a first screen designed for the phone and seasonal looks you switch from the CMS. A simple site costs 700–1,400 €, one with ordering, a shop, events and seasonal looks from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Your brand from cup to screen", text: "Colors, type and marks you already use" },
         { _key: k("o"), iconName: "image", title: "Photography planned for the layout", text: "A shot list for drinks, pastries, bar and room" },

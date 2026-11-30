@@ -54,8 +54,9 @@ export const seoForTourOperatorsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony biura podróży",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony biura podróży?",
+      answer: "Pozycjonowanie strony biura podróży obejmuje frazy, w których małe biuro wygrywa, podstronę dla każdej wycieczki z programem i ceną, stronę gotową przed sezonem i zaufanie zapisane tekstem. Do tego wersje dla turystów z zagranicy i fakty o wycieczkach dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, w których małe biuro wygrywa", text: "Kierunek, rodzaj wyjazdu, grupa, termin" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej wycieczki", text: "Program dzień po dniu, cena, terminy, co w cenie" },

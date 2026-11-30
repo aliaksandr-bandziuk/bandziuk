@@ -46,8 +46,9 @@ export const carpetCleaningSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with carpet cleaning SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do carpet cleaning SEO services include?",
+      answer: "Carpet cleaning SEO covers search data for carpet, rug and upholstery jobs by town, a page for each cleaning service, price pages per room, seat or square foot, and before-and-after galleries with text. It also covers Google Maps for a service-area business and answers ChatGPT can quote; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for carpet, rug and upholstery jobs", text: "By town, with what each search is worth to you" },
         { _key: k("o"), iconName: "layers", title: "A page for each cleaning service", text: "Carpet, upholstery, area rugs, tile and grout, pet odor" },

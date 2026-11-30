@@ -52,8 +52,9 @@ export const restorationSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy osuszania po zalaniu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy osuszania po zalaniu?",
+      answer: "Pozycjonowanie strony firmy osuszania po zalaniu obejmuje podstronę pilnych zleceń, osobne podstrony dla każdej szkody, jasny opis współpracy z ubezpieczycielem bez obietnic wypłaty i wizytówkę Google z prawdziwym obszarem. Czasy osuszania są opisane dla ChatGPT, a raport liczy telefony i zlecenia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "phone", title: "Podstrona pilnych zleceń", text: "Telefon jako przycisk, czas dojazdu, zdjęcia przez WhatsApp" },
         { _key: k("o"), iconName: "layers", title: "Osobne podstrony dla każdej szkody", text: "Zalanie, wylewki, pożar, grzyb, wynajem osuszaczy" },

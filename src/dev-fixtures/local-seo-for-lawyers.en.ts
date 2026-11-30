@@ -53,8 +53,9 @@ export const localSeoForLawyersEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with local SEO services for lawyers",
+      eyebrow: "Scope of work",
+      title: "Which tasks do local SEO services for lawyers include?",
+      answer: "Local SEO services for lawyers cover a Google Business Profile for each office, a review routine within bar rules, matching profiles on Avvo, Justia, FindLaw, Martindale-Hubbell and the state bar, and an office page for each location. Calls from the map are counted separately from ads; an audit costs from 250 €, monthly local SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile for each office", text: "Practice-area categories, the real firm name, hours" },
         { _key: k("o"), iconName: "message-circle", title: "A review routine within bar rules", text: "Asked after the matter, replies that keep confidences" },

@@ -47,8 +47,9 @@ export const orthodontistWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla ortodonty",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla ortodonty?",
+      answer: "Strona internetowa ortodonty potrzebuje dwóch wejść, dla rodziców i dla dorosłych, galerii leczenia ze zgodami, cennika w kartach z ratami i informacją o NFZ, podstrony każdej placówki i formularzy bez danych o zdrowiu. Prosta strona kosztuje 3000–6000 zł, wersja z galerią, placówkami i ścieżką dla stomatologów od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Dwa wejścia: dla rodziców i dla dorosłych", text: "Dziecko i nastolatek osobno, nakładki osobno" },
         { _key: k("o"), iconName: "image", title: "Galeria leczenia ze zgodami", text: "Te same ujęcia, bez retuszu, opis leczenia" },

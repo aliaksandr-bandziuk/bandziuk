@@ -53,8 +53,9 @@ export const carRentalSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony wypożyczalni samochodów",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony wypożyczalni samochodów?",
+      answer: "Pozycjonowanie strony wypożyczalni samochodów obejmuje frazy klientów, podstrony floty widoczne bez wpisywania dat, wynajem na lotnisku i podstawienie auta oraz najem długoterminowy i auto zastępcze. Warunki najmu są zapisane tekstem dla ChatGPT, a raport liczy rezerwacje bezpośrednie; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, którymi klienci szukają auta na wynajem", text: "Miasto, lotnisko, bus, dostawczak, najem na miesiąc" },
         { _key: k("o"), iconName: "layers", title: "Podstrony floty widoczne bez wpisywania dat", text: "Klasy aut, busy, dostawczaki, kaucja przy każdej" },

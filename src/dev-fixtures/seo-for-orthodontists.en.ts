@@ -46,8 +46,9 @@ export const seoForOrthodontistsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What SEO for orthodontists includes",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for orthodontists include?",
+      answer: "SEO for orthodontists covers search data by age group and treatment, pages for parents, teens and adults, cost, insurance and payment plan pages and a Google profile for every office. Pages for referring dentists and facts written for ChatGPT complete it; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data by age group and treatment", text: "Kids’ braces, teen aligners, adult options, cost" },
         { _key: k("o"), iconName: "layers", title: "Pages for parents, teens and adults", text: "Early treatment, braces, aligners, retainers" },

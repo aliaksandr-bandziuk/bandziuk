@@ -46,8 +46,9 @@ export const optometristWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla salonu optycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla salonu optycznego?",
+      answer: "Strona internetowa salonu optycznego potrzebuje dużego tekstu i kontrastu czytelnego bez okularów, zapisu na badanie wzroku, katalogu opraw z Waszych półek, ponownego zamawiania soczewek i zapisu bez danych o zdrowiu. Prosta strona kosztuje 3000–6000 zł, wersja z kilkoma salonami, zapisami, katalogiem opraw i soczewkami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "gauge", title: "Czytelna bez okularów", text: "Duży tekst, mocny kontrast, działa przy powiększeniu" },
         { _key: k("o"), iconName: "plug", title: "Zapis na badanie wzroku", text: "Z Booksy, ZnanyLekarz albo przez krótki formularz" },

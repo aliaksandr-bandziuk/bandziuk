@@ -58,8 +58,9 @@ export const solarSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy fotowoltaicznej",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy fotowoltaicznej?",
+      answer: "Pozycjonowanie strony firmy fotowoltaicznej obejmuje frazy z całej drogi klienta, podstrony usług PV i pomp ciepła, miejscowości z prawdziwymi realizacjami i opis Mój Prąd oraz net-billingu z datą i źródłem. Gwarancje i zasady umowy odpowiadają na fora, a fakty są opisane dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy z całej drogi klienta", text: "Opłacalność, montaż, magazyn energii, opinie" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług PV i pomp ciepła", text: "Dom, firma, gospodarstwo, serwis instalacji" },

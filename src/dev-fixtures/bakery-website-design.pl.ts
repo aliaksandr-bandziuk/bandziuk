@@ -56,8 +56,9 @@ export const bakeryWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla piekarni",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla piekarni?",
+      answer: "Strona internetowa dla piekarni potrzebuje katalogu pieczywa, ciast i tortów z cenami i dniami wypieku, formularza zamówienia tortu, zaliczki BLIK-iem lub kartą, zamówień z odbiorem o godzinie oraz podstron sklepów z godzinami i strefami dostawy. Prosta strona kosztuje 3000–6000 zł, wersja z tortami na zaliczkę i odbiorem o godzinie od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Katalog pieczywa, ciast i tortów", text: "Wasze zdjęcia, ceny i dni wypieku" },
         { _key: k("o"), iconName: "file-text", title: "Formularz zamówienia tortu", text: "Porcje, data, smak, napis, zdjęcie wzoru" },

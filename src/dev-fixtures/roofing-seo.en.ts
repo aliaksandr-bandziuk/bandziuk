@@ -42,8 +42,9 @@ export const roofingSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with roofing SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do roofing SEO services include?",
+      answer: "Roofing SEO services cover search data for roof jobs in your towns, storm and insurance claim pages ready before hail season, a page for each roof system with your own projects and Google Maps with service-area pages. License, warranty and insurance facts are written for ChatGPT, and reports count calls and inspection requests; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for roof jobs in your towns", text: "Repair, replacement, storm damage, roof types" },
         { _key: k("o"), iconName: "shield-check", title: "Storm and insurance claim pages", text: "Ready before the hail season, not after it" },

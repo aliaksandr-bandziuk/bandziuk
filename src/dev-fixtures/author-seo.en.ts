@@ -52,8 +52,9 @@ export const authorSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for an author actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for an author include?",
+      answer: "SEO for an author puts your own site beside the retailers when people search your name, makes a series easy to enter at any book and targets recommendation searches such as «books like X». It turns searches into newsletter subscribers and gives titles, ISBNs and series in a form machines and AI assistants can read.",
       items: [
         { _key: k("o"), iconName: "search", title: "Owning your own name in search", text: "Your site beside the retailers, not behind them" },
         { _key: k("o"), iconName: "book", title: "A series readers can enter anywhere", text: "Reading order, spin-offs, what to read first" },

@@ -56,8 +56,9 @@ export const furnitureStoreSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a furniture store actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a furniture store include?",
+      answer: "SEO for a furniture store covers dimensions written as text, pages built around a room's constraint such as narrow hallways or tight stairs, stock and lead time shown and searchable, and a page per brand you carry by city. Delivery access, assembly and removal of the old piece are answered on the page, and the store is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "grid", title: "Dimensions written as text, not drawn", text: "Width, depth, height, seat height, door clearance" },
         { _key: k("o"), iconName: "search", title: "Pages built around the room's constraint", text: "Narrow hallways, low ceilings, tight stairs" },

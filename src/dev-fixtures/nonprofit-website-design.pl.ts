@@ -54,8 +54,9 @@ export const nonprofitWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla fundacji",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla fundacji?",
+      answer: "Strona internetowa fundacji potrzebuje danych z KRS i numeru do 1,5% w stopce, darowizn online i przelewem, zgłoszeń wolontariuszy, projektów z informacją o dofinansowaniu oraz klauzul RODO z dostępnością. Prosta strona kosztuje 3000–6000 zł, wersja z darowiznami, wolontariatem, projektami i sprawozdaniami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Dane z KRS i numer do 1,5%", text: "Nazwa, siedziba, KRS, NIP i REGON w stopce każdej podstrony" },
         { _key: k("o"), iconName: "trending-up", title: "Darowizny online i przelewem", text: "Wpłata jednorazowa i cykliczna, numer konta z tytułem" },

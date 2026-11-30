@@ -52,8 +52,9 @@ export const applianceRepairSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony serwisu AGD",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony serwisu AGD?",
+      answer: "Pozycjonowanie strony serwisu AGD obejmuje frazy klientów według urządzenia, marki, usterki i kodu błędu, podstrony urządzeń i marek, cennik dojazdu, diagnozy i napraw oraz wizytówkę Google z obszarem dojazdu. Marki, obszar i ceny są zapisane tak, żeby cytował je ChatGPT, a raport liczy zlecenia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy klientów w Waszych miastach", text: "Urządzenie, marka, usterka i kod błędu" },
         { _key: k("o"), iconName: "layers", title: "Podstrony urządzeń i marek", text: "Pralki, lodówki, zmywarki, ekspresy; Bosch, Samsung, Amica" },

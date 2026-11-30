@@ -49,8 +49,9 @@ export const pozycjonowanieStronGdanskPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Gdańsku",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Gdańsku?",
+      answer: "Pozycjonowanie stron w Gdańsku obejmuje audyt strony i konkurencji, podstrony usług z dzielnicą lub Trójmiastem tam, gdzie dane pokazują popyt, wersje angielską i niemiecką oraz wizytówkę Google z godzinami w sezonie. Do tego fakty dla ChatGPT i raport w telefonach i rezerwacjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony i konkurencji w Gdańsku", text: "Lista poprawek według wpływu na telefony i rezerwacje" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług z dzielnicą lub Trójmiastem", text: "Wrzeszcz, Oliwa, Przymorze — tam, gdzie dane pokazują popyt" },

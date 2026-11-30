@@ -45,8 +45,9 @@ export const roofingWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with roofing website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a roofing website have?",
+      answer: "A roofing website needs two paths for a leak today or a roof next season, drone and before-and-after photos, license, insurance, certifications and warranties next to every button, a button bar that stays on the phone screen and a storm banner with financing designed in advance. A simple site costs 700–1,400 €, one with storm, replacement and roof system pages, galleries, financing and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "message-circle", title: "Two paths: a leak today or a roof next season", text: "A call for the urgent, an estimate for the planner" },
         { _key: k("o"), iconName: "image", title: "Drone and before-and-after roof photos", text: "Finished roofs shown from above, with town and material" },

@@ -60,8 +60,9 @@ export const mortgageBrokerSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for mortgage brokers",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for mortgage brokers include?",
+      answer: "SEO for mortgage brokers covers a page for each loan program, city and county pages with a real reason to exist, wording built for compliance review with NMLS IDs and Equal Housing, and a fast path from search to application. Licensing and programs are written for ChatGPT and AI Overviews, and reports count applications and funded loans; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each loan program", text: "FHA, VA, first-time buyer, self-employed, refinance" },
         { _key: k("o"), iconName: "map-pin", title: "City and county pages with a real reason to exist", text: "Local limits, programs, Google Business Profile" },

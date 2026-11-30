@@ -62,8 +62,9 @@ export const saasWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SaaS website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a SaaS website have?",
+      answer: "A SaaS website needs feature and use-case pages from templates, an integrations directory built from data, separate trial and demo paths, security and compliance pages with SOC 2, GDPR and DPA as text, and Sanity CMS so marketing publishes without engineering. A simple site costs 700–1,400 €, one with feature, use-case, integration and security pages, languages and CMS from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Feature and use-case pages", text: "One template per feature, role and industry" },
         { _key: k("o"), iconName: "plug", title: "An integrations directory from data", text: "One CMS record per integration, one page each" },

@@ -32,8 +32,9 @@ export const restaurantSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony restauracji",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony restauracji?",
+      answer: "Pozycjonowanie strony restauracji obejmuje wizytówkę Google prowadzoną jak podstrona, menu, które czyta wyszukiwarka, podstrony pod kuchnię, okolicę i okazję oraz opinie jako stały proces. Znaczniki Restaurant i Menu czynią godziny i ceny czytelnymi dla Google i AI, a raport liczy telefony i rezerwacje; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google prowadzona jak podstrona", text: "Kategorie, godziny, link do menu, zdjęcia i wpisy na bieżąco" },
         { _key: k("o"), iconName: "utensils", title: "Menu, które czyta wyszukiwarka", text: "Dania tekstem, więc wyszukiwanie dania może prowadzić do Was" },

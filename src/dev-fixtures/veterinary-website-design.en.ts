@@ -52,8 +52,9 @@ export const veterinaryWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with veterinary website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a veterinary website have?",
+      answer: "A veterinary website needs an emergency path one tap away, a calm route to routine care, photos of your team and patients with owner consent, sections for dogs, cats and exotics and prices and wellness plans set out clearly. A simple site costs 700–1,400 €, one with emergency, care and species pages, booking and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "phone", title: "An emergency path that is never more than one tap away", text: "Hours, phone and directions, or where to go after hours" },
         { _key: k("o"), iconName: "message-circle", title: "A calm route to routine care", text: "Book a wellness visit, vaccination or dental check" },

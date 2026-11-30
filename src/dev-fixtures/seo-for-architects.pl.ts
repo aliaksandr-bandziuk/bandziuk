@@ -54,8 +54,9 @@ export const seoForArchitectsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony biura architektonicznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony biura architektonicznego?",
+      answer: "Pozycjonowanie strony biura architektonicznego obejmuje mapę fraz z usługą, typem budynku i miastem, podstrony usług i realizacji, zdjęcia i wizualizacje czytelne dla Google oraz wizytówkę Google pracowni. Konkursy i publikacje pracują jako linki, a pracownia jest opisana dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Mapa fraz: usługa, typ budynku, miasto", text: "Tak, jak szuka inwestor, a nie jak mówi architekt" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i realizacji", text: "Projekt domu, adaptacja, wnętrza, inwentaryzacja" },

@@ -55,8 +55,9 @@ export const seoForLawFirmsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with law firm SEO and legal SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do law firm SEO and legal SEO services include?",
+      answer: "Law firm SEO covers a page for each practice area and legal problem, content written to YMYL standards and bar rules, attorney profiles Google can trust and technical fixes made in the code. Firm facts are written for ChatGPT and AI Overviews, and reports count consultations and signed cases by practice area; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each practice area and legal problem", text: "Custody, uncontested divorce, first DUI, visa types" },
         { _key: k("o"), iconName: "shield-check", title: "Content written to YMYL and bar rules", text: "Bylines, bar admissions, dates, careful claims" },

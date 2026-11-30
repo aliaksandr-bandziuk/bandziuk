@@ -52,8 +52,9 @@ export const charityWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with charity website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a charity website have?",
+      answer: "A charity website needs the charity number and legal details in place, a donation form with a Gift Aid declaration, your donation platform such as JustGiving, Enthuse or CAF Donate, consent recorded under UK GDPR and PECR, and trustee, annual report and accounts pages. A simple site costs 700–1,400 €, one with a Gift Aid form, platform pages, consent and governance pages from 2,000 €, invoiced in EUR.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Charity number and legal details in place", text: "Footer, donation pages and receipts" },
         { _key: k("o"), iconName: "trending-up", title: "Donation form with a Gift Aid declaration", text: "One-off or monthly, the declaration in one tick" },

@@ -60,8 +60,9 @@ export const interiorDesignerWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with interior designer website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an interior designer website have?",
+      answer: "An interior designer website needs large project photos that open fast, a page for every project with brief and solution, your services and how you charge, an inquiry form that qualifies by scope, timeline and budget and your city and service area written as text. A simple site costs 700–1,400 €, one with project pages, services, e-design and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Large project photos that open fast", text: "Resized per screen, sharp on a big monitor" },
         { _key: k("o"), iconName: "layers", title: "A page for every project", text: "Brief, constraints, solution and credits" },

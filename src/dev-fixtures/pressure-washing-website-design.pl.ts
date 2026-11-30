@@ -50,8 +50,9 @@ export const pressureWashingWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną dla firmy mycia ciśnieniowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy mycia ciśnieniowego?",
+      answer: "Strona internetowa firmy mycia ciśnieniowego potrzebuje suwaka przed i po z tego samego miejsca, wyceny za m² w formularzu, podstrony dla każdej powierzchni, oferty dla wspólnot i zarządców oraz odpowiedzi na pytanie, czy mycie nie zniszczy powierzchni. Prosta strona kosztuje 3000–6000 zł, wersja z podstronami powierzchni, galerią, wyceną za m² i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Suwak przed i po z tego samego miejsca", text: "Powierzchnia, miejscowość i metoda pod każdym zdjęciem" },
         { _key: k("o"), iconName: "gauge", title: "Wycena za m² w formularzu", text: "Albo mały, średni, duży podjazd dla tych, co nie mierzyli" },

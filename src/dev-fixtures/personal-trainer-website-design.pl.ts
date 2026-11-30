@@ -51,8 +51,9 @@ export const personalTrainerWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla trenera personalnego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla trenera personalnego?",
+      answer: "Strona internetowa trenera personalnego potrzebuje osobnych ofert dla klubu, dojazdu i online, pakietów, które łatwo porównać, zapisów i płatności na stronie, planów online z chronionym wideo oraz klubu i dzielnic zapisanych tekstem. Prosta strona kosztuje 3000–6000 zł, wersja z klubem i online, płatnościami i planami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Klub, dojazd i online osobno", text: "Każda forma z własnymi pakietami i przyciskiem" },
         { _key: k("o"), iconName: "file-text", title: "Pakiety, które łatwo porównać", text: "Liczba treningów, ważność, odwoływanie, cena" },

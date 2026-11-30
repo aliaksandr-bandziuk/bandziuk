@@ -52,8 +52,9 @@ export const treeServiceSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with tree service SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does tree service SEO include?",
+      answer: "Tree service SEO covers search data for tree jobs in your towns, pages by problem and by job, arborist, insurance and permit facts and emergency pages live before the storm. It also covers Google Maps for your service area and cost and safety facts ChatGPT can repeat; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for tree jobs in your towns", text: "Removal, trimming, stumps, storm damage" },
         { _key: k("o"), iconName: "layers", title: "Pages by problem and by job", text: "Leaning, dead, fallen — and what your crew does about it" },

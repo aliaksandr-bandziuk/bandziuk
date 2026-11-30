@@ -50,8 +50,9 @@ export const musicianSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a musician, band or DJ actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a musician, band or DJ include?",
+      answer: "SEO for a musician, band or DJ puts your own site above aggregators when people search your name, adds pages for the work you are hired for, an EPK a booker can open and quote and city pages only where you take gigs. Releases stay findable after the launch week, and you are made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "search", title: "Owning your own name in search", text: "Your site above the aggregators and lyric farms" },
         { _key: k("o"), iconName: "calendar", title: "Pages for the work you are hired for", text: "Weddings, corporate, clubs, sessions, teaching" },

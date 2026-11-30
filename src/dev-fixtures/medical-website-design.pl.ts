@@ -49,8 +49,9 @@ export const medicalWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla lekarza",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla lekarza?",
+      answer: "Strona internetowa lekarza potrzebuje treści informacyjnych zamiast reklamowych, profili lekarzy z prawdziwymi zdjęciami i numerem PWZ, rejestracji online z Waszego systemu, formularzy bez danych o zdrowiu i wersji językowych dla pacjentów z zagranicy. Prosta strona kosztuje 3000–6000 zł, przychodnia z lekarzami, specjalizacjami, rejestracją i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Treści informacyjne, nie reklamowe", text: "Zakres usług, kwalifikacje i ceny bez obietnic efektów" },
         { _key: k("o"), iconName: "image", title: "Profile lekarzy z prawdziwymi zdjęciami", text: "Specjalizacja, numer PWZ, języki, przycisk wizyty" },

@@ -51,8 +51,9 @@ export const tworzenieStronInternetowychOpolePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Opolu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Opolu?",
+      answer: "Strona internetowa firmy w Opolu potrzebuje podstron usług i realizacji, wersji niemieckiej z osobnymi adresami, obszaru działania w regionie zapisanego tekstem i formularza zgodnego z RODO. Kod, treści i domena należą do firmy; prosta strona kosztuje 3000–6000 zł, wersja z wersją niemiecką, usługami, miejscowościami i integracjami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i realizacji", text: "Zakres prac, zdjęcia, obszar działania" },
         { _key: k("o"), iconName: "message-circle", title: "Wersja niemiecka", text: "Osobne adresy, hreflang, teksty dla klientów z Niemiec" },

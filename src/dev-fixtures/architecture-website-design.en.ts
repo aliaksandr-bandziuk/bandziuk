@@ -58,8 +58,9 @@ export const architectureWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with architecture website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an architecture website have?",
+      answer: "An architecture website needs project pages with the brief, site, constraints, drawings and result, filters by typology, place and status, plans and before/after views readable on a phone, team and process pages, and awards linked to their sources. A simple site costs 700–1,400 €, one with filters, drawings, team and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Project pages that tell the story", text: "Brief, site, constraints, drawings, result" },
         { _key: k("o"), iconName: "layers", title: "Filters by typology, place and status", text: "A homeowner sees houses, a developer sees offices" },

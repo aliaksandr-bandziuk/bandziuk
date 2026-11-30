@@ -60,8 +60,9 @@ export const tattooWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with tattoo website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a tattoo website have?",
+      answer: "A tattoo website needs a portfolio by style and by artist with healed work marked, a page for every resident and guest artist, a booking request with references, deposits paid online after the policy is agreed and fast pages despite hundreds of photos. A simple site costs 700–1,400 €, one with portfolio filters, artists, requests, deposits and a guest calendar from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Portfolio by style and by artist", text: "Fine line, blackwork, realism, healed work marked" },
         { _key: k("o"), iconName: "users", title: "A page for every artist", text: "Residents and guests, books open or closed" },

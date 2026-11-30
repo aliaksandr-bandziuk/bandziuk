@@ -52,8 +52,9 @@ export const artistWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje strona internetowa dla artysty",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla artysty?",
+      answer: "Strona internetowa dla artysty potrzebuje dużych, szybko ładujących się zdjęć prac, karty każdej pracy z techniką, wymiarami, rokiem i ceną, cykli i serii, CV artystycznego z wystawami oraz sprzedaży grafik z płatnością BLIK. Prosta strona-portfolio kosztuje 3000–6000 zł, wersja z kartami prac, CV, zamówieniami i sklepem od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Duże zdjęcia prac, szybko", text: "Kilka rozmiarów każdego zdjęcia, wierne kolory" },
         { _key: k("o"), iconName: "file-text", title: "Karta każdej pracy", text: "Technika, wymiary, rok, cena lub zapytanie" },

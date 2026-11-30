@@ -50,8 +50,9 @@ export const seoForChiropractorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for chiropractors",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for chiropractors include?",
+      answer: "SEO for chiropractors covers a Google Business Profile built for the map pack, a page for each condition you treat, auto-injury and first-visit pages, wording your state board accepts and reviews asked after every visit. Doctors, techniques and insurance are written for ChatGPT and AI Overviews; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile built for the map pack", text: "Category, services, hours, photos, the right landing page" },
         { _key: k("o"), iconName: "layers", title: "A page for each condition you treat", text: "Low back pain, sciatica, neck pain, sports injuries" },

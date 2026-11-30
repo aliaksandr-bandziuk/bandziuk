@@ -50,8 +50,9 @@ export const lifeCoachWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla coacha",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla coacha?",
+      answer: "Strona internetowa coacha potrzebuje niszy w pierwszym zdaniu, programów opisanych jak produkt, sesji zapoznawczej z kalendarza, lead magnetu z newsletterem zgodnym z RODO i kursu online sprzedawanego na Twojej stronie. Prosta strona kosztuje 3000–6000 zł, wersja z niszami, newsletterem, kursem i blogiem od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Nisza w pierwszym zdaniu", text: "Komu i w czym pomagasz, słowami klienta" },
         { _key: k("o"), iconName: "file-text", title: "Programy opisane jak produkt", text: "Forma, liczba sesji, co w środku, cena" },

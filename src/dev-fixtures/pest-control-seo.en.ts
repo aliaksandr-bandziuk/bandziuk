@@ -55,8 +55,9 @@ export const pestControlSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with pest control SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do pest control SEO services include?",
+      answer: "Pest control SEO services cover search data for every pest you treat, a page for each pest and treatment, recurring plan and commercial pages and Google Maps with the towns your routes cover. License, plans and safety facts are written for ChatGPT and AI Overviews, and reports count calls and booked services; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for every pest you treat", text: "Termites, bed bugs, rodents, mosquitoes — by town" },
         { _key: k("o"), iconName: "layers", title: "A page for each pest and treatment", text: "Signs, method, prep, visits and re-service terms" },

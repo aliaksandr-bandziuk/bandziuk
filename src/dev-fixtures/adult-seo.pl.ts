@@ -55,8 +55,9 @@ export const adultSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron dla branży adult",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron dla branży adult?",
+      answer: "Pozycjonowanie stron dla branży adult obejmuje analizę fraz biznesowych, produktowych i SFW, strukturę, w której strefa 18+ jest oddzielona od treści SFW, własne opisy kategorii i produktów, SEO techniczne dużych katalogów, linki bez zapleczy i fakty o firmie dla ChatGPT. Audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Analiza fraz dla branży 18+", text: "Zapytania biznesowe, produktowe i SFW" },
         { _key: k("o"), iconName: "shield-check", title: "Struktura czytelna dla SafeSearch", text: "Strefa 18+ oddzielona od treści SFW" },

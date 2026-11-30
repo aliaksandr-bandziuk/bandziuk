@@ -50,8 +50,9 @@ export const b2bWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with B2B website design services",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a B2B website have?",
+      answer: "A B2B website needs navigation by industry, application and product, spec sheets with PDF and CAD downloads, RFQ forms with product, quantity, deadline and drawings, a dealer locator and certificates shown up front. A simple site costs 700–1,400 €, one with a catalog, downloads, RFQ, language versions and CRM from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Navigation by industry, application and product", text: "Each buyer finds their way in two clicks" },
         { _key: k("o"), iconName: "file-text", title: "Spec sheets, PDF and CAD downloads", text: "Key data as text on the page, files one tap away" },

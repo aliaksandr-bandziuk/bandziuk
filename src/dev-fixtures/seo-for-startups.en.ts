@@ -46,8 +46,9 @@ export const seoForStartupsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for startups",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for startups include?",
+      answer: "SEO services for startups cover technical SEO for Next.js and React, the searches buyers type before they choose, use-case, integration and comparison pages built as templates and docs and a changelog that rank. Product facts are written for ChatGPT and Perplexity shortlists, and reports count signups and demo requests; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "gauge", title: "Technical SEO for Next.js and React", text: "Server rendering, metadata per route, previews closed to Google" },
         { _key: k("o"), iconName: "search", title: "Searches your buyers type before they choose", text: "Problem, use-case and comparison phrases, sorted by intent" },

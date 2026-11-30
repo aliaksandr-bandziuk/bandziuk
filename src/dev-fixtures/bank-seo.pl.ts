@@ -53,8 +53,9 @@ export const bankSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony banku",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony banku?",
+      answer: "Pozycjonowanie strony banku obejmuje podstronę na każdy produkt i warunek, stronę każdej placówki, teksty pisane pod akceptację działu zgodności, szybkie kalkulatory i jedną domenę zamiast mikrostron. Warunki są zapisane tekstem, a nie obrazkiem, żeby mogły je cytować odpowiedzi AI.",
       items: [
         { _key: k("o"), iconName: "credit-card", title: "Podstrony produktów", text: "Jedna podstrona na produkt i warunek" },
         { _key: k("o"), iconName: "map-pin", title: "Strona każdej placówki", text: "Godziny, usługi, bankomat, dane strukturalne" },

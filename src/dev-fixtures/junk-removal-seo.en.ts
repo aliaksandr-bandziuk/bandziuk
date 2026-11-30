@@ -51,8 +51,9 @@ export const junkRemovalSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with junk removal SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does junk removal SEO include?",
+      answer: "Junk removal SEO covers a page for everything you haul, truck-load pricing people understand, cleanout pages with before and after and Google Maps for the towns you serve. Prices and recycling facts are written for ChatGPT and AI Overviews, and reports count calls and booked pickups; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for everything you haul", text: "Furniture, appliances, hot tubs, debris, yard waste" },
         { _key: k("o"), iconName: "file-text", title: "Truck-load pricing people understand", text: "Ranges, surcharges and quotes from a photo" },

@@ -57,8 +57,9 @@ export const foodTruckWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla food trucka",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla food trucka?",
+      answer: "Strona internetowa food trucka potrzebuje dzisiejszego postoju na pierwszym ekranie, grafiku zmienianego z telefonu, menu zapisanego tekstem, rezerwacji na wesela i eventy oraz lekkich stron, które otwierają się przy słabym zasięgu. Prosta strona kosztuje 3000–6000 zł, wersja z grafikiem, menu i rezerwacjami z zaliczką od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Dzisiejszy postój na pierwszym ekranie", text: "Adres, godziny i trasa jednym dotknięciem" },
         { _key: k("o"), iconName: "layers", title: "Grafik zmieniany z telefonu", text: "Stałe miejsca, eventy, odwołania przez pogodę" },

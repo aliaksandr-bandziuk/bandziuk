@@ -36,8 +36,9 @@ export const aiSeoServicesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co otrzymujecie",
-      title: "Co obejmują usługi AI SEO",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmują usługi AI SEO?",
+      answer: "Usługi AI SEO zaczynają się od punktu wyjścia w Google i odpowiedziach AI na stałym zestawie pytań klientów, a obejmują podstrony, które asystent może zacytować, dane strukturalne, wzmianki tam, gdzie czytają asystenci, i poprawianie błędnych faktów u źródła. Pomiar odbywa się co miesiąc na tych samych pytaniach; audyt kosztuje od 1000 zł, stałe AI SEO od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Punkt wyjścia w Google i w odpowiedziach AI", text: "Stały zestaw pytań klientów, sprawdzony przed pracą" },
         { _key: k("o"), iconName: "file-text", title: "Podstrony, które asystent może zacytować", text: "Fakty jako sprawdzalne zdania, jedno pytanie na podstronę" },

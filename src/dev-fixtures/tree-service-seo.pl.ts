@@ -50,8 +50,9 @@ export const treeServiceSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy wycinki drzew",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy wycinki drzew?",
+      answer: "Pozycjonowanie strony firmy wycinki drzew obejmuje frazy klientów z Twoich gmin, podstronę dla każdej metody i usługi, zezwolenia z gminy opisane prostym językiem oraz arborystę, OC i sprzęt na stronie. Do tego wizytówka Google z obszarem działania i odpowiedzi dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy klientów z Twoich gmin", text: "Wycinka, pielęgnacja, pnie, drzewa po wichurze" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej metody i usługi", text: "Alpinistycznie, z podnośnika, frezowanie pni" },

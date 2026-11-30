@@ -55,8 +55,9 @@ export const medSpaSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony kliniki medycyny estetycznej",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony kliniki medycyny estetycznej?",
+      answer: "Pozycjonowanie strony kliniki medycyny estetycznej obejmuje podstronę dla każdego zabiegu, informację zamiast reklamy, lekarzy i kosmetologów z kwalifikacjami oraz te same dane w Google, Booksy i ZnanyLekarz. Do tego widoczność w odpowiedziach AI i raport w konsultacjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego zabiegu", text: "Iniekcje, lasery i kosmetologia — każde osobno" },
         { _key: k("o"), iconName: "shield-check", title: "Informacja zamiast reklamy", text: "Bez obietnic efektu i bez eksponowania leków na receptę" },

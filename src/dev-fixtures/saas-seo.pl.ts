@@ -56,8 +56,9 @@ export const saasSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony SaaS",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony SaaS?",
+      answer: "Pozycjonowanie strony SaaS obejmuje frazy typu „program do…” i „system do…”, podstrony o zmianach w przepisach, takich jak KSeF i JPK, wzory i kalkulatory z Twojego produktu oraz wersje na rynki zagraniczne. Do tego program polecany przez ChatGPT i raport w rejestracjach i demo; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, którymi Polacy szukają programów", text: "„Program do…”, „system do…”, „aplikacja do…”" },
         { _key: k("o"), iconName: "shield-check", title: "Podstrony na zmiany w przepisach", text: "KSeF, JPK, RODO — z datą i źródłem" },

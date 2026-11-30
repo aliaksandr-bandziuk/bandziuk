@@ -51,8 +51,9 @@ export const seoForDoctorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for doctors",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for doctors include?",
+      answer: "SEO services for doctors cover a profile page that ranks for your name, specialty and condition pages you review, corrected ratings on Healthgrades, Vitals and ZocDoc and a practitioner profile on Google Maps for each office. Your credentials are written for ChatGPT, and reports count appointment requests; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "A doctor profile page that ranks for your name", text: "Training, board certification, hospitals, languages" },
         { _key: k("o"), iconName: "layers", title: "Specialty and condition pages you review", text: "Dated, signed, written for patients, no medical advice" },

@@ -60,8 +60,9 @@ export const daycareWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla przedszkola",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla przedszkola?",
+      answer: "Strona internetowa przedszkola potrzebuje podstrony dla każdej grupy, czesnego, wpisowego i wyżywienia zapisanych tekstem, dni otwartych z listą oczekujących, kadry z kwalifikacjami i zdjęć sal publikowanych za zgodą rodziców. Prosta strona kosztuje 3000–6000 zł, wersja z grupami, cennikiem, zapisami, kadrą i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej grupy", text: "Żłobek, maluchy, średniaki, starszaki" },
         { _key: k("o"), iconName: "file-text", title: "Czesne, wpisowe i wyżywienie tekstem", text: "Z rokiem szkolnym, którego dotyczą" },

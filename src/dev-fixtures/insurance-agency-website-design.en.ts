@@ -57,8 +57,9 @@ export const insuranceAgencyWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with insurance agency website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an insurance agency website have?",
+      answer: "An insurance agency website needs a page for each line of coverage, quote requests without sensitive data, a service center for current clients, license details and disclosures in place and requests that reach your CRM. A simple site costs 700–1,400 €, one with line and office pages, quote forms to your CRM and a service center from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each line of coverage", text: "Auto, home, life, health and commercial, one template" },
         { _key: k("o"), iconName: "file-text", title: "Quote requests without sensitive data", text: "No SSNs, license numbers or health details" },

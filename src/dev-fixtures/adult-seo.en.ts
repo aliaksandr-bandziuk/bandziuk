@@ -53,8 +53,9 @@ export const adultSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with adult SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do adult SEO services include?",
+      answer: "Adult SEO covers keyword research for business, brand and SFW searches, a structure that keeps explicit and SFW sections apart for SafeSearch, SFW pages and a blog that rank, technical SEO for large catalogs, earned links and agency facts written for ChatGPT. An audit costs from 250 €, monthly work from 800 €, large catalogs and platforms from 1,300 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Keyword research for 18+ demand", text: "Business, brand and SFW searches mapped" },
         { _key: k("o"), iconName: "shield-check", title: "A structure SafeSearch reads right", text: "Explicit and SFW sections kept apart" },

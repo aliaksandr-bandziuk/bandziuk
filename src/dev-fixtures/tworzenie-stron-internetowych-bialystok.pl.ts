@@ -46,8 +46,9 @@ export const tworzenieStronInternetowychBialystokPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Białymstoku",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Białymstoku?",
+      answer: "Strona internetowa firmy w Białymstoku potrzebuje podstron usług lub produktów, wersji litewskiej, angielskiej lub ukraińskiej, zapytania ofertowego lub rezerwacji zgodnej z RODO, danych zgodnych z wizytówką Google i pierwszego ekranu w mniej niż 2,5 sekundy. Prosta strona kosztuje 3000–6000 zł, wersja z produktami, językami, zapytaniami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony usług lub produktów", text: "Opis, zdjęcia, ceny lub dane techniczne" },
         { _key: k("o"), iconName: "message-circle", title: "Wersje litewska, angielska, ukraińska", text: "Tylko te, których naprawdę szukają Wasi klienci" },

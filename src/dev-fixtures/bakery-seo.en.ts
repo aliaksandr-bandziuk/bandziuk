@@ -50,8 +50,9 @@ export const bakerySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with bakery SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does bakery SEO include?",
+      answer: "Bakery SEO covers custom and wedding cake pages with price by servings and lead time, cake photos Google Images can read, gluten-free and vegan pages and a map listing for «bakery near me». Lead times, prices and diets are written for ChatGPT and AI Overviews, and reports count cake orders; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Custom and wedding cake pages", text: "Price by servings, lead time, real cakes" },
         { _key: k("o"), iconName: "image", title: "Cake photos Google can read", text: "Captions and file names for Google Images" },

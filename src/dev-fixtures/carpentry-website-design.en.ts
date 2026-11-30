@@ -60,8 +60,9 @@ export const carpentryWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with carpentry website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a carpentry website have?",
+      answer: "A carpentry website needs a project gallery sorted by type of work, a quote request that takes sizes, photos and drawings, wood species and finishes explained with what each costs, a trade page for builders and designers and the workshop address with the install area. A simple site costs 700–1,400 €, one with a gallery by job type, quotes with drawings and a trade page from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A project gallery sorted by type of work", text: "Kitchens, built-ins, stairs, doors, decks, furniture" },
         { _key: k("o"), iconName: "file-text", title: "A quote request with sizes and drawings", text: "Measurements, room photos and PDFs in one request" },

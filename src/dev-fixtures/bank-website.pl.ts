@@ -50,8 +50,9 @@ export const bankWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co buduję",
-      title: "Co obejmuje budowa strony internetowej dla banku",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla banku?",
+      answer: "Strona internetowa dla banku potrzebuje warunków przechowywanych jako dane, jednej domeny, tabel opłat jako podstron, a nie tylko PDF, podstrony każdej placówki i dostępności od początku. Warunki produktów są zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "database", title: "Warunki jako dane", text: "Zatwierdzasz raz, pojawia się wszędzie" },
         { _key: k("o"), iconName: "shield-check", title: "Jedna domena", text: "Sam adres jest zabezpieczeniem" },

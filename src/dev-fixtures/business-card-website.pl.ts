@@ -54,8 +54,9 @@ export const businessCardWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje wykonanie strony wizytówki",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona wizytówka?",
+      answer: "Strona wizytówka to jedna strona albo 3–7 podstron z projektem graficznym pod Twoją firmę, kontaktem jednym dotknięciem, domeną, hostingiem, SSL i skrzynką e-mail. Godziny, ceny i zdjęcia zmieniasz sam w panelu; wizytówka kosztuje 3000–6000 zł, a pełna strona firmowa od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Jedna strona albo 3–7 podstron", text: "Układ dobrany do tego, ile masz do pokazania" },
         { _key: k("o"), iconName: "image", title: "Projekt graficzny pod Twoją firmę", text: "Twoje kolory, logo i zdjęcia zamiast gotowego szablonu" },

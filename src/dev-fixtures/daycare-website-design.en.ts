@@ -61,8 +61,9 @@ export const daycareWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with daycare website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a daycare website have?",
+      answer: "A daycare website needs a page for each age group, tuition and openings kept current, tour booking with a waitlist form, teacher and staff profiles, and license and policies in plain text. A simple site costs 700–1,400 €, one with programs, openings, tours, waitlist, policies and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each age group", text: "Infants, toddlers, preschool and pre-K" },
         { _key: k("o"), iconName: "file-text", title: "Tuition and openings kept current", text: "Prices from, fees and places by age" },

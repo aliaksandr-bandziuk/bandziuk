@@ -66,8 +66,9 @@ export const seoForHairTransplantClinicsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajecie",
-      title: "Co obejmuje pozycjonowanie strony kliniki przeszczepu włosów",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony kliniki przeszczepu włosów?",
+      answer: "Pozycjonowanie strony kliniki przeszczepu włosów obejmuje podstronę dla każdej techniki, FUE, FUT i DHI, cennik z widełkami i liczbą grafów w tekście, lekarza wykonującego zabieg z numerem PWZ oraz galerie z datą trzeciego, szóstego i dwunastego miesiąca. Do tego wizytówka Google, ZnanyLekarz i pomiar tego, co mówią o klinice ChatGPT i Perplexity; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej techniki, którą wykonujecie", text: "FUE, FUT i DHI, z pełną nazwą obok każdego skrótu" },
         { _key: k("o"), iconName: "file-text", title: "Cennik, który odpowiada na pytanie o koszt", text: "Widełki, co je zmienia, liczba grafów w tekście, nie w obrazku" },

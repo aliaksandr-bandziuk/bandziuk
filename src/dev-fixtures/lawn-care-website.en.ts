@@ -48,8 +48,9 @@ export const lawnCareWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a website for your lawn care business",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a lawn care business website have?",
+      answer: "A lawn care website needs a price calculated from the customer's address, online sign-up for programs that lands in your software, neighborhood pages along your routes and add-ons offered in their season. A simple site costs 700–1,400 €, one with instant quotes, program sign-up, neighborhood pages and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "A price from the customer’s address", text: "Lawn size measured, your rates applied" },
         { _key: k("o"), iconName: "layers", title: "Online sign-up for programs", text: "Mowing, fertilization, aeration, seasonal plans" },

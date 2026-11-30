@@ -51,8 +51,9 @@ export const dentalWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with dental website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a dental website have?",
+      answer: "A dental website needs a calm design for anxious patients, photos of your team and office instead of stock smiles, before-and-after galleries shown with written consent, separate new-patient and emergency paths and accessibility checked against WCAG. A simple site costs 700–1,400 €, one with treatment pages, a smile gallery, insurance, booking and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "message-circle", title: "A calm design for anxious patients", text: "Soft color, plain words, nothing clinical on the first screen" },
         { _key: k("o"), iconName: "image", title: "Your team and your office, not stock smiles", text: "A shot list for the dentists, hygienists and rooms" },

@@ -55,8 +55,9 @@ export const accountingFirmWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What is built",
-      title: "What goes into an accounting firm website",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an accounting firm website have?",
+      answer: "An accounting firm website needs a page for each client type, fees stated as a monthly figure or a range, document exchange through the portal your practice software already has, and the licences and signing accountant shown clearly. You edit fees, people and deadlines yourself, and services, prices and area are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "users", title: "A page per client type", text: "Ecommerce, contractors, clinics, freelancers" },
         { _key: k("o"), iconName: "tag", title: "Fees stated as far as you will go", text: "A monthly figure or a range, not «contact us»" },

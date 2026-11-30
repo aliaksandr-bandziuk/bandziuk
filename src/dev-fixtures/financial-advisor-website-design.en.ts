@@ -55,8 +55,9 @@ export const financialAdvisorWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with financial advisor website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a financial advisor website have?",
+      answer: "A financial advisor website needs “who we serve” pages for each niche, a plain-language fee page, advisor photos with credentials as text, disclosure slots your compliance team approves and scheduling with a client login. A simple site costs 700–1,400 €, one with niche, fee and team pages, disclosures and scheduling from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "“Who we serve” pages for each niche", text: "Physicians, business owners, retirees, expats" },
         { _key: k("o"), iconName: "file-text", title: "A plain-language fee page", text: "How you are paid, minimums, what a fiduciary means here" },

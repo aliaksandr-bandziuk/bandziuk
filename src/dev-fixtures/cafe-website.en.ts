@@ -54,8 +54,9 @@ export const cafeWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a cafe website",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a cafe website have?",
+      answer: "A cafe website needs a menu written as text, hours with holiday hours and directions, order-ahead pickup next to the delivery apps, a small shop for beans, subscriptions and gift cards, and pages for events and private hire. A simple site costs 700–1,400 €, one with pickup ordering, a shop and events from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "A menu written as text", text: "Sizes, milk options and prices, edited from a phone" },
         { _key: k("o"), iconName: "map-pin", title: "Hours, holiday hours and directions", text: "Open-now line, map link, entrance and parking" },

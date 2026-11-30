@@ -32,8 +32,9 @@ export const constructionWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with construction website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a construction website have?",
+      answer: "A construction website needs project pages with type, scope, size, location and real photos, service and area pages, a quote form your estimator can use, and licences, insurance, warranties and reviews where clients look for them. You add new projects from a phone; a simple site costs 700–1,400 €, one with projects, service areas and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Project pages that sell the next job", text: "Type, scope, size, location and real photos" },
         { _key: k("o"), iconName: "map-pin", title: "Service and area pages", text: "One for each service and each area you cover" },

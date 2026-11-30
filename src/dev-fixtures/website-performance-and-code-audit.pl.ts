@@ -43,8 +43,9 @@ export const websitePerformanceAndCodeAuditPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co jest mierzone",
-      title: "Co obejmuje audyt wydajności strony",
+      eyebrow: "Zakres prac",
+      title: "Jakie elementy sprawdza audyt wydajności strony?",
+      answer: "Audyt wydajności strony sprawdza Core Web Vitals, czyli LCP, INP i CLS, na szablonach, które zarabiają, kod strony poza tym, co widzi test szybkości, JavaScript i renderowanie, obrazy, fonty i skrypty zewnętrzne oraz odpowiedź serwera i cache. Kończy się listą napraw w kolejności, z czytelnością dla ChatGPT i AI.",
       items: [
         { _key: k("o"), iconName: "gauge", title: "Core Web Vitals na realnych podstronach", text: "LCP, INP i CLS na szablonach, które zarabiają" },
         { _key: k("o"), iconName: "code", title: "Audyt kodu strony", text: "To, czego test szybkości nie widzi" },

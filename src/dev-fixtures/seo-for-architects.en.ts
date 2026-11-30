@@ -55,8 +55,9 @@ export const seoForArchitectsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for architects",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for architects include?",
+      answer: "SEO services for architects cover searches by building type, place and service, project pages that rank on their own, a Google Business Profile for the studio and image SEO for project galleries. Awards and publications work as links, and practice facts are written for ChatGPT; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Searches by building type, place and service", text: "“Residential architect Denver”, “loft conversion architect”" },
         { _key: k("o"), iconName: "layers", title: "Project pages that rank on their own", text: "Typology, location, size and materials written as text" },

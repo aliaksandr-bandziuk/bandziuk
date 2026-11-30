@@ -54,8 +54,9 @@ export const seoForMovingCompaniesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for moving companies",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for moving companies include?",
+      answer: "SEO for moving companies covers pages for each type of move, route pages for the lanes you drive, quote forms that get filled in and USDOT, insurance and valuation facts customers check before booking. Price logic is written for ChatGPT, and reports compare booked moves with what shared leads cost you; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Pages for each type of move", text: "Local, long-distance, interstate, office, storage" },
         { _key: k("o"), iconName: "map-pin", title: "Route pages for lanes you drive", text: "City to city, with transit times and real reviews" },

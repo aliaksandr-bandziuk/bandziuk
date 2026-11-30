@@ -55,8 +55,9 @@ export const personalTrainerWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with personal trainer website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a personal trainer website have?",
+      answer: "A personal trainer website needs in-person and online training as two offers, packages people can compare, booking and payment on the site, programs sold with protected video and local pages for in-home training. A simple site costs 700–1,400 €, one with two formats, payments, program sales and areas from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "In-person and online as two offers", text: "Own page, packages and button for each" },
         { _key: k("o"), iconName: "file-text", title: "Packages people can compare", text: "Sessions, length, price, what is included" },

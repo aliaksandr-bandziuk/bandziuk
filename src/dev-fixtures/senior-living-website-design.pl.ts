@@ -53,8 +53,9 @@ export const seniorLivingWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową domu opieki",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa domu opieki?",
+      answer: "Strona internetowa domu opieki potrzebuje zdjęć i filmu z prawdziwymi pokojami, ogrodem i posiłkami, podstrony dla każdego rodzaju opieki, cennika tekstem, umawiania wizyty w kilku dotknięciach i formularzy bez danych o zdrowiu. Prosta strona kosztuje 3000–6000 zł, wersja z rodzajami opieki, cennikiem, personelem, filmem i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Prawdziwe pokoje, ogród i posiłki", text: "Zdjęcia w dziennym świetle i film z przejściem po domu" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego rodzaju opieki", text: "Demencja, osoby leżące, pobyt czasowy" },

@@ -53,8 +53,9 @@ export const beautySalonWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co obejmuje",
-      title: "Co obejmuje tworzenie strony salonu kosmetycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona salonu kosmetycznego?",
+      answer: "Strona salonu kosmetycznego potrzebuje podstrony pod każdy zabieg z ceną, czasem trwania i osobą, która go wykonuje, rezerwacji do kalendarza, w którym już pracuje recepcja, podstron osób z zespołu i galerii prawdziwych prac. Do tego szybkość na telefonie i ceny zapisane tekstem, czytelne dla asystentów AI.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona pod każdy zabieg", text: "Z ceną, czasem trwania i osobą, która go wykonuje" },
         { _key: k("o"), iconName: "calendar", title: "Rezerwacja do Waszego systemu", text: "Ten kalendarz, w którym już pracuje recepcja" },

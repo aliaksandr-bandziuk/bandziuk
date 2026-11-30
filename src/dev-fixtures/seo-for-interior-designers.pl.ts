@@ -51,8 +51,9 @@ export const seoForInteriorDesignersPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony projektanta wnętrz",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony projektanta wnętrz?",
+      answer: "Pozycjonowanie strony projektanta wnętrz obejmuje frazy, które wpisują Twoi klienci, wizytówkę Google pracowni, realizacje opisane tak, żeby wychodziły w Google, i artykuły na pytania o cenę za m², etapy i nadzór. Pracownia jest opisana dla ChatGPT, a raport pokazuje źródło każdego zapytania; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, które wpisują Twoi klienci", text: "Miasto, dzielnica, pomieszczenie, rodzaj projektu" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google pracowni", text: "Kategoria, obszar działania, zdjęcia, opinie" },

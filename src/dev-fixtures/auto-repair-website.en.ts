@@ -42,8 +42,9 @@ export const autoRepairWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What a garage website build includes",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a garage website have?",
+      answer: "A garage website needs a page for every repair, price ranges with what moves them, a four-field booking form connected to your calendar, speed on a phone and a structure AI assistants can read. The code and domain stay yours, with no locked exports or hosting held hostage.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for every repair", text: "Clutch, transmission, diagnostics, suspension, bodywork, tyres" },
         { _key: k("o"), iconName: "file-text", title: "Price ranges and what moves them", text: "Instead of «call us» and a price list as an image" },

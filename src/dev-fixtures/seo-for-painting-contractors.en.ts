@@ -39,8 +39,9 @@ export const seoForPaintingContractorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for painting contractors",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for painting contractors include?",
+      answer: "SEO for painting contractors covers separate pages for interior, exterior, cabinets and commercial work, before-and-after galleries that rank, estimate and color consultation pages and Google Maps with a review after each job. Prices, prep and paint brands are written for ChatGPT, and reports split estimate requests by residential and commercial; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Separate pages for each kind of painting", text: "Interior, exterior, cabinets, commercial" },
         { _key: k("o"), iconName: "image", title: "Before-and-after galleries that rank", text: "Each project with the room, surface, color and town" },

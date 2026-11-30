@@ -54,8 +54,9 @@ export const seoForMovingCompaniesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy przeprowadzkowej",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy przeprowadzkowej?",
+      answer: "Pozycjonowanie strony firmy przeprowadzkowej obejmuje podstronę dla każdego rodzaju przeprowadzki, trasy, którymi naprawdę jeździsz, zrozumiały cennik i wizytówkę Google ze zdjęciami aut i ekipy. Fakty i ceny są opisane dla ChatGPT, a raport porównuje zlecenia z wyszukiwarki z Oferteo; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego rodzaju przeprowadzki", text: "Mieszkania, domy, biura, pianina, magazyn" },
         { _key: k("o"), iconName: "trending-up", title: "Kierunki zagraniczne i krajowe", text: "Tylko trasy, którymi naprawdę jeździsz" },

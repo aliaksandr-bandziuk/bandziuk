@@ -50,8 +50,9 @@ export const pestControlWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla firmy DDD",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy DDD?",
+      answer: "Strona internetowa firmy DDD potrzebuje wyboru szkodnika jednym dotknięciem, formularza ze zdjęciem owada, osobnego wejścia dla firm i wspólnot, informacji o środkach, OC i dyskrecji przy przyciskach oraz telefonu i WhatsApp na każdej podstronie. Prosta strona kosztuje 3000–6000 zł, wersja z sekcją B2B, formularzem ze zdjęciem i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "message-circle", title: "Wybór szkodnika jednym dotknięciem", text: "Pluskwy, prusaki, myszy, osy — i „Nie wiem, co to”" },
         { _key: k("o"), iconName: "image", title: "Formularz ze zdjęciem owada", text: "Biuro rozpoznaje szkodnika, zanim poda cenę" },

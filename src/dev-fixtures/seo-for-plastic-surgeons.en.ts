@@ -48,8 +48,9 @@ export const seoForPlasticSurgeonsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for plastic surgeons",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for plastic surgeons include?",
+      answer: "SEO for plastic surgeons covers a page for each operation you want more cases of, board certification written exactly, before-and-after galleries search engines can read and a Google Business Profile for the practice and surgeons. Cost, financing and travel pages answer the first questions, and surgeon facts are written for ChatGPT; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each operation you want more cases of", text: "Rhinoplasty, breast, body, facelift — picked from search data" },
         { _key: k("o"), iconName: "shield-check", title: "Board certification written the way the board names it", text: "Training, fellowship and hospital privileges on each bio" },

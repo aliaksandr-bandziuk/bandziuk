@@ -53,8 +53,9 @@ export const nextjsDevelopmentServicesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje tworzenie strony w Next.js",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje tworzenie strony w Next.js?",
+      answer: "Tworzenie strony w Next.js obejmuje kod w Next.js, React i TypeScript w repozytorium, które należy do Was, strony generowane z wyprzedzeniem i serwowane z CDN, headless CMS Sanity, SEO zapisane w kodzie oraz formularze i cookies zgodne z RODO. Strona lub landing page kosztuje 3000–6000 zł, wersja z językami, integracjami lub migracją z WordPressa od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "code", title: "Next.js, React i TypeScript", text: "Kod w repozytorium, które należy do Was" },
         { _key: k("o"), iconName: "gauge", title: "Strony generowane z wyprzedzeniem", text: "Serwowane z CDN, zdjęcia dopasowane do ekranu" },

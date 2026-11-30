@@ -48,8 +48,9 @@ export const podiatristWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co robię",
-      title: "Co obejmuje wykonanie strony dla podologa",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla podologa?",
+      answer: "Strona internetowa podologa potrzebuje najbliższego wolnego terminu widocznego od razu, cennika podanego za zabieg, galerii przed i po ze zgodą, podstrony o stopie cukrzycowej i wkładek opisanych jako dwie wizyty. Problemy i ceny są zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "clock", title: "Najbliższy wolny termin od razu widoczny", text: "Jedna linia do edycji w rejestracji" },
         { _key: k("o"), iconName: "list-checks", title: "Cennik podany za zabieg", text: "A nie jedna kwota za wizytę" },

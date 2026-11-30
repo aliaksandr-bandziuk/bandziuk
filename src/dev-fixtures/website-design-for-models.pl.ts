@@ -64,8 +64,9 @@ export const websiteDesignForModelsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla modelki",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla modelki?",
+      answer: "Strona internetowa modelki potrzebuje portfolio według rodzaju sesji, polaroidów z datą wykonania, karty modelki online z wymiarami w cm i calach, formularza zapytań o zlecenie i ochrony prywatności bez adresu i lokalizacji na zdjęciach. Prosta strona kosztuje 3000–6000 zł, wersja z portfolio, polaroidami, kartą, wideo i wersją angielską od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Portfolio według rodzaju sesji", text: "Moda, reklama, e-commerce, fitness, pokazy" },
         { _key: k("o"), iconName: "layers", title: "Polaroidy z datą wykonania", text: "Nowy zestaw wgrywasz sama z telefonu" },

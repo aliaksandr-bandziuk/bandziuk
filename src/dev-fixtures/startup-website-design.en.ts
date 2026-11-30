@@ -45,8 +45,9 @@ export const startupWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with startup website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a startup website have?",
+      answer: "A startup website needs a waitlist page connected to your email tool or CRM, real product screens with a short demo, a pricing page buyers can read, a design system in code and analytics events from day one. Main content loads under 2.5 seconds on a phone; a pre-launch or waitlist site costs 700–1,400 €, one with product, pricing and use-case pages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "plug", title: "A waitlist page connected to your tools", text: "Signups land in your email tool or CRM, not an inbox" },
         { _key: k("o"), iconName: "image", title: "Real product screens and a short demo", text: "Cropped, annotated, light enough for a phone" },

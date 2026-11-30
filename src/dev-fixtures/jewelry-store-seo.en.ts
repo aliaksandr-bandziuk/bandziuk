@@ -60,8 +60,9 @@ export const jewelryStoreSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for a jewelry store",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a jewelry store include?",
+      answer: "SEO for a jewelry store covers search data by type, metal and stone, category and filter pages that can rank, product pages with metal, weight, stone, certificate and returns, and Google Maps for your showroom. Materials and policies are written for ChatGPT and AI Overviews, and reports count sales and bookings; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data by type, metal and stone", text: "How your buyers really phrase rings, chains and earrings" },
         { _key: k("o"), iconName: "layers", title: "Category and filter pages that can rank", text: "Combinations with demand indexed, the rest kept out" },

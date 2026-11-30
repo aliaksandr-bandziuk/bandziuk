@@ -61,8 +61,9 @@ export const insuranceAgencySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with insurance agency SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does insurance agency SEO include?",
+      answer: "Insurance agency SEO covers a page for every line and niche you write, a Google Business Profile for each office, license details with careful wording and reviews that mention real help. Lines, carriers and towns are written for ChatGPT and AI Overviews, and reports count quotes and bound policies; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for every line and niche you write", text: "SR-22, condo HO-6, contractor liability, final expense" },
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile for each office", text: "Categories, services, hours and the matching office page" },

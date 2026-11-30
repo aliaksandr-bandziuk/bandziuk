@@ -53,8 +53,9 @@ export const psychiatristWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I build",
-      title: "What a psychiatrist website build covers",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a psychiatrist website have?",
+      answer: "A psychiatrist website needs intake criteria stated plainly, the current wait kept on one editable line, a page for referring colleagues, an emergency block for when it cannot wait and wording that names conditions and methods, not drug brands. Formats and prices are written so ChatGPT and AI answers can quote them.",
       items: [
         { _key: k("o"), iconName: "list-checks", title: "Intake criteria, stated plainly", text: "Who you see and who you do not" },
         { _key: k("o"), iconName: "calendar", title: "The current wait, kept current", text: "One editable line, not a phone call" },

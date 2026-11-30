@@ -32,8 +32,9 @@ export const llmSeoServicesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co otrzymujecie",
-      title: "Co obejmują usługi LLM SEO",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmują usługi LLM SEO?",
+      answer: "Usługi LLM SEO zaczynają się od punktu wyjścia na tych samych pytaniach w ChatGPT, Perplexity, Gemini i Claude, a obejmują źródła rozpisane na modele, fakty odporne na streszczanie i jednoznaczną nazwę firmy. Roboty są ustawione dla każdego dostawcy, a pomiar odbywa się co miesiąc; audyt kosztuje od 1000 zł, stałe LLM SEO od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Punkt wyjścia w każdym modelu", text: "Te same pytania klientów w ChatGPT, Perplexity, Gemini, Claude" },
         { _key: k("o"), iconName: "layers", title: "Źródła rozpisane na modele", text: "Każdy asystent czyta inną część sieci" },

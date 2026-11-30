@@ -51,8 +51,9 @@ export const optometrySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What optometry SEO includes",
+      eyebrow: "Scope of work",
+      title: "Which services does optometry SEO include?",
+      answer: "Optometry SEO covers pages for exams, contacts and myopia care, a Google Business Profile for every office, vision insurance pages with plans accepted per office, frame brand pages from your own shelves and a review routine with privacy-safe replies. Practice facts are written for ChatGPT and AI Overviews; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Pages for exams, contacts and myopia care", text: "Each service searched on its own, with its own booking link" },
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile for every office", text: "Optometrist category, hours, photos, the matching page" },

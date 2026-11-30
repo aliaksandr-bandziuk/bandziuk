@@ -59,8 +59,9 @@ export const lawyerWebsiteDevelopmentEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with law firm website development",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a law firm website have?",
+      answer: "A law firm website needs practice-area and attorney bio pages, intake forms with the right notices that reach your practice tools, disclaimers where bar rules expect them and pages that load under 2.5 s on a phone, built to WCAG 2.1 AA. A simple site costs 700–1,400 €, one with practice and matter pages, attorney bios, intake and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Practice-area and attorney bio pages", text: "A page for each matter type and each lawyer" },
         { _key: k("o"), iconName: "file-text", title: "Intake forms with the right notices", text: "No confidential details, no attorney-client relationship" },

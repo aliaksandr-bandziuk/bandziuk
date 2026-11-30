@@ -51,8 +51,9 @@ export const floristSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for florists",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for florists include?",
+      answer: "SEO for florists covers search data for your towns and occasions, same-day delivery pages for the areas your drivers reach, occasion and holiday pages refreshed before each peak and wedding and corporate flower pages. Delivery areas and cutoffs are written for ChatGPT and AI Overviews, and reports compare direct orders with wire-service orders; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for your towns and occasions", text: "Delivery, birthdays, holidays, weddings — by area" },
         { _key: k("o"), iconName: "map-pin", title: "Same-day delivery area pages", text: "Only the neighborhoods your drivers really reach" },

@@ -48,8 +48,9 @@ export const websiteForPsychologistsTherapistsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla psychologa",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla psychologa?",
+      answer: "Strona internetowa psychologa potrzebuje spokojnego projektu z Twoim zdjęciem, jasnych kroków do pierwszej wizyty, formularza zgodnego z RODO bez pytań o objawy, kalendarza albo formularza oraz panelu, który pilnuje treści. Prosta strona kosztuje 3000–6000 zł, gabinet z kilkoma terapeutami, językami, blogiem i panelem od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Spokojny projekt z Twoim zdjęciem", text: "Bez wyskakujących okienek i zdjęć ze stocka" },
         { _key: k("o"), iconName: "message-circle", title: "Jasne kroki do pierwszej wizyty", text: "„Co się stanie, gdy napiszę” w czterech zdaniach" },

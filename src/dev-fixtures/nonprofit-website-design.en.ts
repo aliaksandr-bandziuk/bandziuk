@@ -60,8 +60,9 @@ export const nonprofitWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with nonprofit website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a nonprofit website have?",
+      answer: "A nonprofit website needs a donation page that converts on a phone, mission, impact and program pages, volunteer and event sign-ups, reports, Form 990 and Candid in one place and links to your donor CRM. It is built to WCAG 2.1 AA; a simple site costs 700–1,400 €, one with donation, program and impact pages, sign-ups and CRM from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "trending-up", title: "A donation page that converts on a phone", text: "One-time or monthly in a few taps" },
         { _key: k("o"), iconName: "layers", title: "Mission, impact and program pages", text: "Each program on its own page" },

@@ -54,8 +54,9 @@ export const floristWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with florist website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a florist website have?",
+      answer: "A florist website needs an online shop built around delivery areas, fees and cutoff times, product photos of your own work, a checkout made for gifts, flower subscriptions you can pause online and wedding and event inquiries. A simple site costs 700–1,400 €, one with an online shop, delivery slots, subscriptions and weddings from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "An online shop built around delivery", text: "Areas, fees, cutoff times and delivery windows" },
         { _key: k("o"), iconName: "image", title: "Product photos of your own work", text: "One shooting style, sizes shown, no network photos" },

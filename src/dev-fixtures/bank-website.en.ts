@@ -56,8 +56,9 @@ export const bankWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I build",
-      title: "What a bank website build covers",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a bank website have?",
+      answer: "A bank website needs product conditions stored as data, so an approved rate appears everywhere, tariffs and terms as readable pages, a page for every branch and accessibility built in. It is built to pass a security review, and conditions are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "database", title: "Conditions stored as data", text: "Approve a rate once, it appears everywhere" },
         { _key: k("o"), iconName: "sparkles", title: "Named in ChatGPT and AI answers", text: "Product conditions an assistant can quote" },

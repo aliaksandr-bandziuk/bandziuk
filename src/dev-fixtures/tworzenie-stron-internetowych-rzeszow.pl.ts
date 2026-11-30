@@ -49,8 +49,9 @@ export const tworzenieStronInternetowychRzeszowPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową z Rzeszowa",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Rzeszowa?",
+      answer: "Strona internetowa firmy z Rzeszowa potrzebuje oferty B2B opisanej technicznie, podstron usług i miejscowości Podkarpacia, wersji ukraińskiej i angielskiej, telefonu i zapytania jednym dotknięciem oraz formularza z załącznikiem zgodnego z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miejscowościami, językami i zapytaniami B2B od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Oferta B2B opisana technicznie", text: "Procesy, materiały, park maszynowy, karty do pobrania" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i miejscowości", text: "Rzeszów i miasta Podkarpacia, w których macie realizacje" },

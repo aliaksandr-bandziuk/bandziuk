@@ -55,8 +55,9 @@ export const seoForRealEstateDevelopersPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony dewelopera",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony dewelopera?",
+      answer: "Pozycjonowanie strony dewelopera obejmuje podstronę inwestycji z cenami, rzutami i harmonogramem, ceny i dostępność z jednego źródła, podstrony miast, dzielnic i budżetów oraz wersje językowe dla obcokrajowców. Linki są zdobywane, nie kupowane; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, w dużych miastach przy silnej konkurencji od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona inwestycji, która rośnie w Google", text: "Ceny, rzuty, harmonogram budowy, okolica" },
         { _key: k("o"), iconName: "plug", title: "Ceny i dostępność z jednego źródła", text: "Sprzedane lokale oznaczone od razu" },

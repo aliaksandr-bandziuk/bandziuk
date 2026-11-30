@@ -54,8 +54,9 @@ export const beautySalonWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What a beauty salon website build includes",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a beauty salon website have?",
+      answer: "A beauty salon website needs a page for every treatment with price, duration and who performs it, booking connected to your own system, team profiles with direct booking links, a gallery of your work and speed on a phone. Prices are written as text with matching markup, so AI assistants can read them.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for every treatment", text: "With the price, the duration and who performs it" },
         { _key: k("o"), iconName: "calendar", title: "Booking connected to your own system", text: "The same calendar the front desk already works in" },

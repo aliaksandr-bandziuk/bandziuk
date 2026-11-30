@@ -53,8 +53,9 @@ export const cateringWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla firmy cateringowej",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy cateringowej?",
+      answer: "Strona internetowa firmy cateringowej potrzebuje menu według okazji z alergenami, formularza wyceny w trzech krokach, zaliczki online przez BLIK, Przelewy24 lub PayU, lunchy do biura z fakturą i zdjęć z Waszych przyjęć. Prosta strona kosztuje 3000–6000 zł, wersja z wyceną, lunchami, zaliczkami i kontami firm od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Menu według okazji", text: "Firmy, wesela, komunie, przyjęcia, z alergenami" },
         { _key: k("o"), iconName: "file-text", title: "Formularz wyceny w trzech krokach", text: "Data, goście, miejsce, budżet, diety" },

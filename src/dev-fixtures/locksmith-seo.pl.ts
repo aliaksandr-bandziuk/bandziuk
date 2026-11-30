@@ -51,8 +51,9 @@ export const locksmithSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony ślusarza",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony ślusarza?",
+      answer: "Pozycjonowanie strony ślusarza obejmuje wizytówkę Google bez fałszywego adresu, zgłoszenia fałszywych wizytówek, podstronę dla każdej usługi i cennik, który odpowiada na pytanie o koszt otwarcia drzwi w dzień i w nocy. Do tego widoczność w odpowiedziach AI i raport w telefonach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google bez fałszywego adresu", text: "Obszar działania, prawdziwa nazwa, gotowość do weryfikacji" },
         { _key: k("o"), iconName: "shield-check", title: "Zgłoszenia fałszywych wizytówek", text: "Spam w Twojej okolicy opisany i wysłany do Google" },

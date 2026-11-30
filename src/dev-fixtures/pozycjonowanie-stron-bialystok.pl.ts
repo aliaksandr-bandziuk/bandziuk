@@ -52,8 +52,9 @@ export const pozycjonowanieStronBialystokPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Białymstoku",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Białymstoku?",
+      answer: "Pozycjonowanie stron w Białymstoku obejmuje audyt na tle wyników z Białegostoku, podstrony usług dla miasta, gmin i całego Podlasia, wersje litewską, angielską lub ukraińską oraz wizytówkę Google. Do tego obecność w odpowiedziach AI i comiesięczny raport z telefonów i zapytań; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt SEO z wynikami z Białegostoku", text: "Kto jest wysoko w Waszych usługach i dlaczego" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług dla miasta i regionu", text: "Białystok, gminy wokół, całe Podlasie — według danych" },

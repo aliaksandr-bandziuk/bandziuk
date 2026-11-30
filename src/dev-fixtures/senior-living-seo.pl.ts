@@ -54,8 +54,9 @@ export const seniorLivingSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony domu opieki",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony domu opieki?",
+      answer: "Pozycjonowanie strony domu opieki obejmuje podstronę dla każdego rodzaju opieki, cenę pobytu podaną wprost, zezwolenie wojewody na widoku, wizytówkę Google i opinie rodzin bez danych mieszkańców. Fakty o domu są zapisane dla ChatGPT i AI w Google; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego rodzaju opieki", text: "Całodobowa, demencja, osoby leżące, pobyt czasowy" },
         { _key: k("o"), iconName: "file-text", title: "Cena pobytu podana wprost", text: "Co jest w cenie, a co płatne osobno" },

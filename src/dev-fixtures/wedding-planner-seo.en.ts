@@ -56,8 +56,9 @@ export const weddingPlannerSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a wedding planner actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a wedding planner include?",
+      answer: "SEO for a wedding planner covers pages that explain full, partial and day-of planning, package tiers with real figures, pages for destination couples in their own language and content published for next season. Regions and venues you know get short, specific pages, and you are made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Pages that explain what you actually do", text: "Full planning, partial, day-of coordination" },
         { _key: k("o"), iconName: "tag", title: "Package tiers with real figures", text: "Couples have no reference price at all" },

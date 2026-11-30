@@ -53,8 +53,9 @@ export const pestControlSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy DDD",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy DDD?",
+      answer: "Pozycjonowanie strony firmy DDD obejmuje frazy z nazwą miasta, podstronę dla każdego szkodnika, ofertę dla gastronomii i wspólnot z dokumentacją pod HACCP oraz wizytówkę Google z obszarem działania. Do tego widoczność w odpowiedziach AI i raport w telefonach i zleceniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, które wpisują klienci firm DDD", text: "Pluskwy, prusaki, myszy, osy — z nazwą miasta" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego szkodnika", text: "Objawy, metoda, przygotowanie lokalu, gwarancja" },

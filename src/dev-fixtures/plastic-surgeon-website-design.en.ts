@@ -44,8 +44,9 @@ export const plasticSurgeonWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with plastic surgeon website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a plastic surgeon website have?",
+      answer: "A plastic surgeon website needs surgeon profiles with certification stated exactly, procedure pages with one clear layout, before-and-after galleries built on consent, consultation requests with secure photo upload and pages for patients who travel to you. A simple site costs 700–1,400 €, one with surgeons, procedures, galleries, secure requests and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Surgeon profiles with certification stated exactly", text: "Board, training, privileges, memberships" },
         { _key: k("o"), iconName: "layers", title: "Procedure pages with one clear layout", text: "Candidates, recovery, risks, cost range, gallery" },

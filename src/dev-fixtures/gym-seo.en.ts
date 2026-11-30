@@ -49,8 +49,9 @@ export const gymSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with gym SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does gym SEO include?",
+      answer: "Gym SEO covers map pack work for every location, a page for each class people search, membership and trial pages that rank and reviews that name classes and coaches. Hours, prices and amenities are written for ChatGPT and AI Overviews, and reports count trials and new members; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Map pack work for every location", text: "Categories, hours, amenities, fresh photos" },
         { _key: k("o"), iconName: "layers", title: "A page for each class people search", text: "HIIT, boxing, yoga, functional fitness" },

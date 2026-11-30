@@ -62,8 +62,9 @@ export const dermatologyWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with dermatology website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a dermatology website have?",
+      answer: "A dermatology website needs two paths from the first screen, medical and cosmetic, condition pages with a named reviewer and review date, booking by visit type, an exact statement of who treats what and clinical galleries shown with consent. A simple site costs 700–1,400 €, one with medical and cosmetic sections, visit-type booking and galleries from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Two paths from the first screen", text: "Skin conditions and checks on one side, cosmetic on the other" },
         { _key: k("o"), iconName: "file-text", title: "Condition pages with a named reviewer", text: "Reviewer and review date are required fields" },

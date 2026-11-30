@@ -57,8 +57,9 @@ export const mortgageBrokerSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony pośrednika kredytowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony pośrednika kredytowego?",
+      answer: "Pozycjonowanie strony pośrednika kredytowego obejmuje podstronę dla każdego kredytu i sytuacji, miasta z wizytówką Google eksperta, dane z rejestru KNF z ostrożnymi sformułowaniami i wersje dla klientów z zagranicy. Do tego widoczność w odpowiedziach AI i raport we wnioskach i umowach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego kredytu i sytuacji", text: "Pierwsze mieszkanie, refinansowanie, B2B, obcokrajowcy" },
         { _key: k("o"), iconName: "map-pin", title: "Miasta i wizytówka Google eksperta", text: "Biuro, dojazd do klienta, opinie po podpisaniu umowy" },

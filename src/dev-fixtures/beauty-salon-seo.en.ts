@@ -57,8 +57,9 @@ export const beautySalonSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What SEO for a beauty salon includes",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a beauty salon include?",
+      answer: "SEO for a beauty salon covers a page for every treatment, a Google Business Profile that matches the site, prices and durations as text, a booking path of two taps and speed on a phone. It also covers visibility in ChatGPT, Perplexity and Google AI Overviews.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for every treatment", text: "Balayage, lash lift, gel manicure, facials, laser — each its own" },
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile that wins the map pack", text: "Hours, photographs, reviews, treatment list, all matching the site" },

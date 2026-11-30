@@ -54,8 +54,9 @@ export const fitnessStudioWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje strona internetowa dla siłowni",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla siłowni?",
+      answer: "Strona internetowa siłowni potrzebuje grafiku z systemu klubowego, cennika karnetów z warunkami umowy i kartami sportowymi, zakupu karnetu z telefonu z BLIK-iem, zdjęć stref i wideo z zajęć oraz szybkości mimo grafiku i wideo. Prosta strona kosztuje 3000–6000 zł, wersja z grafikiem, karnetami online i kilkoma klubami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "plug", title: "Grafik z systemu klubowego", text: "eFitness, Perfect Gym, WodGuru lub inny" },
         { _key: k("o"), iconName: "file-text", title: "Cennik karnetów bez gwiazdek", text: "Umowa, wpisowe, zamrożenie, karty sportowe" },

@@ -60,8 +60,9 @@ export const farmWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with farm website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a farm website have?",
+      answer: "A farm website needs a weekly availability list you change from your phone, orders with pickup slots and deposits, CSA and box subscriptions, farm stand and market directions, and bookings for u-pick, events and wholesale. A simple site costs 700–1,400 €, one with orders, deposits, CSA, events and wholesale from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "A weekly availability list", text: "Changed from your phone in the field" },
         { _key: k("o"), iconName: "shield-check", title: "Orders, pickup slots and deposits", text: "Eggs, boxes, meat shares, holiday birds" },

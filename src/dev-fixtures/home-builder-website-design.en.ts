@@ -52,8 +52,9 @@ export const homeBuilderWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with home builder website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a home builder website have?",
+      answer: "A home builder website needs community pages with lot maps, floor plans buyers can compare, galleries and tours of finished homes, a build process page with durations and interest lists that go into your CRM. A simple site costs 700–1,400 €, a full builder site with communities, plans, inventory and CRM from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Community pages with lot maps", text: "Available, reserved and sold, with a list view on phones" },
         { _key: k("o"), iconName: "layers", title: "Floor plans buyers can compare", text: "Elevations, options and filters by size, beds and price" },

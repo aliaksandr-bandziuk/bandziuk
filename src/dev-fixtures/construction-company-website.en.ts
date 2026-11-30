@@ -36,8 +36,9 @@ export const constructionCompanyWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a construction company website",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a construction company website have?",
+      answer: "A construction company website needs pages for each service and area, a project portfolio your team updates from a phone, a quote form that takes photos and plans, pages that load in under 2.5 s on mobile data and facts readable by Google and AI. The code, content and domain stay yours; a simple site costs 700–1,400 €, one with projects, service areas and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Pages for each service and area", text: "The structure clients and search engines look for" },
         { _key: k("o"), iconName: "image", title: "A project portfolio your team updates", text: "New project from a phone: type, place, size, photos" },

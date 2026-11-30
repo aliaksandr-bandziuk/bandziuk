@@ -58,8 +58,9 @@ export const pozycjonowanieStronLublinPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Lublinie",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Lublinie?",
+      answer: "Pozycjonowanie stron w Lublinie obejmuje audyt strony i wyników w Lublinie, podstrony usług z dzielnicą lub miastem, wizytówkę Google zgodną ze stroną oraz podstrony po ukraińsku i angielsku. Do tego widoczność w odpowiedziach AI i miesięczny raport z telefonów i formularzy; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony i wyników w Lublinie", text: "Lista poprawek ułożona według wpływu na zapytania" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług z dzielnicą lub miastem", text: "Czuby, Czechów, Świdnik, Lubartów — tam, gdzie pracujecie" },

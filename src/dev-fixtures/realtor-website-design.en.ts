@@ -62,8 +62,9 @@ export const realtorWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with realtor website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a realtor website have?",
+      answer: "A realtor website needs your face and name instead of a stock skyline, a page for each neighborhood you work, listing pages with video tours, valuation and showing requests that go into your CRM and pages under 2.5 s on a phone. A simple site costs 700–1,400 €, one with neighborhoods, listings, IDX, CRM leads and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Your face and name, not a stock skyline", text: "Bio, portraits and a short video introduction" },
         { _key: k("o"), iconName: "map-pin", title: "A page for each neighborhood you work", text: "Your photos, dated market notes, local listings" },

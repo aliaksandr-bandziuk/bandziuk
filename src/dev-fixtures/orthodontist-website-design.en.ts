@@ -46,8 +46,9 @@ export const orthodontistWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with orthodontist website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an orthodontist website have?",
+      answer: "An orthodontist website needs two front doors for parents and adults, smile galleries with consent on file, cost and payment plan pages as text, an office finder for every location and a referral form for general dentists. A simple site costs 700–1,400 €, one with parent and adult paths, a gallery, offices and referrals from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Two front doors: parents and adults", text: "Kids and teens on one path, adult options on another" },
         { _key: k("o"), iconName: "image", title: "Smile galleries with consent on file", text: "Same angles and light, no retouching, case details" },

@@ -51,8 +51,9 @@ export const seoServicesForSmallBusinessPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony małej firmy",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony małej firmy?",
+      answer: "Pozycjonowanie strony małej firmy obejmuje audyt z listą poprawek według wpływu, podstronę dla każdej usługi, poprawki techniczne w kodzie robione przez tę samą osobę i wizytówkę Google zgodną ze stroną. Do tego widoczność w odpowiedziach AI i raport w telefonach i zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt z listą poprawek według wpływu", text: "Co blokuje stronę, opisane tak, żeby dało się to wdrożyć" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej usługi", text: "Pod frazy, które wpisują klienci, z miastem lub dzielnicą" },

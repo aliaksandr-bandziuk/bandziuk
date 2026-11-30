@@ -55,8 +55,9 @@ export const cafeSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony kawiarni",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony kawiarni?",
+      answer: "Pozycjonowanie strony kawiarni obejmuje Mapy Google w zasięgu spaceru, podstrony pod powody wizyty, kawę specialty, ziarno i wydarzenia oraz najważniejsze podstrony po angielsku dla turystów. Wi-Fi, godziny i menu są zapisane tekstem dla AI, a raport liczy trasy i zamówienia; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Mapy Google w zasięgu spaceru", text: "Pinezka, godzina otwarcia, kategoria, zdjęcia sali" },
         { _key: k("o"), iconName: "layers", title: "Podstrony pod powody wizyty", text: "Śniadania, laptop, psy, opcje roślinne" },

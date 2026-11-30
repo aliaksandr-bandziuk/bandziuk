@@ -44,14 +44,15 @@ export const speechTherapistWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co robię",
-      title: "Co obejmuje wykonanie strony dla logopedy",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla logopedy?",
+      answer: "Strona internetowa logopedy potrzebuje podstron pisanych słowami rodzica, podstrony o dzieciach dwujęzycznych, terminu pokazanego obok kolejki NFZ, informacji o opinii logopedycznej i jasnego opisu, co da się robić online. Problemy i ceny zajęć są zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "message-circle", title: "Podstrony słowami rodzica", text: "„Nie mówi w wieku 2 lat”, nie „opóźniony rozwój mowy”" },
         { _key: k("o"), iconName: "users", title: "Podstrona o dzieciach dwujęzycznych", text: "Główne pytanie rodzin w Polsce" },
         { _key: k("o"), iconName: "clock", title: "Termin obok kolejki NFZ", text: "Powód, dla którego rodzic płaci prywatnie" },
         { _key: k("o"), iconName: "file-text", title: "Informacja o opinii logopedycznej", text: "Dokument, którego rodzic szuka z nazwy" },
-        { _key: k("o"), iconName: "video", title: "Co idzie online, a co nie", text: "Napisane wprost, bez obietnic" },
+        { _key: k("o"), iconName: "video", title: "Które zajęcia logopedyczne sprawdzają się online?", text: "Napisane wprost, bez obietnic" },
         { _key: k("o"), iconName: "sparkles", title: "Obecność w ChatGPT i odpowiedziach AI", text: "Problemy i ceny zajęć do zacytowania" },
       ],
     },    {

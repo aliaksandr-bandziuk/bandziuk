@@ -52,8 +52,9 @@ export const pozycjonowanieStronRzeszowPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Rzeszowie",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Rzeszowie?",
+      answer: "Pozycjonowanie stron w Rzeszowie obejmuje audyt strony i wyników z Podkarpacia, podstrony usług dla Rzeszowa i okolic, wizytówkę Google dla miasta i powiatu oraz wersję ukraińską lub angielską. Do tego widoczność w ChatGPT i raport w telefonach i zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt SEO strony i wyników z Podkarpacia", text: "Co poprawić najpierw, żeby zapytania przyszły najszybciej" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług dla Rzeszowa i okolic", text: "Łańcut, Krosno, Dębica — tam, gdzie macie realizacje" },

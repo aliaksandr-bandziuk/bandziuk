@@ -50,8 +50,9 @@ export const autoDetailingWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with auto detailing website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an auto detailing website have?",
+      answer: "An auto detailing website needs package pages from interior cleaning to PPF with price by vehicle size, fast before/after galleries, the mobile service area, online booking with a deposit, and coating warranty terms with reviews. A simple site costs 700–1,400 €, one with package pages, galleries, service areas and deposits from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Detailing packages from interior to PPF", text: "What is done, how long it takes, price by vehicle size" },
         { _key: k("o"), iconName: "image", title: "Before/after galleries that load fast", text: "Same car, same angle, labeled by package" },

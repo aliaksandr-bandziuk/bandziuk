@@ -53,8 +53,9 @@ export const fitnessStudioWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with gym website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a gym website have?",
+      answer: "A gym website needs a schedule that updates itself from your gym software, booking and joining in a few taps, memberships people can compare with fees and cancellation terms, photos and short video of your floor and coaches, and fast pages on a phone. A simple site costs 700–1,400 €, one with schedule, booking, memberships, trainers and locations from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "plug", title: "A schedule that updates itself", text: "From Mindbody, Glofox, Wodify or ClubReady" },
         { _key: k("o"), iconName: "phone", title: "Booking and joining in a few taps", text: "Handed to your gym software’s checkout" },

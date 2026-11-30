@@ -53,8 +53,9 @@ export const seoForRealEstateDevelopersEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for real estate developers",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for real estate developers include?",
+      answer: "SEO for real estate developers covers a page that ranks for each development, unit prices and availability from your feed, pages for cities, unit types and price bands and versions for buyers from abroad. Links are earned, not bought, and completed projects are described so AI assistants can verify them; an audit costs from 250 €, monthly SEO from 800 €, or from 1,300 € in big, competitive markets.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page that ranks for each development", text: "Prices, floor plans, completion date, location" },
         { _key: k("o"), iconName: "plug", title: "Unit prices and availability from your feed", text: "Sold units marked, not left on sale" },

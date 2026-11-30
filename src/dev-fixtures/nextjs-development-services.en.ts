@@ -53,8 +53,9 @@ export const nextjsDevelopmentServicesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What Next.js development services include",
+      eyebrow: "Scope of work",
+      title: "Which tasks do Next.js development services include?",
+      answer: "Next.js development services cover typed Next.js, React and TypeScript code in a repository that belongs to you, pages generated ahead of time and served from a CDN, SEO and languages in the code, Sanity CMS for your editors and forms, CRM and Stripe without a separate backend. A website or landing page with Sanity costs 700–1,400 €, one with integrations, languages or a WordPress migration from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "code", title: "Next.js, React and TypeScript", text: "Typed code in a repository that belongs to you" },
         { _key: k("o"), iconName: "gauge", title: "Pages generated ahead of time", text: "Served from a CDN, images resized for each screen" },

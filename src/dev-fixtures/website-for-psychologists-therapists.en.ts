@@ -47,8 +47,9 @@ export const websiteForPsychologistsTherapistsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with therapist website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a therapist website have?",
+      answer: "A therapist website needs a calm design built around you, a first message explained in four short steps, forms that ask for little, an editor with guard rails and your blog moved without losing old URLs. A simple site costs 700–1,400 €, a practice site with specialties, languages and a blog move from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A calm design built around you", text: "Your photo, your room, no stock faces or pop-ups" },
         { _key: k("o"), iconName: "message-circle", title: "A first message that feels small", text: "“What happens if I write” in four short steps" },

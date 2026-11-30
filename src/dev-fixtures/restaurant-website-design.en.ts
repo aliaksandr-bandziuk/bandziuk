@@ -24,8 +24,9 @@ export const restaurantWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with restaurant website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a restaurant website have?",
+      answer: "A restaurant website needs a first screen built for the phone with cuisine, today's hours and Menu and Book buttons, a menu as text with allergen marks, 8–12 strong food photos with the main one under 2.5 s, your venue's own colours and type and menu, hours and photos you edit yourself. A simple site costs 700–1,400 €, one with menu, bookings, events and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "smartphone", title: "A first screen built for the phone", text: "Cuisine, today’s hours, Menu and Book buttons" },
         { _key: k("o"), iconName: "utensils", title: "A menu you can read without zooming", text: "Text, not PDF, with allergen marks" },

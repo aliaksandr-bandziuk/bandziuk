@@ -47,14 +47,15 @@ export const speechTherapistWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I build",
-      title: "What a speech therapy website build covers",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a speech therapy website have?",
+      answer: "A speech therapy website needs pages written in the parent's words, a page for bilingual families, your credential and jurisdictions stated once, a note on school reports and whether you write them, and a clear line on what works online. Problems and session prices are written so ChatGPT and AI answers can quote them.",
       items: [
         { _key: k("o"), iconName: "message-circle", title: "Pages in the parent's words", text: "«Not talking at two», not «expressive delay»" },
         { _key: k("o"), iconName: "users", title: "A page for bilingual families", text: "The question almost nobody answers" },
         { _key: k("o"), iconName: "badge-check", title: "Credential and jurisdictions stated", text: "Where you may treat, said once and clearly" },
         { _key: k("o"), iconName: "file-text", title: "School reports, and whether you write them", text: "Parents search for the document" },
-        { _key: k("o"), iconName: "video", title: "What works online and what does not", text: "A line drawn, not a promise" },
+        { _key: k("o"), iconName: "video", title: "Which speech therapy sessions work online?", text: "A line drawn, not a promise" },
         { _key: k("o"), iconName: "sparkles", title: "Named in ChatGPT and AI answers", text: "Problems and session prices to quote" },
       ],
     },    {

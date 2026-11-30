@@ -50,8 +50,9 @@ export const cardiologistSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I do",
-      title: "What SEO for a cardiology practice covers",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a cardiology practice include?",
+      answer: "SEO for a cardiology practice covers a page for every test such as echo, Holter, stress test and ABPM, prices and waiting times on the page, a map listing written as tests and second opinions on existing results. Every page shows its author, credentials and review date, and tests and prices are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "activity", title: "A page for every test", text: "Echo, Holter, stress test, ABPM" },
         { _key: k("o"), iconName: "tag", title: "Prices and waiting times on the page", text: "Because that is the whole query" },

@@ -53,8 +53,9 @@ export const bedAndBreakfastWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla pensjonatu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla pensjonatu?",
+      answer: "Strona internetowa pensjonatu potrzebuje systemu rezerwacji zgodnego z portalami, powodów, by rezerwować bezpośrednio, podstrony każdego pokoju, przewodnika po okolicy z dojazdem i parkingiem oraz wersji po niemiecku i angielsku razem z rezerwacją. Prosta strona kosztuje 3000–6000 zł, wersja z rezerwacjami, okolicą, językami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "plug", title: "System rezerwacji na Twojej stronie", text: "Kalendarz zgodny z portalami, na których jesteś" },
         { _key: k("o"), iconName: "trending-up", title: "Powody, by rezerwować u Ciebie", text: "Bez prowizji portalu, z drobnym bonusem dla gościa" },

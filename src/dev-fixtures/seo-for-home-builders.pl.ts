@@ -56,8 +56,9 @@ export const seoForHomeBuildersPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy budującej domy",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy budującej domy?",
+      answer: "Pozycjonowanie strony firmy budującej domy obejmuje frazy inwestorów z Twojego regionu, cennik etapów, który da się znaleźć, realizacje z miejscowością i metrażem oraz Mapy Google z opiniami inwestorów. Do tego widoczność w odpowiedziach AI i raport w zapytaniach i umowach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy inwestorów z Twojego regionu", text: "Pod klucz, stan surowy, technologie, powiaty" },
         { _key: k("o"), iconName: "file-text", title: "Cennik etapów, który da się znaleźć", text: "Co obejmuje każdy stan i od czego zależy cena" },

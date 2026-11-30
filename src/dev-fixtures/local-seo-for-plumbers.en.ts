@@ -42,8 +42,9 @@ export const localSeoForPlumbersEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with local SEO for plumbers",
+      eyebrow: "Scope of work",
+      title: "Which services does local SEO for plumbers include?",
+      answer: "Local SEO for plumbers covers a Google Business Profile built for plumbing, reviews that name the job and the neighborhood, clean listings on Yelp, BBB, Angi, Apple and Bing, and fake competitor listings reported to Google. Call tracking keeps your main number intact; an audit costs from 250 €, monthly local SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile built for plumbing", text: "Plumber category, services, service area, real hours" },
         { _key: k("o"), iconName: "message-circle", title: "Reviews that name the job and the neighborhood", text: "Asked by text after each job, every one answered" },

@@ -51,8 +51,9 @@ export const autoDetailingWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla studia detailingu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla studia detailingu?",
+      answer: "Strona internetowa dla studia detailingu potrzebuje pakietów od prania tapicerki po folię PPF z ceną według wielkości auta, szybkich galerii przed i po, oferty przygotowania auta do sprzedaży, rezerwacji z zadatkiem oraz gwarancji powłok i opinii z Google. Prosta strona kosztuje 3000–6000 zł, wersja z pakietami, galeriami i rezerwacją z zadatkiem od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Pakiety od prania tapicerki po folię PPF", text: "Zakres, czas pracy, cena według wielkości auta" },
         { _key: k("o"), iconName: "image", title: "Galerie przed i po, które szybko się ładują", text: "To samo auto, ten sam kadr, podpis z pakietem" },

@@ -62,8 +62,9 @@ export const debtCollectionSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a debt collection agency actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a debt collection agency include?",
+      answer: "SEO for a debt collection agency covers content for the moment a client finds an unpaid invoice, a tone that reassures rather than threatens, commission bands on the page and B2B and consumer debt kept apart. It adds sector pages where late payment is chronic, and makes the agency easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Content for the moment the client searches", text: "«Customer has not paid, what now»" },
         { _key: k("o"), iconName: "message-circle", title: "Tone that reassures rather than threatens", text: "Their relationship is at stake, not yours" },

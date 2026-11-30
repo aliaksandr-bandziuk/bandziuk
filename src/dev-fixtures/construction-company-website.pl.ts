@@ -33,8 +33,9 @@ export const constructionCompanyWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla firmy budowlanej",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy budowlanej?",
+      answer: "Strona internetowa firmy budowlanej potrzebuje podstron usług i miejscowości, realizacji, które ekipa dodaje sama z telefonu, formularza wyceny ze zdjęciami i rysunkami oraz podstron ładujących się w mniej niż 2,5 s. Kod, treści i domena są Wasze; prosta strona kosztuje 3000–6000 zł, wersja z realizacjami, miejscowościami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i miejscowości", text: "Struktura, której szukają klienci i wyszukiwarki" },
         { _key: k("o"), iconName: "image", title: "Realizacje, które ekipa dodaje sama", text: "Nowa realizacja z telefonu: rodzaj prac, miejsce, metraż, zdjęcia" },

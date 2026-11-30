@@ -48,8 +48,9 @@ export const chiropractorWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with chiropractor website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a chiropractor website have?",
+      answer: "A chiropractor website needs photos of your real office and team, a first-visit page with length, clothing, imaging and fees, scheduling from the system you already use, loading under 2.5 s on a phone and intake that keeps health details safe. A simple site costs 700–1,400 €, one with doctors, offices, techniques, scheduling and video from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Photos of your real office and team", text: "Adjusting rooms, front desk, the doctors at work" },
         { _key: k("o"), iconName: "file-text", title: "A first-visit page people actually read", text: "Length, clothing, imaging and fees in one place" },

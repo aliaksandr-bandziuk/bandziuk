@@ -50,8 +50,9 @@ export const pozycjonowanieStronRadomPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Radomiu",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Radomiu?",
+      answer: "Pozycjonowanie stron w Radomiu obejmuje audyt na tle konkurencji z Radomia, podstrony usług i okolicznych miejscowości, wizytówkę Google z obszarem działania bez adresu domowego i poprawki techniczne w kodzie. Usługi, ceny i zasięg są zapisane dla ChatGPT, a raport liczy telefony i zapytania; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt SEO z konkurencją z Radomia", text: "Co blokuje stronę i które miejsca da się zająć" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i okolicznych miejscowości", text: "Kozienice, Pionki, Zwoleń — tam, gdzie jeździcie do klientów" },

@@ -46,8 +46,9 @@ export const tworzenieStronInternetowychGdanskPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Gdańsku",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Gdańsku?",
+      answer: "Strona internetowa firmy w Gdańsku potrzebuje podstron usług, ofert i noclegów z ceną, wersji angielskiej, niemieckiej lub ukraińskiej, telefonu, WhatsApp i rezerwacji jednym dotknięciem, danych zgodnych z wizytówką Google i szybkości na mobilnym internecie. Prosta strona kosztuje 3000–6000 zł, wersja z ofertami, językami, rezerwacjami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony usług, ofert i noclegów", text: "Każda z ceną, zdjęciami i obszarem: Gdańsk, Trójmiasto" },
         { _key: k("o"), iconName: "message-circle", title: "Wersje językowe dla gości i kontrahentów", text: "Angielska, niemiecka, ukraińska — z własnymi adresami" },

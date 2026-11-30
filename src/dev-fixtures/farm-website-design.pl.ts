@@ -54,8 +54,9 @@ export const farmWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajecie",
-      title: "Co dostajecie ze stroną internetową dla gospodarstwa",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla gospodarstwa?",
+      answer: "Strona internetowa gospodarstwa potrzebuje listy „co mamy” zmienianej z telefonu, zamówień z odbiorem i dowozem, RWS i abonamentu na skrzynki, dojazdu ze sklepikiem i targami oraz zapisów na samozbiór i warsztaty. Prosta strona kosztuje 3000–6000 zł, wersja z zamówieniami, płatnościami, RWS i samozbiorem od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Lista „co mamy” zmieniana z telefonu", text: "Jest, kończy się, wyprzedane, będzie wkrótce" },
         { _key: k("o"), iconName: "shield-check", title: "Zamówienia z odbiorem i dowozem", text: "Termin zamówień, punkty w mieście, BLIK" },

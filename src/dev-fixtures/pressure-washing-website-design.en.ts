@@ -53,8 +53,9 @@ export const pressureWashingWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with pressure washing website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a pressure washing website have?",
+      answer: "A pressure washing website needs before-and-after sliders from the same spot, a quote form that works in square feet or rough sizes, a page for each surface you clean, plain answers to “will it damage my house?” and service towns that match your Google profile. A simple site costs 700–1,400 €, one with surface pages, galleries, a quote form, a commercial page and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Before-and-after sliders from the same spot", text: "Surface, town and method under every pair" },
         { _key: k("o"), iconName: "gauge", title: "A quote form that works in square feet", text: "Or small, medium, large for people who never measured" },

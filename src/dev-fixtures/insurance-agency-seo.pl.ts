@@ -54,8 +54,9 @@ export const insuranceAgencySeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony agenta ubezpieczeniowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony agenta ubezpieczeniowego?",
+      answer: "Pozycjonowanie strony agenta ubezpieczeniowego obejmuje podstronę dla każdego ubezpieczenia, wizytówkę Google każdej placówki, dane zgodne z rejestrem KNF i opinie po likwidacji szkody. Do tego widoczność w odpowiedziach AI i raport w kalkulacjach i polisach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego ubezpieczenia", text: "OC/AC, mieszkanie z cesją, życie, OC zawodowe, flota" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google każdej placówki", text: "Kategoria, godziny, zdjęcia i link do podstrony placówki" },

@@ -46,8 +46,9 @@ export const tworzenieStronInternetowychWroclawPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową we Wrocławiu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy we Wrocławiu?",
+      answer: "Strona internetowa firmy we Wrocławiu potrzebuje projektu graficznego pod telefon z Waszymi zdjęciami, wersji angielskiej, ukraińskiej lub niemieckiej, podstron usług, osiedli i gmin oraz integracji z CRM, kalendarzem rezerwacji i formularzem zapytań. Kod, treści i domena należą do firmy; prosta strona kosztuje 3000–6000 zł, wersja z językami i integracjami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Projekt graficzny w cenie strony", text: "Najpierw na telefon, z Waszymi zdjęciami i realizacjami" },
         { _key: k("o"), iconName: "message-circle", title: "Wersje angielska, ukraińska, niemiecka", text: "Osobne adresy podstron i oznaczenia dla Google" },

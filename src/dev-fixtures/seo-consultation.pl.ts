@@ -49,7 +49,8 @@ export const seoConsultationPl = {
       _type: "offerListBlock",
       _key: k("b"),
       eyebrow: "Format konsultacji",
-      title: "Co obejmuje konsultacja SEO",
+      title: "Jakie tematy obejmuje konsultacja SEO?",
+      answer: "Konsultacja SEO obejmuje przygotowanie przed rozmową na danych z Search Console i Analytics, rozmowę o Waszej konkretnej stronie, pytania o kod i przekierowania, pisemne podsumowanie z priorytetami oraz pytania o ChatGPT i AI Overviews. Konsultacja z podsumowaniem kosztuje od 1000 zł, stałe konsultacje dla zespołu od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Przygotowanie przed rozmową", text: "Przeglądam Search Console, Analytics i wyniki Google dla Waszych fraz" },
         { _key: k("o"), iconName: "message-circle", title: "Rozmowa o Waszych pytaniach", text: "O konkretnej stronie i sytuacji, a nie wykład o SEO" },

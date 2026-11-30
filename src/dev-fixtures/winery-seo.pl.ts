@@ -52,8 +52,9 @@ export const winerySeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony winnicy",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony winnicy?",
+      answer: "Pozycjonowanie strony winnicy obejmuje frazy, które wpisują enoturyści, podstronę dla każdej formy wizyty, wizytówkę Google z godzinami w sezonie i poza nim oraz stałe podstrony winobrania, dni otwartych i wesel. Fakty o wizytach są opisane dla ChatGPT, a raport liczy rezerwacje; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy, które wpisują enoturyści", text: "Region, weekend, degustacja, nocleg, szczep" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej formy wizyty", text: "Degustacja, zwiedzanie, grupy, firmy" },

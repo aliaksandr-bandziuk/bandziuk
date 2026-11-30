@@ -40,8 +40,9 @@ export const aiSeoServicesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with AI SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do AI SEO services include?",
+      answer: "AI SEO services start with a baseline in Google and AI answers on a fixed set of buyer questions, then cover pages assistants can quote, structured data and crawlable content, mentions on the sites assistants read and wrong facts corrected at the source. Results are measured monthly on the same questions; an audit costs from 250 €, monthly AI SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "A baseline in Google and in AI answers", text: "A fixed set of buyer questions, run before any work" },
         { _key: k("o"), iconName: "file-text", title: "Pages assistants can quote", text: "Facts as checkable claims, one question per page" },

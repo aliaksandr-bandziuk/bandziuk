@@ -54,8 +54,9 @@ export const lifeCoachWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with life coach website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a life coach website have?",
+      answer: "A life coach website needs your niche in the first line, programs that read like products with format, length and price, discovery calls booked in the client's time zone, a lead magnet with an email list and courses sold from your own site. A simple site costs 700–1,400 €, one with niche pages, a lead magnet, courses and a blog from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Your niche in the first line", text: "Who you coach and on what, in their words" },
         { _key: k("o"), iconName: "file-text", title: "Programs that read like products", text: "Format, length, what is included, price" },

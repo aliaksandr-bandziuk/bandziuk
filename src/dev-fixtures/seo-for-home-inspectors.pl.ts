@@ -51,8 +51,9 @@ export const seoForHomeInspectorsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy odbiorów mieszkań",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy odbiorów mieszkań?",
+      answer: "Pozycjonowanie strony firmy odbiorów mieszkań obejmuje frazy kupujących w Twoich miastach, osobną podstronę dla każdej usługi, przykładowy protokół z listą kontrolną i wizytówkę Google z obszarem działania. Uprawnienia, sprzęt i ceny są opisane dla ChatGPT, a raport liczy rezerwacje; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy kupujących w Twoich miastach", text: "Odbiór mieszkania, domu, rynek wtórny, cena" },
         { _key: k("o"), iconName: "layers", title: "Osobna podstrona dla każdej usługi", text: "Mieszkanie, dom, lokal, ponowny odbiór usterek" },

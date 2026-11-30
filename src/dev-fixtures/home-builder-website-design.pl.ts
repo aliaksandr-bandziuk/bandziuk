@@ -54,8 +54,9 @@ export const homeBuilderWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla firmy budującej domy",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy budującej domy?",
+      answer: "Strona internetowa firmy budującej domy potrzebuje pakietów w jednej tabeli, formularza wyceny z projektem, realizacji i relacji z budowy, podstron osiedli i wolnych domów oraz szybkości na telefonie. Prosta strona kosztuje 3000–6000 zł, wersja z pakietami, wyceną projektu, realizacjami i osiedlami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Pakiety w jednej tabeli", text: "Stan surowy, deweloperski, pod klucz — co zawiera każdy" },
         { _key: k("o"), iconName: "message-circle", title: "Formularz wyceny z projektem", text: "PDF, metraż, działka, termin — zgodnie z RODO" },

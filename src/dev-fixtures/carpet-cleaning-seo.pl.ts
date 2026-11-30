@@ -50,8 +50,9 @@ export const carpetCleaningSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy prania dywanów",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy prania dywanów?",
+      answer: "Pozycjonowanie strony firmy prania dywanów obejmuje dane wyszukiwań dla Waszych miejscowości, podstronę dla każdej usługi, cennik za m² i za miejsce siedzące oraz galerie przed i po z opisami. Do tego wizytówka Google dla firmy z dojazdem i odpowiedzi w ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Dane wyszukiwań dla Waszych miejscowości", text: "Dywany, kanapy, materace, auta — z liczbą wyszukiwań" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej usługi", text: "Dywany, tapicerka meblowa, materace, samochody" },

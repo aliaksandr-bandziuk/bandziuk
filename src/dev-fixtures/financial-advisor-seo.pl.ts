@@ -54,8 +54,9 @@ export const financialAdvisorSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony doradcy finansowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony doradcy finansowego?",
+      answer: "Pozycjonowanie strony doradcy finansowego obejmuje podstronę dla każdej usługi, wizytówkę Google w Twoim mieście, artykuły z autorem i datą oraz ostrożne sformułowania bez obietnic zysku. Do tego widoczność w odpowiedziach AI i raport w umówionych spotkaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej usługi", text: "Kredyt, ochrona życia, emerytura, finanse firmy" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google w Twoim mieście", text: "Kategoria, obszar działania, spotkania online" },

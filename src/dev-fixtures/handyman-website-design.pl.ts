@@ -52,8 +52,9 @@ export const handymanWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla złotej rączki",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla złotej rączki?",
+      answer: "Strona internetowa złotej rączki potrzebuje cennika drobnych napraw z cenami „od”, formularza ze zdjęciami usterki, zaufania przed wizytą w domu, obszaru dojazdu tekstem i na mapie oraz telefonu i SMS na każdym ekranie. Prosta strona kosztuje 3000–6000 zł, wersja z podstronami usług, formularzem ze zdjęciami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Cennik drobnych napraw z cenami „od”", text: "Karnisze, baterie, drzwi, meble, silikon, gniazdka" },
         { _key: k("o"), iconName: "image", title: "Formularz ze zdjęciami usterki", text: "Widzisz robotę, zanim wycenisz albo pojedziesz" },

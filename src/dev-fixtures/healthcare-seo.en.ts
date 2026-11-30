@@ -63,8 +63,9 @@ export const healthcareSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with healthcare SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do healthcare SEO services include?",
+      answer: "Healthcare SEO services cover search data by service line and location, provider directory and location templates fixed for hundreds of doctors at once, medically reviewed content and technical SEO for large CMS sites. Tracking on sensitive pages is checked, and provider facts are written for ChatGPT; an audit costs from 250 € with a fixed quote first, monthly work alongside your team from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data by service line and location", text: "What patients type for conditions, treatments and towns" },
         { _key: k("o"), iconName: "layers", title: "Provider directory and location templates", text: "Fixes that apply to hundreds of doctors and sites at once" },

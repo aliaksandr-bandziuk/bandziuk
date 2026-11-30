@@ -50,7 +50,8 @@ export const seoConsultantPl = {
       _type: "offerListBlock",
       _key: k("b"),
       eyebrow: "Współpraca z freelancerem",
-      title: "Co dostajecie, zlecając pozycjonowanie freelancerowi SEO",
+      title: "Jakie prace obejmuje pozycjonowanie u freelancera SEO?",
+      answer: "Pozycjonowanie u freelancera SEO obejmuje pracę jednego specjalisty przez całą współpracę, wdrożenia w kodzie i CMS, dziennik zmian na stronie i frazy dobierane osobno dla każdego rynku, a konta i treści zostają u Was. Audyt kosztuje od 1000 zł, stała współpraca z wdrożeniami i raportami od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "users", title: "Ten sam specjalista przez całą współpracę", text: "Nikt nie przejmuje Waszej strony w połowie projektu" },
         { _key: k("o"), iconName: "code", title: "Wdrożenia w kodzie i w CMS", text: "WordPress, Next.js, szablony, przekierowania" },

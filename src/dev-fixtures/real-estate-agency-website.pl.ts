@@ -59,8 +59,9 @@ export const realEstateAgencyWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co obejmuje",
-      title: "Co obejmuje tworzenie strony dla agencji nieruchomości",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla agencji nieruchomości?",
+      answer: "Strona internetowa agencji nieruchomości potrzebuje katalogu ofert z działającymi filtrami, importu ofert z feedu lub CRM, zapytań trafiających do CRM, drugiej i trzeciej wersji językowej z własnym doborem fraz oraz szybkości mimo wielu zdjęć. Struktura daje bezpośrednie odpowiedzi czytelne dla asystentów AI.",
       items: [
         { _key: k("o"), iconName: "database", title: "Katalog ofert z działającymi filtrami", text: "Cena, dzielnica, typ, pokoje — i nic, czym nikt nie filtruje" },
         { _key: k("o"), iconName: "refresh-cw", title: "Import i aktualizacja ofert", text: "Z Waszego feedu, CRM albo ręcznie — jak jest w rzeczywistości" },

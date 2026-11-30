@@ -55,8 +55,9 @@ export const drivingSchoolSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a driving school actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a driving school include?",
+      answer: "SEO for a driving school covers automatic and manual as separate pages, a page per test centre you teach at, current test waiting times, intensive courses as their own offer and hourly and block prices on the page. Services, prices and area are written so ChatGPT and AI answers can quote them.",
       items: [
         { _key: k("o"), iconName: "settings", title: "Automatic and manual as separate pages", text: "The sharpest split in the industry" },
         { _key: k("o"), iconName: "map-pin", title: "A page per test centre you teach at", text: "Knowledge only a local school has" },

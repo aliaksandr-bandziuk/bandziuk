@@ -44,8 +44,9 @@ export const tworzenieStronInternetowychRadomPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Radomiu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Radomiu?",
+      answer: "Strona internetowa firmy w Radomiu potrzebuje podstrony dla każdej usługi z ceną, zasięgu w Radomiu i okolicznych gminach, galerii realizacji z opisem, telefonu i WhatsApp jednym dotknięciem oraz panelu do samodzielnych zmian. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miejscowościami, katalogiem i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej usługi", text: "Zakres, ceny lub widełki, zdjęcia z Waszych zleceń" },
         { _key: k("o"), iconName: "map-pin", title: "Zasięg: Radom i okoliczne gminy", text: "Kozienice, Pionki, Zwoleń — jeśli tam pracujecie" },

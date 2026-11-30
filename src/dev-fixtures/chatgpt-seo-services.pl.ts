@@ -35,10 +35,11 @@ export const chatgptSeoServicesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co otrzymujecie",
-      title: "Co obejmuje pozycjonowanie w ChatGPT",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie w ChatGPT?",
+      answer: "Pozycjonowanie w ChatGPT zaczyna się od sprawdzenia, co ChatGPT mówi o Was na pytania klientów, a obejmuje źródła, z których korzysta, wzmianki tam, gdzie szuka, i fakty, które może zacytować. Roboty OpenAI są ustawione poprawnie, a pomiar odbywa się co miesiąc; audyt kosztuje od 1000 zł, stała praca z monitoringiem od 3500 zł miesięcznie.",
       items: [
-        { _key: k("o"), iconName: "search", title: "Co ChatGPT mówi o Was teraz", text: "Pytania Waszych klientów, sprawdzone przed pracą" },
+        { _key: k("o"), iconName: "search", title: "Jakie odpowiedzi daje dziś ChatGPT o Was?", text: "Pytania Waszych klientów, sprawdzone przed pracą" },
         { _key: k("o"), iconName: "link", title: "Źródła, z których korzysta ChatGPT", text: "Skąd biorą się nazwy firm, odpowiedź po odpowiedzi" },
         { _key: k("o"), iconName: "message-circle", title: "Wzmianki tam, gdzie szuka ChatGPT", text: "Katalogi, opinie i artykuły, które Was wymieniają" },
         { _key: k("o"), iconName: "file-text", title: "Fakty, które ChatGPT może zacytować", text: "Co robicie, dla kogo i gdzie — prostymi zdaniami" },

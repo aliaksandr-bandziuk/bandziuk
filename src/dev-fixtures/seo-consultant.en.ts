@@ -52,7 +52,8 @@ export const seoConsultantEn = {
       _type: "offerListBlock",
       _key: k("b"),
       eyebrow: "SEO consultant services",
-      title: "What you get when you hire an SEO consultant",
+      title: "Which tasks does an SEO consultant take on?",
+      answer: "An SEO consultant delivers an audit with clear priorities, ships the fixes in the code, builds a page plan on real searches, covers local SEO when you serve an area and gives your team a second opinion on agency or in-house plans. An audit costs from 250 €, monthly consulting and implementation from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "An audit with clear priorities", text: "What holds the site back in Google, ranked by impact" },
         { _key: k("o"), iconName: "code", title: "Fixes shipped by the auditor", text: "Templates, redirects, schema and links changed in the code" },

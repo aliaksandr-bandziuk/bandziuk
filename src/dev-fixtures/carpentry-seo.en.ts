@@ -48,8 +48,9 @@ export const carpentrySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a carpentry business actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a carpentry business include?",
+      answer: "SEO for a carpentry business covers separate pages for site work and joinery, a page per piece of fitted furniture, the room and the timber as search terms, and the local pack with photographs of finished work. The minimum project size is stated on the page, and the business is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Separate pages for site work and joinery", text: "Contractors and homeowners search differently" },
         { _key: k("o"), iconName: "grid", title: "A page per piece of fitted furniture", text: "Wardrobes, kitchens, staircases, built-ins" },

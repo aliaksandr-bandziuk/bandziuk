@@ -48,8 +48,9 @@ export const conversionRateOptimizationServicesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje optymalizacja konwersji strony",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje optymalizacja konwersji strony?",
+      answer: "Optymalizacja konwersji strony obejmuje pomiar zapytań i sprzedaży w GA4, analizę ścieżki klienta, pierwszy ekran, który mówi, co sprzedajecie, formularze zgodne z RODO oraz szybkość i wersję mobilną. Audyt kosztuje od 1000 zł, stała optymalizacja ze zmianami w kodzie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "trending-up", title: "Pomiar, który liczy zapytania i sprzedaż", text: "Zdarzenia GA4: formularze, telefony, zamówienia" },
         { _key: k("o"), iconName: "search", title: "Analiza ścieżki klienta", text: "Gdzie odwiedzający wchodzą, wahają się i rezygnują" },

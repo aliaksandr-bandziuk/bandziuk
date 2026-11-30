@@ -34,8 +34,9 @@ export const constructionSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with construction company SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does construction company SEO include?",
+      answer: "Construction company SEO covers a Google Business Profile for every office, pages for each service and area, project pages search engines can read and reviews tied to finished jobs. Services, areas and reviews are marked up for Google and AI, and the monthly report counts enquiries; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile for every office", text: "Categories, service areas and project photos kept current" },
         { _key: k("o"), iconName: "layers", title: "Pages for each service and area", text: "Built around what clients type: the job plus the town" },

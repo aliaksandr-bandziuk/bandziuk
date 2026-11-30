@@ -59,8 +59,9 @@ export const bandWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla zespołu muzycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla zespołu muzycznego?",
+      answer: "Strona internetowa dla zespołu muzycznego potrzebuje koncertów z linkami do biletów, odtwarzaczy, które nie spowalniają strony, repertuaru i wolnych terminów dla par młodych i firm, EPK dla klubów i mediów oraz newslettera z zapytaniami o termin. Prosta strona kosztuje 3000–6000 zł, wersja z płytami, EPK, sklepem i sekcją weselną od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Koncerty z linkami do biletów", text: "Going., eBilet, Biletyna, archiwum samo się układa" },
         { _key: k("o"), iconName: "gauge", title: "Odtwarzacze, które nie spowalniają", text: "Spotify i YouTube ładują się po kliknięciu" },

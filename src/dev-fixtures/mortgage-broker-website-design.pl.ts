@@ -54,8 +54,9 @@ export const mortgageBrokerWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla pośrednika kredytowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla pośrednika kredytowego?",
+      answer: "Strona internetowa pośrednika kredytowego potrzebuje numeru wpisu do rejestru KNF na każdej podstronie, krótkiego formularza z terminem rozmowy, przekazywania dokumentów bezpiecznym kanałem, kalkulatora raty z założeniami i profilu każdego eksperta. Strona kosztuje 3000–6000 zł, wersja z profilami ekspertów, kalkulatorem, CRM i wersją językową od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Numer wpisu do rejestru KNF na każdej podstronie", text: "Jedna zmiana w panelu, poprawka wszędzie" },
         { _key: k("o"), iconName: "file-text", title: "Krótki formularz i termin rozmowy w kalendarzu", text: "Bez numeru PESEL i danych o dochodach" },

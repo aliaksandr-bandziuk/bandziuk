@@ -52,8 +52,9 @@ export const seoForDermatologistsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony gabinetu dermatologicznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony gabinetu dermatologicznego?",
+      answer: "Pozycjonowanie strony gabinetu dermatologicznego obejmuje podstronę dla każdej choroby skóry, badanie znamion i wideodermatoskopię, NFZ i wizyty prywatne osobno oraz te same dane w Google i ZnanyLekarz. Treści informują bez obietnic, a fakty o lekarzach są zapisane dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej choroby skóry", text: "Trądzik, AZS, łuszczyca, trądzik różowaty, łysienie" },
         { _key: k("o"), iconName: "search", title: "Badanie znamion i wideodermatoskopia", text: "Jak wygląda badanie, kto je wykonuje, co dalej" },

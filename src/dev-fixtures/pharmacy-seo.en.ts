@@ -61,8 +61,9 @@ export const pharmacySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a pharmacy actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a pharmacy include?",
+      answer: "SEO for a pharmacy starts with checking what your market's advertising rules allow. It then covers location and opening hours, night and duty hours, the technical state of the site and being named by AI assistants, with a written note of what was left out and which rule excluded it.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "First, what your market permits", text: "Checked before anything is written" },
         { _key: k("o"), iconName: "map-pin", title: "Location and opening hours, done properly", text: "The part that is allowed almost everywhere" },

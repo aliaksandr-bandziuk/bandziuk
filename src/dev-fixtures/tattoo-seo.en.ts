@@ -46,8 +46,9 @@ export const tattooSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a tattoo studio actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a tattoo studio include?",
+      answer: "SEO for a tattoo studio covers a page for every artist with their styles and waiting time, a page per style you want more of, cover-ups and reworks as their own page and the local pack with your Google profile. Minimum charge and hourly rate are on the page, and the studio is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "users", title: "A page for every artist in the studio", text: "Their styles, their work, their waiting time" },
         { _key: k("o"), iconName: "pen-tool", title: "A page per style you want more of", text: "Fine line, blackwork, realism, lettering" },

@@ -66,8 +66,9 @@ export const propertyDeveloperWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co obejmuje",
-      title: "Co obejmuje tworzenie strony dla dewelopera",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla dewelopera?",
+      answer: "Strona internetowa dewelopera potrzebuje podstrony na każdą inwestycję z terminem odbioru i cenami, szachownicy dla każdego budynku, w której sprzedane mieszkania zostają oznaczone, postępu budowy z datami i zapytań kierowanych do CRM według inwestycji. Do tego wersje w językach kupujących oraz mieszkania i ceny zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona na każdą inwestycję", text: "Lokalizacja, termin odbioru, typy mieszkań, ceny albo widełki" },
         { _key: k("o"), iconName: "grid", title: "Szachownica dla każdego budynku", text: "Sprzedane mieszkania oznaczone, a nie cicho usunięte" },

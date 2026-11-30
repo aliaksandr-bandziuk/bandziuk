@@ -52,8 +52,9 @@ export const seniorLivingWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with senior living website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a senior living website have?",
+      answer: "A senior living website needs one page per level of care, photos, floor plans and a video walk-through of real rooms, starting prices with what they include, tour booking from every page and large type built to WCAG. A simple site costs 700–1,400 €, one with care levels, pricing, staff, tours and CRM-ready forms from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "One page per level of care", text: "Independent, assisted, memory care, respite" },
         { _key: k("o"), iconName: "image", title: "Real rooms and real days", text: "Photos, floor plans and a video walk-through" },

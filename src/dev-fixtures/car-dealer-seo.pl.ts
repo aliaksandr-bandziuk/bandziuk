@@ -55,8 +55,9 @@ export const carDealerSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony salonu samochodowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony salonu samochodowego?",
+      answer: "Pozycjonowanie strony salonu samochodowego obejmuje podstrony aut widoczne w Google, podstrony marek i modeli z miastem, artykuły o autach z Niemiec i wizytówkę Google każdego placu. Fakty o placu są zapisane tak, żeby polecał go ChatGPT, a raport liczy zapytania i oględziny; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Podstrony aut widoczne w Google", text: "Stały adres, tytuł z marką i modelem, świeża mapa strony" },
         { _key: k("o"), iconName: "layers", title: "Podstrony marek i modeli z miastem", text: "Z tego, co masz na placu; filtry poza indeksem" },

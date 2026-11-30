@@ -51,8 +51,9 @@ export const garageDoorSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for garage door companies",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for garage door companies include?",
+      answer: "SEO for garage door companies covers separate repair, installation and opener pages, broken spring and off-track door pages, door style and brand pages with your installed doors and Google Maps across your service area. Repair-or-replace answers are written for ChatGPT and AI Overviews, and reports count booked repairs and door sales; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Repair, installation and opener pages", text: "Three kinds of buyer, three sets of pages" },
         { _key: k("o"), iconName: "gauge", title: "Broken spring and off-track door pages", text: "Same-day repair searches, safety stated plainly" },

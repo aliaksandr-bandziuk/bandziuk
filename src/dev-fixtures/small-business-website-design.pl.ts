@@ -51,8 +51,9 @@ export const smallBusinessWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla małej firmy",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla małej firmy?",
+      answer: "Strona internetowa małej firmy potrzebuje podstrony dla każdej usługi z ceną, telefonu, WhatsApp i dojazdu na każdej podstronie, formularza i cookies zgodnych z RODO, danych spójnych z wizytówką Google i treści, które edytujecie sami. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miejscowościami, formularzami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej usługi", text: "Co obejmuje, ile kosztuje, zdjęcia z Waszej pracy" },
         { _key: k("o"), iconName: "phone", title: "Telefon, WhatsApp i dojazd na każdej podstronie", text: "Jednym dotknięciem, bez szukania danych w stopce" },

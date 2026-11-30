@@ -52,8 +52,9 @@ export const garageDoorSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajecie",
-      title: "Co obejmuje pozycjonowanie strony firmy bram garażowych",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy bram garażowych?",
+      answer: "Pozycjonowanie strony firmy bram garażowych obejmuje podstronę dla każdego rodzaju bramy, automatykę i napędy, serwis i naprawy jako osobną ścieżkę, realizacje z opisem oraz wizytówkę Google dla obszaru montażu. Odpowiedzi o bramach są zapisane tak, żeby cytował je ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego rodzaju bramy", text: "Segmentowe, uchylne, roletowe, przesuwne, skrzydłowe" },
         { _key: k("o"), iconName: "plug", title: "Automatyka i napędy w wyszukiwarce", text: "Napędy, piloty, sterowanie z telefonu, modernizacje" },

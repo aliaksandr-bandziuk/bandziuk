@@ -41,8 +41,9 @@ export const aiSeoConsultantEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get from an AI SEO consultant",
+      eyebrow: "Scope of work",
+      title: "Which tasks does an AI SEO consultant take on?",
+      answer: "An AI SEO consultant works as one person from audit to result: fixes go into the code, your visibility in AI answers is measured on a fixed set of buyer questions before any work, and reports are in enquiries. The work runs in English, Polish and Russian on methods from my own study of 141 AI answers; an audit costs from 250 €, monthly work from 800 €.",
       items: [
         { _key: k("o"), iconName: "users", title: "One person from audit to result", text: "No account manager, no handover between teams" },
         { _key: k("o"), iconName: "code", title: "Fixes made in the code", text: "Not a PDF of recommendations left for someone else" },

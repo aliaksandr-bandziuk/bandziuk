@@ -56,8 +56,9 @@ export const pozycjonowanieStronKatowicePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Katowicach",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Katowicach?",
+      answer: "Pozycjonowanie stron w Katowicach obejmuje audyt z planem na pierwsze miesiące, podstrony usług dla Katowic i metropolii, wizytówkę Google w mieście z wieloma centrami i poprawki w kodzie robione przez tę samą osobę. Do tego widoczność w ChatGPT i raport w zapytaniach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt SEO z planem na pierwsze miesiące", text: "Co blokuje stronę i które frazy z Katowic da się podnieść najszybciej" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług dla Katowic i metropolii", text: "Tylko tam, gdzie macie klientów i coś konkretnego do napisania" },

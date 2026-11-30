@@ -35,8 +35,9 @@ export const aiSeoConsultantPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co otrzymujecie",
-      title: "Co daje współpraca z ekspertem AI SEO",
+      eyebrow: "Zakres prac",
+      title: "Jakie zadania przejmuje ekspert AI SEO?",
+      answer: "Ekspert AI SEO prowadzi pracę sam od audytu do wyniku: poprawki wprowadza w kodzie, punkt wyjścia w odpowiedziach AI mierzy na stałym zestawie pytań klientów przed pracą, a raportuje w zapytaniach od klientów. Pracuje po polsku, angielsku i rosyjsku, na metodach z własnego badania 141 odpowiedzi AI; audyt kosztuje od 1000 zł, stała praca od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "users", title: "Jedna osoba od audytu do wyniku", text: "Bez opiekuna klienta i przekazywania między zespołami" },
         { _key: k("o"), iconName: "code", title: "Poprawki wprowadzane w kodzie", text: "A nie PDF z zaleceniami dla kogoś innego" },

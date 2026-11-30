@@ -54,8 +54,9 @@ export const nailSalonSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a nail salon actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a nail salon include?",
+      answer: "SEO for a nail salon keeps technique terms reviewed as the vocabulary changes, puts hours and «open now» first, explains hygiene and tools and builds rebooking around the two-to-four week infill cycle. Work is shown with the technique named, and the salon is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "refresh-cw", title: "Technique terms reviewed, not written once", text: "The vocabulary changes every season" },
         { _key: k("o"), iconName: "map-pin", title: "Hours and «open now» above all", text: "This trade lives on walk-ins" },

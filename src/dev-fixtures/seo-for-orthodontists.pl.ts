@@ -48,8 +48,9 @@ export const seoForOrthodontistsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony gabinetu ortodontycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony gabinetu ortodontycznego?",
+      answer: "Pozycjonowanie strony gabinetu ortodontycznego obejmuje frazy według wieku pacjenta i rodzaju aparatu, podstrony dla rodziców i dorosłych, rzeczowy opis kosztów z ratami i NFZ oraz wizytówkę i ZnanyLekarz dla każdej placówki. Treści informują bez promocji, a fakty są opisane dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy według wieku pacjenta i rodzaju aparatu", text: "Dziecko, nastolatek, dorosły — z danymi wyszukiwań" },
         { _key: k("o"), iconName: "layers", title: "Podstrony dla rodziców i dla dorosłych", text: "Aparaty ruchome i stałe, nakładki, retencja" },

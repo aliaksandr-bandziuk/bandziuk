@@ -52,8 +52,9 @@ export const seoForInteriorDesignersEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for interior designers",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for interior designers include?",
+      answer: "SEO for interior designers covers the searches clients make before hiring, a Google Business Profile with area pages, project pages that rank and Houzz, Pinterest and press features pointing to your pages. Projects and facts are written for ChatGPT, and reports show which page brought each inquiry; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "The searches clients make before hiring", text: "City, room, style, service model and your name" },
         { _key: k("o"), iconName: "map-pin", title: "Google Business Profile and area pages", text: "Studio address or service area, set up right" },

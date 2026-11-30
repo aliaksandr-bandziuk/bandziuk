@@ -61,8 +61,9 @@ export const seoForRealtorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for real estate agents",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for real estate agents include?",
+      answer: "SEO for real estate agents puts your name at the top of Google, adds neighborhood pages written from your sales, monthly hyperlocal market reports and wording within Fair Housing and brokerage rules. Facts and reviews are written for ChatGPT, and every lead lands in your CRM with its source page; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Your name at the top of Google", text: "Bio page, profiles and brokerage roster that agree" },
         { _key: k("o"), iconName: "map-pin", title: "Neighborhood and community pages", text: "Written from your sales, with your photos and video" },

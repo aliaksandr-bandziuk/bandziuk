@@ -37,8 +37,9 @@ export const llmSeoServicesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with LLM SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do LLM SEO services include?",
+      answer: "LLM SEO services start with a baseline on the same buyer questions in ChatGPT, Perplexity, Gemini and Claude, then map the sources each model reads, write facts that survive summarising and make your company one unambiguous entity. Crawlers are set per vendor and results are measured monthly per model; an audit costs from 250 €, monthly work across all major models from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "A baseline in each model", text: "The same buyer questions in ChatGPT, Perplexity, Gemini, Claude" },
         { _key: k("o"), iconName: "layers", title: "Sources mapped per model", text: "Each assistant reads a different part of the web" },

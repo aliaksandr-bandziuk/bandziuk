@@ -40,8 +40,9 @@ export const seoForContractorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for contractors",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for contractors include?",
+      answer: "SEO services for contractors cover search data for your jobs and towns, a page for each job and area, Google Maps with your business profile and a review routine tied to finished jobs. Facts are written for ChatGPT and AI Overviews, and reports count calls and estimate requests; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for your jobs and towns", text: "What homeowners actually type, before any page is written" },
         { _key: k("o"), iconName: "layers", title: "A page for each job and each area", text: "Remodels, roofs, basements — with the towns you cover" },

@@ -47,8 +47,9 @@ export const hairSalonWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla salonu fryzjerskiego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla salonu fryzjerskiego?",
+      answer: "Strona internetowa salonu fryzjerskiego potrzebuje cennika według długości włosów, podstron fryzjerów z metamorfozami, rezerwacji przez Booksy lub inny system, godzin i dojazdu dla barbershopu bez zapisów oraz szkoleń online. Prosta strona kosztuje 3000–6000 zł, wersja z fryzjerami, galerią, cennikiem, rezerwacją i szkoleniami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Cennik według długości włosów", text: "Krótkie, średnie, długie i poziom fryzjera" },
         { _key: k("o"), iconName: "image", title: "Fryzjerzy i ich metamorfozy", text: "Galeria według usługi i według osoby" },

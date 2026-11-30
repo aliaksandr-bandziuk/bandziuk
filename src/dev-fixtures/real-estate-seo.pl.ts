@@ -55,8 +55,9 @@ export const realEstateSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co obejmuje",
-      title: "Co obejmuje pozycjonowanie strony nieruchomości",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony nieruchomości?",
+      answer: "Pozycjonowanie strony nieruchomości obejmuje katalog, który wyszukiwarka przechodzi w całości, podstrony lokalizacji i dzielnic, podstrony pod typy nieruchomości oraz wersje językowe z hreflang. Do tego szybkość na podstronach ze zdjęciami i widoczność w ChatGPT, Perplexity i AI Overviews.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Katalog, który wyszukiwarka przechodzi w całości", text: "Filtry i paginacja przestają dzielić sygnały" },
         { _key: k("o"), iconName: "map-pin", title: "Podstrony lokalizacji i dzielnic", text: "Pytania, na które ogłoszenie nie odpowiada" },

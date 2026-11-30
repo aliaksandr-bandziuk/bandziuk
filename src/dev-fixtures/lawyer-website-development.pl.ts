@@ -53,8 +53,9 @@ export const lawyerWebsiteDevelopmentPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla kancelarii",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla kancelarii?",
+      answer: "Strona internetowa kancelarii potrzebuje podstrony dla każdej specjalizacji, sylwetek prawników i artykułów z autorem, formularza zgodnego z RODO i tajemnicą zawodową oraz wersji językowych dla cudzoziemców. Ładuje się poniżej 2,5 s, a kod i domena należą do kancelarii; prosta strona kosztuje 3000–6000 zł, wersja ze specjalizacjami, zespołem i artykułami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdej specjalizacji", text: "Rodzaje spraw, przebieg współpracy, pierwsze spotkanie" },
         { _key: k("o"), iconName: "file-text", title: "Sylwetki prawników i artykuły z autorem", text: "Tytuł zawodowy, izba, języki, data aktualizacji" },

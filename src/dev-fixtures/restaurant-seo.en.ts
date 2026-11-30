@@ -29,8 +29,9 @@ export const restaurantSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with restaurant SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does restaurant SEO include?",
+      answer: "Restaurant SEO covers a Google Business Profile run like a page, a menu search engines can read, pages for cuisine, area and occasion and reviews as a routine. Restaurant and menu markup makes hours, prices and cuisine readable by Google and AI, and the monthly report counts calls and bookings; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile run like a page", text: "Categories, hours, menu link, photos and posts kept current" },
         { _key: k("o"), iconName: "utensils", title: "A menu search engines can read", text: "Dishes as text, so a search for a dish can lead to you" },

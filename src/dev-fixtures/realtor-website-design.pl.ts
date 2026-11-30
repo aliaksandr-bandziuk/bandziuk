@@ -53,8 +53,9 @@ export const realtorWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla agenta nieruchomości",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla agenta nieruchomości?",
+      answer: "Strona internetowa agenta nieruchomości potrzebuje Twojej twarzy i nazwiska zamiast stocku, podstrony dla każdej dzielnicy, ofert z programu z wideo i spacerem 3D, strony dla sprzedających oraz wyceny mieszkania z telefonem i WhatsApp. Prosta strona kosztuje 3000–6000 zł, wersja z dzielnicami, importem ofert, wideo i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Twoja twarz i nazwisko zamiast stocku", text: "Sesja, krótki film, historia i specjalizacja" },
         { _key: k("o"), iconName: "map-pin", title: "Podstrona dla każdej dzielnicy i osiedla", text: "Twoje zdjęcia, komentarz do rynku z datą" },

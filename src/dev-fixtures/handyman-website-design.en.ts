@@ -53,8 +53,9 @@ export const handymanWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with handyman website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a handyman website have?",
+      answer: "A handyman website needs a list of small jobs with “from” prices, photo uploads in every request, trust for a visit inside the home, the service area written out with a ZIP check, and call and text buttons on every screen. A simple site costs 700–1,400 €, one with job pages, photo requests, service areas and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "A list of small jobs with “from” prices", text: "Shelves, faucets, doors, drywall patches, assembly" },
         { _key: k("o"), iconName: "image", title: "Photo uploads in every request", text: "You see the job before you quote or drive out" },

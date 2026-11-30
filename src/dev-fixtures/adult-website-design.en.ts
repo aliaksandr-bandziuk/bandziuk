@@ -55,8 +55,9 @@ export const adultWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with adult website development",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an adult website have?",
+      answer: "An adult website needs an age gate that fits your markets, payments through a high-risk processor such as CCBill, Segpay or Epoch, fast video on adult-friendly hosting, SFW landing pages you can share on social networks, and terms, privacy, consent and removal-request pages. A simple creator or agency site costs 700–1,400 €, a site with payments, a members area, video and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "An age gate that fits your markets", text: "From a click screen to a verification provider" },
         { _key: k("o"), iconName: "plug", title: "Payments through high-risk processors", text: "CCBill, Segpay, Epoch or the one you have" },

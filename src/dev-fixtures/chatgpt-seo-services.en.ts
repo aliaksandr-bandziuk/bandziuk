@@ -39,10 +39,11 @@ export const chatgptSeoServicesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with ChatGPT SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do ChatGPT SEO services include?",
+      answer: "ChatGPT SEO services start by recording what ChatGPT says about you on your buyers' questions, then trace the sources it uses in your market, build mentions where it looks and write facts it can quote. OpenAI crawlers are set up correctly and results are measured monthly; an audit costs from 250 €, monthly work with monitoring from 800 €.",
       items: [
-        { _key: k("o"), iconName: "search", title: "What ChatGPT says about you now", text: "Your buyers’ questions, run before any work" },
+        { _key: k("o"), iconName: "search", title: "Which answers does ChatGPT give about you now?", text: "Your buyers’ questions, run before any work" },
         { _key: k("o"), iconName: "link", title: "The sources ChatGPT uses in your market", text: "Where its names come from, traced answer by answer" },
         { _key: k("o"), iconName: "message-circle", title: "Mentions where ChatGPT looks", text: "Listings, reviews and articles that name you" },
         { _key: k("o"), iconName: "file-text", title: "Facts ChatGPT can quote", text: "What you do, for whom and where, in plain sentences" },

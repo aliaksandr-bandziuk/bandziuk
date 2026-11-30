@@ -50,8 +50,9 @@ export const financialAdvisorWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla doradcy finansowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla doradcy finansowego?",
+      answer: "Strona internetowa doradcy finansowego potrzebuje uprawnień i wpisów do rejestrów na widoku, informacji, z kim współpracujesz i jak zarabiasz, podstron dla grup klientów, prawdziwych zdjęć zamiast stocku oraz kalendarza spotkań z formularzem zgodnym z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z grupami klientów, zespołem i kalendarzem od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Uprawnienia i rejestry na widoku", text: "Wpisy KNF, certyfikaty EFPA, link do weryfikacji" },
         { _key: k("o"), iconName: "file-text", title: "Z kim współpracujesz i jak zarabiasz", text: "Banki, towarzystwa, prowizja albo honorarium" },

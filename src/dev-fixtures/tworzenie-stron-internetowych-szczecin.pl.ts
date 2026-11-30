@@ -49,8 +49,9 @@ export const tworzenieStronInternetowychSzczecinPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Szczecinie",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Szczecinie?",
+      answer: "Strona internetowa firmy w Szczecinie potrzebuje osobnej podstrony każdej usługi, wersji niemieckiej i angielskiej, telefonu, WhatsApp i mapy dojazdu bez przewijania, formularza i cookies zgodnych z RODO oraz panelu do samodzielnych zmian. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, językami, formularzami i SEO lokalnym od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Osobna podstrona każdej usługi", text: "Zakres, ceny lub widełki, zdjęcia z Waszych zleceń" },
         { _key: k("o"), iconName: "message-circle", title: "Wersja niemiecka i angielska", text: "Dla klientów zza granicy i kontrahentów portowych" },

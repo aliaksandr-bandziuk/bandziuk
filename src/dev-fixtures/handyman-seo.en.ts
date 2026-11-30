@@ -48,8 +48,9 @@ export const handymanSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a handyman business actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a handyman business include?",
+      answer: "SEO for a handyman business covers a page per job worth travelling for, a service radius you state, a published call-out minimum and hourly rate, and a note of what you are not licensed to do. Landlords and letting agents get their own page, and services, prices and area are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "list-checks", title: "A page per job worth travelling for", text: "Not one page offering everything" },
         { _key: k("o"), iconName: "sparkles", title: "Named in ChatGPT and AI answers", text: "Services, prices and area an assistant can quote" },

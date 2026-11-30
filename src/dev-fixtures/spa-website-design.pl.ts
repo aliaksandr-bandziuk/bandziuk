@@ -45,8 +45,9 @@ export const spaWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla spa",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla spa?",
+      answer: "Strona internetowa spa potrzebuje menu zabiegów z czasem i ceną, voucherów kupowanych online, pakietów i rytuałów dla dwojga, rezerwacji z Twojego systemu i spokojnego projektu, który szybko się ładuje. Prosta strona kosztuje 3000–6000 zł, wersja z pakietami, voucherami, rezerwacją i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "Menu zabiegów z czasem i ceną", text: "Krótki opis, dla kogo, przycisk rezerwacji" },
         { _key: k("o"), iconName: "shield-check", title: "Vouchery kupowane online", text: "BLIK lub karta, unikalny kod na e-mail" },

@@ -56,8 +56,9 @@ export const saasWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajecie",
-      title: "Co dostajecie ze stroną internetową dla firmy SaaS",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla firmy SaaS?",
+      answer: "Strona internetowa firmy SaaS potrzebuje podstron funkcji i zastosowań, katalogu integracji z danych, dwóch ścieżek, okresu próbnego i prezentacji, strony bezpieczeństwa i RODO oraz wersji PL, EN i DE z osobnymi adresami. Prosta strona kosztuje 3000–6000 zł, wersja z funkcjami, integracjami, bezpieczeństwem, językami i CMS od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony funkcji i zastosowań", text: "Szablon dla funkcji, roli i branży" },
         { _key: k("o"), iconName: "plug", title: "Katalog integracji z danych", text: "Jeden rekord w CMS to jedna podstrona" },

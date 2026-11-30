@@ -50,8 +50,9 @@ export const seoForChiropractorsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony gabinetu fizjoterapii",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony gabinetu fizjoterapii?",
+      answer: "Pozycjonowanie strony gabinetu fizjoterapii obejmuje wizytówkę Google, która trafia do Map, podstronę dla każdego problemu, NFZ i wizyty prywatne opisane osobno oraz informację zamiast reklamy. Do tego widoczność w ChatGPT i raport w rezerwacjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google, która trafia do Map", text: "Kategoria, usługi, godziny, zdjęcia gabinetu" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego problemu", text: "Kręgosłup, rwa kulszowa, urazy, rehabilitacja po operacji" },

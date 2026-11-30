@@ -60,8 +60,9 @@ export const seoForRecruitmentAgenciesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony agencji pracy",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony agencji pracy?",
+      answer: "Pozycjonowanie strony agencji pracy obejmuje podstrony dla firm szukających pracowników, oferty w Google for Jobs, porządek z ogłoszeniami po terminie i numer KRAZ z zasadami dla kandydatów na stronie. Do tego widoczność w odpowiedziach AI i raport, który liczy firmy i kandydatów osobno; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "users", title: "Podstrony dla firm szukających pracowników", text: "Branża i region, pisane dla kierownika i działu HR" },
         { _key: k("o"), iconName: "code", title: "Oferty pracy w Google for Jobs", text: "Dane JobPosting: stawka, miejsce, rodzaj umowy, termin" },

@@ -50,8 +50,9 @@ export const artistSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for an artist's website actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for an artist's website include?",
+      answer: "SEO for an artist's website gives every work for sale its own page, uses the words collectors search with, brings your own name back above marketplace profiles and adds series, commission and print pages. It also makes you easy for AI assistants to name when someone looks for an artist to buy from directly.",
       items: [
         { _key: k("o"), iconName: "image", title: "A page for every work that is for sale", text: "Medium, size, year, series, price, availability" },
         { _key: k("o"), iconName: "search", title: "The words collectors describe art with", text: "Subject, medium, size, colour, room" },

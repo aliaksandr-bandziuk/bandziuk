@@ -51,8 +51,9 @@ export const wineryWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with winery website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a winery website have?",
+      answer: "A winery website needs tasting reservations from your system, wine club tiers side by side, a shop and age check that follow shipping rules, events and wedding venue pages and a photography-led design that is fast on rural connections. A simple site costs 700–1,400 €, one with experiences, reservations, club, shop, events and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "plug", title: "Tasting reservations from your system", text: "Tock, Resy, Commerce7 or a group request form" },
         { _key: k("o"), iconName: "layers", title: "Wine club tiers side by side", text: "Join, log in, skip a shipment, pick wines" },

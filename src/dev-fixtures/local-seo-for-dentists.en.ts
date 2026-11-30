@@ -45,8 +45,9 @@ export const localSeoForDentistsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with local SEO for dentists",
+      eyebrow: "Scope of work",
+      title: "Which services does local SEO for dentists include?",
+      answer: "Local SEO for dentists covers a Google profile set up for a dental office, a patient review routine without incentives, review replies that protect patient privacy, matching listings on Healthgrades, ZocDoc, Yelp and insurer directories, and one profile and page per office. The practice is described so ChatGPT and AI Overviews can check it; an audit costs from 250 €, monthly local SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google profile set up for a dental office", text: "Dentist category, specialties, treatments, emergency hours" },
         { _key: k("o"), iconName: "message-circle", title: "A patient review routine without incentives", text: "A link after the visit, no rewards, no pressure" },

@@ -51,8 +51,9 @@ export const daycareSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a daycare or nursery actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a daycare or nursery include?",
+      answer: "SEO for a daycare or nursery covers a page per age group you need to fill, availability stated and kept current, a waiting list that collects names a year ahead and the local pack for the parents' walking radius. Register entry and inspection record are easy to find, and the nursery is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "users", title: "A page per age group you need to fill", text: "Infants, toddlers, preschool" },
         { _key: k("o"), iconName: "list-checks", title: "Availability stated and kept current", text: "Places free, places full, from when" },

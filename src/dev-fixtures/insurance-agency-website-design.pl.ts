@@ -50,8 +50,9 @@ export const insuranceAgencyWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla agenta ubezpieczeniowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla agenta ubezpieczeniowego?",
+      answer: "Strona internetowa agenta ubezpieczeniowego potrzebuje podstrony dla każdego ubezpieczenia, formularza wyceny bez zbędnych danych, zgłoszenia szkody jednym dotknięciem, stałego miejsca na informacje o pośredniku i wersji dla klientów z zagranicy. Prosta strona kosztuje 3000–6000 zł, multiagencja z biurami, wycenami, szkodami i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego ubezpieczenia", text: "OC/AC, mieszkanie, życie, podróż, firma" },
         { _key: k("o"), iconName: "file-text", title: "Formularz wyceny bez zbędnych danych", text: "Zgodny z RODO, bez PESEL-u w e-mailu" },

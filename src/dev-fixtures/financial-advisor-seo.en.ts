@@ -54,8 +54,9 @@ export const financialAdvisorSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with financial advisor SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does financial advisor SEO include?",
+      answer: "Financial advisor SEO covers a page for each client niche and service, content ready for compliance review, advisor bios that show credentials and fee model and local search for each office. Firm facts are written for ChatGPT and AI Overviews, and reports count booked intro calls; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each client niche and service", text: "Physicians, business owners, retirees, expats" },
         { _key: k("o"), iconName: "shield-check", title: "Content ready for compliance review", text: "Claims marked, sources linked, no promised returns" },

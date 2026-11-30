@@ -54,8 +54,9 @@ export const photographerSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a photographer actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a photographer include?",
+      answer: "SEO for a photographer covers a page per genre you want more of, venue and location pages where you have shot, galleries that keep full quality without slowing the site and packages with a starting price on the page. Pages are published ahead of the booking season, and you are made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "camera", title: "A page per genre you want more of", text: "Weddings, newborn, brand, product, events" },
         { _key: k("o"), iconName: "map-pin", title: "Venue and location pages", text: "The places you have actually shot at" },

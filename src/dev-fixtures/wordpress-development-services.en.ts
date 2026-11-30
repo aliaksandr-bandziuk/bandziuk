@@ -62,8 +62,9 @@ export const wordpressDevelopmentServicesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What my WordPress development services include",
+      eyebrow: "Scope of work",
+      title: "Which tasks do WordPress development services include?",
+      answer: "WordPress development services cover a theme written for your site, only the plugins it needs with custom features in one small plugin, good Core Web Vitals from the start, safe updates and an admin with custom blocks your team cannot break. A custom WordPress website costs 700–1,400 €, one with a custom theme, plugin features, integrations and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "code", title: "A theme written for your site", text: "Or a light block theme, never a 40-demo bundle" },
         { _key: k("o"), iconName: "plug", title: "Only the plugins the site needs", text: "Custom features go into one small plugin" },

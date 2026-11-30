@@ -51,8 +51,9 @@ export const locksmithSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with locksmith SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do locksmith SEO services include?",
+      answer: "Locksmith SEO services cover a Google Business Profile that holds up to verification, fake locksmith listings reported, a page for each lockout and key job and a site built around the call button. License, area and price logic are written for ChatGPT, and calls are tracked by source; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile that holds up", text: "Real address or service area, clean name, verification ready" },
         { _key: k("o"), iconName: "shield-check", title: "Fake locksmith listings reported", text: "Spam near you documented and sent to Google" },

@@ -43,8 +43,9 @@ export const autoRepairSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What SEO for an auto repair shop includes",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for an auto repair shop include?",
+      answer: "SEO for an auto repair shop covers a page for every repair, a Google Business Profile with real bay photos, price ranges instead of «call us», and keywords by repair and make based on real search volumes. It also covers visibility in ChatGPT, Perplexity and AI Overviews, and reports count calls and bookings, not positions alone.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for every repair", text: "Clutch, transmission, diagnostics, suspension, bodywork" },
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile that works", text: "Category, services, real bay photos, hours, phone" },

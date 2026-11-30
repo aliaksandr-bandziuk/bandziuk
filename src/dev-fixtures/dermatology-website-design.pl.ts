@@ -58,8 +58,9 @@ export const dermatologyWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajecie",
-      title: "Co obejmuje strona internetowa dla gabinetu dermatologicznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla gabinetu dermatologicznego?",
+      answer: "Strona internetowa gabinetu dermatologicznego potrzebuje dwóch ścieżek od pierwszego ekranu, leczenia i estetyki, podstron chorób z lekarzem sprawdzającym, zapisu według rodzaju wizyty, dokładnych tytułów osób przyjmujących i zdjęć klinicznych za zgodą. Prosta strona kosztuje 3000–6000 zł, wersja z leczeniem i estetyką, zapisami, zespołem i metamorfozami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Dwie ścieżki od pierwszego ekranu", text: "Choroby skóry i znamiona osobno, estetyka osobno" },
         { _key: k("o"), iconName: "file-text", title: "Podstrony chorób z lekarzem sprawdzającym", text: "Bez nazwiska i daty weryfikacji nie wyjdą do sieci" },

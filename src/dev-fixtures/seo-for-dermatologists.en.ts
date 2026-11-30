@@ -50,8 +50,9 @@ export const seoForDermatologistsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for dermatologists",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for dermatologists include?",
+      answer: "SEO for dermatologists covers a page for each condition you treat, skin cancer screening pages that inform without fear or promises, local SEO for every location and insurance and self-pay stated clearly. Teledermatology pages stay HIPAA-safe, and reviewed answers are written for ChatGPT; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each condition you treat", text: "Acne, eczema, psoriasis, rosacea, hair loss" },
         { _key: k("o"), iconName: "shield-check", title: "Skin cancer screening pages that inform", text: "Skin checks, biopsy, Mohs — no fear, no promises" },

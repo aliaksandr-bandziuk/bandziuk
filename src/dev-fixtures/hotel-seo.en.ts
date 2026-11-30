@@ -52,8 +52,9 @@ export const hotelSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with hotel SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do hotel SEO services include?",
+      answer: "Hotel SEO services cover search data for your destination and guests, room, location and event pages, Google Business Profile and Google Hotels, and language versions linked with hreflang. Location, amenities and policies are written for ChatGPT and AI Overviews, and reports count direct bookings; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for your destination and guests", text: "Area, room type and occasion searches with real volumes" },
         { _key: k("o"), iconName: "layers", title: "Room, location and event pages", text: "Suites, the neighborhood, weddings and meetings" },

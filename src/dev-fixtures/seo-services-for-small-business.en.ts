@@ -55,8 +55,9 @@ export const seoServicesForSmallBusinessEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for small business",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for small business include?",
+      answer: "SEO services for small business cover an audit with fixes ranked by impact, a page for each service you sell, technical fixes done in the code by the same person and a Google listing that matches the site. Business facts are written for ChatGPT, and reports count calls and requests; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "An audit with fixes ranked by impact", text: "What blocks the site, written so anyone can act on it" },
         { _key: k("o"), iconName: "layers", title: "A page for each service you sell", text: "Built around what customers type, not internal names" },

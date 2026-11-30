@@ -48,8 +48,9 @@ export const restorationSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for restoration companies",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for restoration companies include?",
+      answer: "SEO for restoration companies covers emergency pages that get the call, separate water, fire and mold pages, insurance and certification pages and Google Maps for a 24/7 service area. Drying times and claim steps are written for ChatGPT and AI Overviews, and reports compare jobs from search with bought leads; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "phone", title: "Emergency pages that get the call", text: "Fast on a phone, number as a button, hours stated" },
         { _key: k("o"), iconName: "layers", title: "Separate water, fire and mold pages", text: "Burst pipes, sewage, smoke odor, remediation" },

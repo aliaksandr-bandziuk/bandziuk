@@ -46,8 +46,9 @@ export const veterinarySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with veterinary SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do veterinary SEO services include?",
+      answer: "Veterinary SEO services cover what pet owners search in your area, emergency and after-hours pages, routine care and species pages and Google Maps for your clinic with real hours. Facts about your vets are written for ChatGPT and AI Overviews, and reports count calls and online appointments; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "What pet owners search in your area", text: "Emergency, care and species searches, with volumes" },
         { _key: k("o"), iconName: "phone", title: "Emergency and after-hours pages", text: "Open now, what to do on the way, the number to call" },

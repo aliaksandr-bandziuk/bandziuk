@@ -46,8 +46,9 @@ export const limassolWebsiteDevelopmentEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I do",
-      title: "What I build for companies in Limassol",
+      eyebrow: "Scope of work",
+      title: "Which website projects can a company in Limassol order?",
+      answer: "A company in Limassol can order a website built from scratch with service pages, forms and languages, a site that passes a buyer's check with people, office address and credentials, separate English and Russian versions, a redesign that keeps URLs and rankings, or custom development such as catalogues and portals. Services, prices and area are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "layout", title: "Company website from scratch", text: "Structure, service pages, forms, languages" },
         { _key: k("o"), iconName: "users", title: "A site that survives a check", text: "People, office address, work, credentials" },

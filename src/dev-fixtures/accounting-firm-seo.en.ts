@@ -60,8 +60,9 @@ export const accountingFirmSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for an accounting firm actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for an accounting firm include?",
+      answer: "SEO for an accounting firm covers a page for each client type, local search for one or several offices, pricing stated as a fixed fee or a range, and credentials such as licences and who signs the return. Seasonal content is published months before the busy season, and the firm is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "users", title: "A page per client type", text: "Ecommerce sellers, contractors, clinics, startups" },
         { _key: k("o"), iconName: "map-pin", title: "Local search for one or several offices", text: "Google profile, service areas, reviews" },

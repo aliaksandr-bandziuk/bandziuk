@@ -51,8 +51,9 @@ export const seoForPlasticSurgeonsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony chirurga plastycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony chirurga plastycznego?",
+      answer: "Pozycjonowanie strony chirurga plastycznego obejmuje osobną podstronę dla każdej operacji, kwalifikacje chirurga zapisane rzetelnie, cennik operacji i raty tekstem oraz te same dane w Google i ZnanyLekarz. Do tego podstrony dla pacjentów z zagranicy i fakty o klinice dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Osobna podstrona dla każdej operacji", text: "Nos, piersi, brzuch, powieki, lifting — według danych wyszukiwań" },
         { _key: k("o"), iconName: "shield-check", title: "Kwalifikacje chirurga zapisane rzetelnie", text: "Specjalizacja, numer PWZ, towarzystwa naukowe" },

@@ -54,8 +54,9 @@ export const pozycjonowanieStronKrakowPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Krakowie",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Krakowie?",
+      answer: "Pozycjonowanie stron w Krakowie obejmuje audyt na tle krakowskiej konkurencji, podstrony usług i dzielnic, wersje językowe pod wyszukiwania z zagranicy i wizytówkę Google, która odróżnia Was od sąsiadów w centrum. Do tego fakty dla ChatGPT, także po angielsku, i raport w rezerwacjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt SEO na tle krakowskiej konkurencji", text: "Które frazy są realne do zdobycia, a które zajęte na lata" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i dzielnic", text: "Nowa Huta, Podgórze, Krowodrza — tam, gdzie macie klientów" },

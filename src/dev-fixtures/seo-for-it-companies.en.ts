@@ -55,8 +55,9 @@ export const seoForItCompaniesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for IT services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO for IT services include?",
+      answer: "SEO for IT services covers service, technology and industry pages, case studies that rank, location pages for managed IT in the cities you cover and technical SEO for JavaScript sites. Your site, Clutch and G2 tell one consistent story for AI vendor shortlists, and reports count sales-qualified leads; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Service, technology and industry pages", text: "“Azure migration”, “IT support for law firms”" },
         { _key: k("o"), iconName: "file-text", title: "Case studies that rank", text: "Problem, architecture, stack, approved outcomes" },

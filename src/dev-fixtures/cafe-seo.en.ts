@@ -52,8 +52,9 @@ export const cafeSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with cafe SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does cafe SEO include?",
+      answer: "Cafe SEO covers the map pack within walking distance, pages for brunch, laptops, vegan options or dogs where that is true, coffee, bean and event pages, and reviews from your regulars. Wi-Fi, hours and menu facts are written for ChatGPT and AI Overviews, and reports count directions, calls and pickups; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Map pack within walking distance", text: "Pin, opening time, category and first photos" },
         { _key: k("o"), iconName: "layers", title: "Pages for brunch, laptops, vegan, dogs", text: "Only for what is true at your cafe" },

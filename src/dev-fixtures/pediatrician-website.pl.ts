@@ -53,8 +53,9 @@ export const pediatricianWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co buduję",
-      title: "Co obejmuje strona internetowa dla pediatry",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla pediatry?",
+      answer: "Strona internetowa pediatry potrzebuje pierwszego ekranu dla rodzica z godzinami i telefonem, podziału według wieku dziecka, sekcji o szczepieniach z Waszym stanowiskiem, opisu bilansów i opieki rocznej oraz zasad publikacji zdjęć dzieci. Rodzaje wizyt i ceny są zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "phone", title: "Pierwszy ekran dla rodzica", text: "Godziny dziś, telefon, co robić teraz" },
         { _key: k("o"), iconName: "users", title: "Podział według wieku dziecka", text: "Noworodek, niemowlę, przedszkolak, nastolatek" },

@@ -52,8 +52,9 @@ export const medSpaWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową dla kliniki medycyny estetycznej",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla kliniki medycyny estetycznej?",
+      answer: "Strona internetowa kliniki medycyny estetycznej potrzebuje menu zabiegów wygodnego na telefonie, rezerwacji z Waszego systemu, cennika z karnetami i bonami tekstem, galerii metamorfoz za zgodą i formularzy zgodnych z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z zabiegami, lekarzami, metamorfozami i rezerwacją od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Menu zabiegów wygodne na telefonie", text: "Według zabiegu i według problemu, jeden wzór podstrony" },
         { _key: k("o"), iconName: "plug", title: "Rezerwacja z Waszego systemu", text: "Booksy, Versum, ZnanyLekarz albo prośba o termin" },

@@ -47,8 +47,9 @@ export const ecommerceWebDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co buduję",
-      title: "Co buduję dla sklepów internetowych",
+      eyebrow: "Zakres prac",
+      title: "Jakie sklepy internetowe można zamówić?",
+      answer: "Możesz zamówić sklep internetowy od zera z katalogiem, koszykiem, płatnościami, dostawą i zwrotami, sklep w kilku językach i walutach, przebudowę sklepu, który już sprzedaje, bez utraty pozycji, migrację na inną platformę z zachowaniem przekierowań albo stronę jednego produktu z płatnością. W każdym przypadku katalog, dostawa i ceny są zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "shopping-cart", title: "Sklep od zera", text: "Katalog, koszyk, płatności, dostawa, zwroty" },
         { _key: k("o"), iconName: "globe", title: "Sklep w kilku językach", text: "Języki, waluty, dostawa według kraju" },

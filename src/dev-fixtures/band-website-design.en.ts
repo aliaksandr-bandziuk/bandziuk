@@ -59,8 +59,9 @@ export const bandWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with band website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a band website have?",
+      answer: "A band website needs a look taken from your current record, tour dates fed from Bandsintown, music players that load on tap, an EPK page for bookers and a mailing list with a booking form. A simple band or musician site costs 700–1,400 €, one with releases, EPK, merch and booking from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A look taken from your current record", text: "Cover art and colors, swapped with each release" },
         { _key: k("o"), iconName: "layers", title: "Tour dates fed from Bandsintown", text: "Add a show once, past dates go to the archive" },

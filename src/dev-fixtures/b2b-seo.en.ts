@@ -46,8 +46,9 @@ export const b2bSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for B2B companies",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for B2B companies include?",
+      answer: "SEO services for B2B companies cover keywords from your sales team checked in data, pages per industry and use case, product and spec pages that rank, and language versions for export markets. They also put you on AI vendor shortlists and trace enquiries into your CRM; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Keywords from your sales team, checked in data", text: "Low-volume searches that come from real buyers" },
         { _key: k("o"), iconName: "layers", title: "Pages per industry and per use case", text: "Written with your engineers, not from a template" },

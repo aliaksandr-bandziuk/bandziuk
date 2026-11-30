@@ -56,8 +56,9 @@ export const seoForHomeBuildersEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for home builders",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for home builders include?",
+      answer: "SEO for home builders covers search data for your towns and communities, community and lot pages that rank, floor plan and move-in home pages as readable text and Google profiles for staffed sales offices. Cost, process and warranty facts are written for ChatGPT, and reports follow leads through to tours and contracts; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for your towns and communities", text: "Community names, “new homes in…”, “build on your lot”" },
         { _key: k("o"), iconName: "map-pin", title: "Community and lot pages that rank", text: "Location, homesites left, price range, HOA, schools" },

@@ -36,8 +36,9 @@ export const websiteForContractorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a website for your contracting business",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a contractor website have?",
+      answer: "A contractor website needs service and service-area pages, estimate requests that reach your email, CRM or scheduling tool, projects your crew adds from a phone and pages under 2.5 s on mobile data. The code, content and domain are yours; a simple site costs 700–1,400 €, one with services, areas, projects, an estimate form and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Service and service-area pages", text: "One page for each job you sell and each area you cover" },
         { _key: k("o"), iconName: "plug", title: "Estimate requests where you work", text: "Email, CRM or your scheduling tool — no copying" },

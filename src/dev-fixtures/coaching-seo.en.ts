@@ -56,8 +56,9 @@ export const coachingSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a coaching practice actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a coaching practice include?",
+      answer: "SEO for a coaching practice covers a page per client situation, credentials made findable, a price or a range on the page and proof with outcomes rather than adjectives. It competes by language rather than by city, and makes the practice easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "users", title: "A page per client situation", text: "Redundancy at 50, a founder stuck at one revenue number" },
         { _key: k("o"), iconName: "award", title: "Credentials made findable", text: "Credential level, training, years, written as text" },

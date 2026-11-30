@@ -54,8 +54,9 @@ export const bedAndBreakfastWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with bed and breakfast website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a bed and breakfast website have?",
+      answer: "A bed and breakfast website needs a booking engine on your own site, reasons to book direct next to the button, a page for every room with photos, bed size and view, breakfast and local guide pages, and translations for the languages your guests speak. A simple site costs 700–1,400 €, one with room pages, a booking engine, guides and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "plug", title: "A booking engine on your own site", text: "Lodgify, Little Hotelier or the system you already use" },
         { _key: k("o"), iconName: "trending-up", title: "Reasons to book direct, stated plainly", text: "Perks you can really offer, next to the button" },

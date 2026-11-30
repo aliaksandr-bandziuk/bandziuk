@@ -52,8 +52,9 @@ export const carDealerWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with car dealer website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a car dealer website have?",
+      answer: "A car dealer website needs inventory synced from your feed, vehicle pages built around photos, inventory search that works on a phone, financing and trade-in forms and fast loading with dozens of photos per car. A simple site costs 700–1,400 €, one with an inventory feed, vehicle pages, forms and locations from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "plug", title: "Inventory synced from your feed", text: "DMS, inventory tool or spreadsheet — no double entry" },
         { _key: k("o"), iconName: "image", title: "Vehicle pages built around photos", text: "Gallery, price, key specs and a history report link" },

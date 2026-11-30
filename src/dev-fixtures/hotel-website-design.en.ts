@@ -54,8 +54,9 @@ export const hotelWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with hotel website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a hotel website have?",
+      answer: "A hotel website needs a first screen led by your best photograph, a booking bar for dates and guests on every page, a reason to book direct beside it, room-type pages guests can compare and sections for location, restaurant, spa and events. A simple site costs 700–1,400 €, one with room pages, a booking bar, restaurant, spa and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A first screen led by your best photograph", text: "The stay, not the facade, loaded fast on a phone" },
         { _key: k("o"), iconName: "search", title: "A booking bar for dates and guests on every page", text: "Fixed on phones, handing dates to your booking engine" },

@@ -55,8 +55,9 @@ export const artistWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What artist website design includes",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an artist website have?",
+      answer: "An artist website needs full-screen images that load fast with true colour, a page for every artwork with medium, size, year and price, series and collections, a CV with exhibitions, and enquiries linked to the exact work. A simple portfolio costs 700–1,400 €, one with artwork pages, CV, commissions and prints from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Full-screen images that load fast", text: "Sized per device, color kept true" },
         { _key: k("o"), iconName: "file-text", title: "A page for every artwork", text: "Medium, size, year, price or “enquire”" },

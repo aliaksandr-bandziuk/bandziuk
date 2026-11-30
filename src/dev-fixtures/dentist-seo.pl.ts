@@ -49,8 +49,9 @@ export const dentistSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony gabinetu stomatologicznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony gabinetu stomatologicznego?",
+      answer: "Pozycjonowanie strony gabinetu stomatologicznego obejmuje treści w granicach informacji o usługach, podstronę dla każdego zabiegu, NFZ i leczenie prywatne opisane osobno oraz te same dane w wizytówce Google i ZnanyLekarz. Do tego widoczność w odpowiedziach AI i raport w rejestracjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Treści w granicach informacji o usługach", text: "Bez obietnic efektów i bez „najlepszego dentysty”" },
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego zabiegu", text: "Implanty, kanałowe, ortodoncja, protetyka, dzieci" },

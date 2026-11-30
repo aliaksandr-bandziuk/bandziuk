@@ -55,8 +55,9 @@ export const conversionRateOptimizationServicesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with conversion rate optimization services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do conversion rate optimization services include?",
+      answer: "Conversion rate optimization services cover tracking that counts leads and sales, funnel and behavior analysis, first screens that say what you sell, forms and contact paths that work, and trust shown where the decision is made. An audit costs from 250 €, monthly CRO work with changes in the code from 800 €.",
       items: [
         { _key: k("o"), iconName: "trending-up", title: "Tracking that counts leads and sales", text: "GA4 events for forms, calls, WhatsApp and orders" },
         { _key: k("o"), iconName: "search", title: "Funnel and behavior analysis", text: "Where visitors enter, hesitate and leave" },

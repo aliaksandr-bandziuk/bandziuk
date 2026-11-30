@@ -63,8 +63,9 @@ export const manufacturingSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with manufacturing SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do manufacturing SEO services include?",
+      answer: "Manufacturing SEO services cover searches by process, material and tolerance, capability, material and industry pages, certifications and equipment written as text, and regional and directory listings. Facts are written for AI supplier shortlists, and reports count RFQs and quoted jobs; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Searches by process, material and tolerance", text: "The way engineers describe a job, not your brochure" },
         { _key: k("o"), iconName: "layers", title: "Capability, material and industry pages", text: "One page per process and per sector you serve" },

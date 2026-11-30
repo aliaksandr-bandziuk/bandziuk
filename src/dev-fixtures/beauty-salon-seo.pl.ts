@@ -52,8 +52,9 @@ export const beautySalonSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co obejmuje",
-      title: "Co obejmuje pozycjonowanie strony salonu kosmetycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony salonu kosmetycznego?",
+      answer: "Pozycjonowanie strony salonu kosmetycznego obejmuje podstronę pod każdy zabieg, profil Google zgodny ze stroną, ceny i czas trwania tekstem, rezerwację w dwa kliknięcia i szybkość na telefonie. Do tego widoczność w ChatGPT, Perplexity i przeglądach AI w Google.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona pod każdy zabieg", text: "Koloryzacja, laminacja, hybryda, oczyszczanie, laser" },
         { _key: k("o"), iconName: "map-pin", title: "Profil Google wygrywający mapę", text: "Godziny, zdjęcia, opinie, lista zabiegów — zgodne ze stroną" },

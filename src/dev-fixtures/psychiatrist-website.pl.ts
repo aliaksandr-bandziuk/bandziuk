@@ -49,8 +49,9 @@ export const psychiatristWebsitePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co robię",
-      title: "Co obejmuje wykonanie strony dla psychiatry",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla psychiatry?",
+      answer: "Strona internetowa psychiatry potrzebuje kryteriów przyjęć napisanych wprost, aktualnego czasu oczekiwania w jednej linii, podstrony dla lekarzy kierujących, bloku o nagłym kryzysie i treści w granicach prawa, bez nazw leków. Formy wizyt i ceny są zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "list-checks", title: "Kryteria przyjęć napisane wprost", text: "Kogo przyjmujesz i kogo nie" },
         { _key: k("o"), iconName: "calendar", title: "Aktualny czas oczekiwania", text: "Jedna linia do edycji, nie telefon" },

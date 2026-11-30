@@ -52,8 +52,9 @@ export const carDealerWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla komisu samochodowego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla komisu samochodowego?",
+      answer: "Strona internetowa komisu samochodowego potrzebuje aut pobieranych z Otomoto lub programu komisu, karty auta z galerią, ceną, VIN i przebiegiem, jasnej informacji o fakturze VAT, marży lub umowie, formularzy kredytu i leasingu oraz szybkości mimo setek zdjęć. Prosta strona kosztuje 3000–6000 zł, wersja z importem ogłoszeń, wyszukiwarką i formularzami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "plug", title: "Auta pobierane z Otomoto lub programu komisu", text: "Bez wpisywania każdego auta dwa razy" },
         { _key: k("o"), iconName: "image", title: "Karta auta zbudowana wokół zdjęć", text: "Galeria, cena, VIN, przebieg, pochodzenie" },

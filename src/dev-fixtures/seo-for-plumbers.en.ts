@@ -44,8 +44,9 @@ export const seoForPlumbersEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for plumbers",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for plumbers include?",
+      answer: "SEO services for plumbers cover search data for plumbing jobs in your towns, emergency and service pages, flat-rate pricing pages and a tap-to-call site that loads in under 2.5 seconds on a phone. Facts are written for ChatGPT and AI Overviews, and booked jobs from search are tracked in your field software; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for plumbing jobs in your towns", text: "Emergency, repair and install searches, with volumes" },
         { _key: k("o"), iconName: "layers", title: "Emergency and service pages", text: "Burst pipes, drains, water heaters, sewer lines, repiping" },

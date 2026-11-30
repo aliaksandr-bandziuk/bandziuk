@@ -41,8 +41,9 @@ export const landscapingSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with landscaping SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do landscaping SEO services include?",
+      answer: "Landscaping SEO services cover keyword research for design, maintenance and hardscape by suburb, pages for each service and suburb, project galleries with text and a plan built around the seasons. They also cover Google Maps for your service area and answers ChatGPT can quote; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Keyword research for landscaping", text: "Design, maintenance and hardscape searches by suburb" },
         { _key: k("o"), iconName: "layers", title: "Pages for each service and suburb", text: "Patios, retaining walls, lawn care, irrigation" },

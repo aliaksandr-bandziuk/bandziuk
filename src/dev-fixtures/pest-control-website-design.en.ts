@@ -50,8 +50,9 @@ export const pestControlWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with pest control website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a pest control website have?",
+      answer: "A pest control website needs a pest finder on the first screen, plan pages laid out like subscriptions, license, products and re-entry times as text beside the buttons, photos of your own technicians and booking from your field software. A simple site costs 700–1,400 €, one with a pest finder, plans, sign-up, a commercial section and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "message-circle", title: "A pest finder on the first screen", text: "Ants, termites, bed bugs, rodents — one tap each" },
         { _key: k("o"), iconName: "file-text", title: "Plan pages laid out like subscriptions", text: "What is covered, re-service, price if you publish it" },

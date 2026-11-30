@@ -60,8 +60,9 @@ export const lawFirmWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with law firm website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a law firm website have?",
+      answer: "A law firm website needs attorney photography instead of stock gavels, a page for each lawyer and practice area, case results and reviews with their disclaimers, click-to-call on every phone screen and layouts that work in two languages. A simple site costs 700–1,400 €, one with practice and bio designs, case results and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Attorney photography, not stock gavels", text: "A shot list for portraits and office scenes" },
         { _key: k("o"), iconName: "layers", title: "Bio and practice-area page layouts", text: "Each lawyer and each matter on its own page" },

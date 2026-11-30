@@ -52,8 +52,9 @@ export const manufacturingSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy produkcyjnej",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy produkcyjnej?",
+      answer: "Pozycjonowanie strony firmy produkcyjnej obejmuje mapę fraz technicznych, podstrony procesów, materiałów i branż, frazy niemieckie i skandynawskie oraz spójne dane w Europages i katalogach branżowych. Do tego widoczność w odpowiedziach AI i raport w zapytaniach ofertowych; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Mapa fraz technicznych", text: "Proces, materiał, parametr i branża — tak, jak szuka konstruktor" },
         { _key: k("o"), iconName: "layers", title: "Podstrony procesów, materiałów i branż", text: "Każda pod inne zapytanie, połączone z formularzem" },

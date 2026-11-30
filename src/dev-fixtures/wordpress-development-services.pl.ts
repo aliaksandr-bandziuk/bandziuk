@@ -58,8 +58,9 @@ export const wordpressDevelopmentServicesPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajecie",
-      title: "Co obejmuje strona na WordPress na zamówienie",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje wykonanie strony na WordPress na zamówienie?",
+      answer: "Wykonanie strony na WordPress na zamówienie obejmuje motyw napisany pod Waszą stronę, tylko potrzebne wtyczki, dobre Core Web Vitals od pierwszego dnia, formularze zgodne z RODO i panel z blokami, w którym nic się nie psuje. Strona firmowa kosztuje 3000–6000 zł, wersja z własnymi blokami, integracjami i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "code", title: "Motyw napisany pod Waszą stronę", text: "Bez paczki z czterdziestoma demami" },
         { _key: k("o"), iconName: "plug", title: "Tylko potrzebne wtyczki", text: "Własne funkcje w jednej małej wtyczce" },

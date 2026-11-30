@@ -47,8 +47,9 @@ export const tworzenieStronInternetowychPoznanPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Poznaniu",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Poznaniu?",
+      answer: "Strona internetowa firmy w Poznaniu potrzebuje projektu graficznego z Waszymi zdjęciami, podstron usług, dzielnic i gmin, wersji niemieckiej lub angielskiej, telefonu i WhatsApp jednym dotknięciem oraz panelu do samodzielnej edycji. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, dzielnicami, językami i integracjami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "image", title: "Projekt graficzny w cenie strony", text: "Na telefon i komputer, z Waszymi zdjęciami zamiast stocku" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług, dzielnic i gmin", text: "Poznań, Swarzędz, Luboń, Komorniki — tam, gdzie pracujecie" },

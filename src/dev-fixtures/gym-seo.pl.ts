@@ -56,8 +56,9 @@ export const gymSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony siłowni",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony siłowni?",
+      answer: "Pozycjonowanie strony siłowni obejmuje wizytówkę Google dla każdego klubu, podstrony zajęć, których ludzie szukają, karty sportowe opisane wprost i opinie, które wymieniają zajęcia. Do tego obecność klubu w odpowiedziach AI i raport w zapisach i karnetach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google dla każdego klubu", text: "Kategorie, godziny, udogodnienia, zdjęcia" },
         { _key: k("o"), iconName: "layers", title: "Podstrony zajęć, których ludzie szukają", text: "Pilates, zdrowy kręgosłup, boks, cross" },

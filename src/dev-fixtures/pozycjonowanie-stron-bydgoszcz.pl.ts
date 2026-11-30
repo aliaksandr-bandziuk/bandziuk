@@ -56,8 +56,9 @@ export const pozycjonowanieStronBydgoszczPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Bydgoszczy",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Bydgoszczy?",
+      answer: "Pozycjonowanie stron w Bydgoszczy obejmuje audyt na tle bydgoskich wyników, podstrony technologii i usług pod frazy zaopatrzeniowców, Mapy Google dla Fordonu i okolic oraz zmiany wprowadzane w kodzie bez pośrednika. Do tego widoczność w odpowiedziach AI i raport z zapytań ofertowych; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony na tle bydgoskich wyników", text: "Lista poprawek według wpływu na zapytania" },
         { _key: k("o"), iconName: "layers", title: "Podstrony technologii i usług", text: "Obróbka, materiały, branże — frazy, które wpisują zaopatrzeniowcy" },

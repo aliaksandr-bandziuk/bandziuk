@@ -48,8 +48,9 @@ export const plasticSurgeonWebsiteDesignPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajesz ze stroną internetową dla chirurga plastycznego",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa dla chirurga plastycznego?",
+      answer: "Strona internetowa chirurga plastycznego potrzebuje profili chirurgów z kwalifikacjami tekstem, jednego układu dla każdej podstrony operacji, galerii przed i po opartej na zgodzie, konsultacji online bez zdjęć w mailu i wersji dla pacjentów z zagranicy. Prosta strona kosztuje 3000–6000 zł, klinika z chirurgami, operacjami, galerią i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "shield-check", title: "Profile chirurgów z kwalifikacjami tekstem", text: "Specjalizacja, PWZ, szkolenia, towarzystwa" },
         { _key: k("o"), iconName: "layers", title: "Jeden układ dla każdej podstrony operacji", text: "Przebieg, znieczulenie, rekonwalescencja, cena" },

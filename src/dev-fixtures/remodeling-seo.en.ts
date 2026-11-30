@@ -62,8 +62,9 @@ export const remodelingSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a remodeling company actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a remodeling company include?",
+      answer: "SEO for a remodeling company covers a page per project type and room, cost pages built from your own jobs, answers on duration and disruption and finished projects as pages with scope and cost. Enquiries come without per-lead fees, and the company is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page per project type and room", text: "Kitchens, bathrooms, lofts, extensions, whole-house" },
         { _key: k("o"), iconName: "credit-card", title: "Cost pages built from your own jobs", text: "Real ranges, your city, not national averages" },

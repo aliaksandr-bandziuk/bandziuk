@@ -50,8 +50,9 @@ export const dentistSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with dentist SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do dentist SEO services include?",
+      answer: "Dentist SEO services cover keyword data for your treatments and towns, a page for each high-value treatment, insurance, financing and new-patient pages and dentist-reviewed content with named authors. Practice facts are written for ChatGPT and AI Overviews, and new patients from search are tracked in your practice software; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Keyword data for your treatments and towns", text: "Implants, aligners, emergencies — with real volumes" },
         { _key: k("o"), iconName: "layers", title: "A page for each high-value treatment", text: "Implants, Invisalign, veneers, pediatric care" },

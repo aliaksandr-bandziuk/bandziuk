@@ -37,8 +37,9 @@ export const constructionSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony firmy budowlanej",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony firmy budowlanej?",
+      answer: "Pozycjonowanie strony firmy budowlanej obejmuje wizytówkę Google dla każdego biura, podstrony usług i miejscowości, realizacje czytelne dla wyszukiwarki i opinie przypisane do realizacji. Do tego widoczność w odpowiedziach AI i raport w zapytaniach, nie tylko w pozycjach; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google dla każdego biura", text: "Kategorie, obszar działania i zdjęcia realizacji na bieżąco" },
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i miejscowości", text: "Pod to, co wpisują klienci: usługa plus miasto" },

@@ -53,8 +53,9 @@ export const pediatricianWebsiteEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I build",
-      title: "What a pediatrician website build covers",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a pediatrician website have?",
+      answer: "A pediatrician website needs a first screen for a worried parent with today's hours and phone, navigation by the child's age, a vaccination section with your position stated once, observation plans with prices and photo rules based on written consent. Visit types and prices are written so ChatGPT and AI answers can quote them.",
       items: [
         { _key: k("o"), iconName: "phone", title: "A first screen for a worried parent", text: "Hours today, phone, what to do now" },
         { _key: k("o"), iconName: "users", title: "Navigation by the child's age", text: "Newborn, infant, toddler, school age" },

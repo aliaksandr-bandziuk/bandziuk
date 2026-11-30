@@ -57,8 +57,9 @@ export const saasSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SaaS SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SaaS SEO services include?",
+      answer: "SaaS SEO services start with bottom-of-funnel solution, alternatives and pricing pages, judge content by trials, build free tools and templates from the product and localize pages for EU markets. They also put you on “best software” shortlists in AI answers and report signups, trials and demos; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Bottom-of-funnel pages first", text: "Solution, alternatives and pricing searches before blog topics" },
         { _key: k("o"), iconName: "file-text", title: "Content judged by trials", text: "Every article has a path into the product" },

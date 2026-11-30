@@ -64,8 +64,9 @@ export const manufacturingWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with manufacturing website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a manufacturing website have?",
+      answer: "A manufacturing website needs photos of your plant and parts, capability, equipment and industry layouts, spec tables that work on a phone, RFQ forms with CAD and drawing upload and a quality page procurement can check. A simple site costs 700–1,400 €, one with capability, equipment and quality pages, RFQ with CAD upload and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Your plant and parts, not stock factories", text: "A shot list for machines, people and finished parts" },
         { _key: k("o"), iconName: "layers", title: "Capability, equipment and industry layouts", text: "One template per page type, reused as you grow" },

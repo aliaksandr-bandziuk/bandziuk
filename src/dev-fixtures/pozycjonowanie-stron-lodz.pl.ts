@@ -56,8 +56,9 @@ export const pozycjonowanieStronLodzPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Łodzi",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Łodzi?",
+      answer: "Pozycjonowanie stron w Łodzi obejmuje audyt na tle łódzkiej konkurencji, podstrony osiedli i miast aglomeracji, zmiany w kodzie robione od razu i wizytówkę Google z odpowiedziami na opinie. Do tego obecność w odpowiedziach AI i raport z zapytań, nie z samych pozycji; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie, przy silnej konkurencji od 5500 zł.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt na tle łódzkiej konkurencji", text: "Które frazy są realne w Waszej branży i dzielnicy" },
         { _key: k("o"), iconName: "layers", title: "Podstrony osiedli i miast aglomeracji", text: "Bałuty, Retkinia, Zgierz, Pabianice — gdzie pracujecie" },

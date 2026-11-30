@@ -51,8 +51,9 @@ export const tworzenieStronInternetowychCzestochowaPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Częstochowie",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Częstochowie?",
+      answer: "Strona internetowa firmy w Częstochowie potrzebuje podstron oferty, pokoi lub produkcji z cenami, przycisków zadzwoń, nawiguj i zarezerwuj bez przewijania, wersji dla gości z zagranicy, rezerwacji lub zapytania ofertowego i formularzy zgodnych z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z rezerwacjami, językami i ofertą B2B od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony oferty, pokoi lub produkcji", text: "Z cenami lub widełkami i prawdziwymi zdjęciami" },
         { _key: k("o"), iconName: "phone", title: "Zadzwoń, nawiguj, zarezerwuj", text: "Widoczne bez przewijania, dla gości w drodze" },

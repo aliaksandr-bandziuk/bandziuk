@@ -57,8 +57,9 @@ export const seniorLivingSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for senior living",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for senior living include?",
+      answer: "SEO for senior living covers a page for each level of care, a Google Business Profile per community, cost pages families can read and reviews answered without resident details. Care levels and prices are written for ChatGPT and AI Overviews, and reports count tours and move-ins; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each level of care", text: "Independent, assisted, memory care and respite stays" },
         { _key: k("o"), iconName: "map-pin", title: "A Google Business Profile per community", text: "Category, tour hours, real photos, the matching page" },

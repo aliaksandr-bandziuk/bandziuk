@@ -51,8 +51,9 @@ export const winerySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with winery SEO",
+      eyebrow: "Scope of work",
+      title: "Which services does winery SEO include?",
+      answer: "Winery SEO covers search data for your wine region, a page for each tasting experience, a Google Maps listing with seasonal hours and a reservation link and event, wedding and wine club pages on permanent URLs. Experiences and policies are written for ChatGPT, and reports count reservations and sign-ups; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for your wine region", text: "Day trips, tastings, venues and your labels" },
         { _key: k("o"), iconName: "layers", title: "A page for each tasting experience", text: "Wines poured, price, group size, dogs, kids" },

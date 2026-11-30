@@ -49,8 +49,9 @@ export const tworzenieStronInternetowychKatowicePl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową z Katowic",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy z Katowic?",
+      answer: "Strona internetowa firmy z Katowic potrzebuje podstron usług i miast, w których pracujecie, kontaktu widocznego bez przewijania, realizacji zamiast zdjęć ze stocku, wersji angielskiej, niemieckiej lub ukraińskiej oraz formularza i cookies zgodnych z RODO. Prosta strona kosztuje 3000–6000 zł, wersja z usługami, miastami, językami i integracjami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony usług i miast, w których pracujecie", text: "Katowice na pierwszym planie, sąsiednie miasta tam, gdzie macie klientów" },
         { _key: k("o"), iconName: "phone", title: "Kontakt widoczny bez przewijania", text: "Telefon, WhatsApp i formularz na każdej podstronie" },

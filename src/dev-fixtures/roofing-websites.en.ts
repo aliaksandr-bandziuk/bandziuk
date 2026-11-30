@@ -43,8 +43,9 @@ export const roofingWebsitesEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with a website for your roofing company",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a roofing company website have?",
+      answer: "A roofing company website needs a page for each roof job and roof system, area and storm-area pages, inspection requests with photos, leads sent straight into your roofing CRM and pages under 2.5 s despite heavy aerial photos. A simple site costs 700–1,400 €, one with service, roof system, area and storm pages, CRM and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each roof job and roof system", text: "Replacement, repair, storm, inspection, metal, flat" },
         { _key: k("o"), iconName: "map-pin", title: "Area and storm-area pages", text: "Opened by your office after a storm, only where you work" },

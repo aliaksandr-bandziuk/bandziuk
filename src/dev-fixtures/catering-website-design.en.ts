@@ -51,8 +51,9 @@ export const cateringWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with catering website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a catering website have?",
+      answer: "A catering website needs menus by event type, a quote form with date, guests, venue, budget and dietary needs, deposits paid online after you accept the quote, office lunch ordering with cutoff times and photos of your real events. A simple site costs 700–1,400 €, one with a quote form, office ordering, deposits and accounts from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Menus by event type", text: "Corporate, wedding, office lunch, private party" },
         { _key: k("o"), iconName: "file-text", title: "A quote form planners finish", text: "Date, guests, venue, budget and dietary needs" },

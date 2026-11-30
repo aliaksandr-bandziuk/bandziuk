@@ -50,8 +50,9 @@ export const tworzenieStronInternetowychBydgoszczPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co dostajecie ze stroną internetową w Bydgoszczy",
+      eyebrow: "Zakres prac",
+      title: "Jakie podstrony i funkcje powinna mieć strona internetowa firmy w Bydgoszczy?",
+      answer: "Strona internetowa firmy w Bydgoszczy potrzebuje podstron usług albo technologii, zapytania ofertowego z rysunkiem w załączniku, zdjęć z hali i realizacji zamiast stocku, wersji angielskiej lub niemieckiej i formularzy zgodnych z RODO, także w zakładce kariery. Prosta strona kosztuje 3000–6000 zł, wersja z technologiami, zapytaniami, karierą i językami od 8500 zł.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrony usług albo technologii", text: "Możliwości, materiały, serie, realizacje" },
         { _key: k("o"), iconName: "file-text", title: "Zapytanie ofertowe z załącznikiem", text: "Rysunek, ilość i termin w jednym formularzu" },

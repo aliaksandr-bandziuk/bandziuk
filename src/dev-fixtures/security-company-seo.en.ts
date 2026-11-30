@@ -56,8 +56,9 @@ export const securityCompanySeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What the work covers",
-      title: "What SEO for a security company actually consists of",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for a security company include?",
+      answer: "SEO for a security company keeps guarding and installation apart, adds a page per site type you protect and publishes response time as a figure. CCTV data duties, licensing and insurance are stated on the page, and the company is made easy for AI assistants to name.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Guarding and installation separated", text: "Two buyers who share nothing" },
         { _key: k("o"), iconName: "grid", title: "A page per site type you protect", text: "Warehouses, building sites, retail, events, estates" },

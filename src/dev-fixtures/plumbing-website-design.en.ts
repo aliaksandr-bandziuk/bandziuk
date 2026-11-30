@@ -42,8 +42,9 @@ export const plumbingWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with plumbing website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a plumbing website have?",
+      answer: "A plumbing website needs a call button that never leaves the screen, two paths for calling now or booking later, license, insurance and guarantees by the button, photos of your own vans and plumbers and service pages laid out from problem to call. A simple site costs 700–1,400 €, one with emergency, service and area pages, booking and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "phone", title: "A call button that never leaves the screen", text: "Tap-to-call from any page, with your real hours" },
         { _key: k("o"), iconName: "message-circle", title: "Two paths: call now or book later", text: "Emergencies and planned jobs never share one button" },

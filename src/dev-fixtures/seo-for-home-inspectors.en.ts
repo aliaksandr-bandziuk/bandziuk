@@ -47,8 +47,9 @@ export const seoForHomeInspectorsEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for home inspectors",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for home inspectors include?",
+      answer: "SEO for home inspectors covers search data for inspections in your counties, a page for each ancillary service such as radon, mold or sewer scope, sample report and booking pages and a Google Business Profile with the towns you inspect. License, memberships and prices are written for ChatGPT, and reports count agent referrals and direct buyers apart; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for inspections in your counties", text: "Buyer, pre-listing, new construction and add-on tests" },
         { _key: k("o"), iconName: "layers", title: "A page for each ancillary service", text: "Radon, mold, sewer scope, termite, septic, pool" },

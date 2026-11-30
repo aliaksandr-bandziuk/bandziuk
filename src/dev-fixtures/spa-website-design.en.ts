@@ -45,8 +45,9 @@ export const spaWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with spa website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a spa website have?",
+      answer: "A spa website needs a treatment menu with duration and price, gift vouchers paid and sent online, packages and treatments for two, booking from your spa software and a calm design with your own rooms that loads fast. A simple site costs 700–1,400 €, one with menu, packages, vouchers, booking and languages from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "file-text", title: "A treatment menu guests can scan", text: "Duration, price and what happens, for every treatment" },
         { _key: k("o"), iconName: "shield-check", title: "Gift vouchers paid and sent online", text: "Card payment, unique code, delivery by email" },

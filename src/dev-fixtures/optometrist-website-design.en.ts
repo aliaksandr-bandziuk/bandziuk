@@ -47,8 +47,9 @@ export const optometristWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with optometrist website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should an optometrist website have?",
+      answer: "An optometrist website needs pages readable without glasses at 200% zoom, exam booking in three steps, a frame catalog from your shelves, contact lens reorders without a call and booking forms without health details. A simple site costs 700–1,400 €, one with offices, doctors, booking, a frame catalog and reorders from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "gauge", title: "Readable without glasses", text: "Large type, strong contrast, works at 200% zoom" },
         { _key: k("o"), iconName: "plug", title: "Exam booking in three steps", text: "Office, type of visit, time — from your scheduler" },

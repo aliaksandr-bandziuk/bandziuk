@@ -39,8 +39,9 @@ export const seoForElectriciansEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO services for electricians",
+      eyebrow: "Scope of work",
+      title: "Which tasks do SEO services for electricians include?",
+      answer: "SEO services for electricians cover search data for electrical work in your towns, a page for each kind of electrical job, map results for “electrician near me” and license and insurance written as searchable facts. Facts about your work are written for ChatGPT and AI Overviews, and reports count emergency calls and estimate requests apart; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for electrical work in your towns", text: "Panel upgrades, EV chargers, rewiring — what people really type" },
         { _key: k("o"), iconName: "layers", title: "A page for each kind of electrical job", text: "Emergency, residential, commercial, EV, generators" },

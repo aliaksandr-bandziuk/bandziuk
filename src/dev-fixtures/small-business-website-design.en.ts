@@ -58,8 +58,9 @@ export const smallBusinessWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with small business website design",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a small business website have?",
+      answer: "A small business website needs a page for each service you sell with a price or range, call, WhatsApp and directions on every page, text, prices and hours you edit yourself and pages under 2.5 s on mobile data. The domain, code and content are yours; a simple site costs 700–1,400 €, one with service and area pages, forms, integrations and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "layers", title: "A page for each service you sell", text: "What is included, a price or range, real photos" },
         { _key: k("o"), iconName: "phone", title: "Call, WhatsApp and directions on every page", text: "The way your customers prefer to reach you" },

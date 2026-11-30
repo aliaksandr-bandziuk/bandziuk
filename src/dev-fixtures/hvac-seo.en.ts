@@ -45,8 +45,9 @@ export const hvacSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with HVAC SEO services",
+      eyebrow: "Scope of work",
+      title: "Which tasks do HVAC SEO services include?",
+      answer: "HVAC SEO services cover emergency repair pages that load fast, content timed to heating and cooling peaks, replacement, heat pump and rebate pages and maintenance plan pages. They also cover Google Maps with real service areas and answers ChatGPT can quote; an audit costs from 250 €, monthly SEO from 800 €.",
       items: [
         { _key: k("o"), iconName: "gauge", title: "Emergency repair pages that load fast", text: "“No heat” and “AC not cooling” answered on a phone" },
         { _key: k("o"), iconName: "trending-up", title: "Content timed to heating and cooling peaks", text: "Ready weeks before the first heat wave or cold snap" },

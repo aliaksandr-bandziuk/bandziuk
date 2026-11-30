@@ -52,8 +52,9 @@ export const nextjsDevelopmentServicesRu = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Что вы получаете",
-      title: "Что входит в разработку сайта на Next.js",
+      eyebrow: "Состав работ",
+      title: "Какие работы входят в разработку сайта на Next.js?",
+      answer: "Разработка сайта на Next.js включает код на Next.js, React и TypeScript в репозитории, который принадлежит вам, несколько языков со своими адресами и hreflang, headless CMS Sanity, SEO в коде и заявки в Telegram, WhatsApp, на почту или в CRM. Сайт или лендинг стоит 700–1 400 €, с языками, интеграциями или переносом с WordPress — от 2 000 €.",
       items: [
         { _key: k("o"), iconName: "code", title: "Next.js, React и TypeScript", text: "Код в репозитории, который принадлежит вам" },
         { _key: k("o"), iconName: "languages", title: "Несколько языков на одном сайте", text: "Свои адреса страниц и hreflang для каждого" },

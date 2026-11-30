@@ -59,8 +59,9 @@ export const solarSeoEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get with SEO for solar companies",
+      eyebrow: "Scope of work",
+      title: "Which services does SEO for solar companies include?",
+      answer: "SEO for solar companies covers search data for each buying stage, service-area pages by town and utility where you have installs, incentive pages that are dated and sourced and a savings calculator with its assumptions. Licenses, warranties and reviews answer “is this company legit”; an audit costs from 250 €, monthly SEO from 800 €, or from 1,300 € in competitive US markets.",
       items: [
         { _key: k("o"), iconName: "search", title: "Search data for each buying stage", text: "Cost, payback, installers, products, reviews" },
         { _key: k("o"), iconName: "map-pin", title: "Service-area pages by town and utility", text: "Only where you have installs to show" },

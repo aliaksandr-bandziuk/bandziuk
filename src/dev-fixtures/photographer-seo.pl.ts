@@ -50,8 +50,9 @@ export const photographerSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony fotografa",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony fotografa?",
+      answer: "Pozycjonowanie strony fotografa obejmuje frazy z gatunkiem, okazją i miastem, podstrony gatunków i miejsc, zdjęcia opisane tak, żeby rozumiał je Google, oraz wizytówkę Google z opiniami, także bez studia. Raport liczy zapytania o termin; audyt kosztuje od 1000 zł, jednorazowe prace SEO od 1000 do 3000 zł bez stałej umowy.",
       items: [
         { _key: k("o"), iconName: "search", title: "Frazy: gatunek, okazja i miasto", text: "Tak, jak szukają pary, rodzice i sklepy internetowe" },
         { _key: k("o"), iconName: "layers", title: "Podstrony gatunków i miejsc", text: "Ślub, sesja rodzinna, produkt, sale weselne, plenery" },

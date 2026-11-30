@@ -50,8 +50,9 @@ export const webDesignCyprusEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What I do",
-      title: "What web design covers on a Cyprus project",
+      eyebrow: "Scope of work",
+      title: "Which web design services can a business in Cyprus order?",
+      answer: "A business in Cyprus can order design and build from one person, layouts for English, Greek and Russian in one design, phone-first pages checked where the traffic is, a photography plan and a redesign of an existing site that keeps its rankings. Services, prices and area are written so ChatGPT can quote them.",
       items: [
         { _key: k("o"), iconName: "palette", title: "Design and build together", text: "One person decides and ships it" },
         { _key: k("o"), iconName: "languages", title: "Layouts for three languages", text: "English, Greek and Russian in one design" },

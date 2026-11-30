@@ -58,8 +58,9 @@ export const vacationRentalWebsiteDesignEn = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "What you get",
-      title: "What you get when I build your vacation rental website",
+      eyebrow: "Scope of work",
+      title: "Which pages and features should a vacation rental website have?",
+      answer: "A vacation rental website needs property pages that answer every pre-booking question, the booking widget from your PMS or channel manager, trust for a guest's first direct booking, search and filters for managers with many properties and local area guides you write. A simple site costs 700–1,400 €, one with several properties, search, area pages and a booking widget from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "Property pages that answer every pre-booking question", text: "Gallery, beds, amenities, house rules, full price" },
         { _key: k("o"), iconName: "plug", title: "The booking widget from your PMS or channel manager", text: "One calendar, no double bookings with the platforms" },

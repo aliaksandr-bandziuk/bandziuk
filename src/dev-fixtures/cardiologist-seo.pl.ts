@@ -46,8 +46,9 @@ export const cardiologistSeoPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co robię",
-      title: "Co obejmuje pozycjonowanie strony kardiologa",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony kardiologa?",
+      answer: "Pozycjonowanie strony kardiologa obejmuje podstronę na każde badanie, takie jak echo, holter, próba wysiłkowa i ABPM, cenę i termin na podstronie, termin pokazany obok kolejki NFZ i wizytówkę jako listę badań. Do tego druga opinia na gotowych wynikach oraz badania i ceny zapisane tak, żeby zacytował je ChatGPT.",
       items: [
         { _key: k("o"), iconName: "activity", title: "Podstrona na każde badanie", text: "Echo, holter, próba wysiłkowa, ABPM" },
         { _key: k("o"), iconName: "tag", title: "Cena i termin na podstronie", text: "Bo w tym mieści się zapytanie" },

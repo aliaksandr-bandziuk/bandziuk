@@ -50,8 +50,9 @@ export const seoForTherapistsPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie strony psychologa",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie strony psychologa?",
+      answer: "Pozycjonowanie strony psychologa obejmuje podstronę dla każdego problemu i nurtu, wizytówkę Google tam, gdzie naprawdę przyjmujesz, te same dane w ZnanyLekarz i na stronie oraz informację zamiast reklamy. Do tego terapia online dla Polaków za granicą i fakty o gabinecie dla ChatGPT; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "layers", title: "Podstrona dla każdego problemu i nurtu", text: "Lęk, napady paniki, terapia par, CBT, psychodynamika" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google i dzielnice", text: "Gabinet tam, gdzie naprawdę przyjmujesz" },

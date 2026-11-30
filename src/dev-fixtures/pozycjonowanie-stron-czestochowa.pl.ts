@@ -58,8 +58,9 @@ export const pozycjonowanieStronCzestochowaPl = {
     {
       _type: "offerListBlock",
       _key: k("b"),
-      eyebrow: "Co dostajesz",
-      title: "Co obejmuje pozycjonowanie stron w Częstochowie",
+      eyebrow: "Zakres prac",
+      title: "Jakie prace obejmuje pozycjonowanie stron w Częstochowie?",
+      answer: "Pozycjonowanie stron w Częstochowie obejmuje audyt strony i Map, wizytówkę Google przy Jasnej Górze i w dzielnicach, podstrony pod pytania gości o grupy, parking i dojazd oraz wersje językowe dla gości z zagranicy. Do tego widoczność w odpowiedziach AI i raport z rezerwacji i telefonów; audyt kosztuje od 1000 zł, stałe pozycjonowanie od 3500 zł miesięcznie.",
       items: [
         { _key: k("o"), iconName: "search", title: "Audyt strony i Map w Częstochowie", text: "Lista poprawek według wpływu na rezerwacje i telefony" },
         { _key: k("o"), iconName: "map-pin", title: "Wizytówka Google przy Jasnej Górze i w dzielnicach", text: "Kategorie, atrybuty, zdjęcia, opinie" },

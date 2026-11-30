@@ -306,6 +306,7 @@ export type FaqBlock = {
   _key: string;
   _type: "faqBlock";
   title?: string;
+  layout?: "accordion" | "open";
   pretitle?: string;
   compact?: boolean;
   banded?: boolean;
@@ -678,4 +679,51 @@ export type AboutFactsBlock = {
   profiles?: Array<{ _key: string; platform?: string; name: string; note?: string; href: string }>;
   portfolio?: { text?: string; linkLabel?: string; href?: string };
   languages?: { big?: string; text?: string };
+};
+
+// Pricing page blocks (2026-11-30), schemas in src/sanity/schemaTypes/priceBlocks.ts.
+export type PriceListBlock = {
+  _key: string;
+  _type: "priceListBlock";
+  title: string;
+  intro?: string;
+  sections?: Array<{
+    _key: string;
+    title: string;
+    text?: string;
+    noteTitle?: string;
+    noteText?: string;
+    columns?: string[];
+    rows?: Array<{ _key: string; cells?: string[] }>;
+  }>;
+};
+
+export type PriceAnswersBlock = {
+  _key: string;
+  _type: "priceAnswersBlock";
+  title: string;
+  items?: Array<{ _key: string; question: string; figure?: string; text?: string; linkLabel?: string; href?: string }>;
+};
+
+export type PriceTermsBlock = {
+  _key: string;
+  _type: "priceTermsBlock";
+  title: string;
+  payTitle?: string;
+  payText?: string;
+  links?: any[];
+  othersTitle?: string;
+  othersIntro?: string;
+  others?: Array<{ _key: string; icon?: string; text?: string }>;
+};
+
+export type PriceFitBlock = {
+  _key: string;
+  _type: "priceFitBlock";
+  title: string;
+  intro?: string;
+  yesTitle?: string;
+  yes?: string[];
+  noTitle?: string;
+  no?: string[];
 };

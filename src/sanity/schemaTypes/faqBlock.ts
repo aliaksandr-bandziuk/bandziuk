@@ -22,6 +22,14 @@ const faqBlock = defineType({
       description: "Document-scale heading, left-aligned. Only the heading — the accordion is unchanged.",
     }),
     defineField({
+      name: "layout",
+      title: "Layout",
+      description: "Accordion: questions open one at a time. Open cards: every answer visible in a grid of cards (pricing page).",
+      type: "string",
+      options: { list: [{ title: "Accordion (default)", value: "accordion" }, { title: "Open cards", value: "open" }], layout: "radio" },
+      initialValue: "accordion",
+    }),
+    defineField({
       name: "faq",
       title: "FAQ",
       type: "accordionBlock",

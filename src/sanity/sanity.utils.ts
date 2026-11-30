@@ -254,6 +254,7 @@ export async function getSinglePageByLang(
       stickyCta,
       heroLayout,
       heroChips,
+      heroPrices,
       heroPhonePoints,
       heroVisual,
       heroAnswer,

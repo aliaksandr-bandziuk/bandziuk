@@ -91,7 +91,9 @@ import AboutHero from "@/app/components/about/AboutHero";
 import AboutTimeline from "@/app/components/about/AboutTimeline";
 import AboutWork from "@/app/components/about/AboutWork";
 import AboutFacts from "@/app/components/about/AboutFacts";
-import type { TimelineBlock, AboutWorkBlock, AboutFactsBlock } from "@/types/blog";
+import type { TimelineBlock, AboutWorkBlock, AboutFactsBlock, PriceListBlock, PriceAnswersBlock, PriceTermsBlock, PriceFitBlock } from "@/types/blog";
+import PricingHero from "@/app/components/pricing/PricingHero";
+import { PriceList, PriceAnswers, PriceTerms, PriceFit, FaqOpen } from "@/app/components/pricing/PriceBlocks";
 
 type Props = {
   params: Promise<{
@@ -308,6 +310,9 @@ const SinglePage = async (props: Props) => {
   // The page about the person (2026-11-30): its own hero, and every section
   // below draws its own ground (timeline, work, facts, cases grid, FAQ).
   const about = page.heroLayout === "about";
+  // The pricing page (2026-11-30): its own hero with the three main prices;
+  // the picker and the pricing blocks draw their own grounds.
+  const pricing = page.heroLayout === "pricing";
   const h2Of = (b: any) =>
     (b?.content || []).filter((n: any) => n?._type === "block" && n.style === "h2").length;
   const guideBlock: any = landing
@@ -510,6 +515,14 @@ const SinglePage = async (props: Props) => {
         return <AboutWork key={block._key} block={block as AboutWorkBlock} />;
       case "aboutFactsBlock":
         return <AboutFacts key={block._key} block={block as AboutFactsBlock} />;
+      case "priceListBlock":
+        return <PriceList key={block._key} block={block as PriceListBlock} />;
+      case "priceAnswersBlock":
+        return <PriceAnswers key={block._key} block={block as PriceAnswersBlock} />;
+      case "priceTermsBlock":
+        return <PriceTerms key={block._key} block={block as PriceTermsBlock} />;
+      case "priceFitBlock":
+        return <PriceFit key={block._key} block={block as PriceFitBlock} />;
       case "pricePickerBlock":
         return <PricePickerBlock key={block._key} block={block as PricePickerBlockType} />;
       case "quoteFormBlock":
@@ -659,6 +672,7 @@ const SinglePage = async (props: Props) => {
       // внутри renderContentBlock
       case "faqBlock": {
         const fb = block as FaqBlock;
+        if (fb.layout === "open") return <FaqOpen key={fb._key} block={fb} />;
         if (about) {
           return (
             <div key={fb._key} className={styles.sectionBanded}>
@@ -726,8 +740,11 @@ const SinglePage = async (props: Props) => {
     "formFullBlock",
   ]);
   const ABOUT_OWN_SECTION = new Set(["timelineBlock", "aboutWorkBlock", "aboutFactsBlock", "faqBlock"]);
+  // Blocks that always draw their own section, and the picker on the pricing page.
+  const PRICING_BLOCKS = new Set(["priceListBlock", "priceAnswersBlock", "priceTermsBlock", "priceFitBlock"]);
+  const PRICING_OWN_SECTION = new Set(["pricePickerBlock"]);
   const isLandingHero = page.heroLayout === "landing";
-  const hasHero = !isLandingHero && !about && Boolean(page.previewImage && page.allowIntroBlock);
+  const hasHero = !isLandingHero && !about && !pricing && Boolean(page.previewImage && page.allowIntroBlock);
   const firstBlockType = allBlocks[0]?._type;
   const firstBlockIsWrapperBanded =
     hasHero && !!firstBlockType && WRAPPER_BANDED_TYPES.has(firstBlockType);
@@ -738,7 +755,7 @@ const SinglePage = async (props: Props) => {
     <>
       <Header params={params} translations={translations} />
       <StructuredData {...structuredDataProps} />
-      <main className="singlepage" data-page-type={landing ? "landing" : about ? "about" : page.pageType}>
+      <main className="singlepage" data-page-type={landing ? "landing" : about ? "about" : pricing ? "pricing" : page.pageType}>
         {isLandingHero && (
           <LandingHero
             title={page.title}
@@ -755,6 +772,17 @@ const SinglePage = async (props: Props) => {
             site={page.heroSite}
             serp={page.heroSerp}
             photo={page.heroPhoto}
+          />
+        )}
+        {pricing && (
+          <PricingHero
+            title={page.title}
+            heading={page.heading}
+            excerpt={page.excerpt}
+            lang={lang}
+            segments={params.slug}
+            crumbTitles={crumbTitles}
+            prices={page.heroPrices}
           />
         )}
         {about && (
@@ -828,6 +856,11 @@ const SinglePage = async (props: Props) => {
             (ABOUT_OWN_SECTION.has(block._type) ||
               (block._type === "portfolioPickBlock" && (block as { layout?: string }).layout === "grid"));
           if (aboutOwn) return renderContentBlock(block);
+          const pricingOwn =
+            (pricing && PRICING_OWN_SECTION.has(block._type)) ||
+            PRICING_BLOCKS.has(block._type) ||
+            (block._type === "faqBlock" && (block as { layout?: string }).layout === "open");
+          if (pricingOwn) return renderContentBlock(block);
           // Grounds alternate after the short answer (surface): portfolio or
           // package second on the page ground, then the other on the surface.
           const landingBand: Record<string, boolean> = seoLanding

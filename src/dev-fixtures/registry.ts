@@ -530,6 +530,7 @@ export async function getDevFixturePage(lang: string, slug: string) {
     stickyCta: fx.stickyCta,
     heroLayout: fx.heroLayout,
     heroChips: fx.heroChips,
+    heroPrices: fx.heroPrices,
     heroPhonePoints: fx.heroPhonePoints,
     heroVisual: fx.heroVisual,
     heroPhoto: fx.heroPhoto,

@@ -4,10 +4,9 @@ import TimelineMotion from "./TimelineMotion";
 import ShortText from "./ShortText";
 import type { TimelineBlock } from "@/types/blog";
 
-const DIGITS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
-
 // A year drawn as four rolling digit strips, like an odometer. Decorative: the
-// real year is in each milestone's heading. `from` is the year it shows before
+// real year is in each milestone's heading. The digits 0–9 of a strip are CSS
+// generated content, not text, so crawlers do not read “0123456789” runs. `from` is the year it shows before
 // the client wrapper rolls it (the server output stands on its own).
 function Odometer({ year, from, className, mark }: { year: string; from?: string; className?: string; mark: "big" | "item" }) {
   const start = (from ?? year).split("");
@@ -20,11 +19,7 @@ function Odometer({ year, from, className, mark }: { year: string; from?: string
     >
       {year.split("").map((_, i) => (
         <span key={i} className={styles.digit}>
-          <span className={styles.strip} style={{ "--n": start[i] ?? "0" } as React.CSSProperties}>
-            {DIGITS.map((n) => (
-              <span key={n}>{n}</span>
-            ))}
-          </span>
+          <span className={styles.strip} style={{ "--n": start[i] ?? "0" } as React.CSSProperties} />
         </span>
       ))}
     </span>

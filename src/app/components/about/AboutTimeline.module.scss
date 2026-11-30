@@ -46,13 +46,15 @@ $ease: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .strip {
-  display: flex;
-  flex-direction: column;
+  display: block;
   transform: translateY(calc(var(--n) * -1em));
 
-  > span {
+  // The ten digits as generated content: drawn, but not part of the text.
+  &::before {
+    content: "0\A 1\A 2\A 3\A 4\A 5\A 6\A 7\A 8\A 9";
     display: block;
-    height: 1em;
+    white-space: pre;
+    line-height: 1em;
     text-align: center;
   }
 }

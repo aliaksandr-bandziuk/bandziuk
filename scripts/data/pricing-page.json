@@ -1,0 +1,2730 @@
+{
+  "en": {
+    "docId": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+    "fields": {
+      "heading": "SEO, AI search and website development pricing",
+      "excerpt": "These are my real prices for SEO, visibility in ChatGPT and other AI assistants, and website development. SEO starts at €800 a month, a website at €2,000 and an SEO audit at €250. Pick what you need below to see what is included and what moves the price up or down. The exact price for your project is fixed in writing after a short call.",
+      "heroLayout": "pricing",
+      "heroPrices": [
+        {
+          "_key": "8ad6dc023114",
+          "_type": "heroPrice",
+          "label": "SEO audit",
+          "before": "from €",
+          "amount": "250",
+          "term": "one-off"
+        },
+        {
+          "_key": "1b1907b1c214",
+          "_type": "heroPrice",
+          "label": "Ongoing SEO",
+          "before": "from €",
+          "amount": "800",
+          "term": "a month"
+        },
+        {
+          "_key": "106edf46e8ff",
+          "_type": "heroPrice",
+          "label": "Business website",
+          "before": "from €",
+          "amount": "2,000",
+          "term": "2–4 weeks"
+        }
+      ],
+      "seo.metaTitle": "SEO Pricing and Website Development Cost | Bandziuk",
+      "seo.metaDescription": "SEO from €800 a month, websites from €2,000, an SEO audit from €250. Prices for SEO, AI search visibility and web development, and what moves each figure."
+    },
+    "picker": {
+      "eyebrow": "Work out your price",
+      "title": "SEO, AI search and website prices: find the option that fits your business",
+      "intro": "Three tabs for three different purchases. Answer three questions in the tab you need, and the matching options and what moves the price appear below. Each tab has its own link you can send to a colleague.",
+      "covers": "Included in the price",
+      "moves": "What moves your price",
+      "noPush": "Nothing in your answers raises the price above the starting figure.",
+      "cta": "Ask for an exact price",
+      "disclaimer": "These are starting prices, not a quote. The price for your project is fixed in writing after a short call. The free consultation can also end with the advice that an audit is enough and monthly SEO is not worth it for you.",
+      "tracks": [
+        {
+          "label": "Ongoing SEO",
+          "heading": "SEO pricing by competition, market and the state of your site",
+          "lead": "SEO is paid monthly with a minimum term. In most cases it starts with an audit.",
+          "link": "Ongoing SEO: everything the service includes",
+          "questions": [
+            {
+              "label": "How crowded is your niche?",
+              "choices": [
+                [
+                  "Quiet"
+                ],
+                [
+                  "Crowded",
+                  "Crowded niche: the upper end of the range and a longer minimum term."
+                ],
+                [
+                  "Not sure",
+                  "Not sure about competition: the audit answers exactly that, before you commit to monthly work."
+                ]
+              ]
+            },
+            {
+              "label": "Where are your clients?",
+              "choices": [
+                [
+                  "One city",
+                  "One city: your Google Business Profile and pages for districts do much of the work."
+                ],
+                [
+                  "One country"
+                ],
+                [
+                  "Several countries",
+                  "Several countries: a separate language version for each market, measured separately."
+                ]
+              ]
+            },
+            {
+              "label": "Do you have a site for SEO to work on?",
+              "choices": [
+                [
+                  "Yes, and it works well"
+                ],
+                [
+                  "Yes, but it is weak",
+                  "Weak site: part of the first months goes into technical fixes before content."
+                ],
+                [
+                  "No site yet",
+                  "No site yet: building it for SEO from the start costs less than fixing it later."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "SEO audit first",
+              "price": "from €250",
+              "term": "one-off",
+              "includes": [
+                "what can be achieved and what cannot, in writing",
+                "the cause of every problem found",
+                "a plan you can carry out yourself"
+              ]
+            },
+            {
+              "name": "SEO for service businesses",
+              "price": "from €800 / month",
+              "term": "minimum 3–6 months",
+              "includes": [
+                "audit, technical fixes, keywords and site structure",
+                "visibility in ChatGPT and other AI assistants",
+                "a monthly report on enquiries, not just positions"
+              ]
+            },
+            {
+              "name": "SEO in competitive industries",
+              "price": "from €1,300 / month",
+              "term": "minimum 6 months",
+              "includes": [
+                "deeper technical work and a content strategy",
+                "building authority without buying links",
+                "a monthly report on enquiries, not just positions"
+              ]
+            },
+            {
+              "name": "A website first",
+              "price": "from €2,000",
+              "term": "2–4 weeks",
+              "includes": [
+                "built for SEO from the start, so no months go on repairs",
+                "a separate page for each service",
+                "structured data and facts AI assistants can read"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "AI search visibility",
+          "heading": "AI search visibility pricing by what ChatGPT and other assistants say about you",
+          "lead": "ChatGPT, Google AI Overviews, Perplexity, Gemini and Claude can ignore a business, describe it wrongly or describe it well. Each case is a different job with its own price.",
+          "link": "AI search visibility: everything the service includes",
+          "questions": [
+            {
+              "label": "What do AI assistants say about you today?",
+              "choices": [
+                [
+                  "They don't mention us",
+                  "Not mentioned at all: the work is making your facts easy to quote."
+                ],
+                [
+                  "They get our facts wrong",
+                  "Wrong facts: the source of the claim has to be found before it can be corrected."
+                ],
+                [
+                  "We have never checked",
+                  "Never checked: one answer is an impression, a fixed set of questions is evidence."
+                ]
+              ]
+            },
+            {
+              "label": "Do you need monthly tracking?",
+              "choices": [
+                [
+                  "No, a one-off check is enough"
+                ],
+                [
+                  "Yes, every month",
+                  "Monthly tracking: the same questions every month, so each month compares with the last."
+                ]
+              ]
+            },
+            {
+              "label": "How many languages or markets?",
+              "choices": [
+                [
+                  "One"
+                ],
+                [
+                  "Two or three",
+                  "Several languages: assistants often get a business right in one language and wrong in another, so each is checked separately."
+                ],
+                [
+                  "More than three",
+                  "Many markets: the question set and the reporting grow with them, and so does the price."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "AI visibility audit",
+              "price": "from €250",
+              "term": "one-off",
+              "includes": [
+                "the same set of questions asked in ChatGPT, Google AI Overviews, Perplexity, Gemini and Claude",
+                "each wrong claim traced to the page it came from",
+                "a clear split between what can be fixed and what cannot"
+              ]
+            },
+            {
+              "name": "Preparing a site for AI search",
+              "price": "from €800",
+              "term": "one-off project",
+              "includes": [
+                "services, area, prices and hours written as text an assistant can quote",
+                "structured data AI assistants can read",
+                "the same company details everywhere they appear"
+              ]
+            },
+            {
+              "name": "Correcting wrong information in AI answers",
+              "price": "from €800",
+              "term": "one-off project",
+              "includes": [
+                "the source of each wrong claim found and checked",
+                "your pages, profiles and directory listings corrected",
+                "re-indexing requested, then the same questions asked again"
+              ]
+            },
+            {
+              "name": "AI brand monitoring",
+              "price": "from €250 / month",
+              "term": "minimum 3 months",
+              "includes": [
+                "the same set of questions re-run every month",
+                "how often you are named, which errors appear and which sources are cited",
+                "visits from AI assistants reported separately"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Website development",
+          "heading": "Website development pricing by scope, languages and starting point",
+          "lead": "A website is paid once. There are no monthly fees for the build itself.",
+          "link": "Website development: everything the service includes",
+          "questions": [
+            {
+              "label": "Do you have a site today?",
+              "choices": [
+                [
+                  "No, not yet",
+                  "No site yet: structure and texts are written from scratch, with no risk of losing existing rankings."
+                ],
+                [
+                  "Yes, but it is outdated",
+                  "Existing site: moving it while keeping the addresses that already rank."
+                ],
+                [
+                  "Yes, and it works",
+                  "Working site: the new page is added to it, not replacing it."
+                ]
+              ]
+            },
+            {
+              "label": "How much should it cover?",
+              "choices": [
+                [
+                  "One service or offer",
+                  "One offer: a single page does the job, so the build is short."
+                ],
+                [
+                  "A few services"
+                ],
+                [
+                  "Many services or markets",
+                  "Many services: more pages, more structured data and more internal links."
+                ]
+              ]
+            },
+            {
+              "label": "How many languages?",
+              "choices": [
+                [
+                  "One"
+                ],
+                [
+                  "Two",
+                  "Second language: the layout is built once, the content is written for each language."
+                ],
+                [
+                  "Three or more",
+                  "Three or more languages: hreflang, separate analytics and separate content for each market."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "Business website",
+              "price": "from €2,000",
+              "term": "2–4 weeks",
+              "includes": [
+                "a page for each service, written the way customers search",
+                "design included, not invoiced separately",
+                "structured data and facts AI assistants can read from day one"
+              ]
+            },
+            {
+              "name": "Website redesign",
+              "price": "from €1,000",
+              "term": "depends on scope",
+              "includes": [
+                "a new look while the addresses and rankings stay",
+                "structured data and speed brought up to date",
+                "the pages that already bring enquiries are kept"
+              ]
+            },
+            {
+              "name": "Landing page",
+              "price": "€700–1,400",
+              "term": "1–3 weeks",
+              "includes": [
+                "one service or one ad campaign",
+                "a custom layout that loads fast on a phone",
+                "contact form and analytics set up"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "form": {
+      "title": "Get an exact price for your website or SEO project",
+      "subtitle": "Describe the business and the site in a few lines. I reply within one business day with what I would do first and what it costs."
+    },
+    "blocks": [
+      {
+        "_key": "453384f994a4",
+        "_type": "priceListBlock",
+        "title": "SEO, website and AI search price list: all prices in one place",
+        "intro": "The same figures as above, side by side. Prices are in euros and are final: nothing is added when I invoice.",
+        "sections": [
+          {
+            "_key": "45d722b2dd39",
+            "_type": "priceListSection",
+            "title": "SEO prices: level, monthly price, minimum term and who it fits",
+            "text": "SEO is ongoing work, so most prices are monthly. The levels differ in how much work your market needs, not in contract length. The audit usually comes first: it shows what is realistic before you commit to anything.",
+            "columns": [
+              "Level",
+              "Price",
+              "Minimum term",
+              "Best for"
+            ],
+            "rows": [
+              {
+                "_key": "86d062525e3f",
+                "_type": "priceListRow",
+                "cells": [
+                  "SEO audit",
+                  "from €250",
+                  "one-off",
+                  "understanding what is wrong before committing to anything"
+                ]
+              },
+              {
+                "_key": "30ceb168f349",
+                "_type": "priceListRow",
+                "cells": [
+                  "One-off SEO work",
+                  "€250–700",
+                  "one-off",
+                  "a defined task: visibility analysis, a consultation, an action plan"
+                ]
+              },
+              {
+                "_key": "270be356e050",
+                "_type": "priceListRow",
+                "cells": [
+                  "SEO for service businesses",
+                  "from €800 / month",
+                  "3–6 months",
+                  "service, local and niche businesses that need enquiries"
+                ]
+              },
+              {
+                "_key": "fd542e8bd1a9",
+                "_type": "priceListRow",
+                "cells": [
+                  "SEO in competitive industries",
+                  "from €1,300 / month",
+                  "6 months",
+                  "crowded markets with heavier technical and content work"
+                ]
+              },
+              {
+                "_key": "6f574c5fe873",
+                "_type": "priceListRow",
+                "cells": [
+                  "Full project management",
+                  "€3,000 / month",
+                  "by agreement",
+                  "one specialist running strategy, content, code and coordination"
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "7b9b08f9fa87",
+            "_type": "priceListSection",
+            "title": "Website development prices: type, price, timeline and when it makes sense",
+            "text": "The price of a website depends less on how it looks and more on what it has to do: the structure, integrations and texts. Design is always included in the price, never a separate invoice.",
+            "columns": [
+              "Type",
+              "Price",
+              "Timeline",
+              "When it makes sense"
+            ],
+            "rows": [
+              {
+                "_key": "763f014f2415",
+                "_type": "priceListRow",
+                "cells": [
+                  "Business website",
+                  "from €2,000",
+                  "2–4 weeks",
+                  "small and medium businesses that need a professional site"
+                ]
+              },
+              {
+                "_key": "8b9e9242a895",
+                "_type": "priceListRow",
+                "cells": [
+                  "Lead-generation website",
+                  "from €2,000",
+                  "3–6 weeks",
+                  "a structure built for enquiries, written texts, integrations"
+                ]
+              },
+              {
+                "_key": "fde8454dbfcf",
+                "_type": "priceListRow",
+                "cells": [
+                  "Website redesign",
+                  "from €1,000",
+                  "depends on scope",
+                  "the site brings no enquiries or was built years ago"
+                ]
+              },
+              {
+                "_key": "470ed6edf83a",
+                "_type": "priceListRow",
+                "cells": [
+                  "Simple landing page",
+                  "€700–1,400",
+                  "1–3 weeks",
+                  "one service, an ad campaign, testing a new offer"
+                ]
+              },
+              {
+                "_key": "269a24c0d495",
+                "_type": "priceListRow",
+                "cells": [
+                  "Conversion landing page with SEO, AEO and GEO",
+                  "from €2,000",
+                  "2–3 weeks",
+                  "structured data, readiness for AI search, Core Web Vitals"
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "5f993c72effb",
+            "_type": "priceListSection",
+            "title": "AI search visibility prices: GEO and AEO services compared",
+            "text": "Getting named by ChatGPT, Perplexity, Gemini and Google AI Overviews is a different job from ranking in Google. The basics are already part of ongoing SEO at no extra cost: the facts assistants need, written as text, and structured data on every page. Measuring answers across platforms and languages, correcting wrong facts and monthly monitoring are priced separately.",
+            "columns": [
+              "Service",
+              "Price",
+              "Term",
+              "When it is the right choice"
+            ],
+            "rows": [
+              {
+                "_key": "c1d1a3e88b7e",
+                "_type": "priceListRow",
+                "cells": [
+                  "AI visibility audit",
+                  "from €250",
+                  "one-off",
+                  "you do not know what assistants say about you and want it measured first"
+                ]
+              },
+              {
+                "_key": "20d7fbe9d415",
+                "_type": "priceListRow",
+                "cells": [
+                  "AI brand monitoring",
+                  "from €250 / month",
+                  "minimum 3 months",
+                  "you have a baseline and want to see it change on each platform"
+                ]
+              },
+              {
+                "_key": "c705785ff31a",
+                "_type": "priceListRow",
+                "cells": [
+                  "Preparing a site for AI search",
+                  "from €800",
+                  "one-off project",
+                  "assistants do not mention you because the site has nothing they can quote"
+                ]
+              },
+              {
+                "_key": "951385c1777d",
+                "_type": "priceListRow",
+                "cells": [
+                  "Correcting wrong information in AI answers",
+                  "from €800",
+                  "one-off project",
+                  "assistants mention you but get the facts wrong"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "09e7cdf7709d",
+        "_type": "priceAnswersBlock",
+        "title": "How much a website, SEO and an audit cost: short answers",
+        "items": [
+          {
+            "_key": "df26adb6767a",
+            "_type": "priceAnswer",
+            "question": "How much does a website cost",
+            "figure": "from €2,000",
+            "text": "From €2,000 for a business website, built in two to four weeks. A landing page costs €700–1,400 and a redesign starts at €1,000. Design is included in every price.",
+            "linkLabel": "What a small business website costs",
+            "href": "/blog/small-business-website-cost"
+          },
+          {
+            "_key": "ec8b248e8adb",
+            "_type": "priceAnswer",
+            "question": "How much does SEO cost per month",
+            "figure": "from €800 / mo",
+            "text": "From €800 a month for a service business, from €1,300 in a competitive industry and €3,000 when one specialist runs the whole channel. The minimum term is three to six months.",
+            "linkLabel": "What ongoing SEO includes",
+            "href": "/services/seo-optimization-and-strategy"
+          },
+          {
+            "_key": "eeebbb556d0f",
+            "_type": "priceAnswer",
+            "question": "How much does an SEO audit cost",
+            "figure": "from €250",
+            "text": "From €250, paid once. You get a complete document with priorities that you can carry out yourself or give to another contractor, even if it concludes that you need nothing more.",
+            "linkLabel": "What the SEO audit includes",
+            "href": "/services/seo-audit"
+          },
+          {
+            "_key": "9615a2c37f47",
+            "_type": "priceAnswer",
+            "question": "How much does a website redesign cost",
+            "figure": "from €1,000",
+            "text": "From €1,000. The look changes, while the addresses, structured data and pages that already bring enquiries stay, so the site keeps its rankings.",
+            "linkLabel": "How a redesign keeps rankings",
+            "href": "/services/website-redesign-services"
+          },
+          {
+            "_key": "59ef3dde6315",
+            "_type": "priceAnswer",
+            "question": "How much does SEO cost for a law firm",
+            "figure": "from €800 / mo",
+            "text": "From €800 a month for a local practice and from €1,300 for corporate, immigration and cross-border law, where competition is strongest.",
+            "linkLabel": "How much SEO for law firms costs",
+            "href": "/blog/how-much-legal-seo-costs"
+          },
+          {
+            "_key": "2d52446806c9",
+            "_type": "priceAnswer",
+            "question": "How much does a multilingual website cost",
+            "figure": "from €2,000",
+            "text": "From the same €2,000 as a single-language site. Each extra language adds content work, not a second full price, because the layout and structure are built once.",
+            "linkLabel": "What a multilingual website costs",
+            "href": "/blog/multilingual-website-cost"
+          },
+          {
+            "_key": "7fc865dfd118",
+            "_type": "priceAnswer",
+            "question": "How much does a website cost in Cyprus",
+            "figure": "from €2,000",
+            "text": "From €2,000, the same as anywhere else I work: the work is the same and done remotely.",
+            "linkLabel": "Website development cost in Cyprus",
+            "href": "/blog/website-development-cost-in-cyprus"
+          },
+          {
+            "_key": "29a06a4856d6",
+            "_type": "priceAnswer",
+            "question": "A freelancer or an agency: what the difference costs",
+            "text": "One specialist costs less for the same work: no account manager, no status meetings, no handover between people. The trade-off is that one person takes on fewer projects at a time.",
+            "linkLabel": "Freelancer or agency compared",
+            "href": "/blog/freelancer-vs-agency-web-development"
+          }
+        ]
+      },
+      {
+        "_key": "fbe58ced27a5",
+        "_type": "priceTermsBlock",
+        "title": "Payment terms, currency and costs you pay separately",
+        "payTitle": "Payment, currency and the contract",
+        "payText": "Prices on this page are in euros and are final: nothing is added on top when I invoice. Another currency is possible by agreement, and companies in Poland are invoiced in złoty at the prices on the Polish version of this page. Invoices are issued by my sole proprietorship registered in Poland, in the EU. Projects are paid in stages agreed in writing before the work starts, and monthly services are invoiced every month. The contract can be monthly, per project or open-ended, whichever suits the work, and support after launch can be included for one to six months.",
+        "links": [
+          {
+            "_key": "04efbf2e9c25",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "4e76d7f2d1a7",
+                "_type": "link",
+                "href": "/portfolio"
+              },
+              {
+                "_key": "00c29f921b17",
+                "_type": "link",
+                "href": "/services/seo-optimization-and-strategy"
+              },
+              {
+                "_key": "02877871774c",
+                "_type": "link",
+                "href": "/services/website-redesign-services"
+              },
+              {
+                "_key": "9f905088e122",
+                "_type": "link",
+                "href": "/services/website-maintenance-services"
+              },
+              {
+                "_key": "c97e324f5f40",
+                "_type": "link",
+                "href": "/services/ai-visibility-audit"
+              }
+            ],
+            "children": [
+              {
+                "_key": "20d0002c31e9",
+                "_type": "span",
+                "marks": [],
+                "text": "To see the work behind these prices, open the "
+              },
+              {
+                "_key": "3b46a995796a",
+                "_type": "span",
+                "marks": [
+                  "4e76d7f2d1a7"
+                ],
+                "text": "portfolio"
+              },
+              {
+                "_key": "1cc4ea51a97d",
+                "_type": "span",
+                "marks": [],
+                "text": " or the service pages for "
+              },
+              {
+                "_key": "a4f96dc458e7",
+                "_type": "span",
+                "marks": [
+                  "00c29f921b17"
+                ],
+                "text": "ongoing SEO"
+              },
+              {
+                "_key": "45e8fab8feb8",
+                "_type": "span",
+                "marks": [],
+                "text": ", "
+              },
+              {
+                "_key": "5ce65cad0adb",
+                "_type": "span",
+                "marks": [
+                  "02877871774c"
+                ],
+                "text": "website redesign"
+              },
+              {
+                "_key": "5ca53836b710",
+                "_type": "span",
+                "marks": [],
+                "text": ", "
+              },
+              {
+                "_key": "14d3368dd8ec",
+                "_type": "span",
+                "marks": [
+                  "9f905088e122"
+                ],
+                "text": "website maintenance"
+              },
+              {
+                "_key": "e640d008eaf6",
+                "_type": "span",
+                "marks": [],
+                "text": " and the "
+              },
+              {
+                "_key": "637783f63c0c",
+                "_type": "span",
+                "marks": [
+                  "c97e324f5f40"
+                ],
+                "text": "AI visibility audit"
+              },
+              {
+                "_key": "0b108bb57962",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          }
+        ],
+        "othersTitle": "Costs paid to others, never marked up",
+        "othersIntro": "You pay these directly, at their real cost. They never go through my invoices:",
+        "others": [
+          {
+            "_key": "0928b37ff333",
+            "_type": "priceTermsItem",
+            "icon": "ads",
+            "text": "the advertising budget in Google Ads, if you decide to run ads"
+          },
+          {
+            "_key": "c9f2d5b7c696",
+            "_type": "priceTermsItem",
+            "icon": "server",
+            "text": "hosting and the domain, which stay in your own accounts"
+          },
+          {
+            "_key": "77c8fbb44da4",
+            "_type": "priceTermsItem",
+            "icon": "image",
+            "text": "paid stock photos, fonts and licensed third-party tools"
+          },
+          {
+            "_key": "3222f3399ef9",
+            "_type": "priceTermsItem",
+            "icon": "globe",
+            "text": "translation into languages I do not work in. I write in English, Polish and Russian myself and set up the other languages technically"
+          }
+        ]
+      },
+      {
+        "_key": "19ef1d8e8c43",
+        "_type": "priceFitBlock",
+        "title": "Who my SEO and website services fit, and who they do not",
+        "intro": "Read both columns. Turning down a project that will not work is cheaper for both of us than starting it.",
+        "yesTitle": "A good fit if",
+        "yes": [
+          "you run a small or medium-sized business",
+          "you care about enquiries and sales, not just traffic numbers",
+          "you want to understand what is being done and why"
+        ],
+        "noTitle": "Not a good fit if",
+        "no": [
+          "you are looking for the cheapest option",
+          "you have no time to answer questions and make decisions",
+          "the project has no clear business goal yet"
+        ]
+      },
+      {
+        "_key": "FAQ",
+        "_type": "faqBlock",
+        "layout": "open",
+        "title": "Questions about prices, payment and terms",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "39ca4af3776a",
+              "question": "Can I start with just an audit?",
+              "answer": [
+                {
+                  "_key": "7f19f83a3af8",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "ff29123c275a",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes, and in most cases I recommend it. The audit costs from €250 and is a complete document with priorities. You can carry it out yourself or with another contractor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "eb9e8cb88ccb",
+              "question": "Are the prices on this page fixed?",
+              "answer": [
+                {
+                  "_key": "a560744ef8d6",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "362a34427367",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "They are starting prices. The exact price for your project is agreed in writing before the work starts. One-off tasks are quoted the same way."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "197010a389e5",
+              "question": "Can I order a website without SEO?",
+              "answer": [
+                {
+                  "_key": "7bf8d8b2797b",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "b0c3ccf47172",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes. Every site I build gets the technical basics: structure, speed and readiness for indexing. Ongoing SEO is a separate, deeper service on top of a finished site."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "361e00c295cb",
+              "question": "How soon will SEO show results?",
+              "answer": [
+                {
+                  "_key": "cc762e8a56c5",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "14b81c58b14b",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "The first results often appear after about a month and a half: technical fixes and the Google Business Profile work fastest. Steady growth usually takes three to six months. If nothing has moved after the first cycle, I tell you."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "38b5f99f3c4a",
+              "question": "How do I pay?",
+              "answer": [
+                {
+                  "_key": "070bd7427fd7",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "69b8c610de6d",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Projects are paid in stages agreed in writing, and monthly services are invoiced every month. Support after launch can be included for one to six months."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "44907c3c4a24",
+              "question": "Is the consultation free?",
+              "answer": [
+                {
+                  "_key": "948937da7f35",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "b73c27985f88",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes. It takes fifteen to thirty minutes and ends with a specific answer, including the answer that an audit is enough and monthly SEO is not worth it for you."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pl": {
+    "docId": "f5016d51-2a60-4075-92e0-664a174c2643",
+    "fields": {
+      "heading": "Cennik pozycjonowania stron i tworzenia stron internetowych w Warszawie",
+      "excerpt": "To moje realne ceny pozycjonowania stron, widoczności w ChatGPT i innych asystentach AI oraz tworzenia stron internetowych. Pozycjonowanie kosztuje od 3500 zł miesięcznie, strona internetowa od 8500 zł, a audyt SEO od 1000 zł. Poniżej wybierz, czego potrzebujesz: zobaczysz, co wchodzi w cenę i co ją podnosi lub obniża. Dokładną kwotę ustalamy na piśmie po krótkiej rozmowie. Pracuję w Warszawie, z firmami z całej Polski.",
+      "heroLayout": "pricing",
+      "heroPrices": [
+        {
+          "_key": "8cec70ce99d2",
+          "_type": "heroPrice",
+          "label": "Audyt SEO",
+          "before": "od",
+          "amount": "1000",
+          "after": "zł",
+          "term": "jednorazowo"
+        },
+        {
+          "_key": "c20829ac7d85",
+          "_type": "heroPrice",
+          "label": "Pozycjonowanie",
+          "before": "od",
+          "amount": "3500",
+          "after": "zł",
+          "term": "miesięcznie"
+        },
+        {
+          "_key": "dc24d8099cc6",
+          "_type": "heroPrice",
+          "label": "Strona firmowa",
+          "before": "od",
+          "amount": "8500",
+          "after": "zł",
+          "term": "2–4 tygodnie"
+        }
+      ],
+      "seo.metaTitle": "Cennik pozycjonowania stron i stron www | Warszawa",
+      "seo.metaDescription": "Pozycjonowanie stron od 3500 zł miesięcznie, strona internetowa od 8500 zł, audyt SEO od 1000 zł. Cennik SEO, widoczności w AI i tworzenia stron z Warszawy."
+    },
+    "picker": {
+      "eyebrow": "Dobierz cenę",
+      "title": "Cennik pozycjonowania, widoczności w AI i stron internetowych: wybierz wariant dla swojej firmy",
+      "intro": "Trzy zakładki to trzy różne usługi. Odpowiedz na trzy pytania w zakładce, która Cię interesuje, a pod spodem pojawią się pasujące warianty i to, co wpływa na cenę. Każda zakładka ma własny link, który możesz wysłać wspólnikowi.",
+      "covers": "Co wchodzi w cenę",
+      "moves": "Co wpływa na Twoją cenę",
+      "noPush": "Nic w Twoich odpowiedziach nie podnosi ceny powyżej kwoty startowej.",
+      "cta": "Poproś o dokładną wycenę",
+      "disclaimer": "To ceny startowe, a nie wycena. Kwotę dla Twojego projektu ustalamy na piśmie po krótkiej rozmowie. Bezpłatna konsultacja może też skończyć się radą, że wystarczy audyt, a stałe pozycjonowanie nie jest Ci potrzebne.",
+      "tracks": [
+        {
+          "label": "Pozycjonowanie stron",
+          "heading": "Cena pozycjonowania strony: zależy od konkurencji, rynku i stanu strony",
+          "lead": "Pozycjonowanie rozlicza się co miesiąc, z minimalnym okresem współpracy. Najczęściej zaczyna się od audytu.",
+          "link": "Pozycjonowanie stron: wszystko, co obejmuje usługa",
+          "questions": [
+            {
+              "label": "Jak duża jest konkurencja w Twojej branży?",
+              "choices": [
+                [
+                  "Mała"
+                ],
+                [
+                  "Duża",
+                  "Duża konkurencja: górna część widełek i dłuższy minimalny okres."
+                ],
+                [
+                  "Nie wiem",
+                  "Nie wiesz, jaka jest konkurencja: audyt odpowiada właśnie na to pytanie, zanim zobowiążesz się do stałej współpracy."
+                ]
+              ]
+            },
+            {
+              "label": "Gdzie są Twoi klienci?",
+              "choices": [
+                [
+                  "W jednym mieście",
+                  "Jedno miasto: wizytówka Google i podstrony dzielnic robią dużą część pracy."
+                ],
+                [
+                  "W całej Polsce"
+                ],
+                [
+                  "W kilku krajach",
+                  "Kilka krajów: osobna wersja językowa dla każdego rynku, mierzona osobno."
+                ]
+              ]
+            },
+            {
+              "label": "Czy masz stronę, którą będziemy pozycjonować?",
+              "choices": [
+                [
+                  "Tak, i działa dobrze"
+                ],
+                [
+                  "Tak, ale jest słaba",
+                  "Słaba strona: część pierwszych miesięcy idzie na poprawki techniczne, zanim zajmiemy się treścią."
+                ],
+                [
+                  "Nie mam jeszcze strony",
+                  "Brak strony: zbudowanie jej od razu pod SEO kosztuje mniej niż późniejsze naprawy."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "Najpierw audyt SEO",
+              "price": "od 1000 zł",
+              "term": "jednorazowo",
+              "includes": [
+                "co da się osiągnąć, a czego nie, na piśmie",
+                "przyczyna każdego problemu znaleziona i sprawdzona",
+                "plan, który możesz wdrożyć sam"
+              ]
+            },
+            {
+              "name": "Pozycjonowanie firmy usługowej",
+              "price": "od 3500 zł / mies.",
+              "term": "minimum 3–6 miesięcy",
+              "includes": [
+                "audyt, poprawki techniczne, frazy i struktura strony",
+                "widoczność w ChatGPT i innych asystentach AI",
+                "miesięczny raport z zapytań, a nie tylko z pozycji"
+              ]
+            },
+            {
+              "name": "Pozycjonowanie w branży konkurencyjnej",
+              "price": "od 5500 zł / mies.",
+              "term": "minimum 6 miesięcy",
+              "includes": [
+                "głębsze prace techniczne i strategia treści",
+                "budowanie autorytetu bez kupowania linków",
+                "miesięczny raport z zapytań, a nie tylko z pozycji"
+              ]
+            },
+            {
+              "name": "Najpierw strona",
+              "price": "od 8500 zł",
+              "term": "2–4 tygodnie",
+              "includes": [
+                "zbudowana od razu pod SEO, bez miesięcy na naprawy",
+                "osobna podstrona dla każdej usługi",
+                "dane strukturalne i fakty czytelne dla asystentów AI"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Widoczność w AI",
+          "heading": "Cena widoczności w AI: zależy od tego, co dziś mówią o Tobie ChatGPT i inni asystenci",
+          "lead": "ChatGPT, AI Overviews w Google, Perplexity, Gemini i Claude mogą Twojej firmy nie znać, opisywać ją z błędami albo opisywać dobrze. Każda z tych sytuacji to inna praca i inna cena.",
+          "link": "Widoczność w AI: wszystko, co obejmuje usługa",
+          "questions": [
+            {
+              "label": "Co dziś mówią o Tobie asystenci AI?",
+              "choices": [
+                [
+                  "Nie wymieniają nas",
+                  "Nie wymieniają Cię wcale: praca polega na tym, żeby fakty o Twojej firmie dało się łatwo zacytować."
+                ],
+                [
+                  "Podają błędne informacje",
+                  "Błędne informacje: najpierw trzeba znaleźć ich źródło, dopiero potem da się je poprawić."
+                ],
+                [
+                  "Nigdy nie sprawdzaliśmy",
+                  "Nigdy nie sprawdzałeś: jedna odpowiedź to wrażenie, stały zestaw pytań to dowód."
+                ]
+              ]
+            },
+            {
+              "label": "Czy potrzebujesz comiesięcznej obserwacji?",
+              "choices": [
+                [
+                  "Nie, wystarczy jednorazowe sprawdzenie"
+                ],
+                [
+                  "Tak, co miesiąc",
+                  "Comiesięczna obserwacja: te same pytania co miesiąc, więc każdy miesiąc można porównać z poprzednim."
+                ]
+              ]
+            },
+            {
+              "label": "Ile języków lub rynków?",
+              "choices": [
+                [
+                  "Jeden"
+                ],
+                [
+                  "Dwa lub trzy",
+                  "Kilka języków: asystenci często opisują firmę dobrze w jednym języku, a źle w innym, dlatego każdy sprawdzam osobno."
+                ],
+                [
+                  "Więcej niż trzy",
+                  "Wiele rynków: rośnie zestaw pytań i raportowanie, a razem z nimi cena."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "Audyt widoczności w AI",
+              "price": "od 1000 zł",
+              "term": "jednorazowo",
+              "includes": [
+                "ten sam zestaw pytań w ChatGPT, AI Overviews, Perplexity, Gemini i Claude",
+                "każda błędna informacja prześledzona do strony, z której pochodzi",
+                "jasny podział na to, co da się poprawić, a czego nie"
+              ]
+            },
+            {
+              "name": "Przygotowanie strony do wyszukiwania AI",
+              "price": "od 3500 zł",
+              "term": "projekt jednorazowy",
+              "includes": [
+                "usługi, obszar działania, ceny i godziny opisane tekstem, który asystent może zacytować",
+                "dane strukturalne czytelne dla asystentów AI",
+                "te same dane firmy wszędzie, gdzie się pojawiają"
+              ]
+            },
+            {
+              "name": "Poprawianie błędnych informacji w odpowiedziach AI",
+              "price": "od 3500 zł",
+              "term": "projekt jednorazowy",
+              "includes": [
+                "źródło każdej błędnej informacji znalezione i sprawdzone",
+                "poprawione Twoje podstrony, profile i wpisy w katalogach",
+                "zgłoszenie do ponownego zaindeksowania, potem te same pytania od nowa"
+              ]
+            },
+            {
+              "name": "Monitoring marki w AI",
+              "price": "od 1000 zł / mies.",
+              "term": "minimum 3 miesiące",
+              "includes": [
+                "ten sam zestaw pytań co miesiąc",
+                "jak często jesteś wymieniany, jakie błędy się pojawiają i jakie źródła są cytowane",
+                "wejścia z asystentów AI w osobnej pozycji raportu"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Tworzenie strony",
+          "heading": "Ile kosztuje strona internetowa: zależy od zakresu, języków i punktu wyjścia",
+          "lead": "Za stronę płacisz jednorazowo. Samo wykonanie strony nie ma opłat miesięcznych.",
+          "link": "Tworzenie stron internetowych: wszystko, co obejmuje usługa",
+          "questions": [
+            {
+              "label": "Czy masz dziś stronę?",
+              "choices": [
+                [
+                  "Nie, jeszcze nie",
+                  "Nie masz strony: strukturę i teksty piszemy od zera, bez ryzyka utraty pozycji."
+                ],
+                [
+                  "Tak, ale przestarzałą",
+                  "Masz stronę: przenosimy ją tak, żeby zachować adresy, które już są w Google."
+                ],
+                [
+                  "Tak, i działa",
+                  "Strona działa: nowa podstrona dołącza do niej, zamiast ją zastępować."
+                ]
+              ]
+            },
+            {
+              "label": "Ile ma obejmować?",
+              "choices": [
+                [
+                  "Jedną usługę lub ofertę",
+                  "Jedna oferta: wystarczy jedna strona, więc praca jest krótka."
+                ],
+                [
+                  "Kilka usług"
+                ],
+                [
+                  "Wiele usług lub rynków",
+                  "Wiele usług: więcej podstron, więcej danych strukturalnych i linków wewnętrznych."
+                ]
+              ]
+            },
+            {
+              "label": "Ile języków?",
+              "choices": [
+                [
+                  "Jeden"
+                ],
+                [
+                  "Dwa",
+                  "Drugi język: układ robię raz, a treści piszę dla każdego języka."
+                ],
+                [
+                  "Trzy lub więcej",
+                  "Trzy języki lub więcej: hreflang, osobna analityka i osobne treści dla każdego rynku."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "Strona firmowa",
+              "price": "od 8500 zł",
+              "term": "2–4 tygodnie",
+              "includes": [
+                "podstrona dla każdej usługi, napisana tak, jak szukają klienci",
+                "projekt graficzny w cenie, bez osobnej faktury",
+                "dane strukturalne i fakty czytelne dla asystentów AI od pierwszego dnia"
+              ]
+            },
+            {
+              "name": "Przebudowa strony",
+              "price": "od 4500 zł",
+              "term": "zależnie od zakresu",
+              "includes": [
+                "nowy wygląd, a adresy i pozycje zostają",
+                "dane strukturalne i szybkość doprowadzone do porządku",
+                "podstrony, które już przynoszą zapytania, zostają"
+              ]
+            },
+            {
+              "name": "Landing page",
+              "price": "3000–6000 zł",
+              "term": "1–3 tygodnie",
+              "includes": [
+                "jedna usługa albo jedna kampania reklamowa",
+                "własny układ, szybki na telefonie",
+                "formularz kontaktowy i analityka skonfigurowane"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "form": {
+      "title": "Wycena pozycjonowania lub strony internetowej dla Twojej firmy",
+      "subtitle": "Opisz firmę i stronę w kilku zdaniach. Odpowiadam w ciągu jednego dnia roboczego: od czego bym zaczął i ile to kosztuje."
+    },
+    "blocks": [
+      {
+        "_key": "9bcf809d7c22",
+        "_type": "priceListBlock",
+        "title": "Cennik pozycjonowania, stron internetowych i widoczności w AI: wszystkie ceny w jednym miejscu",
+        "intro": "Te same kwoty co wyżej, zebrane obok siebie. Ceny są w złotych i są ostateczne: do faktury nic nie dochodzi.",
+        "sections": [
+          {
+            "_key": "8d68ffa3fe77",
+            "_type": "priceListSection",
+            "title": "Cennik pozycjonowania stron: audyt, prace jednorazowe i stałe SEO",
+            "text": "Pozycjonowanie to praca ciągła, dlatego większość cen jest miesięczna. Poziomy różnią się ilością pracy, jakiej wymaga Twój rynek, a nie długością umowy. Najczęściej zaczynamy od audytu: pokazuje, co jest realne, zanim zobowiążesz się do czegokolwiek.",
+            "noteTitle": "Audyt SEO za 1000 zł: kiedy ma sens i co dostajesz",
+            "noteText": "Audyt ma sens, jeśli strona nie przynosi zapytań, widoczność w Google stoi w miejscu albo planujesz inwestycję w SEO lub nową stronę. Nie ma sensu, jeśli oczekujesz efektów od razu, nie planujesz dalszych działań albo szukasz rozwiązania „na tydzień”. Po audycie dostajesz diagnozę problemów, listę priorytetów (co najpierw, co później) i rekomendacje dopasowane do Twojej firmy. Wdrożysz je sam albo razem ze mną, a audyt do niczego dalej nie zobowiązuje.",
+            "columns": [
+              "Poziom",
+              "Cena",
+              "Minimalny okres",
+              "Dla kogo"
+            ],
+            "rows": [
+              {
+                "_key": "eaf90df7f1d0",
+                "_type": "priceListRow",
+                "cells": [
+                  "Audyt SEO",
+                  "od 1000 zł",
+                  "jednorazowo",
+                  "zrozumienie, co nie działa, zanim podejmiesz decyzję"
+                ]
+              },
+              {
+                "_key": "2794208c3e12",
+                "_type": "priceListRow",
+                "cells": [
+                  "Jednorazowe prace SEO",
+                  "1000–3000 zł",
+                  "jednorazowo",
+                  "konkretne zadanie: analiza widoczności, konsultacja, plan działań"
+                ]
+              },
+              {
+                "_key": "c548eeb5a8b8",
+                "_type": "priceListRow",
+                "cells": [
+                  "Pozycjonowanie firmy usługowej",
+                  "od 3500 zł / mies.",
+                  "3–6 miesięcy",
+                  "firmy usługowe, lokalne i niszowe, którym potrzebne są zapytania"
+                ]
+              },
+              {
+                "_key": "b41bb85832d7",
+                "_type": "priceListRow",
+                "cells": [
+                  "Pozycjonowanie w branży konkurencyjnej",
+                  "od 5500 zł / mies.",
+                  "6 miesięcy",
+                  "rynki z dużą konkurencją, więcej pracy technicznej i nad treściami"
+                ]
+              },
+              {
+                "_key": "e512a83bd7b9",
+                "_type": "priceListRow",
+                "cells": [
+                  "Pełne prowadzenie projektu",
+                  "13 000 zł / mies.",
+                  "do ustalenia",
+                  "jeden specjalista odpowiada za strategię, treści, kod i koordynację"
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "4ea99a7411e9",
+            "_type": "priceListSection",
+            "title": "Ile kosztuje strona internetowa: rodzaj, cena, termin i kiedy ma sens",
+            "text": "Cena strony zależy mniej od wyglądu, a bardziej od tego, co strona ma robić: od struktury, integracji i tekstów. Projekt graficzny zawsze jest w cenie, nigdy na osobnej fakturze.",
+            "columns": [
+              "Rodzaj",
+              "Cena",
+              "Termin",
+              "Kiedy ma sens"
+            ],
+            "rows": [
+              {
+                "_key": "6e280b712dbc",
+                "_type": "priceListRow",
+                "cells": [
+                  "Strona firmowa",
+                  "od 8500 zł",
+                  "2–4 tygodnie",
+                  "mała lub średnia firma, która potrzebuje profesjonalnej strony"
+                ]
+              },
+              {
+                "_key": "0bc5c6a3fbb2",
+                "_type": "priceListRow",
+                "cells": [
+                  "Strona nastawiona na zapytania",
+                  "od 8500 zł",
+                  "3–6 tygodni",
+                  "struktura pod konwersję, napisane teksty, integracje"
+                ]
+              },
+              {
+                "_key": "6e71b0313b7d",
+                "_type": "priceListRow",
+                "cells": [
+                  "Przebudowa strony",
+                  "od 4500 zł",
+                  "zależnie od zakresu",
+                  "strona nie przynosi zapytań albo powstała wiele lat temu"
+                ]
+              },
+              {
+                "_key": "5511fe87f333",
+                "_type": "priceListRow",
+                "cells": [
+                  "Prosty landing page",
+                  "3000–6000 zł",
+                  "1–3 tygodnie",
+                  "jedna usługa, kampania reklamowa, test nowej oferty"
+                ]
+              },
+              {
+                "_key": "783d5d8b1346",
+                "_type": "priceListRow",
+                "cells": [
+                  "Landing page z SEO, AEO i GEO",
+                  "od 8500 zł",
+                  "2–3 tygodnie",
+                  "dane strukturalne, gotowość na wyszukiwanie AI, Core Web Vitals"
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "984da0c59746",
+            "_type": "priceListSection",
+            "title": "Cennik widoczności w AI: usługi GEO i AEO w porównaniu",
+            "text": "Pojawienie się w odpowiedziach ChatGPT, Perplexity, Gemini i AI Overviews to inna praca niż pozycja w Google. Podstawy wchodzą już w stałe pozycjonowanie bez dopłaty: fakty, których potrzebują asystenci, opisane tekstem, i dane strukturalne na każdej podstronie. Osobno płacisz za pomiar odpowiedzi na różnych platformach i w różnych językach, poprawianie błędnych informacji i comiesięczny monitoring.",
+            "columns": [
+              "Usługa",
+              "Cena",
+              "Okres",
+              "Kiedy wybrać"
+            ],
+            "rows": [
+              {
+                "_key": "96ed45958de1",
+                "_type": "priceListRow",
+                "cells": [
+                  "Audyt widoczności w AI",
+                  "od 1000 zł",
+                  "jednorazowo",
+                  "nie wiesz, co asystenci mówią o Twojej firmie, i chcesz to najpierw zmierzyć"
+                ]
+              },
+              {
+                "_key": "9223e5909b3e",
+                "_type": "priceListRow",
+                "cells": [
+                  "Monitoring marki w AI",
+                  "od 1000 zł / mies.",
+                  "minimum 3 miesiące",
+                  "masz punkt wyjścia i chcesz widzieć zmiany na każdej platformie"
+                ]
+              },
+              {
+                "_key": "e6f1d668e8f7",
+                "_type": "priceListRow",
+                "cells": [
+                  "Przygotowanie strony do wyszukiwania AI",
+                  "od 3500 zł",
+                  "projekt jednorazowy",
+                  "asystenci w ogóle Cię nie wymieniają, bo na stronie nie ma czego zacytować"
+                ]
+              },
+              {
+                "_key": "ca1b3ac2bb48",
+                "_type": "priceListRow",
+                "cells": [
+                  "Poprawianie błędnych informacji w AI",
+                  "od 3500 zł",
+                  "projekt jednorazowy",
+                  "asystenci Cię wymieniają, ale podają błędne fakty"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "6da9366931c1",
+        "_type": "priceAnswersBlock",
+        "title": "Ile kosztuje strona, pozycjonowanie i audyt SEO: krótkie odpowiedzi",
+        "items": [
+          {
+            "_key": "473bdc28df41",
+            "_type": "priceAnswer",
+            "question": "Ile kosztuje strona internetowa",
+            "figure": "od 8500 zł",
+            "text": "Od 8500 zł za stronę firmową, gotową w dwa do czterech tygodni. Landing page kosztuje 3000–6000 zł, a przebudowa strony od 4500 zł. Projekt graficzny jest w cenie.",
+            "linkLabel": "Ile kosztuje strona dla firmy",
+            "href": "/pl/blog/ile-kosztuje-strona-internetowa-dla-firmy"
+          },
+          {
+            "_key": "01f0746fd35c",
+            "_type": "priceAnswer",
+            "question": "Ile kosztuje pozycjonowanie miesięcznie",
+            "figure": "od 3500 zł / mies.",
+            "text": "Od 3500 zł miesięcznie dla firmy usługowej, od 5500 zł w branży konkurencyjnej i 13 000 zł, gdy jeden specjalista prowadzi cały kanał. Minimalny okres to trzy do sześciu miesięcy.",
+            "linkLabel": "Co obejmuje stałe pozycjonowanie",
+            "href": "/pl/oferty/strategia-i-optymalizacja-seo"
+          },
+          {
+            "_key": "78067e1adeaf",
+            "_type": "priceAnswer",
+            "question": "Ile kosztuje audyt SEO",
+            "figure": "od 1000 zł",
+            "text": "Od 1000 zł, jednorazowo. Dostajesz gotowy dokument z priorytetami, który wdrożysz sam albo przekażesz innemu wykonawcy, nawet jeśli wniosek brzmi: nic więcej nie musisz kupować.",
+            "linkLabel": "Co zawiera audyt SEO",
+            "href": "/pl/oferty/audyt-seo-strony-internetowej"
+          },
+          {
+            "_key": "d710325b7dfd",
+            "_type": "priceAnswer",
+            "question": "Ile kosztuje przebudowa strony",
+            "figure": "od 4500 zł",
+            "text": "Od 4500 zł. Zmienia się wygląd, a adresy, dane strukturalne i podstrony, które już przynoszą zapytania, zostają, więc strona nie traci pozycji.",
+            "linkLabel": "Jak przebudowa zachowuje pozycje",
+            "href": "/pl/oferty/przebudowa-strony-internetowej"
+          },
+          {
+            "_key": "e4c861a62079",
+            "_type": "priceAnswer",
+            "question": "Ile kosztuje pozycjonowanie strony kancelarii",
+            "figure": "od 3500 zł / mies.",
+            "text": "Od 3500 zł miesięcznie dla kancelarii lokalnej i od 5500 zł dla prawa gospodarczego, imigracyjnego i spraw międzynarodowych, gdzie konkurencja jest największa.",
+            "linkLabel": "Ile kosztuje SEO dla kancelarii",
+            "href": "/pl/blog/ile-kosztuje-seo-dla-kancelarii-prawnej"
+          },
+          {
+            "_key": "cc592faacd42",
+            "_type": "priceAnswer",
+            "question": "Ile kosztuje strona wielojęzyczna",
+            "figure": "od 8500 zł",
+            "text": "Od tych samych 8500 zł co strona w jednym języku. Każdy kolejny język to praca nad treścią, a nie druga pełna cena, bo układ i strukturę robię raz.",
+            "linkLabel": "Ile kosztuje strona wielojęzyczna",
+            "href": "/pl/blog/ile-kosztuje-strona-wielojezyczna"
+          },
+          {
+            "_key": "b13f87421ec5",
+            "_type": "priceAnswer",
+            "question": "Ile kosztuje pozycjonowanie stron w Warszawie",
+            "figure": "od 3500 zł / mies.",
+            "text": "Tyle samo co w innych miastach: od 3500 zł miesięcznie. Cenę podnosi konkurencja w Twojej branży, a nie miasto.",
+            "linkLabel": "Pozycjonowanie stron w Warszawie",
+            "href": "/pl/oferty/pozycjonowanie-stron-warszawa"
+          },
+          {
+            "_key": "960c972da575",
+            "_type": "priceAnswer",
+            "question": "Freelancer czy agencja SEO: ile kosztuje różnica",
+            "text": "Jeden specjalista kosztuje mniej za tę samą pracę: bez opiekuna klienta, bez cotygodniowych statusów i bez przekazywania zadań między ludźmi. W zamian bierze mniej projektów naraz.",
+            "linkLabel": "Freelancer czy agencja",
+            "href": "/pl/blog/freelancer-czy-agencja"
+          }
+        ]
+      },
+      {
+        "_key": "a9816d92f0e8",
+        "_type": "priceTermsBlock",
+        "title": "Warunki płatności, waluta i koszty, które płacisz osobno",
+        "payTitle": "Płatność, waluta i umowa",
+        "payText": "Ceny na tej stronie są w złotych i są ostateczne: do faktury nic nie dochodzi. Fakturę wystawiam w złotych, euro albo dolarach, jako jednoosobowa działalność zarejestrowana w Warszawie. Projekty płacisz etapami, ustalonymi na piśmie przed rozpoczęciem pracy, a usługi miesięczne fakturuję co miesiąc. Umowa może być miesięczna, na projekt albo na czas nieokreślony, zależnie od pracy, a opieka po uruchomieniu strony może trwać od jednego do sześciu miesięcy.",
+        "links": [
+          {
+            "_key": "01d6ee0d5d10",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "caf465afbc7a",
+                "_type": "link",
+                "href": "/pl/portfolio"
+              },
+              {
+                "_key": "3604522f142b",
+                "_type": "link",
+                "href": "/pl/oferty/strategia-i-optymalizacja-seo"
+              },
+              {
+                "_key": "68d1ab75d774",
+                "_type": "link",
+                "href": "/pl/oferty/przebudowa-strony-internetowej"
+              },
+              {
+                "_key": "274ff2111a10",
+                "_type": "link",
+                "href": "/pl/oferty/utrzymanie-strony-internetowej"
+              },
+              {
+                "_key": "dc96a9c8f98e",
+                "_type": "link",
+                "href": "/pl/oferty/audyt-widocznosci-w-ai"
+              }
+            ],
+            "children": [
+              {
+                "_key": "b7dc8e0c2306",
+                "_type": "span",
+                "marks": [],
+                "text": "Jeśli chcesz zobaczyć pracę stojącą za tymi cenami, zajrzyj do "
+              },
+              {
+                "_key": "39dfa718ea29",
+                "_type": "span",
+                "marks": [
+                  "caf465afbc7a"
+                ],
+                "text": "portfolio"
+              },
+              {
+                "_key": "9ba99d5bb6e7",
+                "_type": "span",
+                "marks": [],
+                "text": " albo na strony usług: "
+              },
+              {
+                "_key": "4e62504c3e73",
+                "_type": "span",
+                "marks": [
+                  "3604522f142b"
+                ],
+                "text": "stałe pozycjonowanie"
+              },
+              {
+                "_key": "b6caa18c92c3",
+                "_type": "span",
+                "marks": [],
+                "text": ", "
+              },
+              {
+                "_key": "69e7ede49d69",
+                "_type": "span",
+                "marks": [
+                  "68d1ab75d774"
+                ],
+                "text": "przebudowa strony"
+              },
+              {
+                "_key": "2975dd43bfdb",
+                "_type": "span",
+                "marks": [],
+                "text": ", "
+              },
+              {
+                "_key": "ede14c8e3ea2",
+                "_type": "span",
+                "marks": [
+                  "274ff2111a10"
+                ],
+                "text": "opieka nad stroną"
+              },
+              {
+                "_key": "e088e3aea141",
+                "_type": "span",
+                "marks": [],
+                "text": " i "
+              },
+              {
+                "_key": "4999ded0d6aa",
+                "_type": "span",
+                "marks": [
+                  "dc96a9c8f98e"
+                ],
+                "text": "audyt widoczności w AI"
+              },
+              {
+                "_key": "312132f28ce0",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          }
+        ],
+        "othersTitle": "Koszty, które płacisz innym, bez mojej marży",
+        "othersIntro": "Te koszty płacisz bezpośrednio, w realnej wysokości. Nigdy nie przechodzą przez moje faktury:",
+        "others": [
+          {
+            "_key": "2e711f9db060",
+            "_type": "priceTermsItem",
+            "icon": "ads",
+            "text": "budżet reklamowy w Google Ads, jeśli zdecydujesz się na reklamy"
+          },
+          {
+            "_key": "536650ca113a",
+            "_type": "priceTermsItem",
+            "icon": "server",
+            "text": "hosting i domena, które zostają na Twoich kontach"
+          },
+          {
+            "_key": "39bff587714a",
+            "_type": "priceTermsItem",
+            "icon": "image",
+            "text": "płatne zdjęcia, fonty i licencjonowane narzędzia"
+          },
+          {
+            "_key": "01c3ceca5759",
+            "_type": "priceTermsItem",
+            "icon": "globe",
+            "text": "tłumaczenia na języki, w których nie pracuję. Teksty po polsku, angielsku i rosyjsku piszę sam, pozostałe języki konfiguruję technicznie"
+          }
+        ]
+      },
+      {
+        "_key": "9aa25a8088db",
+        "_type": "priceFitBlock",
+        "title": "Dla kogo jest moja oferta pozycjonowania i stron, a dla kogo nie",
+        "intro": "Przeczytaj obie kolumny. Odmówić projektu, który się nie uda, jest taniej dla nas obu niż go zacząć.",
+        "yesTitle": "Pasuje, jeśli",
+        "yes": [
+          "prowadzisz małą lub średnią firmę",
+          "liczą się dla Ciebie zapytania i sprzedaż, a nie same statystyki ruchu",
+          "chcesz rozumieć, co robię i dlaczego"
+        ],
+        "noTitle": "Nie pasuje, jeśli",
+        "no": [
+          "szukasz najtańszej opcji",
+          "nie masz czasu odpowiadać na pytania i podejmować decyzji",
+          "projekt nie ma jeszcze jasnego celu biznesowego"
+        ]
+      },
+      {
+        "_key": "FAQ",
+        "_type": "faqBlock",
+        "layout": "open",
+        "title": "Pytania o ceny, płatności i warunki współpracy",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "9af1855a2a11",
+              "question": "Czy mogę zacząć tylko od audytu?",
+              "answer": [
+                {
+                  "_key": "103aa685d095",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "d54d7c5792ea",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak, w większości przypadków to właśnie polecam. Audyt kosztuje od 1000 zł i jest gotowym dokumentem z priorytetami. Możesz go wdrożyć sam albo z innym wykonawcą."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "87cdf0c3b406",
+              "question": "Czy ceny na tej stronie są stałe?",
+              "answer": [
+                {
+                  "_key": "a840773a5a93",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "f146eab0b791",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "To ceny startowe. Dokładną kwotę dla Twojego projektu ustalamy na piśmie przed rozpoczęciem pracy. Zadania jednorazowe wyceniam tak samo."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "78ff08079bef",
+              "question": "Czy mogę zamówić stronę bez pozycjonowania?",
+              "answer": [
+                {
+                  "_key": "c8728175a9e3",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "7141f60eec76",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak. Każda strona, którą buduję, ma techniczne podstawy SEO: strukturę, szybkość i gotowość do indeksowania. Stałe pozycjonowanie to osobna, głębsza usługa dla gotowej strony."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "69802c0bc3dc",
+              "question": "Kiedy widać efekty pozycjonowania?",
+              "answer": [
+                {
+                  "_key": "6d337bf73a0c",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "4eb3e22c3bc7",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Pierwsze efekty często widać po około półtora miesiąca: najszybciej działają poprawki techniczne i wizytówka Google. Stabilny wzrost zwykle zajmuje trzy do sześciu miesięcy. Jeśli po pierwszym cyklu nic się nie ruszy, mówię o tym wprost."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "5b73dc6fd251",
+              "question": "Jak wygląda płatność?",
+              "answer": [
+                {
+                  "_key": "b54a8ef37fbc",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "5eebdedf0151",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Projekty płacisz etapami ustalonymi na piśmie, a usługi miesięczne co miesiąc. Opieka po uruchomieniu strony może trwać od jednego do sześciu miesięcy."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "7889c0cf7c10",
+              "question": "Czy konsultacja jest bezpłatna?",
+              "answer": [
+                {
+                  "_key": "49e991b86bf6",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "2ebe62deb030",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak. Trwa od piętnastu do trzydziestu minut i kończy się konkretną odpowiedzią, także taką, że wystarczy audyt, a stałe pozycjonowanie nie jest Ci potrzebne."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "cbd48d270eaf",
+              "question": "Czy spotykasz się z klientami w Warszawie?",
+              "answer": [
+                {
+                  "_key": "ec7570d62b50",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "a240874c3b96",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak, z firmami z Warszawy i okolic mogę spotkać się osobiście, a przy większym projekcie także w Krakowie. Z firmami z reszty Polski pracujemy online."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ru": {
+    "docId": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+    "fields": {
+      "heading": "Цены на продвижение и разработку сайтов",
+      "excerpt": "Здесь мои реальные цены на продвижение сайтов, видимость в ChatGPT и других ИИ-ассистентах и разработку сайтов. Продвижение стоит от 800 € в месяц, сайт от 2000 €, SEO-аудит от 250 €. Ниже выберите, что вам нужно: увидите, что входит в цену и что её повышает или снижает. Точную сумму фиксируем письменно после короткого разговора.",
+      "heroLayout": "pricing",
+      "heroPrices": [
+        {
+          "_key": "af3c972e5299",
+          "_type": "heroPrice",
+          "label": "SEO-аудит",
+          "before": "от",
+          "amount": "250",
+          "after": "€",
+          "term": "разово"
+        },
+        {
+          "_key": "95a5fc182939",
+          "_type": "heroPrice",
+          "label": "Продвижение сайта",
+          "before": "от",
+          "amount": "800",
+          "after": "€",
+          "term": "в месяц"
+        },
+        {
+          "_key": "6567ec2c1f7b",
+          "_type": "heroPrice",
+          "label": "Сайт для бизнеса",
+          "before": "от",
+          "amount": "2000",
+          "after": "€",
+          "term": "2–4 недели"
+        }
+      ],
+      "seo.metaTitle": "Стоимость продвижения и создания сайта",
+      "seo.metaDescription": "Продвижение сайта от 800 € в месяц, создание сайта от 2000 €, SEO-аудит от 250 €. Цены на SEO, видимость в ИИ-поиске и разработку сайтов и что влияет на сумму."
+    },
+    "picker": {
+      "eyebrow": "Подбор цены",
+      "title": "Цены на продвижение, видимость в ИИ и создание сайта: выберите вариант для вашего бизнеса",
+      "intro": "Три вкладки — три разные услуги. Ответьте на три вопроса в нужной вкладке, и ниже появятся подходящие варианты и то, что влияет на цену. У каждой вкладки своя ссылка, её можно отправить партнёру.",
+      "covers": "Что входит в цену",
+      "moves": "Что влияет на вашу цену",
+      "noPush": "По вашим ответам цена не поднимается выше стартовой.",
+      "cta": "Узнать точную цену",
+      "disclaimer": "Это стартовые цены, а не смета. Сумму для вашего проекта фиксируем письменно после короткого разговора. Бесплатная консультация может закончиться и советом, что вам хватит аудита, а постоянное продвижение не нужно.",
+      "tracks": [
+        {
+          "label": "Продвижение сайта",
+          "heading": "Сколько стоит продвижение сайта: цена зависит от конкуренции, рынка и состояния сайта",
+          "lead": "Продвижение оплачивается помесячно, с минимальным сроком. Чаще всего работа начинается с аудита.",
+          "link": "Продвижение сайта: всё, что входит в услугу",
+          "questions": [
+            {
+              "label": "Какая конкуренция в вашей нише?",
+              "choices": [
+                [
+                  "Небольшая"
+                ],
+                [
+                  "Высокая",
+                  "Высокая конкуренция: верхняя часть диапазона и более долгий минимальный срок."
+                ],
+                [
+                  "Не знаю",
+                  "Не знаете, какая конкуренция: аудит отвечает именно на этот вопрос, до любых ежемесячных обязательств."
+                ]
+              ]
+            },
+            {
+              "label": "Где ваши клиенты?",
+              "choices": [
+                [
+                  "В одном городе",
+                  "Один город: карточка компании в Google и страницы районов делают большую часть работы."
+                ],
+                [
+                  "В одной стране"
+                ],
+                [
+                  "В нескольких странах",
+                  "Несколько стран: отдельная языковая версия под каждый рынок, со своей аналитикой."
+                ]
+              ]
+            },
+            {
+              "label": "Есть ли сайт, который будем продвигать?",
+              "choices": [
+                [
+                  "Есть, работает хорошо"
+                ],
+                [
+                  "Есть, но слабый",
+                  "Слабый сайт: часть первых месяцев уходит на технические правки, прежде чем браться за тексты."
+                ],
+                [
+                  "Сайта пока нет",
+                  "Сайта нет: сделать его сразу под SEO дешевле, чем потом переделывать."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "Сначала SEO-аудит",
+              "price": "от 250 €",
+              "term": "разово",
+              "includes": [
+                "что достижимо, а что нет — письменно",
+                "причина каждой проблемы найдена и проверена",
+                "план, который можно выполнить самостоятельно"
+              ]
+            },
+            {
+              "name": "Продвижение для сферы услуг",
+              "price": "от 800 € / мес.",
+              "term": "минимум 3–6 месяцев",
+              "includes": [
+                "аудит, технические правки, ключевые запросы и структура",
+                "видимость в ChatGPT и других ИИ-ассистентах",
+                "ежемесячный отчёт по заявкам, а не только по позициям"
+              ]
+            },
+            {
+              "name": "Продвижение в конкурентной нише",
+              "price": "от 1300 € / мес.",
+              "term": "минимум 6 месяцев",
+              "includes": [
+                "более глубокая техническая работа и контент-стратегия",
+                "работа над авторитетом сайта без покупки ссылок",
+                "ежемесячный отчёт по заявкам, а не только по позициям"
+              ]
+            },
+            {
+              "name": "Сначала сайт",
+              "price": "от 2000 €",
+              "term": "2–4 недели",
+              "includes": [
+                "сразу под SEO, чтобы не тратить месяцы на переделки",
+                "отдельная страница под каждую услугу",
+                "разметка и факты, которые читают ИИ-ассистенты"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Видимость в ИИ",
+          "heading": "Цены на видимость в ИИ-поиске: зависят от того, что ChatGPT и другие ассистенты говорят о вас сейчас",
+          "lead": "ChatGPT, AI Overviews в Google, Perplexity, Gemini и Claude могут не знать ваш бизнес, описывать его с ошибками или описывать верно. Для каждого случая своя работа и своя цена.",
+          "link": "Видимость в ИИ-поиске: всё, что входит в услугу",
+          "questions": [
+            {
+              "label": "Что ИИ-ассистенты говорят о вас сейчас?",
+              "choices": [
+                [
+                  "Не упоминают нас",
+                  "Вас не упоминают: работа в том, чтобы факты о бизнесе было легко процитировать."
+                ],
+                [
+                  "Ошибаются в фактах",
+                  "Ошибки в фактах: сначала нужно найти источник, только потом его можно исправить."
+                ],
+                [
+                  "Мы не проверяли",
+                  "Не проверяли: один ответ — это впечатление, постоянный набор вопросов — доказательство."
+                ]
+              ]
+            },
+            {
+              "label": "Нужно ли следить за этим каждый месяц?",
+              "choices": [
+                [
+                  "Нет, хватит разовой проверки"
+                ],
+                [
+                  "Да, каждый месяц",
+                  "Ежемесячная проверка: те же вопросы каждый месяц, поэтому месяцы можно сравнивать."
+                ]
+              ]
+            },
+            {
+              "label": "Сколько языков или рынков?",
+              "choices": [
+                [
+                  "Один"
+                ],
+                [
+                  "Два-три",
+                  "Несколько языков: на одном языке ассистенты часто описывают компанию верно, а на другом с ошибками, поэтому проверяю каждый отдельно."
+                ],
+                [
+                  "Больше трёх",
+                  "Много рынков: растут набор вопросов и отчётность, а вместе с ними и цена."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "Аудит видимости в ИИ",
+              "price": "от 250 €",
+              "term": "разово",
+              "includes": [
+                "один и тот же набор вопросов в ChatGPT, AI Overviews, Perplexity, Gemini и Claude",
+                "каждая ошибка прослежена до страницы, откуда она взялась",
+                "чёткое разделение, что можно исправить, а что нельзя"
+              ]
+            },
+            {
+              "name": "Подготовка сайта к ИИ-поиску",
+              "price": "от 800 €",
+              "term": "разовый проект",
+              "includes": [
+                "услуги, география, цены и часы работы изложены текстом, который ассистент может процитировать",
+                "разметка, которую читают ИИ-ассистенты",
+                "одинаковые данные компании везде, где они встречаются"
+              ]
+            },
+            {
+              "name": "Исправление неверных данных в ответах ИИ",
+              "price": "от 800 €",
+              "term": "разовый проект",
+              "includes": [
+                "источник каждой ошибки найден и проверен",
+                "исправлены ваши страницы, профили и карточки в каталогах",
+                "запрошена переиндексация, затем те же вопросы заданы заново"
+              ]
+            },
+            {
+              "name": "Мониторинг бренда в ИИ",
+              "price": "от 250 € / мес.",
+              "term": "минимум 3 месяца",
+              "includes": [
+                "тот же набор вопросов каждый месяц",
+                "как часто вас называют, какие ошибки появляются и какие источники цитируются",
+                "переходы из ИИ-ассистентов отдельной строкой в отчёте"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Создание сайта",
+          "heading": "Сколько стоит создание сайта: цена зависит от объёма, языков и того, что уже есть",
+          "lead": "Сайт оплачивается один раз. Ежемесячной платы за саму разработку нет.",
+          "link": "Создание сайтов: всё, что входит в услугу",
+          "questions": [
+            {
+              "label": "Есть ли у вас сайт сейчас?",
+              "choices": [
+                [
+                  "Пока нет",
+                  "Сайта нет: структуру и тексты пишем с нуля, без риска потерять позиции."
+                ],
+                [
+                  "Есть, но устарел",
+                  "Сайт есть: переносим его так, чтобы сохранить адреса, которые уже в поиске."
+                ],
+                [
+                  "Есть и работает",
+                  "Сайт работает: новая страница добавляется к нему, а не заменяет его."
+                ]
+              ]
+            },
+            {
+              "label": "Что должен охватывать сайт?",
+              "choices": [
+                [
+                  "Одну услугу или предложение",
+                  "Одно предложение: хватит одной страницы, поэтому работа короткая."
+                ],
+                [
+                  "Несколько услуг"
+                ],
+                [
+                  "Много услуг или рынков",
+                  "Много услуг: больше страниц, больше разметки и внутренних ссылок."
+                ]
+              ]
+            },
+            {
+              "label": "Сколько языков?",
+              "choices": [
+                [
+                  "Один"
+                ],
+                [
+                  "Два",
+                  "Второй язык: вёрстку делаю один раз, а тексты пишу для каждого языка."
+                ],
+                [
+                  "Три и больше",
+                  "Три языка и больше: hreflang, отдельная аналитика и отдельные тексты под каждый рынок."
+                ]
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "Сайт для бизнеса",
+              "price": "от 2000 €",
+              "term": "2–4 недели",
+              "includes": [
+                "отдельная страница под каждую услугу, написанная так, как ищут клиенты",
+                "дизайн входит в цену, без отдельного счёта",
+                "разметка и факты для ИИ-ассистентов с первого дня"
+              ]
+            },
+            {
+              "name": "Редизайн сайта",
+              "price": "от 1000 €",
+              "term": "по объёму работ",
+              "includes": [
+                "новый внешний вид, а адреса страниц и позиции сохраняются",
+                "разметка и скорость приведены в порядок",
+                "страницы, которые уже приносят заявки, остаются"
+              ]
+            },
+            {
+              "name": "Лендинг",
+              "price": "700–1400 €",
+              "term": "1–3 недели",
+              "includes": [
+                "одна услуга или одна рекламная кампания",
+                "своя вёрстка, быстрая на телефоне",
+                "форма заявки и аналитика настроены"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "form": {
+      "title": "Расчёт стоимости продвижения или сайта для вашего бизнеса",
+      "subtitle": "Опишите бизнес и сайт в нескольких строках. Отвечаю в течение одного рабочего дня: что бы я сделал первым и сколько это стоит."
+    },
+    "blocks": [
+      {
+        "_key": "3ba971a544f7",
+        "_type": "priceListBlock",
+        "title": "Прайс на продвижение, создание сайтов и видимость в ИИ: все цены в одном месте",
+        "intro": "Те же суммы, что выше, собранные рядом. Цены в евро и окончательные: при выставлении счёта ничего не добавляется.",
+        "sections": [
+          {
+            "_key": "be9871485048",
+            "_type": "priceListSection",
+            "title": "Стоимость раскрутки и продвижения сайта: аудит, разовые работы и помесячное SEO",
+            "text": "Продвижение — постоянная работа, поэтому большинство цен помесячные. Уровни отличаются объёмом работы, которого требует ваш рынок, а не сроком договора. Обычно всё начинается с аудита: он показывает, что реально, до любых обязательств.",
+            "columns": [
+              "Уровень",
+              "Цена",
+              "Минимальный срок",
+              "Кому подходит"
+            ],
+            "rows": [
+              {
+                "_key": "b8d6c49d5088",
+                "_type": "priceListRow",
+                "cells": [
+                  "SEO-аудит",
+                  "от 250 €",
+                  "разово",
+                  "понять, что не так, до любых решений"
+                ]
+              },
+              {
+                "_key": "392107c89681",
+                "_type": "priceListRow",
+                "cells": [
+                  "Разовые работы по SEO",
+                  "250–700 €",
+                  "разово",
+                  "конкретная задача: анализ видимости, консультация, план действий"
+                ]
+              },
+              {
+                "_key": "293ba90bea20",
+                "_type": "priceListRow",
+                "cells": [
+                  "Продвижение для сферы услуг",
+                  "от 800 € / мес.",
+                  "3–6 месяцев",
+                  "компании в сфере услуг, локальный и нишевый бизнес, которому нужны заявки"
+                ]
+              },
+              {
+                "_key": "c3e9841ac3ec",
+                "_type": "priceListRow",
+                "cells": [
+                  "Продвижение в конкурентной нише",
+                  "от 1300 € / мес.",
+                  "6 месяцев",
+                  "рынки с высокой конкуренцией, больше технической работы и текстов"
+                ]
+              },
+              {
+                "_key": "bc38d951de0c",
+                "_type": "priceListRow",
+                "cells": [
+                  "Полное ведение проекта",
+                  "3000 € / мес.",
+                  "по договорённости",
+                  "один специалист отвечает за стратегию, тексты, код и координацию"
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "75328f1e77c2",
+            "_type": "priceListSection",
+            "title": "Стоимость создания сайта: тип, цена, срок и когда это оправдано",
+            "text": "Цена сайта меньше зависит от внешнего вида и больше от того, что сайт должен делать: от структуры, интеграций и текстов. Дизайн всегда входит в цену и никогда не идёт отдельным счётом.",
+            "columns": [
+              "Тип",
+              "Цена",
+              "Срок",
+              "Когда оправдан"
+            ],
+            "rows": [
+              {
+                "_key": "ae17067a19f4",
+                "_type": "priceListRow",
+                "cells": [
+                  "Сайт для бизнеса",
+                  "от 2000 €",
+                  "2–4 недели",
+                  "малому и среднему бизнесу нужен профессиональный сайт"
+                ]
+              },
+              {
+                "_key": "7b6c67cecfbc",
+                "_type": "priceListRow",
+                "cells": [
+                  "Сайт под заявки",
+                  "от 2000 €",
+                  "3–6 недель",
+                  "структура под конверсию, готовые тексты, интеграции"
+                ]
+              },
+              {
+                "_key": "ce63762d797d",
+                "_type": "priceListRow",
+                "cells": [
+                  "Редизайн сайта",
+                  "от 1000 €",
+                  "по объёму работ",
+                  "сайт не приносит заявок или сделан много лет назад"
+                ]
+              },
+              {
+                "_key": "75156ce391cd",
+                "_type": "priceListRow",
+                "cells": [
+                  "Простой лендинг",
+                  "700–1400 €",
+                  "1–3 недели",
+                  "одна услуга, рекламная кампания, проверка нового предложения"
+                ]
+              },
+              {
+                "_key": "7fa09d56f6a7",
+                "_type": "priceListRow",
+                "cells": [
+                  "Лендинг с SEO, AEO и GEO",
+                  "от 2000 €",
+                  "2–3 недели",
+                  "разметка, готовность к ИИ-поиску, Core Web Vitals"
+                ]
+              }
+            ]
+          },
+          {
+            "_key": "388fd1f541c2",
+            "_type": "priceListSection",
+            "title": "Цены на видимость в ИИ-поиске: услуги GEO и AEO в сравнении",
+            "text": "Попасть в ответы ChatGPT, Perplexity, Gemini и AI Overviews — другая работа, чем выйти в топ Google. Основа уже входит в постоянное продвижение без доплаты: факты, которые нужны ассистентам, изложены текстом, и разметка стоит на каждой странице. Отдельно оплачиваются проверка ответов на разных платформах и языках, исправление ошибок и ежемесячный мониторинг.",
+            "columns": [
+              "Услуга",
+              "Цена",
+              "Срок",
+              "Когда выбрать"
+            ],
+            "rows": [
+              {
+                "_key": "9fdfd52c797b",
+                "_type": "priceListRow",
+                "cells": [
+                  "Аудит видимости в ИИ",
+                  "от 250 €",
+                  "разово",
+                  "вы не знаете, что ассистенты говорят о вашем бизнесе, и хотите сначала это измерить"
+                ]
+              },
+              {
+                "_key": "e9ef58889f32",
+                "_type": "priceListRow",
+                "cells": [
+                  "Мониторинг бренда в ИИ",
+                  "от 250 € / мес.",
+                  "минимум 3 месяца",
+                  "точка отсчёта есть, и вы хотите видеть изменения на каждой платформе"
+                ]
+              },
+              {
+                "_key": "726d61f815b4",
+                "_type": "priceListRow",
+                "cells": [
+                  "Подготовка сайта к ИИ-поиску",
+                  "от 800 €",
+                  "разовый проект",
+                  "ассистенты вас не упоминают, потому что на сайте нечего процитировать"
+                ]
+              },
+              {
+                "_key": "35997823499c",
+                "_type": "priceListRow",
+                "cells": [
+                  "Исправление неверных данных в ответах ИИ",
+                  "от 800 €",
+                  "разовый проект",
+                  "ассистенты вас упоминают, но ошибаются в фактах"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "f0fa4c329162",
+        "_type": "priceAnswersBlock",
+        "title": "Сколько стоит сайт, продвижение и SEO-аудит: короткие ответы",
+        "items": [
+          {
+            "_key": "4b31f5b4adf1",
+            "_type": "priceAnswer",
+            "question": "Сколько стоит сайт",
+            "figure": "от 2000 €",
+            "text": "От 2000 € за сайт для бизнеса, срок две–четыре недели. Лендинг стоит 700–1400 €, редизайн от 1000 €. Дизайн входит в цену.",
+            "linkLabel": "Сколько стоит создание сайта",
+            "href": "/ru/blog/skolko-stoit-sozdanie-saita"
+          },
+          {
+            "_key": "4f89efa39d35",
+            "_type": "priceAnswer",
+            "question": "Сколько стоит продвижение сайта в месяц",
+            "figure": "от 800 € / мес.",
+            "text": "От 800 € в месяц для бизнеса в сфере услуг, от 1300 € в конкурентной нише и 3000 €, когда один специалист ведёт весь канал. Минимальный срок три–шесть месяцев.",
+            "linkLabel": "Что входит в постоянное продвижение",
+            "href": "/ru/uslugi/seo-optimizaciya-i-strategiya"
+          },
+          {
+            "_key": "37e6fdc4d362",
+            "_type": "priceAnswer",
+            "question": "Сколько стоит SEO-аудит",
+            "figure": "от 250 €",
+            "text": "От 250 €, разово. Вы получаете готовый документ с приоритетами, который можно выполнить самостоятельно или передать другому подрядчику, даже если вывод в том, что больше ничего покупать не нужно.",
+            "linkLabel": "Что входит в SEO-аудит",
+            "href": "/ru/uslugi/seo-audit-saita"
+          },
+          {
+            "_key": "249ca90406b7",
+            "_type": "priceAnswer",
+            "question": "Сколько стоит редизайн сайта",
+            "figure": "от 1000 €",
+            "text": "От 1000 €. Меняется внешний вид, а адреса, разметка и страницы, которые уже приносят заявки, остаются, поэтому сайт не теряет позиции.",
+            "linkLabel": "Как редизайн сохраняет позиции",
+            "href": "/ru/uslugi/redizayn-sayta"
+          },
+          {
+            "_key": "79536ea47f72",
+            "_type": "priceAnswer",
+            "question": "Сколько стоит продвижение юридического сайта",
+            "figure": "от 800 € / мес.",
+            "text": "От 800 € в месяц для частной практики и от 1300 € для корпоративного, миграционного и международного права, где конкуренция выше всего.",
+            "linkLabel": "Сколько стоит SEO для юристов",
+            "href": "/ru/blog/skolko-stoit-seo-yuristov"
+          },
+          {
+            "_key": "da6bf1fe02d6",
+            "_type": "priceAnswer",
+            "question": "Сколько стоит многоязычный сайт",
+            "figure": "от 2000 €",
+            "text": "От тех же 2000 €, что и сайт на одном языке. Каждый следующий язык добавляет работу с текстами, а не вторую полную цену: вёрстку и структуру делаю один раз.",
+            "linkLabel": "Сколько стоит многоязычный сайт",
+            "href": "/ru/blog/skolko-stoit-multiyazychnyi-sait"
+          },
+          {
+            "_key": "97ea4fb34d85",
+            "_type": "priceAnswer",
+            "question": "Сколько стоит сайт на Кипре",
+            "figure": "от 2000 €",
+            "text": "От 2000 €, как и везде, где я работаю: работа та же и идёт удалённо.",
+            "linkLabel": "Сколько стоит создание сайта на Кипре",
+            "href": "/ru/blog/skolko-stoit-sozdanie-saita-na-kipre"
+          },
+          {
+            "_key": "941f2369a2c5",
+            "_type": "priceAnswer",
+            "question": "Фрилансер или агентство: сколько стоит разница",
+            "text": "Один специалист стоит дешевле за ту же работу: нет аккаунт-менеджера, еженедельных созвонов о статусе и передачи задач между людьми. Взамен он берёт меньше проектов одновременно.",
+            "linkLabel": "Фрилансер или агентство",
+            "href": "/ru/blog/frilanser-ili-agentstvo"
+          }
+        ]
+      },
+      {
+        "_key": "dd5c9847a83e",
+        "_type": "priceTermsBlock",
+        "title": "Оплата, валюта и расходы, которые вы оплачиваете отдельно",
+        "payTitle": "Оплата, валюта и договор",
+        "payText": "Цены на этой странице в евро и окончательные: при выставлении счёта к ним ничего не добавляется. Счёт выставляю как зарегистрированный предприниматель в Польше, в ЕС, обычно в евро. По договорённости можно в другой валюте. Проекты оплачиваются этапами, которые фиксируем письменно до начала работы, а помесячные услуги — каждый месяц. Договор бывает помесячный, на проект или бессрочный, в зависимости от работы, а поддержка после запуска может входить на срок от одного до шести месяцев.",
+        "links": [
+          {
+            "_key": "8acdb6c3b54a",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "106a12aefc47",
+                "_type": "link",
+                "href": "/ru/portfolio"
+              },
+              {
+                "_key": "e47fa315ae2f",
+                "_type": "link",
+                "href": "/ru/uslugi/seo-optimizaciya-i-strategiya"
+              },
+              {
+                "_key": "b10ccc1b8179",
+                "_type": "link",
+                "href": "/ru/uslugi/redizayn-sayta"
+              },
+              {
+                "_key": "611cd4604a77",
+                "_type": "link",
+                "href": "/ru/uslugi/podderzhka-saita"
+              },
+              {
+                "_key": "6f6943ec31c6",
+                "_type": "link",
+                "href": "/ru/uslugi/audit-vidimosti-v-ii-poiske"
+              }
+            ],
+            "children": [
+              {
+                "_key": "c1b38c9081dd",
+                "_type": "span",
+                "marks": [],
+                "text": "Чтобы увидеть работу за этими ценами, откройте "
+              },
+              {
+                "_key": "a023c28209a7",
+                "_type": "span",
+                "marks": [
+                  "106a12aefc47"
+                ],
+                "text": "портфолио"
+              },
+              {
+                "_key": "e1a887031110",
+                "_type": "span",
+                "marks": [],
+                "text": " или страницы услуг: "
+              },
+              {
+                "_key": "2b1c611bb344",
+                "_type": "span",
+                "marks": [
+                  "e47fa315ae2f"
+                ],
+                "text": "постоянное продвижение"
+              },
+              {
+                "_key": "58e831df44e6",
+                "_type": "span",
+                "marks": [],
+                "text": ", "
+              },
+              {
+                "_key": "dda9baaa6f07",
+                "_type": "span",
+                "marks": [
+                  "b10ccc1b8179"
+                ],
+                "text": "редизайн сайта"
+              },
+              {
+                "_key": "4a220888f596",
+                "_type": "span",
+                "marks": [],
+                "text": ", "
+              },
+              {
+                "_key": "3c5c28d05aed",
+                "_type": "span",
+                "marks": [
+                  "611cd4604a77"
+                ],
+                "text": "поддержка сайта"
+              },
+              {
+                "_key": "23dde60d93fa",
+                "_type": "span",
+                "marks": [],
+                "text": " и "
+              },
+              {
+                "_key": "311b382c21a0",
+                "_type": "span",
+                "marks": [
+                  "6f6943ec31c6"
+                ],
+                "text": "аудит видимости в ИИ"
+              },
+              {
+                "_key": "aaa1826c74a3",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          }
+        ],
+        "othersTitle": "Расходы третьим лицам, без моей наценки",
+        "othersIntro": "Эти расходы вы оплачиваете напрямую, по их реальной цене. Через мои счета они не проходят:",
+        "others": [
+          {
+            "_key": "a83bc3075a45",
+            "_type": "priceTermsItem",
+            "icon": "ads",
+            "text": "рекламный бюджет в Google Ads, если решите запускать рекламу"
+          },
+          {
+            "_key": "86c3cea6c37a",
+            "_type": "priceTermsItem",
+            "icon": "server",
+            "text": "хостинг и домен, которые остаются на ваших аккаунтах"
+          },
+          {
+            "_key": "9cfaeffe43dc",
+            "_type": "priceTermsItem",
+            "icon": "image",
+            "text": "платные фотографии, шрифты и лицензионные инструменты"
+          },
+          {
+            "_key": "f642f302f4c8",
+            "_type": "priceTermsItem",
+            "icon": "globe",
+            "text": "перевод на языки, на которых я не работаю. Тексты на русском, английском и польском пишу сам, остальные языки настраиваю технически"
+          }
+        ]
+      },
+      {
+        "_key": "6cb94ed64f25",
+        "_type": "priceFitBlock",
+        "title": "Кому подходят мои услуги по продвижению и созданию сайтов, а кому нет",
+        "intro": "Прочитайте обе колонки. Отказаться от проекта, который не получится, дешевле для нас обоих, чем начать его.",
+        "yesTitle": "Подходит, если",
+        "yes": [
+          "у вас малый или средний бизнес",
+          "вам важны заявки и продажи, а не просто цифры трафика",
+          "вы хотите понимать, что и зачем делается"
+        ],
+        "noTitle": "Не подходит, если",
+        "no": [
+          "вы ищете самый дешёвый вариант",
+          "у вас нет времени отвечать на вопросы и принимать решения",
+          "у проекта пока нет понятной бизнес-цели"
+        ]
+      },
+      {
+        "_key": "FAQ",
+        "_type": "faqBlock",
+        "layout": "open",
+        "title": "Вопросы о ценах, оплате и условиях работы",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "e94c443aded9",
+              "question": "Можно начать только с аудита?",
+              "answer": [
+                {
+                  "_key": "e0f5c0f18122",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "f0aefa08ffe5",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да, в большинстве случаев я это и советую. Аудит стоит от 250 € и представляет собой готовый документ с приоритетами. Выполнить его можно самостоятельно или с другим подрядчиком."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "3dfb93a38eb5",
+              "question": "Цены на этой странице фиксированные?",
+              "answer": [
+                {
+                  "_key": "70493cfc13f3",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "fb5b95055d17",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Это стартовые цены. Точную сумму для вашего проекта фиксируем письменно до начала работы. Разовые задачи оцениваю так же."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "482e687b5a7c",
+              "question": "Можно заказать сайт без продвижения?",
+              "answer": [
+                {
+                  "_key": "7d385ac1d51c",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "46758ae86be0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да. У каждого сайта, который я делаю, есть техническая основа для SEO: структура, скорость и готовность к индексации. Постоянное продвижение — отдельная, более глубокая услуга для готового сайта."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "162236fe5057",
+              "question": "Когда будут результаты продвижения?",
+              "answer": [
+                {
+                  "_key": "5c918c02c882",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "2e6a74c6f44d",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Первые результаты часто видны примерно через полтора месяца: быстрее всего работают технические правки и карточка компании в Google. Устойчивый рост обычно занимает три–шесть месяцев. Если после первого цикла ничего не сдвинулось, я говорю об этом прямо."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "bd81cb80aeed",
+              "question": "Как проходит оплата?",
+              "answer": [
+                {
+                  "_key": "d5f85a38cbd1",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "e2071c9452c3",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Проекты оплачиваются этапами, зафиксированными письменно, а помесячные услуги — каждый месяц. Поддержка после запуска может входить на срок от одного до шести месяцев."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "7a300ae24a69",
+              "question": "Консультация бесплатная?",
+              "answer": [
+                {
+                  "_key": "05e106efe1cb",
+                  "_type": "block",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_key": "0d72357501b8",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да. Она длится от пятнадцати до тридцати минут и заканчивается конкретным ответом, в том числе таким, что вам хватит аудита, а постоянное продвижение не нужно."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

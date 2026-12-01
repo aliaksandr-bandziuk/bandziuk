@@ -92,8 +92,11 @@ import AboutTimeline from "@/app/components/about/AboutTimeline";
 import AboutWork from "@/app/components/about/AboutWork";
 import AboutFacts from "@/app/components/about/AboutFacts";
 import type { TimelineBlock, AboutWorkBlock, AboutFactsBlock, PriceListBlock, PriceAnswersBlock, PriceTermsBlock, PriceFitBlock } from "@/types/blog";
+import type { WorkHoursBlock, ContactStepsBlock, ContactBriefBlock, ContactTermsBlock, QuoteFormBlock as QuoteFormBlockType } from "@/types/blog";
 import PricingHero from "@/app/components/pricing/PricingHero";
 import { PriceList, PriceAnswers, PriceTerms, PriceFit, FaqOpen } from "@/app/components/pricing/PriceBlocks";
+import ContactsHero from "@/app/components/contacts/ContactsHero";
+import { WorkHours, ContactSteps, ContactBrief, ContactTerms, FaqSide } from "@/app/components/contacts/ContactBlocks";
 
 type Props = {
   params: Promise<{
@@ -313,6 +316,16 @@ const SinglePage = async (props: Props) => {
   // The pricing page (2026-11-30): its own hero with the three main prices;
   // the picker and the pricing blocks draw their own grounds.
   const pricing = page.heroLayout === "pricing";
+  // The contacts page (2026-12-01): its own hero with the contacts and the
+  // first quote form; the hours dial, steps, brief, terms and FAQ draw their
+  // own grounds.
+  const contacts = page.heroLayout === "contacts";
+  const contactsForm = contacts
+    ? ((page.contentBlocks || []).find((b: any) => b._type === "quoteFormBlock") as QuoteFormBlockType | undefined)
+    : undefined;
+  const contactsHours = contacts
+    ? ((page.contentBlocks || []).find((b: any) => b._type === "workHoursBlock") as WorkHoursBlock | undefined)
+    : undefined;
   const h2Of = (b: any) =>
     (b?.content || []).filter((n: any) => n?._type === "block" && n.style === "h2").length;
   const guideBlock: any = landing
@@ -425,6 +438,8 @@ const SinglePage = async (props: Props) => {
     services: page.childrenServices || [],
     areaServed: page.areaServed,
     offers: page.offers,
+    contactChannels: contacts ? page.heroContacts?.items : undefined,
+    workHours: contactsHours,
   };
 
   // Правильный маппинг переводов без ошибки TS
@@ -523,6 +538,14 @@ const SinglePage = async (props: Props) => {
         return <PriceTerms key={block._key} block={block as PriceTermsBlock} />;
       case "priceFitBlock":
         return <PriceFit key={block._key} block={block as PriceFitBlock} />;
+      case "workHoursBlock":
+        return <WorkHours key={block._key} block={block as WorkHoursBlock} />;
+      case "contactStepsBlock":
+        return <ContactSteps key={block._key} block={block as ContactStepsBlock} />;
+      case "contactBriefBlock":
+        return <ContactBrief key={block._key} block={block as ContactBriefBlock} />;
+      case "contactTermsBlock":
+        return <ContactTerms key={block._key} block={block as ContactTermsBlock} />;
       case "pricePickerBlock":
         return <PricePickerBlock key={block._key} block={block as PricePickerBlockType} lang={lang} />;
       case "quoteFormBlock":
@@ -673,6 +696,7 @@ const SinglePage = async (props: Props) => {
       case "faqBlock": {
         const fb = block as FaqBlock;
         if (fb.layout === "open") return <FaqOpen key={fb._key} block={fb} />;
+        if (fb.layout === "side") return <FaqSide key={fb._key} block={fb} />;
         if (about) {
           return (
             <div key={fb._key} className={styles.sectionBanded}>
@@ -743,8 +767,9 @@ const SinglePage = async (props: Props) => {
   // Blocks that always draw their own section, and the picker on the pricing page.
   const PRICING_BLOCKS = new Set(["priceListBlock", "priceAnswersBlock", "priceTermsBlock", "priceFitBlock"]);
   const PRICING_OWN_SECTION = new Set(["pricePickerBlock"]);
+  const CONTACTS_BLOCKS = new Set(["workHoursBlock", "contactStepsBlock", "contactBriefBlock", "contactTermsBlock"]);
   const isLandingHero = page.heroLayout === "landing";
-  const hasHero = !isLandingHero && !about && !pricing && Boolean(page.previewImage && page.allowIntroBlock);
+  const hasHero = !isLandingHero && !about && !pricing && !contacts && Boolean(page.previewImage && page.allowIntroBlock);
   const firstBlockType = allBlocks[0]?._type;
   const firstBlockIsWrapperBanded =
     hasHero && !!firstBlockType && WRAPPER_BANDED_TYPES.has(firstBlockType);
@@ -755,7 +780,7 @@ const SinglePage = async (props: Props) => {
     <>
       <Header params={params} translations={translations} />
       <StructuredData {...structuredDataProps} />
-      <main className="singlepage" data-page-type={landing ? "landing" : about ? "about" : pricing ? "pricing" : page.pageType}>
+      <main className="singlepage" data-page-type={landing ? "landing" : about ? "about" : pricing ? "pricing" : contacts ? "contacts" : page.pageType}>
         {isLandingHero && (
           <LandingHero
             title={page.title}
@@ -783,6 +808,19 @@ const SinglePage = async (props: Props) => {
             segments={params.slug}
             crumbTitles={crumbTitles}
             prices={page.heroPrices}
+          />
+        )}
+        {contacts && (
+          <ContactsHero
+            title={page.title}
+            heading={page.heading}
+            excerpt={page.excerpt}
+            lang={lang}
+            segments={params.slug}
+            crumbTitles={crumbTitles}
+            contacts={page.heroContacts}
+            hours={contactsHours}
+            form={contactsForm}
           />
         )}
         {about && (
@@ -861,6 +899,11 @@ const SinglePage = async (props: Props) => {
             PRICING_BLOCKS.has(block._type) ||
             (block._type === "faqBlock" && (block as { layout?: string }).layout === "open");
           if (pricingOwn) return renderContentBlock(block);
+          // Contacts: the first quote form sits in the hero.
+          if (contacts && contactsForm && block._key === contactsForm._key) return null;
+          if (CONTACTS_BLOCKS.has(block._type) || (block._type === "faqBlock" && (block as { layout?: string }).layout === "side")) {
+            return renderContentBlock(block);
+          }
           // Grounds alternate after the short answer (surface): portfolio or
           // package second on the page ground, then the other on the surface.
           const landingBand: Record<string, boolean> = seoLanding
@@ -892,7 +935,7 @@ const SinglePage = async (props: Props) => {
       <Footer
         params={params}
         formDocument={formDocument}
-        hideContactBand={allBlocks.some((b) => b._type === "contactMethodsBlock")}
+        hideContactBand={contacts || allBlocks.some((b) => b._type === "contactMethodsBlock")}
       />
       <ModalFull lang={lang} formDocument={formDocument} />
       {page.stickyCta ? <StickyCtaBar lang={lang} /> : <FloatingWhatsAppButton lang={lang} />}

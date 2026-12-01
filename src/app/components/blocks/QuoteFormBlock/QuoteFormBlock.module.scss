@@ -93,6 +93,22 @@
   }
 }
 
+// --- One-screen variant (contacts hero): optional questions, then fields ---
+.inline {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  .options {
+    gap: 6px;
+  }
+
+  .option {
+    min-height: 40px;
+    padding: 8px 13px;
+  }
+}
+
 // --- Quiz variant (A/B test) ---
 .quiz {
   display: flex;

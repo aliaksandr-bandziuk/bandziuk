@@ -30,7 +30,9 @@ export type QuoteFormProps = {
   buttonText?: string;
   note?: string;
   /** A/B test arm, sent to analytics and into the mail. */
-  variant?: "short" | "quiz";
+  variant?: "short" | "quiz" | "inline";
+  /** Source line in the mail; defaults to the landing-page form names. */
+  formName?: string;
   /** Quiz answers, prepended to the message ("Question: answer"). */
   extraLines?: string[];
   /** Quiz step 2: a button back to the questions. */
@@ -43,9 +45,9 @@ export type QuoteFormProps = {
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 const SENT: Record<string, string> = {
-  en: "Thank you. I have your request and will reply within one business day.",
-  pl: "Dziękuję. Mam Twoje zapytanie i odpowiem w ciągu jednego dnia roboczego.",
-  ru: "Спасибо. Заявка у меня, отвечу в течение одного рабочего дня.",
+  en: "Thank you. I have your request and will reply the same day, or on the next working day if you wrote after hours.",
+  pl: "Dziękuję. Mam Twoje zapytanie i odpowiem tego samego dnia, a jeśli piszesz po godzinach pracy, w następnym dniu roboczym.",
+  ru: "Спасибо. Заявка у меня, отвечу в тот же день, а если вы написали в нерабочее время, в следующий рабочий день.",
 };
 const FAILED: Record<string, string> = {
   en: "The request did not go through. Please try again or write on WhatsApp.",
@@ -87,9 +89,10 @@ function renderNote(note: string) {
       {text}
     </a>
   );
-  const parts = note.split(/(WhatsApp)/);
+  // The whole word is the link, Polish case endings included (WhatsAppie).
+  const parts = note.split(/(WhatsApp\p{L}*)/u);
   if (parts.length === 1) return [note, " ", link("wa", "WhatsApp")];
-  return parts.map((part, i) => (part === "WhatsApp" ? link(`wa${i}`, part) : part));
+  return parts.map((part, i) => (part.startsWith("WhatsApp") ? link(`wa${i}`, part) : part));
 }
 
 // Plain React state instead of Formik: three fields and a checkbox do not
@@ -109,6 +112,7 @@ const QuoteForm: FC<QuoteFormProps> = ({
   onBack,
   backLabel,
   placement = "quote_form_block",
+  formName,
 }) => {
   const uid = useId();
   const { honeypot, guardFields } = useFormGuard();
@@ -146,7 +150,7 @@ const QuoteForm: FC<QuoteFormProps> = ({
           ]
             .filter(Boolean)
             .join("\n"),
-          formName: variant === "quiz" ? "Landing page quiz form" : "Landing page quote form",
+          formName: formName || (variant === "quiz" ? "Landing page quiz form" : "Landing page quote form"),
           agreedToPolicy: values.agreed,
           currentPage: window.location.href,
           ...guardFields(),

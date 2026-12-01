@@ -531,6 +531,7 @@ export async function getDevFixturePage(lang: string, slug: string) {
     heroLayout: fx.heroLayout,
     heroChips: fx.heroChips,
     heroPrices: fx.heroPrices,
+    heroContacts: fx.heroContacts,
     heroPhonePoints: fx.heroPhonePoints,
     heroVisual: fx.heroVisual,
     heroPhoto: fx.heroPhoto,

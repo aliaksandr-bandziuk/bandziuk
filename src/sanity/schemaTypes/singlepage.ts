@@ -79,7 +79,7 @@ const singlepage = {
       name: "heroLayout",
       title: "Hero layout",
       description:
-        "Image: the photo hero (shown only with a preview image and Allow Intro Block). Landing: text on the left with facts and buttons, a phone sketch on the right on desktop; needs no photo. About: the page about the person — heading, intro, facts and buttons on the left, the hero photo (a transparent portrait) on the right; uses Hero facts and Hero photo. Pricing: heading, intro and buttons, then three large prices from Hero prices, whose digits roll in once.",
+        "Image: the photo hero (shown only with a preview image and Allow Intro Block). Landing: text on the left with facts and buttons, a phone sketch on the right on desktop; needs no photo. About: the page about the person — heading, intro, facts and buttons on the left, the hero photo (a transparent portrait) on the right; uses Hero facts and Hero photo. Pricing: heading, intro and buttons, then three large prices from Hero prices, whose digits roll in once. Contacts: heading, intro and the direct contacts from Hero contacts on the left, the page's first quote form on the right; the live local time beside the name comes from the Working hours block.",
       type: "string",
       options: {
         list: [
@@ -87,6 +87,7 @@ const singlepage = {
           { title: "Landing", value: "landing" },
           { title: "About (person)", value: "about" },
           { title: "Pricing", value: "pricing" },
+          { title: "Contacts", value: "contacts" },
         ],
         layout: "radio",
       },
@@ -116,6 +117,56 @@ const singlepage = {
             prepare: ({ label, before, amount, after }) => ({ title: `${label ?? ""}: ${[before, amount, after].filter(Boolean).join(" ")}` }),
           },
         },
+      ],
+    }),
+    defineField({
+      name: "heroContacts",
+      title: "Hero contacts",
+      description: "Contacts hero only. Each contact is shown as text with its own button (WhatsApp, call, copy, open).",
+      type: "object",
+      hidden: ({ document }) => (document as any)?.heroLayout !== "contacts",
+      fields: [
+        defineField({
+          name: "items",
+          title: "Contacts",
+          type: "array",
+          of: [
+            {
+              type: "object",
+              name: "heroContact",
+              fields: [
+                defineField({
+                  name: "kind",
+                  title: "Kind",
+                  type: "string",
+                  options: {
+                    list: [
+                      { title: "WhatsApp", value: "whatsapp" },
+                      { title: "Phone", value: "phone" },
+                      { title: "Email", value: "email" },
+                      { title: "LinkedIn", value: "linkedin" },
+                      { title: "Telegram", value: "telegram" },
+                    ],
+                  },
+                  validation: (Rule) => Rule.required(),
+                }),
+                defineField({ name: "label", title: "Label", description: "WhatsApp / Phone / Email", type: "string" }),
+                defineField({
+                  name: "value",
+                  title: "Value",
+                  description: "As shown: +48 786 517 446, info@bandziuk.com, linkedin.com/in/bandziuk. The link is built from it.",
+                  type: "string",
+                  validation: (Rule) => Rule.required(),
+                }),
+                defineField({ name: "action", title: "Button", description: "Message on WhatsApp / Call / Copy / Open profile. Email always copies.", type: "string" }),
+              ],
+              preview: { select: { title: "value", subtitle: "kind" } },
+            },
+          ],
+        }),
+        defineField({ name: "place", title: "Place under the name", description: "Warsaw, Poland / Warszawa / Варшава, Польша", type: "string" }),
+        defineField({ name: "note", title: "Line under the contacts", type: "string" }),
+        defineField({ name: "copiedLabel", title: "Copy button after the click", description: "Copied", type: "string" }),
       ],
     }),
     defineField({
@@ -333,6 +384,10 @@ const singlepage = {
         { type: "priceAnswersBlock" },
         { type: "priceTermsBlock" },
         { type: "priceFitBlock" },
+        { type: "workHoursBlock" },
+        { type: "contactStepsBlock" },
+        { type: "contactBriefBlock" },
+        { type: "contactTermsBlock" },
       ],
     }),
     defineField({

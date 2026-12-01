@@ -231,14 +231,10 @@ export function PriceFit({ block }: { block: PriceFitBlock }) {
   );
 }
 
-// FAQ with every answer open (faqBlock layout "open"): no accordion, so all
-// answers are on screen and in the HTML. FAQPage JSON-LD still comes from the
-// same faqBlock.
-export function FaqOpen({ block }: { block: FaqBlock }) {
-  const items = block.faq?.items ?? [];
-  if (!items.length) return null;
-  // Same FAQPage the accordion emits (shared/Accordion), since this layout does
-  // not go through it: paragraphs joined with a space.
+// Same FAQPage the accordion emits (shared/Accordion), for the layouts that do
+// not go through it (open cards here, title-on-the-side on the contacts page):
+// paragraphs joined with a space.
+export function faqPageJsonLd(items: Array<{ question: string; answer?: unknown }>) {
   const plain = (answer: any) =>
     Array.isArray(answer)
       ? answer
@@ -246,7 +242,7 @@ export function FaqOpen({ block }: { block: FaqBlock }) {
           .filter(Boolean)
           .join(" ")
       : "";
-  const faqPage = {
+  return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: items.map((it) => ({
@@ -255,6 +251,15 @@ export function FaqOpen({ block }: { block: FaqBlock }) {
       acceptedAnswer: { "@type": "Answer", text: plain(it.answer) },
     })),
   };
+}
+
+// FAQ with every answer open (faqBlock layout "open"): no accordion, so all
+// answers are on screen and in the HTML. FAQPage JSON-LD still comes from the
+// same faqBlock.
+export function FaqOpen({ block }: { block: FaqBlock }) {
+  const items = block.faq?.items ?? [];
+  if (!items.length) return null;
+  const faqPage = faqPageJsonLd(items);
   return (
     <section className={styles.faq}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPage) }} />

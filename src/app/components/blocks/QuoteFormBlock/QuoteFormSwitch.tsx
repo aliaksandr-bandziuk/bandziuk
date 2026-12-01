@@ -8,7 +8,7 @@ import { trackEvent } from "@/utils/analytics";
 export type QuizQuestion = { _key: string; question: string; options?: string[] };
 
 type Props = Omit<QuoteFormProps, "variant" | "extraLines" | "onBack" | "backLabel"> & {
-  variant: "short" | "quiz";
+  variant: "short" | "quiz" | "inline";
   questions?: QuizQuestion[];
 };
 
@@ -31,7 +31,7 @@ const QuoteFormSwitch: FC<Props> = ({ variant, questions = [], ...formProps }) =
   const uid = useId();
   const box = useRef<HTMLDivElement>(null);
   const usable = questions.filter((q) => q.question && (q.options?.length ?? 0) > 1);
-  const arm = variant === "quiz" && usable.length ? "quiz" : "short";
+  const arm = (variant === "quiz" || variant === "inline") && usable.length ? variant : "short";
   const [step, setStep] = useState<1 | 2>(1);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [error, setError] = useState(false);
@@ -50,6 +50,46 @@ const QuoteFormSwitch: FC<Props> = ({ variant, questions = [], ...formProps }) =
     observer.observe(el);
     return () => observer.disconnect();
   }, [arm]);
+
+  // Contacts page (2026-12-01): the questions and the fields on one screen.
+  // Answering is optional; whatever was picked goes into the message.
+  if (arm === "inline") {
+    return (
+      <div ref={box} className={styles.inline}>
+        {usable.map((q) => (
+          <fieldset key={q._key} className={styles.question}>
+            <legend className={styles.legend}>{q.question}</legend>
+            <div className={styles.options}>
+              {q.options!.map((option, i) => {
+                const id = `${uid}-${q._key}-${i}`;
+                return (
+                  <span key={option}>
+                    <input
+                      type="radio"
+                      id={id}
+                      name={`${uid}-${q._key}`}
+                      value={option}
+                      checked={answers[q._key] === option}
+                      onChange={() => setAnswers((a) => ({ ...a, [q._key]: option }))}
+                      className={styles.optionInput}
+                    />
+                    <label htmlFor={id} className={styles.option}>
+                      {option}
+                    </label>
+                  </span>
+                );
+              })}
+            </div>
+          </fieldset>
+        ))}
+        <QuoteForm
+          {...formProps}
+          variant="inline"
+          extraLines={usable.filter((q) => answers[q._key]).map((q) => `${q.question}: ${answers[q._key]}`)}
+        />
+      </div>
+    );
+  }
 
   if (arm === "short") {
     return (

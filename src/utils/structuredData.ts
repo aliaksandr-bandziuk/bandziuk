@@ -6,8 +6,9 @@ import {
   TeamBlock,
   LocationBlock,
   ReviewsFullBlock,
+  WorkHoursBlock,
 } from "@/types/blog";
-import { PageType as SinglePageType, SinglepageRef } from "@/types/singlepage";
+import { PageType as SinglePageType, SinglepageRef, Singlepage } from "@/types/singlepage";
 import { orgRef, personRef } from "@/lib/schema/identity";
 
 export type PageInput = {
@@ -38,7 +39,39 @@ export type PageInput = {
     currency?: string;
     unit?: "one-off" | "month";
   }>;
+  // Contacts page (2026-12-01): the hero's contacts and the working hours, so
+  // the person's contact point is in the markup the way it is on the page.
+  contactChannels?: NonNullable<Singlepage["heroContacts"]>["items"];
+  workHours?: WorkHoursBlock;
 };
+
+const DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const LANGUAGE_NAMES = ["English", "Polish", "Russian"];
+
+function contactPointOf(channels: NonNullable<PageInput["contactChannels"]>, hours?: WorkHoursBlock) {
+  const value = (kind: string) => channels.find((c) => c.kind === kind)?.value?.trim();
+  const phone = value("phone") || value("whatsapp");
+  const email = value("email");
+  const wa = value("whatsapp");
+  const pad = (n: number) => `${String(n).padStart(2, "0")}:00`;
+  const cp: Record<string, unknown> = {
+    "@type": "ContactPoint",
+    contactType: "sales",
+    availableLanguage: LANGUAGE_NAMES,
+  };
+  if (phone) cp.telephone = phone.replace(/[^\d+]/g, "");
+  if (email) cp.email = email;
+  if (wa) cp.url = `https://wa.me/${wa.replace(/\D/g, "")}`;
+  if (hours && hours.days?.length) {
+    cp.hoursAvailable = {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: hours.days.map((d) => DAY_NAMES[d]).filter(Boolean),
+      opens: pad(hours.from ?? 9),
+      closes: pad(hours.to ?? 17),
+    };
+  }
+  return cp;
+}
 
 // ---- Type guards ----
 // function isContactFullBlock(b: any): b is ContactFullBlock {
@@ -85,6 +118,8 @@ export function generateStructuredData({
   services,
   areaServed,
   offers,
+  contactChannels,
+  workHours,
 }: PageInput) {
   // o-mnie and obo-mne are this site's PL and RU about pages (2026-11-30):
   // without them both got plain WebPage while EN got AboutPage.
@@ -110,6 +145,14 @@ export function generateStructuredData({
     url,
     inLanguage: lang,
   };
+
+  if (schemaPageType === "ContactPage" && pageType !== "service" && contactChannels?.length) {
+    // The page is about reaching the person: the Person node (merged by @id
+    // with the site-wide one) carries the contact point. No coordinates.
+    jsonLd.mainEntity = { ...personRef(), contactPoint: contactPointOf(contactChannels, workHours) };
+    jsonLd.about = orgRef();
+    return jsonLd;
+  }
 
   if (schemaPageType === "ContactPage" && pageType !== "service") {
     // Собираем контакты

@@ -70,7 +70,13 @@ export type Singlepage = {
   /** Phones: fixed "Get a quote" + WhatsApp bar instead of the round WhatsApp button. */
   stickyCta?: boolean;
   /** "landing": LandingHero instead of the photo hero (PropertyIntro). */
-  heroLayout?: "image" | "landing" | "about" | "pricing";
+  heroLayout?: "image" | "landing" | "about" | "pricing" | "contacts";
+  heroContacts?: {
+    items?: Array<{ _key?: string; kind: "whatsapp" | "phone" | "email" | "linkedin" | "telegram"; label?: string; value: string; action?: string }>;
+    place?: string;
+    note?: string;
+    copiedLabel?: string;
+  };
   heroPrices?: Array<{ _key?: string; label?: string; before?: string; amount: string; after?: string; term?: string }>;
   heroChips?: string[];
   heroPhonePoints?: string[];

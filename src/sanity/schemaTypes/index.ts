@@ -46,6 +46,7 @@ import offerListBlock from "./offerListBlock";
 import portfolioPickBlock from "./portfolioPickBlock";
 import { timelineBlock, aboutWorkBlock, aboutFactsBlock } from "./aboutBlocks";
 import { priceListBlock, priceAnswersBlock, priceTermsBlock, priceFitBlock } from "./priceBlocks";
+import { workHoursBlock, contactStepsBlock, contactBriefBlock, contactTermsBlock } from "./contactBlocks";
 import quoteFormBlock from "./quoteFormBlock";
 
 export const schemaTypes = [
@@ -96,6 +97,10 @@ export const schemaTypes = [
   priceAnswersBlock,
   priceTermsBlock,
   priceFitBlock,
+  workHoursBlock,
+  contactStepsBlock,
+  contactBriefBlock,
+  contactTermsBlock,
   quoteFormBlock,
   stepsBlock,
   relatedServicesBlock,

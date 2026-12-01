@@ -255,6 +255,7 @@ export async function getSinglePageByLang(
       heroLayout,
       heroChips,
       heroPrices,
+      heroContacts,
       heroPhonePoints,
       heroVisual,
       heroAnswer,

@@ -306,7 +306,8 @@ export type FaqBlock = {
   _key: string;
   _type: "faqBlock";
   title?: string;
-  layout?: "accordion" | "open";
+  layout?: "accordion" | "open" | "side";
+  sideButtonLabel?: string;
   pretitle?: string;
   compact?: boolean;
   banded?: boolean;
@@ -632,7 +633,7 @@ export type QuoteFormBlock = {
   contextPlaceholder?: string;
   buttonText?: string;
   note?: string;
-  formVariant?: "auto" | "short" | "quiz";
+  formVariant?: "auto" | "short" | "quiz" | "inline";
   quizQuestions?: Array<{ _key: string; question: string; options?: string[] }>;
   returnsIntro?: string;
   returns?: Array<{ _key: string; title?: string; note?: string }>;
@@ -716,6 +717,49 @@ export type PriceTermsBlock = {
   othersTitle?: string;
   othersIntro?: string;
   others?: Array<{ _key: string; icon?: string; text?: string }>;
+};
+
+// Contacts page blocks (2026-12-01).
+export type WorkHoursBlock = {
+  _key: string;
+  _type: "workHoursBlock";
+  title: string;
+  text?: string;
+  timezone?: string;
+  days?: number[];
+  from?: number;
+  to?: number;
+  daysLabel?: string;
+  cityLabel?: string;
+  yourLabel?: string;
+  fasterLabel?: string;
+  openText?: string;
+  closedText?: string;
+};
+
+export type ContactStepsBlock = {
+  _key: string;
+  _type: "contactStepsBlock";
+  title: string;
+  steps?: Array<{ _key: string; tag?: string; title: string; text?: string }>;
+};
+
+export type ContactBriefBlock = {
+  _key: string;
+  _type: "contactBriefBlock";
+  title: string;
+  intro?: string;
+  items?: string[];
+  copyLabel?: string;
+  copiedLabel?: string;
+  links?: Array<{ _key: string; label: string; href: string }>;
+};
+
+export type ContactTermsBlock = {
+  _key: string;
+  _type: "contactTermsBlock";
+  title: string;
+  cards?: Array<{ _key: string; icon?: "pin" | "talk" | "doc" | "globe"; title: string; text?: string; chips?: string[] }>;
 };
 
 export type PriceFitBlock = {

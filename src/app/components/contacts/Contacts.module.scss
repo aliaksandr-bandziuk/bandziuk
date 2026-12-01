@@ -1,0 +1,788 @@
+// Contacts page (2026-12-01). Mockup: Claude outputs/contacts-mockup.
+// Same system as the About and Pricing pages, its own compositions.
+$ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+$sec: clamp(72px, 9vw, 128px);
+$green: #3ddc84;
+$wa: #25d366;
+
+@mixin h2 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  max-width: 22ch;
+  margin: 0;
+}
+
+@mixin h3 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.2rem, 1.1rem + 0.4vw, 1.4rem);
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin: 0 0 10px;
+}
+
+.h2 { @include h2; }
+.h3 { @include h3; }
+.h3sm { @include h3; font-size: 1.15rem; }
+
+.intro {
+  color: var(--text-reading);
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 60ch;
+  margin: 16px 0 0;
+}
+
+.wa {
+  display: inline-flex;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: $wa;
+
+  svg { width: 100%; height: 100%; }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(18px); }
+}
+
+@keyframes ping {
+  0% { box-shadow: 0 0 0 0 rgba(61, 220, 132, 0.45); }
+  70%, 100% { box-shadow: 0 0 0 9px rgba(61, 220, 132, 0); }
+}
+
+// ── Hero: who, H1, contacts | the form ───────────────────────────────────────
+.hero {
+  padding: 96px 0 $sec;
+
+  @media screen and (min-width: 768px) {
+    padding-top: 112px;
+  }
+}
+
+.heroGrid {
+  display: grid;
+  gap: 40px;
+
+  @media screen and (min-width: 1100px) {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 56px;
+    align-items: start;
+  }
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+
+  > * { width: 100%; }
+
+  :global(nav) {
+    width: auto;
+    margin-bottom: 22px;
+  }
+}
+
+.who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 14px;
+  margin-bottom: 22px;
+}
+
+.whoImg {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  background: var(--bg-elevated);
+}
+
+.whoText {
+  display: grid;
+
+  b { font-weight: 600; color: var(--text-primary); }
+  span { font-size: 14px; color: var(--text-secondary); }
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  font: 500 13px var(--font-mono);
+  color: var(--text-reading);
+  white-space: nowrap;
+  transition: opacity 0.4s $ease;
+
+  b { font-weight: 500; color: var(--text-primary); }
+
+  i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--text-tertiary);
+  }
+
+  &[data-open] i { background: $green; }
+
+  // The time is only known in the browser.
+  &:not([data-live]) { opacity: 0; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &[data-open] i { animation: ping 2.4s infinite; }
+  }
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(2rem, 1.3rem + 2.6vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  max-width: 20ch;
+  margin: 0 0 22px;
+}
+
+.heroLead {
+  color: var(--text-reading);
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.6;
+  max-width: 60ch;
+  margin: 0 0 30px;
+}
+
+.channels {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.channel {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 12px 12px 14px;
+  border-radius: 18px;
+  background: var(--bg-surface);
+  transition: background-color 0.2s;
+
+  &:hover { background: #151519; }
+
+  @media screen and (max-width: 560px) {
+    gap: 12px;
+    padding: 10px;
+  }
+}
+
+.channelIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  color: var(--accent);
+
+  svg { width: 20px; height: 20px; }
+
+  [data-kind="whatsapp"] > & { color: $wa; }
+  [data-kind="linkedin"] > & { color: #5a9cff; }
+  [data-kind="telegram"] > & { color: #3aa6e0; }
+}
+
+.channelText {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.channelLabel {
+  font: 500 12px var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.channelValue {
+  font: 500 clamp(1rem, 0.9rem + 0.4vw, 1.2rem) var(--font-mono);
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+  transition: color 0.2s;
+
+  &:hover { color: var(--accent); }
+
+  @media screen and (max-width: 560px) {
+    font-size: 14.5px;
+  }
+}
+
+.channelAction {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font: 500 14px var(--font-body);
+  cursor: pointer;
+  transition: transform 0.18s $ease, background-color 0.2s, color 0.2s;
+
+  &:hover { transform: translateY(-1px); background: #222228; }
+  &:active { transform: scale(0.97); }
+
+  &[data-kind="whatsapp"] {
+    background: $wa;
+    color: #04210f;
+
+    &:hover { background: #20bd5a; }
+  }
+
+  &[data-done] { background: var(--accent-muted); color: var(--accent); }
+
+  // Phones: a round icon button; the label stays for screen readers.
+  @media screen and (max-width: 560px) {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    justify-content: center;
+
+    .actionLabel {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .actionIcon { width: 18px; height: 18px; }
+  }
+}
+
+.actionIcon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+
+  svg { width: 100%; height: 100%; }
+}
+
+.channelsNote {
+  margin: 14px 0 0;
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+.formCard {
+  min-width: 0;
+  background: var(--bg-surface);
+  border-radius: 26px;
+  padding: clamp(22px, 2.6vw, 34px);
+  scroll-margin-top: 96px;
+}
+
+.formTitle {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.75rem);
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin: 0 0 10px;
+}
+
+.formSub {
+  color: var(--text-reading);
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0 0 22px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .heroText > *,
+  .formCard {
+    animation: rise 0.8s $ease both;
+  }
+  .heroText > :nth-child(2) { animation-delay: 0.04s; }
+  .heroText > :nth-child(3) { animation-delay: 0.08s; }
+  .heroText > :nth-child(4) { animation-delay: 0.12s; }
+  .heroText > :nth-child(5) { animation-delay: 0.18s; }
+  .formCard { animation-delay: 0.22s; }
+}
+
+// ── Working hours: the dial ─────────────────────────────────────────────────
+.hours {
+  background: var(--bg-surface);
+  padding: $sec 0;
+  overflow: hidden;
+}
+
+.hoursGrid {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+
+  @media screen and (min-width: 1000px) {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 64px;
+  }
+}
+
+.legend {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font: 500 14px var(--font-mono);
+    color: var(--text-reading);
+  }
+}
+
+.swArc { flex: none; width: 26px; height: 8px; border-radius: 999px; background: var(--accent); }
+.swNow { flex: none; width: 12px; height: 12px; margin: 0 7px; border-radius: 50%; background: var(--text-primary); }
+.swYou { flex: none; width: 12px; height: 12px; margin: 0 7px; border-radius: 50%; border: 2px solid var(--text-tertiary); }
+
+.hoursGrid:not([data-live]) .legendYou,
+.hoursGrid[data-same] .legendYou {
+  display: none !important;
+}
+
+.dial {
+  position: relative;
+  width: min(100%, 460px);
+  margin: 0 auto;
+}
+
+.dialSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.dialRing { fill: var(--bg-base); stroke: var(--bg-elevated); stroke-width: 28; }
+.dialArc { fill: none; stroke: var(--accent); stroke-width: 28; stroke-linecap: round; }
+.tick { stroke: rgba(250, 250, 250, 0.22); stroke-width: 2; stroke-linecap: round; }
+.tickMain { stroke: rgba(250, 250, 250, 0.5); stroke-width: 2; stroke-linecap: round; }
+
+.hour,
+.hourOn {
+  fill: var(--text-tertiary);
+  font: 500 13px var(--font-mono);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.hourOn { fill: var(--accent); }
+
+.hand {
+  transform-origin: 200px 200px;
+  transform-box: view-box;
+  opacity: 0;
+  transition: opacity 0.4s $ease;
+
+  line { stroke-linecap: round; }
+
+  [data-live] & { opacity: 1; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: opacity 0.4s $ease, transform 1.4s $ease;
+  }
+}
+
+.handNow {
+  transform: rotate(var(--now-turn, 180deg));
+
+  line { stroke: var(--text-primary); stroke-width: 4; }
+  circle { fill: var(--text-primary); }
+}
+
+.handYou {
+  transform: rotate(var(--you-turn, 180deg));
+
+  line { stroke: var(--text-tertiary); stroke-width: 2; stroke-dasharray: 4 6; }
+  circle { fill: var(--bg-base); stroke: var(--text-tertiary); stroke-width: 2; }
+
+  [data-same] & { display: none; }
+}
+
+.dialHub { fill: var(--accent); }
+
+.dialMid {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, 22%);
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.dialCity {
+  font: 500 12px var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.dialTime {
+  min-height: 1em;
+  font: 500 clamp(2.2rem, 1.6rem + 2.4vw, 3.2rem) / 1 var(--font-heading);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.dialYou {
+  margin-top: 4px;
+  font: 500 12.5px var(--font-mono);
+  color: var(--text-tertiary);
+
+  b { font-weight: 500; color: var(--text-reading); }
+
+  [data-same] &,
+  :not([data-live]) > .dial & { display: none; }
+}
+
+.dialStatus {
+  display: flex;
+  width: fit-content;
+  max-width: 44ch;
+  align-items: baseline;
+  gap: 10px;
+  margin: 18px auto 0;
+  font-size: 15px;
+  color: var(--text-reading);
+
+  i {
+    flex: none;
+    align-self: center;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--text-tertiary);
+  }
+
+  [data-open] & i { background: $green; }
+  :not([data-live]) > .dial > & { visibility: hidden; }
+}
+
+// ── Steps: a staircase of four cards ────────────────────────────────────────
+.steps {
+  padding: $sec 0;
+}
+
+.stepsList {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: clamp(32px, 4vw, 52px) 0 0;
+  padding: 0;
+
+  @media screen and (min-width: 700px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media screen and (min-width: 1100px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+
+    > :nth-child(2) { margin-top: 32px; }
+    > :nth-child(3) { margin-top: 64px; }
+    > :nth-child(4) { margin-top: 96px; }
+  }
+}
+
+.step {
+  background: var(--bg-surface);
+  border-radius: 22px;
+  padding: 24px;
+  transition: transform 0.25s $ease, background-color 0.25s;
+
+  &:hover { transform: translateY(-2px); background: #141418; }
+
+  p {
+    margin: 0;
+    color: var(--text-reading);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  &:last-child {
+    background: var(--accent);
+
+    h3 { color: #140a03; }
+    p { color: rgba(20, 10, 3, 0.78); }
+    .stepTag { background: rgba(20, 10, 3, 0.12); color: #140a03; }
+  }
+}
+
+.stepTag {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--accent-muted);
+  color: var(--accent);
+  font: 500 12px var(--font-mono);
+}
+
+// ── What to send: a message draft ───────────────────────────────────────────
+.brief {
+  padding: 0 0 $sec;
+}
+
+.briefGrid {
+  display: grid;
+  gap: 36px;
+  align-items: center;
+
+  @media screen and (min-width: 1000px) {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 64px;
+  }
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 15px;
+  transition: background-color 0.2s, transform 0.18s $ease;
+
+  &:hover { background: var(--bg-elevated); transform: translateY(-1px); }
+  &:hover .pillIcon { transform: translateX(3px); }
+}
+
+.pillIcon {
+  display: inline-flex;
+  width: 15px;
+  height: 15px;
+  color: var(--accent);
+  transition: transform 0.25s $ease;
+
+  svg { width: 100%; height: 100%; }
+}
+
+.bubble {
+  background: var(--bg-elevated);
+  border-radius: 28px 28px 28px 8px;
+  padding: clamp(22px, 3vw, 36px);
+}
+
+.bubbleList {
+  display: grid;
+  gap: 14px;
+  list-style: none;
+  margin: 0 0 26px;
+  padding: 0;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 16.5px;
+    line-height: 1.5;
+    color: var(--text-primary);
+  }
+}
+
+.tick2 {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--accent-muted);
+  color: var(--accent);
+
+  svg { width: 13px; height: 13px; }
+}
+
+.copyList {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font: 500 15px var(--font-body);
+  cursor: pointer;
+  transition: transform 0.18s $ease, background-color 0.2s, color 0.2s;
+
+  &:hover { transform: translateY(-1px); }
+  &:active { transform: translateY(1px) scale(0.98); }
+  &[data-done] { background: var(--accent-muted); color: var(--accent); }
+
+  .actionIcon { width: 18px; height: 18px; }
+}
+
+// ── Meetings, languages, documents ──────────────────────────────────────────
+.terms {
+  background: var(--bg-surface);
+  padding: $sec 0;
+}
+
+.termsGrid {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: clamp(28px, 4vw, 48px) 0 0;
+  padding: 0;
+
+  @media screen and (min-width: 860px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.term {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-base);
+  border-radius: 22px;
+  padding: 26px;
+
+  p {
+    margin: 0 0 22px;
+    color: var(--text-reading);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}
+
+.termIcon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  background: var(--accent-muted);
+  color: var(--accent);
+
+  svg { width: 22px; height: 22px; }
+}
+
+.termChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+
+  span {
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    font: 500 12.5px var(--font-mono);
+  }
+}
+
+// ── FAQ: title on the side, every answer open ───────────────────────────────
+.faq {
+  padding: $sec 0;
+}
+
+.faqGrid {
+  display: grid;
+  gap: 32px;
+
+  @media screen and (min-width: 1000px) {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    gap: 72px;
+  }
+}
+
+.faqSide {
+  @media screen and (min-width: 1000px) {
+    position: sticky;
+    top: 110px;
+    align-self: start;
+  }
+}
+
+.faqButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  margin-top: 26px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font-weight: 500;
+  transition: transform 0.18s $ease;
+
+  &:hover { transform: translateY(-1px); }
+}
+
+.faqList {
+  display: grid;
+  gap: clamp(28px, 3vw, 40px);
+}
+
+.qaQ {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.35rem);
+  line-height: 1.25;
+  color: var(--text-primary);
+  margin: 0 0 10px;
+}
+
+.qaA {
+  max-width: 62ch;
+  color: var(--text-reading);
+  font-size: 16px;
+  line-height: 1.65;
+
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+}

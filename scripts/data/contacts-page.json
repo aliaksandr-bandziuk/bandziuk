@@ -1,0 +1,1129 @@
+{
+  "en": {
+    "docId": "7d66c37d-0158-4aa4-9293-8f4a9e8891e9",
+    "fields": {
+      "title": "Contacts",
+      "heading": "Contact Aliaksandr Bandziuk about website development and SEO",
+      "excerpt": "I build websites and do SEO, including visibility in ChatGPT, Perplexity and Google AI Overviews. Write or call me directly: you talk to the person who will do the work. I reply the same day, on WhatsApp even faster.",
+      "heroLayout": "contacts",
+      "heroContacts": {
+        "place": "Warsaw, Poland",
+        "items": [
+          {
+            "_type": "heroContact",
+            "_key": "108dd0841f29",
+            "kind": "whatsapp",
+            "label": "WhatsApp",
+            "value": "+48 786 517 446",
+            "action": "Message on WhatsApp"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "0f975a046628",
+            "kind": "phone",
+            "label": "Phone",
+            "value": "+48 786 517 446",
+            "action": "Call"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "d0409695c7f0",
+            "kind": "email",
+            "label": "Email",
+            "value": "info@bandziuk.com",
+            "action": "Copy"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "c62cc11ad202",
+            "kind": "linkedin",
+            "label": "LinkedIn",
+            "value": "linkedin.com/in/bandziuk",
+            "action": "Open profile"
+          }
+        ],
+        "note": "Call or write, whichever suits you.",
+        "copiedLabel": "Copied"
+      },
+      "seo.metaTitle": "Contact Aliaksandr Bandziuk | Web Development and SEO, Warsaw",
+      "seo.metaDescription": "WhatsApp, phone, email or a short form. I reply the same day, Mon–Sat 09:00–17:00 Warsaw time. Website development, SEO and AI search visibility for businesses in Europe and worldwide."
+    },
+    "form": {
+      "_type": "quoteFormBlock",
+      "_key": "1b2ef4160c6f",
+      "title": "Send a short message about your website or SEO",
+      "subtitle": "Your name, email and a few words are enough. I reply the same day with questions or a first plan.",
+      "formVariant": "inline",
+      "quizQuestions": [
+        {
+          "_key": "c5c77f8a91ad",
+          "question": "Topic of the message",
+          "options": [
+            "A new website",
+            "SEO and AI search",
+            "An SEO audit",
+            "Something else"
+          ]
+        },
+        {
+          "_key": "8eccbcc4eb6b",
+          "question": "Does the site exist today?",
+          "options": [
+            "Yes, it works",
+            "Yes, but it is old",
+            "No, not yet"
+          ]
+        }
+      ],
+      "contextLabel": "Company website or name",
+      "contextPlaceholder": "Link or name",
+      "buttonText": "Send message",
+      "note": "Or write on WhatsApp — it is faster."
+    },
+    "blocks": [
+      {
+        "_type": "workHoursBlock",
+        "_key": "ff19b4734609",
+        "title": "Working hours in Warsaw and reply time",
+        "text": "I work Monday to Saturday, 09:00–17:00 Warsaw time. A message sent in these hours gets a reply the same day. A message sent later gets a reply the next working day. On WhatsApp I usually answer faster.",
+        "timezone": "Europe/Warsaw",
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "from": 9,
+        "to": 17,
+        "daysLabel": "Mon–Sat, 09:00–17:00",
+        "cityLabel": "Warsaw",
+        "yourLabel": "Your time",
+        "fasterLabel": "WhatsApp is faster",
+        "openText": "Working hours in Warsaw now. I will reply today.",
+        "closedText": "Outside working hours in Warsaw. I will reply on the next working day."
+      },
+      {
+        "_type": "contactStepsBlock",
+        "_key": "540cca3e95f1",
+        "title": "Steps from the first message to a signed contract",
+        "steps": [
+          {
+            "_type": "contactStep",
+            "_key": "fc2ac84a0d62",
+            "tag": "Same day",
+            "title": "Same-day reply to your message",
+            "text": "I read every message myself and answer with questions or a first idea."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "fe6a71ef7437",
+            "tag": "15–30 min",
+            "title": "Free 15–30 minute consultation call",
+            "text": "We talk about the business, the site and the goal. Online, or in person in Warsaw."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "2ed5129679aa",
+            "tag": "In writing",
+            "title": "Scope and price fixed in writing",
+            "text": "You get a list of work, deadlines and the exact price. Nothing starts until you agree."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "040994335dec",
+            "tag": "Your terms",
+            "title": "Contract: monthly, per project or open-ended",
+            "text": "You choose the terms. Support after launch, from 1 to 6 months, can be part of the contract."
+          }
+        ]
+      },
+      {
+        "_type": "contactBriefBlock",
+        "_key": "1814aa7c16f6",
+        "title": "Details to send for a faster website or SEO estimate",
+        "intro": "You do not need a brief. Five things are enough for a first estimate:",
+        "items": [
+          "A link to your site, or a note that there is none yet.",
+          "The goal: more calls, orders, bookings or a new market.",
+          "A deadline, if there is one.",
+          "Two or three sites you like, from any industry.",
+          "Your city or country, and the languages of the site."
+        ],
+        "copyLabel": "Copy the list for your message",
+        "copiedLabel": "Copied",
+        "links": [
+          {
+            "_type": "contactBriefLink",
+            "_key": "48a12de536d2",
+            "label": "Website development",
+            "href": "/services/website-development"
+          },
+          {
+            "_type": "contactBriefLink",
+            "_key": "76ba9b1954b2",
+            "label": "SEO and AI search",
+            "href": "/services/seo-optimization-and-strategy"
+          },
+          {
+            "_type": "contactBriefLink",
+            "_key": "c8a8679fda20",
+            "label": "Prices",
+            "href": "/pricing"
+          }
+        ]
+      },
+      {
+        "_type": "contactTermsBlock",
+        "_key": "fbe58ced27a5",
+        "title": "Meetings, languages and invoices",
+        "cards": [
+          {
+            "_type": "contactTermsCard",
+            "_key": "ab618cafd2db",
+            "icon": "pin",
+            "title": "Meetings in Warsaw or online",
+            "text": "I meet clients from Warsaw and the area in person. For a bigger project I can come to Kraków. With everyone else we talk on a video call at a time that suits both sides.",
+            "chips": [
+              "Warsaw",
+              "Kraków",
+              "Online"
+            ]
+          },
+          {
+            "_type": "contactTermsCard",
+            "_key": "b47b0ccbab89",
+            "icon": "talk",
+            "title": "Languages: English, Polish, Russian",
+            "text": "I speak and write English, Polish and Russian.",
+            "chips": [
+              "EN",
+              "PL",
+              "RU"
+            ]
+          },
+          {
+            "_type": "contactTermsCard",
+            "_key": "1a2c35b53618",
+            "icon": "doc",
+            "title": "Contract and invoice from a company in the EU",
+            "text": "I work as a registered business in Poland, in the EU. You get a contract and an invoice, usually in euros.",
+            "chips": [
+              "EUR"
+            ]
+          }
+        ]
+      },
+      {
+        "_type": "faqBlock",
+        "_key": "be3bf45b0d3e",
+        "title": "Questions about contacting me and starting work",
+        "layout": "side",
+        "sideButtonLabel": "Ask your question on WhatsApp",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "9af1fa83ac9c",
+              "question": "How fast do you reply to messages?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "44a016d95c99",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "44a016d95c99s",
+                      "text": "The same day, if you write Monday to Saturday between 09:00 and 17:00 Warsaw time. Later messages get a reply the next working day. WhatsApp is usually faster than email or the form.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "c05d53dc84cb",
+              "question": "Can I just call you?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "b50cf4d51a5a",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "b50cf4d51a5as",
+                      "text": "Yes. Call +48 786 517 446 in working hours. If I am on another call, I call back the same day. You can also write first, whichever suits you.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "10d07f69aa0a",
+              "question": "Is the first consultation free?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "fdd12169a248",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "fdd12169a248s",
+                      "text": "Yes. The first call takes 15–30 minutes and costs nothing. We discuss the task, and I tell you what I would do first.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "b77264aa2440",
+              "question": "I only have an idea, no site and no brief. Is that enough to get in touch?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "6cf90182b3fd",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "6cf90182b3fds",
+                      "text": "Yes. Describe the business in a few words. I will ask the questions myself and suggest where to start.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "0e052a7b3da5",
+              "question": "Do you work with businesses outside Poland?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "8c75063fad5a",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "8c75063fad5as",
+                      "text": "Yes. I work with businesses in Europe and worldwide, online. We pick a call time that works in both time zones.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "12de7d88ef98",
+              "question": "Should I start with an SEO audit or with a call?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "b6d4e52b09af",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "b6d4e52b09afs",
+                      "text": "With a call. It is free, and after it you know whether you need an audit, a new site or SEO. An SEO audit costs from €250. All prices are on the pricing page.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "c54271350be6",
+              "question": "Do you sign an NDA?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "a12b2221d541",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "a12b2221d541s",
+                      "text": "Yes. I sign an NDA when the project or its data must stay private.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "pricing": {
+      "docId": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+      "from": "Describe the business and the site in a few lines. I reply within one business day with what I would do first and what it costs.",
+      "to": "Describe the business and the site in a few lines. I reply the same day with what I would do first and what it costs."
+    }
+  },
+  "pl": {
+    "docId": "c046dd91-3a5c-4774-a069-1a5778d79bfb",
+    "fields": {
+      "title": "Kontakt",
+      "heading": "Aliaksandr Bandziuk: kontakt w sprawie strony internetowej i pozycjonowania w Warszawie",
+      "excerpt": "Tworzę strony internetowe i zajmuję się pozycjonowaniem stron, także widocznością w ChatGPT, Perplexity i AI Overviews. Pisz albo dzwoń bezpośrednio: rozmawiasz z osobą, która wykona pracę. Odpowiadam tego samego dnia, na WhatsAppie jeszcze szybciej. Pracuję w Warszawie, z firmami z całej Polski.",
+      "heroLayout": "contacts",
+      "heroContacts": {
+        "place": "Warszawa",
+        "items": [
+          {
+            "_type": "heroContact",
+            "_key": "ffa6b3fdabbb",
+            "kind": "whatsapp",
+            "label": "WhatsApp",
+            "value": "+48 786 517 446",
+            "action": "Napisz na WhatsAppie"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "5dfc0fddcf1f",
+            "kind": "phone",
+            "label": "Telefon",
+            "value": "+48 786 517 446",
+            "action": "Zadzwoń"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "b7e8239bb968",
+            "kind": "email",
+            "label": "E-mail",
+            "value": "info@bandziuk.com",
+            "action": "Kopiuj"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "384a0f54e828",
+            "kind": "linkedin",
+            "label": "LinkedIn",
+            "value": "linkedin.com/in/bandziuk",
+            "action": "Otwórz profil"
+          }
+        ],
+        "note": "Dzwoń albo pisz, jak Ci wygodniej.",
+        "copiedLabel": "Skopiowano"
+      },
+      "seo.metaTitle": "Kontakt — Aliaksandr Bandziuk | Strony www i pozycjonowanie, Warszawa",
+      "seo.metaDescription": "WhatsApp, telefon, e-mail lub krótki formularz. Odpowiadam tego samego dnia, pn–sob 9:00–17:00. Tworzenie stron internetowych i pozycjonowanie stron w Warszawie i całej Polsce."
+    },
+    "form": {
+      "_type": "quoteFormBlock",
+      "_key": "dbdfcf0f7095",
+      "title": "Krótka wiadomość w sprawie strony internetowej lub pozycjonowania",
+      "subtitle": "Wystarczy imię, e-mail i kilka słów. Odpowiadam tego samego dnia: z pytaniami albo pierwszym planem.",
+      "formVariant": "inline",
+      "quizQuestions": [
+        {
+          "_key": "6f2930bbdbdf",
+          "question": "Temat wiadomości",
+          "options": [
+            "Nowa strona",
+            "Pozycjonowanie i AI",
+            "Audyt SEO",
+            "Coś innego"
+          ]
+        },
+        {
+          "_key": "cfaf3202de8a",
+          "question": "Czy strona już istnieje?",
+          "options": [
+            "Tak, działa",
+            "Tak, ale jest stara",
+            "Nie, jeszcze nie"
+          ]
+        }
+      ],
+      "contextLabel": "Strona lub nazwa firmy",
+      "contextPlaceholder": "Link lub nazwa",
+      "buttonText": "Wyślij wiadomość",
+      "note": "Albo napisz na WhatsAppie — tak jest szybciej."
+    },
+    "blocks": [
+      {
+        "_type": "workHoursBlock",
+        "_key": "87cea5d3d8d2",
+        "title": "Godziny pracy w Warszawie i czas odpowiedzi",
+        "text": "Pracuję od poniedziałku do soboty, 9:00–17:00. Na wiadomość wysłaną w tych godzinach odpowiadam tego samego dnia. Na późniejszą odpowiadam w następnym dniu roboczym. Na WhatsAppie zwykle szybciej.",
+        "timezone": "Europe/Warsaw",
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "from": 9,
+        "to": 17,
+        "daysLabel": "pn–sob, 9:00–17:00",
+        "cityLabel": "Warszawa",
+        "yourLabel": "Twój czas",
+        "fasterLabel": "WhatsApp jest szybszy",
+        "openText": "W Warszawie trwają godziny pracy. Odpowiem dzisiaj.",
+        "closedText": "W Warszawie jest po godzinach pracy. Odpowiem w następnym dniu roboczym."
+      },
+      {
+        "_type": "contactStepsBlock",
+        "_key": "4d366630500b",
+        "title": "Od pierwszej wiadomości do umowy na stronę lub pozycjonowanie",
+        "steps": [
+          {
+            "_type": "contactStep",
+            "_key": "f031e587423e",
+            "tag": "Tego samego dnia",
+            "title": "Odpowiedź na wiadomość tego samego dnia",
+            "text": "Każdą wiadomość czytam sam. Odpisuję z pytaniami albo pierwszym pomysłem."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "f8e8d2a0cb3e",
+            "tag": "15–30 min",
+            "title": "Bezpłatna konsultacja: 15–30 minut",
+            "text": "Rozmawiamy o firmie, stronie i celu. Online albo na spotkaniu w Warszawie."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "206f9c7ff352",
+            "tag": "Na piśmie",
+            "title": "Zakres prac i cena na piśmie",
+            "text": "Dostajesz listę prac, terminy i dokładną cenę. Nic nie zaczynam bez Twojej zgody."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "621c18880a04",
+            "tag": "Twoje warunki",
+            "title": "Umowa: miesięczna, projektowa lub bezterminowa",
+            "text": "Ty wybierasz warunki. Opieka po starcie strony, od 1 do 6 miesięcy, może być częścią umowy."
+          }
+        ]
+      },
+      {
+        "_type": "contactBriefBlock",
+        "_key": "a08e1db1dd29",
+        "title": "Informacje do szybkiej wyceny strony lub pozycjonowania",
+        "intro": "Brief nie jest potrzebny. Do pierwszej wyceny wystarczy pięć rzeczy:",
+        "items": [
+          "Link do strony albo informacja, że jej jeszcze nie ma.",
+          "Cel: więcej telefonów, zamówień, rezerwacji albo nowy rynek.",
+          "Termin, jeśli jest.",
+          "Dwie–trzy strony, które Ci się podobają, z dowolnej branży.",
+          "Miasto lub kraj i języki strony."
+        ],
+        "copyLabel": "Kopiuj listę do wiadomości",
+        "copiedLabel": "Skopiowano",
+        "links": [
+          {
+            "_type": "contactBriefLink",
+            "_key": "e6cb2d356a62",
+            "label": "Tworzenie stron",
+            "href": "/pl/oferty/tworzenie-stron-internetowych"
+          },
+          {
+            "_type": "contactBriefLink",
+            "_key": "69baac704d95",
+            "label": "Pozycjonowanie i AI",
+            "href": "/pl/oferty/strategia-i-optymalizacja-seo"
+          },
+          {
+            "_type": "contactBriefLink",
+            "_key": "c69ffd6cece6",
+            "label": "Cennik",
+            "href": "/pl/cennik"
+          }
+        ]
+      },
+      {
+        "_type": "contactTermsBlock",
+        "_key": "a9816d92f0e8",
+        "title": "Spotkania w Warszawie, języki i faktura",
+        "cards": [
+          {
+            "_type": "contactTermsCard",
+            "_key": "0fb204ad9714",
+            "icon": "pin",
+            "title": "Spotkania w Warszawie lub online",
+            "text": "Z klientami z Warszawy i okolic spotykam się osobiście. Przy większym projekcie mogę przyjechać do Krakowa. Z firmami z reszty Polski rozmawiamy online.",
+            "chips": [
+              "Warszawa",
+              "Kraków",
+              "Online"
+            ]
+          },
+          {
+            "_type": "contactTermsCard",
+            "_key": "cfe7c78269a0",
+            "icon": "talk",
+            "title": "Języki: polski, angielski, rosyjski",
+            "text": "Rozmawiam i piszę po polsku, angielsku i rosyjsku.",
+            "chips": [
+              "PL",
+              "EN",
+              "RU"
+            ]
+          },
+          {
+            "_type": "contactTermsCard",
+            "_key": "234d493519fc",
+            "icon": "doc",
+            "title": "Umowa i faktura w PLN, EUR lub USD",
+            "text": "Prowadzę działalność w Polsce. Dostajesz umowę i fakturę w złotych, euro lub dolarach.",
+            "chips": [
+              "PLN",
+              "EUR",
+              "USD"
+            ]
+          }
+        ]
+      },
+      {
+        "_type": "faqBlock",
+        "_key": "4edd85b16dba",
+        "title": "Pytania o kontakt i początek współpracy",
+        "layout": "side",
+        "sideButtonLabel": "Zadaj pytanie na WhatsAppie",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "6cbeab9af85d",
+              "question": "Jak szybko odpowiadasz na wiadomości?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "3f742425889c",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "3f742425889cs",
+                      "text": "Tego samego dnia, jeśli piszesz od poniedziałku do soboty między 9:00 a 17:00. Na późniejsze wiadomości odpowiadam w następnym dniu roboczym. WhatsApp jest zwykle szybszy niż e-mail i formularz.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "9e5e71d10a77",
+              "question": "Czy mogę po prostu zadzwonić?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "8108796c03ad",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "8108796c03ads",
+                      "text": "Tak. Dzwoń pod +48 786 517 446 w godzinach pracy. Jeśli jestem na innej rozmowie, oddzwonię tego samego dnia. Możesz też najpierw napisać, jak Ci wygodniej.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "9aac82dd3b31",
+              "question": "Czy pierwsza konsultacja jest bezpłatna?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "457162c9d7f2",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "457162c9d7f2s",
+                      "text": "Tak. Pierwsza rozmowa trwa 15–30 minut i nic nie kosztuje. Omawiamy zadanie, a ja mówię, od czego bym zaczął.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "b054af4dbd57",
+              "question": "Mam tylko pomysł, bez strony i briefu. Czy to wystarczy, żeby się odezwać?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "6b2889bec255",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "6b2889bec255s",
+                      "text": "Tak. Opisz firmę w kilku słowach. Pytania zadam sam i podpowiem, od czego zacząć.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "2d449df087b4",
+              "question": "Czy pracujesz z firmami spoza Warszawy?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "2c9f9820c355",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "2c9f9820c355s",
+                      "text": "Tak. Pracuję z firmami z całej Polski i z zagranicy, online. Z Warszawy i okolic możemy spotkać się osobiście.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "a5842438b40f",
+              "question": "Od czego zacząć: od audytu SEO czy od rozmowy?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "a4acdf655527",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "a4acdf655527s",
+                      "text": "Od rozmowy. Jest bezpłatna i po niej wiadomo, czy potrzebujesz audytu, nowej strony czy pozycjonowania. Audyt SEO kosztuje od 1000 zł. Wszystkie ceny są w cenniku.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "fadb915706ab",
+              "question": "Czy podpisujesz NDA?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "29096ca628d2",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "29096ca628d2s",
+                      "text": "Tak. Podpisuję NDA, jeśli projekt lub dane muszą pozostać poufne.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "pricing": {
+      "docId": "f5016d51-2a60-4075-92e0-664a174c2643",
+      "from": "Opisz firmę i stronę w kilku zdaniach. Odpowiadam w ciągu jednego dnia roboczego: od czego bym zaczął i ile to kosztuje.",
+      "to": "Opisz firmę i stronę w kilku zdaniach. Odpowiadam tego samego dnia: od czego bym zaczął i ile to kosztuje."
+    }
+  },
+  "ru": {
+    "docId": "d9c9cdff-b48c-43c0-a8b2-657007757dc7",
+    "fields": {
+      "title": "Контакты",
+      "heading": "Связаться с Александром Бандюком по разработке и продвижению сайта",
+      "excerpt": "Я делаю сайты и продвигаю их в поиске, в том числе в ChatGPT, Perplexity и AI Overviews. Пишите или звоните напрямую: вы говорите с тем, кто будет делать работу. Отвечаю в тот же день, в WhatsApp ещё быстрее.",
+      "heroLayout": "contacts",
+      "heroContacts": {
+        "place": "Варшава, Польша",
+        "items": [
+          {
+            "_type": "heroContact",
+            "_key": "0c51582d115b",
+            "kind": "whatsapp",
+            "label": "WhatsApp",
+            "value": "+48 786 517 446",
+            "action": "Написать в WhatsApp"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "1e289819f2c1",
+            "kind": "phone",
+            "label": "Телефон",
+            "value": "+48 786 517 446",
+            "action": "Позвонить"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "6501c91afdf8",
+            "kind": "email",
+            "label": "Почта",
+            "value": "info@bandziuk.com",
+            "action": "Скопировать"
+          },
+          {
+            "_type": "heroContact",
+            "_key": "ce5265ece5d4",
+            "kind": "linkedin",
+            "label": "LinkedIn",
+            "value": "linkedin.com/in/bandziuk",
+            "action": "Открыть профиль"
+          }
+        ],
+        "note": "Звоните или пишите, как вам удобнее.",
+        "copiedLabel": "Скопировано"
+      },
+      "seo.metaTitle": "Контакты — Александр Бандюк | Разработка и продвижение сайтов",
+      "seo.metaDescription": "WhatsApp, телефон, почта или короткая форма. Отвечаю в тот же день, Пн–Сб 9:00–17:00 по Варшаве. Разработка сайтов, SEO и видимость в ИИ-поиске для бизнеса в Европе и по всему миру."
+    },
+    "form": {
+      "_type": "quoteFormBlock",
+      "_key": "dec8539340a1",
+      "title": "Короткое сообщение о разработке или продвижении сайта",
+      "subtitle": "Достаточно имени, почты и пары слов. Отвечу в тот же день: с вопросами или первым планом.",
+      "formVariant": "inline",
+      "quizQuestions": [
+        {
+          "_key": "a88c9df5f4e9",
+          "question": "Тема сообщения",
+          "options": [
+            "Новый сайт",
+            "Продвижение и ИИ-поиск",
+            "SEO-аудит",
+            "Другое"
+          ]
+        },
+        {
+          "_key": "f79f1548eaa6",
+          "question": "Сайт уже есть?",
+          "options": [
+            "Да, работает",
+            "Да, но устарел",
+            "Нет, ещё нет"
+          ]
+        }
+      ],
+      "contextLabel": "Сайт или название компании",
+      "contextPlaceholder": "Ссылка или название",
+      "buttonText": "Отправить сообщение",
+      "note": "Или напишите в WhatsApp — так быстрее."
+    },
+    "blocks": [
+      {
+        "_type": "workHoursBlock",
+        "_key": "8254a5360933",
+        "title": "Рабочие часы по Варшаве и время ответа",
+        "text": "Работаю с понедельника по субботу, 9:00–17:00 по варшавскому времени. На сообщение в эти часы отвечаю в тот же день. На более позднее отвечаю в следующий рабочий день. В WhatsApp обычно быстрее.",
+        "timezone": "Europe/Warsaw",
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "from": 9,
+        "to": 17,
+        "daysLabel": "Пн–Сб, 9:00–17:00",
+        "cityLabel": "Варшава",
+        "yourLabel": "У вас",
+        "fasterLabel": "В WhatsApp быстрее",
+        "openText": "В Варшаве рабочее время. Отвечу сегодня.",
+        "closedText": "В Варшаве нерабочее время. Отвечу в следующий рабочий день."
+      },
+      {
+        "_type": "contactStepsBlock",
+        "_key": "932fee313b6d",
+        "title": "Путь от первого сообщения до договора на сайт или продвижение",
+        "steps": [
+          {
+            "_type": "contactStep",
+            "_key": "90f8221b3089",
+            "tag": "В тот же день",
+            "title": "Ответ на сообщение в тот же день",
+            "text": "Каждое сообщение читаю сам. Отвечаю вопросами или первой идеей."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "a03b7b1c84aa",
+            "tag": "15–30 мин",
+            "title": "Бесплатная консультация на 15–30 минут",
+            "text": "Говорим о бизнесе, сайте и цели. Онлайн или лично в Варшаве."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "bc2d09019907",
+            "tag": "Письменно",
+            "title": "Объём работ и цена письменно",
+            "text": "Вы получаете список работ, сроки и точную цену. Без вашего согласия ничего не начинаю."
+          },
+          {
+            "_type": "contactStep",
+            "_key": "3b52c71c2d00",
+            "tag": "Ваши условия",
+            "title": "Договор: помесячно, за проект или бессрочно",
+            "text": "Условия выбираете вы. Поддержка после запуска, от 1 до 6 месяцев, может войти в договор."
+          }
+        ]
+      },
+      {
+        "_type": "contactBriefBlock",
+        "_key": "4fe1151c2653",
+        "title": "Данные для быстрой оценки сайта или продвижения",
+        "intro": "Техзадание не нужно. Для первой оценки хватит пяти пунктов:",
+        "items": [
+          "Ссылка на сайт или пометка, что его пока нет.",
+          "Цель: больше звонков, заказов, записей или новый рынок.",
+          "Срок, если он есть.",
+          "Два-три сайта, которые вам нравятся, из любой сферы.",
+          "Город или страна и языки сайта."
+        ],
+        "copyLabel": "Скопировать список для сообщения",
+        "copiedLabel": "Скопировано",
+        "links": [
+          {
+            "_type": "contactBriefLink",
+            "_key": "68a6eb9d0b90",
+            "label": "Разработка сайтов",
+            "href": "/ru/uslugi/razrabotka-saitov"
+          },
+          {
+            "_type": "contactBriefLink",
+            "_key": "a5a9e666ac66",
+            "label": "Продвижение и ИИ-поиск",
+            "href": "/ru/uslugi/seo-optimizaciya-i-strategiya"
+          },
+          {
+            "_type": "contactBriefLink",
+            "_key": "dfc4ed82b38a",
+            "label": "Цены",
+            "href": "/ru/ceny"
+          }
+        ]
+      },
+      {
+        "_type": "contactTermsBlock",
+        "_key": "dd5c9847a83e",
+        "title": "Встречи, языки общения и документы",
+        "cards": [
+          {
+            "_type": "contactTermsCard",
+            "_key": "384e99265ac7",
+            "icon": "pin",
+            "title": "Встречи в Варшаве или онлайн",
+            "text": "С клиентами из Варшавы и окрестностей встречаюсь лично. Ради большого проекта могу приехать в Краков. С остальными созваниваемся по видео в удобное обеим сторонам время.",
+            "chips": [
+              "Варшава",
+              "Краков",
+              "Онлайн"
+            ]
+          },
+          {
+            "_type": "contactTermsCard",
+            "_key": "e37771a04191",
+            "icon": "talk",
+            "title": "Языки: русский, английский, польский",
+            "text": "Говорю и пишу по-русски, по-английски и по-польски.",
+            "chips": [
+              "RU",
+              "EN",
+              "PL"
+            ]
+          },
+          {
+            "_type": "contactTermsCard",
+            "_key": "a48f952a72fd",
+            "icon": "doc",
+            "title": "Договор и счёт от компании в ЕС",
+            "text": "Работаю как зарегистрированная компания в Польше, в ЕС. Вы получаете договор и счёт, обычно в евро.",
+            "chips": [
+              "EUR"
+            ]
+          }
+        ]
+      },
+      {
+        "_type": "faqBlock",
+        "_key": "9c02829bf4ea",
+        "title": "Вопросы о связи и начале работы",
+        "layout": "side",
+        "sideButtonLabel": "Задать вопрос в WhatsApp",
+        "faq": {
+          "_type": "accordionBlock",
+          "items": [
+            {
+              "_key": "07c30ec81e09",
+              "question": "Как быстро вы отвечаете на сообщения?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "0f01f6c614fb",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "0f01f6c614fbs",
+                      "text": "В тот же день, если пишете с понедельника по субботу с 9:00 до 17:00 по Варшаве. На более поздние сообщения отвечаю в следующий рабочий день. В WhatsApp обычно быстрее, чем по почте или через форму.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "bd0ef7fac523",
+              "question": "Можно просто позвонить?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "e86b41723f3b",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "e86b41723f3bs",
+                      "text": "Да. Звоните на +48 786 517 446 в рабочие часы. Если я на другом звонке, перезвоню в тот же день. Можно и сначала написать, как вам удобнее.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "3d18277f66db",
+              "question": "Первая консультация бесплатная?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "313e4b72e48a",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "313e4b72e48as",
+                      "text": "Да. Первый разговор занимает 15–30 минут и ничего не стоит. Обсуждаем задачу, и я говорю, с чего бы начал.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "a8d75bb67c10",
+              "question": "Есть только идея, без сайта и техзадания. Этого достаточно, чтобы написать?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "8304122fef72",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "8304122fef72s",
+                      "text": "Да. Опишите бизнес в нескольких словах. Вопросы я задам сам и подскажу, с чего начать.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "2db617be9d80",
+              "question": "Вы работаете с клиентами из других стран?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "c3f02787ca02",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "c3f02787ca02s",
+                      "text": "Да. Работаю с бизнесом в Европе и по всему миру, онлайн. Время созвона подбираем так, чтобы оно подходило в обоих часовых поясах.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "ff71bd5d96ac",
+              "question": "С чего начать: с SEO-аудита или с разговора?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "e1c34a587c79",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "e1c34a587c79s",
+                      "text": "С разговора. Он бесплатный, и после него понятно, нужен ли вам аудит, новый сайт или продвижение. SEO-аудит стоит от 250 €. Все цены на странице цен.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "e3c5ff7faff6",
+              "question": "Вы подписываете NDA?",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "5e896cdd3903",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "5e896cdd3903s",
+                      "text": "Да. Подписываю NDA, если проект или данные должны остаться закрытыми.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "pricing": {
+      "docId": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+      "from": "Опишите бизнес и сайт в нескольких строках. Отвечаю в течение одного рабочего дня: что бы я сделал первым и сколько это стоит.",
+      "to": "Опишите бизнес и сайт в нескольких строках. Отвечаю в тот же день: что бы я сделал первым и сколько это стоит."
+    }
+  }
+}

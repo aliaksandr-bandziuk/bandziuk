@@ -24,10 +24,17 @@ const faqBlock = defineType({
     defineField({
       name: "layout",
       title: "Layout",
-      description: "Accordion: questions open one at a time. Open cards: every answer visible in a grid of cards (pricing page).",
+      description: "Accordion: questions open one at a time. Open cards: every answer visible in a grid of cards (pricing page). Title on the side: the title stays on the left with a WhatsApp button, every answer open on the right (contacts page).",
       type: "string",
-      options: { list: [{ title: "Accordion (default)", value: "accordion" }, { title: "Open cards", value: "open" }], layout: "radio" },
+      options: { list: [{ title: "Accordion (default)", value: "accordion" }, { title: "Open cards", value: "open" }, { title: "Title on the side", value: "side" }], layout: "radio" },
       initialValue: "accordion",
+    }),
+    defineField({
+      name: "sideButtonLabel",
+      title: "WhatsApp button under the title",
+      description: "Title on the side only, e.g. “Ask your question on WhatsApp”. Empty: no button.",
+      type: "string",
+      hidden: ({ parent }) => (parent as any)?.layout !== "side",
     }),
     defineField({
       name: "faq",

@@ -30,6 +30,7 @@ const quoteFormBlock = defineType({
           { title: "Auto (50/50 by page)", value: "auto" },
           { title: "Short form", value: "short" },
           { title: "Quiz: questions first, then contacts", value: "quiz" },
+          { title: "One screen: optional questions above the fields (contacts page)", value: "inline" },
         ],
         layout: "radio",
       },

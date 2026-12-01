@@ -120,3 +120,17 @@
     }
   }
 }
+
+// Contacts page: the same cards, on the page ground, so they take the surface.
+:global(main[data-page-type="contacts"]) {
+  .item {
+    border-bottom: 0;
+    background: var(--bg-surface);
+    border-radius: 14px;
+    overflow: hidden;
+
+    & + .item {
+      margin-top: 10px;
+    }
+  }
+}

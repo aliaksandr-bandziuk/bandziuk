@@ -1,13 +1,12 @@
 import React from "react";
 import Link from "next/link";
 import styles from "./Contacts.module.scss";
-import ShortText from "../about/ShortText";
+import AccordionContainer from "../shared/AccordionContainer/AccordionContainer";
 import TrackedLink from "../ui/TrackedLink/TrackedLink";
 import { WHATSAPP_URL } from "../ui/WhatsAppButton/WhatsAppButton";
 import LiveHours from "./LiveHours";
 import CopyButton from "./CopyButton";
 import { I } from "./icons";
-import { faqPageJsonLd } from "../pricing/PriceBlocks";
 import type { WorkHoursBlock, ContactStepsBlock, ContactBriefBlock, ContactTermsBlock, FaqBlock } from "@/types/blog";
 
 // Server components of the contacts page blocks (2026-12-01). The only client
@@ -218,13 +217,13 @@ export function ContactTerms({ block }: { block: ContactTermsBlock }) {
 }
 
 // FAQ with the title on the side (faqBlock layout "side"): the title and a
-// WhatsApp button stay in view on wide screens; every answer is open.
+// WhatsApp button stay in view on wide screens; the questions are the site's
+// accordion (cards, as on the About page), which also emits the FAQPage.
 export function FaqSide({ block }: { block: FaqBlock }) {
   const items = block.faq?.items ?? [];
   if (!items.length) return null;
   return (
     <section className={styles.faq}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(items)) }} />
       <div className={`container ${styles.faqGrid}`}>
         <div className={styles.faqSide}>
           {block.title && <h2 className={styles.h2}>{block.title}</h2>}
@@ -245,14 +244,7 @@ export function FaqSide({ block }: { block: FaqBlock }) {
           )}
         </div>
         <div className={styles.faqList}>
-          {items.map((it) => (
-            <div key={it._key} className={styles.qa}>
-              <h3 className={styles.qaQ}>{it.question}</h3>
-              <div className={styles.qaA}>
-                <ShortText value={Array.isArray(it.answer) ? it.answer : undefined} />
-              </div>
-            </div>
-          ))}
+          <AccordionContainer block={block.faq!} />
         </div>
       </div>
     </section>

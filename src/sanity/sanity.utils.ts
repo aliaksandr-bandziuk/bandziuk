@@ -144,6 +144,15 @@ export async function getSiteDefaults() {
   return client.fetch(query, {}, { next: { revalidate: 60 } });
 }
 
+export type GoogleRating = { rating?: number; count?: number; url?: string };
+
+// Not per-language: the Google Business Profile rating, shown in the footer
+// and over the reviews slider on every language.
+export async function getGoogleRating(): Promise<GoogleRating | null> {
+  const query = groq`*[_id == "site-defaults"][0].googleRating`;
+  return client.fetch(query, {}, { next: { revalidate: 60 } });
+}
+
 export async function getFormStandardDocumentByLang(
   lang: string
 ): Promise<FormStandardDocument> {

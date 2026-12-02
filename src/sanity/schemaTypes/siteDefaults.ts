@@ -31,6 +31,18 @@ const siteDefaults = {
         },
       ],
     }),
+    defineField({
+      name: "googleRating",
+      title: "Google reviews",
+      description:
+        "The rating and number of reviews on the Google Business Profile, shown in the footer and over the reviews slider. Update by hand when a review is added.",
+      type: "object",
+      fields: [
+        defineField({ name: "rating", title: "Rating (out of 5)", type: "number", validation: (Rule) => Rule.min(1).max(5) }),
+        defineField({ name: "count", title: "Number of reviews", type: "number", validation: (Rule) => Rule.min(0).integer() }),
+        defineField({ name: "url", title: "Link to the reviews", type: "url" }),
+      ],
+    }),
   ],
 };
 

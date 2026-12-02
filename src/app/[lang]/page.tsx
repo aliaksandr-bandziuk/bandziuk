@@ -141,7 +141,7 @@ export default async function Home(props: Props) {
         <HomeAbout section={homePage?.aboutSection} />
         <HomeCompare section={homePage?.compareSection} />
         <HomeProcess section={homePage?.processSection} />
-        {homePage?.reviewsSection && <Reviews reviews={homePage.reviewsSection} />}
+        {homePage?.reviewsSection && <Reviews reviews={homePage.reviewsSection} lang={params.lang} />}
         <HomeFaq section={homePage?.faqSection} />
         {/* Directly before the footer's contact form: prices, then the form. */}
         <HomePrices

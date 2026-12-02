@@ -4,25 +4,29 @@ import SectionHeading from "../SectionHeading/SectionHeading";
 import SliderReviews from "../../wrappers/SliderReviews/SliderReviewsOnView";
 import { ReviewItem } from "@/types/homepage";
 import styles from "./ReviewsPanel.module.scss";
+import GoogleRating from "../GoogleRating/GoogleRating";
 
 type Props = {
   pretitle?: string;
   title: string;
   subtitle?: string;
   reviews: ReviewItem[];
+  /** With a language, the Google rating sits under the heading. */
+  lang?: string;
 };
 
 // The homepage reviews section's full presentation (eyebrow/title/subtitle
 // heading + the elevated panel with the orange asterisk and slider) —
 // shared so the reviewsFullBlock singlepage block renders identically to
 // the homepage instead of reimplementing the same look.
-const ReviewsPanel: FC<Props> = ({ pretitle, title, subtitle, reviews }) => {
+const ReviewsPanel: FC<Props> = ({ pretitle, title, subtitle, reviews, lang }) => {
   if (!reviews?.length) return null;
 
   return (
     <>
       <div className={styles.text}>
         <SectionHeading eyebrow={pretitle} title={title} subtitle={subtitle} />
+        {lang && <GoogleRating lang={lang} variant="center" />}
       </div>
       <div className={styles.reviewsWrapper}>
         <div className={styles.decoration}>

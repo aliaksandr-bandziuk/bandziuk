@@ -6,9 +6,10 @@ import styles from "./ReviewsFullBlockComponent.module.scss";
 
 type Props = {
   block: ReviewsFullBlock;
+  lang?: string;
 };
 
-const ReviewsFullBlockComponent: FC<Props> = ({ block }) => {
+const ReviewsFullBlockComponent: FC<Props> = ({ block, lang }) => {
   const { title, pretitle, subtitle, reviews } = block;
 
   if (!reviews?.length) return null;
@@ -34,6 +35,7 @@ const ReviewsFullBlockComponent: FC<Props> = ({ block }) => {
           title={title}
           subtitle={subtitle}
           reviews={sliderReviews}
+          lang={lang}
         />
       </div>
     </section>

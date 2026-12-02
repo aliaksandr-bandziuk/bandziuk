@@ -9,6 +9,7 @@ import ParticlesBackground from "@/app/components/animations/ParticlesBackground
 import Contacts from "../../sections/Contacts/Contacts";
 import { FormStandardDocument } from "@/types/formStandardDocument";
 import { ModalButton } from "../../ui/Button/ModalButton";
+import GoogleRating from "../../shared/GoogleRating/GoogleRating";
 
 type Props = {
   params: { lang: string };
@@ -53,6 +54,7 @@ const Footer = async ({ params, formDocument, hideContactBand }: Props) => {
                   />
                 )}
                 {aboutText && <p className={styles.about}>{aboutText}</p>}
+                <GoogleRating lang={params.lang} />
                 {phone && (
                   <a className={styles.phone} href={`https://wa.me/${wa}`} target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">

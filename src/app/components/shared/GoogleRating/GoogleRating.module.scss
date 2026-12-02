@@ -1,0 +1,91 @@
+// Footer: a plain line in the brand column (narrow: the words may wrap
+// under the stars). Under a heading (.center): a pill.
+.rating {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  width: fit-content;
+  color: var(--text-reading);
+  font-size: 14px;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.2s, transform 0.18s ease;
+
+  &:hover .count {
+    color: var(--text-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.center {
+  align-self: center;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.09);
+    transform: translateY(-1px);
+  }
+
+  &:hover .count {
+    text-decoration: none;
+  }
+}
+
+.g {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+
+.figure {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.stars {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+
+  svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  path {
+    fill: currentColor;
+  }
+}
+
+.starsBase {
+  display: inline-flex;
+  gap: 1px;
+  color: rgba(255, 255, 255, 0.16);
+}
+
+.starsFill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: inline-flex;
+  gap: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #fbbc04;
+}
+
+.count {
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}

@@ -6,9 +6,10 @@ import ReviewsPanel from "../../shared/ReviewsPanel/ReviewsPanel";
 
 type Props = {
   reviews: ReviewsSection;
+  lang?: string;
 };
 
-const Reviews: FC<Props> = ({ reviews }) => {
+const Reviews: FC<Props> = ({ reviews, lang }) => {
   const { pretitle, title, subtitle } = reviews;
 
   if (!reviews || reviews.reviews.length === 0) {
@@ -26,6 +27,7 @@ const Reviews: FC<Props> = ({ reviews }) => {
           title={title}
           subtitle={subtitle}
           reviews={reviews.reviews}
+          lang={lang}
         />
       </div>
     </section>

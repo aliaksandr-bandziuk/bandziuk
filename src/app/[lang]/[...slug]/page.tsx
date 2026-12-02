@@ -633,6 +633,7 @@ const SinglePage = async (props: Props) => {
           <ReviewsFullBlockComponent
             key={block._key}
             block={block as ReviewsFullBlock}
+            lang={lang}
           />
         );
       case "benefitsBlock":

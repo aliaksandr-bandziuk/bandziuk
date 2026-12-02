@@ -20,6 +20,19 @@ type Props = {
  * alone: no client code, and without animation it simply stands. The fact
  * cards roll their figures in once (HomeMotion).
  */
+/**
+ * A fact card shows one big figure and the words after it. Facts saved as a
+ * single line ("16+ years, since 2010", the format before 12.2026) are split
+ * at the first figure; a fact without a figure ("English · Polish · Russian")
+ * shows as words only, so a card never rolls a whole sentence.
+ */
+function splitFact(value: string, rest?: string): { num?: string; rest?: string } {
+  if (rest) return { num: value, rest };
+  const m = value.match(/^(\d[\d.,]*\s?[+×%]?)\s*[,:–-]?\s*(.*)$/u);
+  if (m && m[1].trim().length <= 6) return { num: m[1].trim(), rest: m[2] || undefined };
+  return { rest: value };
+}
+
 const HomeHero: FC<Props> = ({ hero, seo }) => {
   if (!hero) return null;
   const { eyebrow, title, subtitle, text, facts, heroButtons, visual } = hero;
@@ -114,17 +127,24 @@ const HomeHero: FC<Props> = ({ hero, seo }) => {
       {facts && facts.length > 0 && (
         <div className="container">
           <dl className={styles.facts} data-roll="">
-            {facts.map((fact) => (
-              <div key={fact._key} className={styles.fact}>
-                <dt className={styles.factLabel}>{fact.label}</dt>
-                <dd className={styles.factValue}>
-                  <span className={styles.factNum}>
-                    <Odometer value={fact.value} />
-                  </span>{" "}
-                  {fact.rest && <span className={styles.factRest}>{fact.rest}</span>}
-                </dd>
-              </div>
-            ))}
+            {facts.map((fact) => {
+              const f = splitFact(fact.value, fact.rest);
+              return (
+                <div key={fact._key} className={styles.fact}>
+                  <dt className={styles.factLabel}>{fact.label}</dt>
+                  <dd className={styles.factValue}>
+                    {f.num && (
+                      <>
+                        <span className={styles.factNum}>
+                          <Odometer value={f.num} />
+                        </span>{" "}
+                      </>
+                    )}
+                    {f.rest && <span className={f.num ? styles.factRest : styles.factWords}>{f.rest}</span>}
+                  </dd>
+                </div>
+              );
+            })}
           </dl>
         </div>
       )}

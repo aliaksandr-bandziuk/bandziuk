@@ -583,9 +583,19 @@ $ink: #140a03;
   font-variant-numeric: tabular-nums;
 }
 
+.factNum {
+  white-space: nowrap;
+}
+
 .factRest {
   color: var(--text-reading);
   font-size: 14.5px;
+}
+
+// A fact without a figure: the words at a size that still fits the card.
+.factWords {
+  font: 500 clamp(1.15rem, 1rem + 0.5vw, 1.45rem) / 1.25 var(--font-heading);
+  color: var(--text-primary);
 }
 
 // ── MARQUEE ──────────────────────────────────────────────────────────────

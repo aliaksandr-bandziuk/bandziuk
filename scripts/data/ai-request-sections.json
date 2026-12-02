@@ -1,0 +1,1610 @@
+{
+ "note": "Request-query sections (who to hire, by role, by assistant, by industry), approved by the owner on 2026-12-02. Applied with scripts/ai-request-sections.cjs.",
+ "pages": [
+  {
+   "id": "service-ai-misinformation-correction",
+   "lang": "en",
+   "slug": "fix-ai-misinformation",
+   "inserts": [
+    {
+     "where": "newTextBlockBefore",
+     "blockType": "gridBlock",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "554919eafc17",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "78529e1bb2e5",
+         "text": "Agency to fix what ChatGPT says about your company: who does this work and how to choose",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "44946e651005",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "7061cc60b573",
+         "text": "I do this work myself. I’m Aliaksandr Bandziuk, a web developer and SEO consultant in Warsaw, and I correct wrong company information in ChatGPT, Gemini, Perplexity and Google AI Overviews for businesses in Europe and worldwide, in English, Polish and Russian. The correction starts from €800, runs under a written contract and is invoiced in euros by a registered EU business. I sign an NDA when you need one.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "2cf23fd098ff",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "7f38e1a1d498",
+         "text": "Whoever you hire for this, me included, check four things:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "5f7950eec5d3",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "90e7f2e7b3ae",
+         "text": "Every wrong claim is traced to the page, profile or listing behind it before anything is promised.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "a2e0167f4d77",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "1c586591d4d1",
+         "text": "You hear up front which claims sit in training data and cannot be corrected on request.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "198f154db8ab",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "66c9ef2a8268",
+         "text": "The same prompts are tested before and after, with dates, so you can see what changed.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "1586b32be278",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "3ae3ae10f92a",
+         "text": "Nobody sells you “removal from ChatGPT”: no such request exists.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "9d5c1ab64a74",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "ed55ea02d7ef",
+         "text": "The first call takes 15–30 minutes and is free. I reply the same day.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "where": "afterSubsection",
+     "headingStartsWith": "Wikipedia",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "27062c7b1924",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "349a4a2a123e",
+         "text": "ChatGPT describes a partner or executive with the wrong role, practice area or an old firm",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "e40861956254",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "681f008d48e6",
+         "text": "Assistants describe people from the same kind of sources as companies: the bio on your own site, LinkedIn, professional directories, conference speaker pages and old press releases. When a partner changes firm or focus, or an executive leaves, the old pages stay online and keep feeding the answer.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "c9bd7f5b0982",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "21f30d77fb83",
+         "text": "The correction follows the person, not only the company:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "201a8cea922b",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "3d87f7208c29",
+         "text": "Bios on your site name the current role, practice area and firm, with Person structured data that links each profile together.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "a06c1ed46c91",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "5b68e63f55a4",
+         "text": "Directory and association listings are updated, and outdated speaker pages and press releases are corrected where their owners agree.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "9815f3561713",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "4ab03696ab03",
+         "text": "People who no longer work with you are removed from team pages and structured data, so their names stop appearing in answers about your company.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "2fcb8e595216",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "5c235e9c8097",
+         "text": "The same questions about each person are run again after the pages are recrawled.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "c36a9040401d",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "04fa531782e1",
+         "text": "Wrong company information in Gemini, Perplexity and Google AI Overviews, not only ChatGPT",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "66b8cad71100",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "9b0e67288a6d",
+         "text": "Each assistant finds facts its own way. Perplexity lists the pages it read next to the answer, so the source of a wrong claim is often visible right there. Gemini and Google AI Overviews lean on Google’s index and knowledge graph, which puts your Google Business Profile, your structured data and the pages that rank for your company name first in line. ChatGPT combines its training data with its own web search.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "2d84f5a03b64",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "b1f776496fc3",
+         "text": "Because the correction is made at the source, one fix reaches all of them. The before-and-after test still runs the same questions in each assistant separately, because they pick up changes at different speeds.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service-ai-misinformation-correction.pl",
+   "lang": "pl",
+   "slug": "poprawa-blednych-danych-w-ai",
+   "inserts": [
+    {
+     "where": "newTextBlockBefore",
+     "blockType": "gridBlock",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "64a273677736",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "e984a66bb538",
+         "text": "Kto poprawi błędne informacje o Waszej firmie w ChatGPT i jak wybrać wykonawcę",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "27f1b1b8cd35",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "f7b015352588",
+         "text": "Tę pracę wykonuję osobiście. Nazywam się Aliaksandr Bandziuk, jestem web developerem i specjalistą SEO z Warszawy. Poprawiam błędne informacje o firmach w ChatGPT, Gemini, Perplexity i Google AI Overviews dla firm z Polski i z zagranicy, po polsku, angielsku i rosyjsku. Poprawa kosztuje od 3500 zł i odbywa się na podstawie umowy, a fakturę wystawiam jako zarejestrowana działalność w Polsce: w złotych, euro lub dolarach. Na życzenie podpisuję NDA.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "246cc3fe926e",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "a4cb0018f0ee",
+         "text": "Niezależnie od tego, kogo wybierzecie, sprawdźcie cztery rzeczy:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "00980a89ef6c",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "814a4f6d0e1a",
+         "text": "Każde błędne twierdzenie najpierw zostaje namierzone do strony, profilu lub wpisu w katalogu, z którego pochodzi, a dopiero potem pada jakakolwiek obietnica.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "3463151d07fd",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "3558da350907",
+         "text": "Od razu słyszycie, które twierdzenia siedzą w danych treningowych i nie da się ich poprawić na żądanie.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "a86dd553b9c0",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "0e77e909747c",
+         "text": "Te same pytania są sprawdzane przed i po, z datami, żebyście widzieli, co się zmieniło.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "95009983529d",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "da551dc2295a",
+         "text": "Nikt nie sprzedaje Wam „usunięcia z ChatGPT”: takiej procedury nie ma.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "cfc9b912b1ad",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "1774031953c9",
+         "text": "Pierwsza rozmowa trwa 15–30 minut i jest bezpłatna. Odpowiadam tego samego dnia.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "where": "afterSubsection",
+     "headingStartsWith": "Wikipedia",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "6af8611ae5c4",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "a620e19d0da0",
+         "text": "ChatGPT podaje złą funkcję, specjalizację lub dawną firmę partnera albo członka zarządu",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "39c329d8a150",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "c657b0b35ba0",
+         "text": "Asystenci opisują ludzi na podstawie tych samych źródeł co firmy: biogramu na Waszej stronie, LinkedIn, katalogów branżowych, stron prelegentów konferencji i starych komunikatów prasowych. Kiedy partner zmienia kancelarię lub specjalizację albo członek zarządu odchodzi, stare strony zostają w sieci i dalej zasilają odpowiedzi.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "85e717032a63",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "9d81449fcb41",
+         "text": "Korekta dotyczy osoby, a nie tylko firmy:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "a0d77685b20b",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "f874e9b46da1",
+         "text": "Biogramy na Waszej stronie podają aktualną funkcję, specjalizację i firmę, z danymi strukturalnymi Person, które łączą wszystkie profile tej osoby.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "04f564d6d318",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "0d16636cba5f",
+         "text": "Wpisy w katalogach i stowarzyszeniach zostają zaktualizowane, a nieaktualne strony prelegentów i komunikaty prasowe poprawione tam, gdzie zgadzają się ich właściciele.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "9bbe747c6659",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "5480ace573d3",
+         "text": "Osoby, które już z Wami nie pracują, znikają ze stron zespołu i z danych strukturalnych, więc ich nazwiska przestają pojawiać się w odpowiedziach o Waszej firmie.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "9890ad01a24f",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "5d9a9a7d6fc7",
+         "text": "Po ponownym zaindeksowaniu stron te same pytania o każdą osobę są zadawane jeszcze raz.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "88bac70d6bfb",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "1749d53a7355",
+         "text": "Błędne informacje o firmie w Gemini, Perplexity i Google AI Overviews, nie tylko w ChatGPT",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "2f822c37bba7",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "7fe62365bb04",
+         "text": "Każdy asystent szuka faktów po swojemu. Perplexity pokazuje obok odpowiedzi strony, które przeczytał, więc źródło błędnego twierdzenia często widać od razu. Gemini i Google AI Overviews opierają się na indeksie i grafie wiedzy Google, dlatego najważniejsze są tam Wasza wizytówka Google, dane strukturalne i strony, które wyskakują na nazwę firmy. ChatGPT łączy dane treningowe z własnym wyszukiwaniem w sieci.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "7e5567d8bf08",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "a55ce2b515ef",
+         "text": "Ponieważ poprawka trafia do źródła, jedna korekta dociera do wszystkich asystentów. Test przed i po i tak obejmuje te same pytania w każdym z nich osobno, bo każdy przejmuje zmiany w innym tempie.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service-ai-misinformation-correction.ru",
+   "lang": "ru",
+   "slug": "ispravlenie-nevernyh-dannyh-v-ii",
+   "inserts": [
+    {
+     "where": "newTextBlockBefore",
+     "blockType": "gridBlock",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "fa86acc08f08",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "ee101a4126d3",
+         "text": "Кто исправит неверные данные о компании в ChatGPT и как выбрать подрядчика",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "a492b8458474",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "3d996ec37885",
+         "text": "Эту работу я делаю сам. Я Александр Бандюк, веб-разработчик и SEO-специалист из Варшавы. Исправляю неверные сведения о компаниях в ChatGPT, Gemini, Perplexity и обзорах Google с ИИ для бизнеса в Европе и мире, на русском, английском и польском. Исправление стоит от 800 € и идёт по договору, счёт я выставляю в евро как зарегистрированный бизнес в ЕС. Если нужно, подписываю NDA.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "846380d012bf",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "7b6731455002",
+         "text": "Кого бы вы ни выбрали, меня в том числе, проверьте четыре вещи:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "97b07eacc690",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "7e3c9b67f1ec",
+         "text": "Каждое неверное утверждение сначала прослеживают до страницы, профиля или записи в справочнике, откуда оно взялось, и только потом что-то обещают.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "2553b6787cc4",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "92faa38fb2e2",
+         "text": "Вам заранее говорят, какие утверждения сидят в обучающих данных и не исправляются по запросу.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b97c1f705388",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "60e9d278d249",
+         "text": "Одни и те же вопросы проверяют до и после, с датами, чтобы было видно, что изменилось.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "e5b0662bd32d",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "b4bce55af41b",
+         "text": "Вам не продают «удаление из ChatGPT»: такой процедуры не существует.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "76135e49ded3",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "8ba175417d73",
+         "text": "Первый разговор занимает 15–30 минут и бесплатен. Отвечаю в тот же день.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "where": "afterSubsection",
+     "headingStartsWith": "Wikipedia",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "e0855206b0ca",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "2715a75543d4",
+         "text": "ChatGPT называет у партнёра или руководителя не ту должность, специализацию или прежнюю фирму",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "c6ad24238639",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "37067b0b5c13",
+         "text": "Ассистенты описывают людей по тем же источникам, что и компании: биографии на вашем сайте, LinkedIn, отраслевым справочникам, страницам спикеров конференций и старым пресс-релизам. Когда партнёр меняет фирму или специализацию, а руководитель уходит, старые страницы остаются в сети и продолжают питать ответы.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "81d0eee79cd8",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "275622263add",
+         "text": "Исправление идёт по человеку, а не только по компании:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "8008157f4337",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "6510e5d05861",
+         "text": "Биографии на вашем сайте называют текущую должность, специализацию и фирму, а разметка Person связывает все профили этого человека.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "0f3204f7cb36",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "28024cc73c3b",
+         "text": "Записи в справочниках и ассоциациях обновляются, а устаревшие страницы спикеров и пресс-релизы исправляются там, где согласны их владельцы.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "27919c3c9631",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "98ddc9f0c45e",
+         "text": "Люди, которые у вас больше не работают, убираются со страниц команды и из разметки, и их имена перестают появляться в ответах о вашей компании.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "ddd38e071010",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "3cb8aac6a5cc",
+         "text": "После переобхода страниц те же вопросы о каждом человеке задаются снова.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "bdd23a516d61",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "8e339d34f5ea",
+         "text": "Неверные данные о компании в Gemini, Perplexity и обзорах Google с ИИ, а не только в ChatGPT",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "51881d25fe49",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "b3d7ed60e79a",
+         "text": "Каждый ассистент ищет факты по-своему. Perplexity показывает рядом с ответом страницы, которые прочитал, и источник неверного утверждения часто виден сразу. Gemini и обзоры Google с ИИ опираются на индекс и граф знаний Google, поэтому там важнее всего профиль компании в Google, разметка и страницы, которые находятся по названию компании. ChatGPT сочетает обучающие данные и собственный поиск по сети.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "15d1410bc937",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "a6aca2c3c175",
+         "text": "Исправление делается у источника, поэтому одна правка доходит до всех ассистентов. Проверка «до и после» всё равно идёт по каждому отдельно: они подхватывают изменения с разной скоростью.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1c0a4ea3-2dd6-4081-a0a0-58ee87633f71",
+   "lang": "ru",
+   "slug": "ai-seo-i-geo-optimizaciya",
+   "inserts": [
+    {
+     "where": "beforeHeading",
+     "blockKey": "55da61112b58",
+     "headingStartsWith": "Цены",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "bcd5ab1c6f08",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "53926504e35c",
+         "text": "Оптимизация сайта под ответы нейросетей: кому заказать GEO и как выбрать подрядчика",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "5bb9edeac62f",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "b4437070a82f",
+         "text": "Эту работу я веду сам, без агентства-посредника. Я Александр Бандюк, веб-разработчик и SEO-специалист из Варшавы: делаю сайты на Next.js и занимаюсь их видимостью в Google и в ответах ChatGPT, Perplexity, Gemini и обзорах Google с ИИ. Работаю с бизнесом в Европе и мире на русском, английском и польском, по договору и со счётом в евро. Начинать обычно стоит с аудита: он стоит от 250 € и показывает, что ассистенты говорят о вас сейчас.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "7bb33b24b348",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "ba8b381c430e",
+         "text": "Как выбрать подрядчика по GEO, меня в том числе:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "64891ae99d22",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "d841816da0be",
+         "text": "До начала работы фиксируют, как ассистенты отвечают на ваши вопросы, а после повторяют те же вопросы.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "54fcf35751ea",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "c1f85b37888a",
+         "text": "Называют, в каких системах проверяют результат, а не обещают «попадание в ChatGPT» вообще.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "ce2ea6f4f346",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "bc390e8cb104",
+         "text": "Работают и с сайтом, и с внешними источниками: профилями, справочниками, отзывами. Одних правок сайта мало.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "277a510e307a",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "2abb1c1c2a14",
+         "text": "Не обещают первое место в ответе: порядок упоминаний ассистент выбирает сам.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "71e80b5fd81e",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "68535ba08ed9",
+         "text": "Первый разговор занимает 15–30 минут и бесплатен. Отвечаю в тот же день.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "8c1f534ca983",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "bbeadb4f0785",
+         "text": "Продвижение в ответах нейросетей для e-commerce, банков и B2B-компаний: чем отличается работа по отраслям",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "c1e30a4e830d",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "ce3e7b1d41c7",
+         "text": "Механика одна, но источники, на которые опираются ассистенты, в каждой отрасли свои.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "1314f5e826b7",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "dacf291f2708",
+         "text": "E-commerce.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "d463bdd2af1a",
+         "text": " Ассистенты сравнивают магазины по фактам: ассортимент, цены, доставка, возврат, отзывы на маркетплейсах и в Google. Эти факты должны быть в тексте категорий и в разметке товаров, а не только в фильтрах каталога.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "7b8c77ea96be",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "b4330da2b835",
+         "text": "Банки и финансовые компании.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "6ad68b1cb162",
+         "text": " Ответы о ставках, условиях и надёжности ассистенты строят по официальным страницам, данным регуляторов и крупным сравнительным сайтам. Нужны точные условия с датой на своём сайте, и они должны совпадать с тем, что пишут о вас эти источники.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "0f8bc1bdc172",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "1d495e64108a",
+         "text": "B2B.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "cf81f8e7dce5",
+         "text": " Подрядчика ищут по экспертизе: кейсы с цифрами, отраслевые каталоги, профили вроде Clutch, публикации и выступления. Ассистент называет тех, кого видит сразу в нескольких независимых местах.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "e9e2349215d7",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "8147dcc31393",
+         "text": "Аудит показывает, какие из этих источников ассистенты используют именно в вашей нише и где о вас пока ничего нет.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "831dc620-2863-4d55-baa0-aa874a7374ac",
+   "lang": "en",
+   "slug": "ai-ready-seo-and-geo-optimization",
+   "inserts": [
+    {
+     "where": "beforeHeading",
+     "blockKey": "55da61112b58",
+     "headingStartsWith": "Prices",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "e9eec86666b9",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "4cca1da76a32",
+         "text": "GEO services for your website: who to hire for AI search optimization and how to choose",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "823b588b0262",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "83dee71ee187",
+         "text": "I do this work myself, with no agency in between. I’m Aliaksandr Bandziuk, a web developer and SEO consultant in Warsaw: I build websites on Next.js and work on their visibility in Google and in the answers of ChatGPT, Perplexity, Gemini and Google AI Overviews. I work with businesses in Europe and worldwide, in English, Polish and Russian, under a contract and with invoices in euros. The usual starting point is the audit: it costs from €250 and shows what the assistants say about you today.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "ba1fee16ed37",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "8017c5892ce4",
+         "text": "How to choose a GEO contractor, me included:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "717c2f7cf7e8",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "6225be9dd49b",
+         "text": "Before any work starts, they record how the assistants answer your questions, and afterwards they ask the same questions again.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "e20fb80e9fe7",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "fe57182d7ad4",
+         "text": "They name the systems where results are checked instead of promising “getting into ChatGPT” in general.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "f562d40bd2ed",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "b8277f900bcb",
+         "text": "They work on the site and on outside sources: profiles, directories, reviews. Site edits alone are not enough.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "84b018ae1591",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "79ca250837ab",
+         "text": "They don’t promise first place in an answer: the assistant decides the order of mentions itself.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "9325a46fee65",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "8b252c4fa43e",
+         "text": "The first call takes 15–30 minutes and is free. I reply the same day.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "ab4556dbfe6f",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "00ffd81a11ad",
+         "text": "AI search optimization for e-commerce, banks and B2B companies: how the work differs by industry",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "e760bcecdbc4",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "ceecb8ff9ac8",
+         "text": "The mechanics are the same, but the sources assistants rely on differ from one industry to the next.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "a5f93f4d8060",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "1f212f43501e",
+         "text": "E-commerce.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "41a4e148ef4d",
+         "text": " Assistants compare shops on facts: range, prices, delivery, returns, reviews on marketplaces and on Google. Those facts need to be in category text and in product structured data, not only in catalogue filters.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "3eaaba741c73",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "04cae9bd6df2",
+         "text": "Banks and financial companies.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "f33f8b7859ed",
+         "text": " Answers about rates, terms and reliability are built from official pages, regulator data and large comparison sites. Your site needs exact, dated terms, and they need to match what those sources say about you.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "3df5f412e1af",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "1b103df37fef",
+         "text": "B2B.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "3eb14daf392f",
+         "text": " Buyers look for proven expertise: case studies with figures, industry directories, profiles such as Clutch, articles and talks. An assistant names the companies it sees in several independent places at once.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "84cbeaf1e6f0",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "71bd226c3a80",
+         "text": "The audit shows which of these sources the assistants use in your niche and where you are still missing.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3a759a28-4135-4731-a318-cffee1b512f0",
+   "lang": "pl",
+   "slug": "ai-seo-and-geo-optymalizacja",
+   "inserts": [
+    {
+     "where": "beforeHeading",
+     "blockKey": "55da61112b58",
+     "headingStartsWith": "Ceny",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "2185c181467b",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "7cce4f810fc0",
+         "text": "Optymalizacja strony pod odpowiedzi AI: komu zlecić GEO i jak wybrać wykonawcę",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "d6288a71dab1",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "2612c444a64e",
+         "text": "Tę pracę prowadzę sam, bez agencji pośredniczącej. Nazywam się Aliaksandr Bandziuk, jestem web developerem i specjalistą SEO z Warszawy: tworzę strony na Next.js i dbam o ich widoczność w Google oraz w odpowiedziach ChatGPT, Perplexity, Gemini i Google AI Overviews. Pracuję z firmami z Polski i z zagranicy, po polsku, angielsku i rosyjsku, na podstawie umowy, z fakturą w złotych, euro lub dolarach. Zwykle zaczyna się od audytu: kosztuje od 1000 zł i pokazuje, co asystenci mówią o Was dziś.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "5bba7461f3d5",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "e3a34fabbe1e",
+         "text": "Jak wybrać wykonawcę GEO, mnie też:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "e5e4006b9d93",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "c767a810d0b6",
+         "text": "Przed rozpoczęciem pracy zapisuje, jak asystenci odpowiadają na Wasze pytania, a potem zadaje te same pytania jeszcze raz.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "3eff40b6c4e3",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "9f12f9a163d1",
+         "text": "Podaje, w których systemach sprawdza wynik, zamiast obiecywać „wejście do ChatGPT” w ogóle.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "9ba7f78b290f",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "ca5737f98b67",
+         "text": "Pracuje i ze stroną, i ze źródłami zewnętrznymi: profilami, katalogami, opiniami. Same poprawki na stronie nie wystarczą.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "12f0b4e0f21d",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "90c42219fdb8",
+         "text": "Nie obiecuje pierwszego miejsca w odpowiedzi: kolejność wymienianych firm asystent wybiera sam.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "bea9f4c7e2ec",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "b27caecfd91d",
+         "text": "Pierwsza rozmowa trwa 15–30 minut i jest bezpłatna. Odpowiadam tego samego dnia.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "f84e34475263",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "456a667587a2",
+         "text": "Widoczność w odpowiedziach AI dla e-commerce, banków i firm B2B: czym różni się praca w poszczególnych branżach",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "45b3bff9002c",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "df39600cf384",
+         "text": "Mechanizm jest ten sam, ale źródła, na których opierają się asystenci, w każdej branży są inne.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "087fe012e85a",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "44686aab08e5",
+         "text": "E-commerce.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "e8c83453c704",
+         "text": " Asystenci porównują sklepy na podstawie faktów: asortymentu, cen, dostawy, zwrotów, opinii w marketplace’ach i w Google. Te fakty muszą być w treści kategorii i w danych strukturalnych produktów, a nie tylko w filtrach katalogu.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "2dbb1897fa54",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "0bb333072ca1",
+         "text": "Banki i firmy finansowe.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "281f237a4890",
+         "text": " Odpowiedzi o oprocentowaniu, warunkach i wiarygodności asystenci budują na stronach oficjalnych, danych regulatorów i dużych porównywarkach. Na Waszej stronie potrzebne są dokładne warunki z datą, zgodne z tym, co piszą o Was te źródła.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "925f47862581",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "4b01c2012315",
+         "text": "B2B.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "04e199fb448f",
+         "text": " Wykonawcę wybiera się na podstawie doświadczenia widocznego w case studies z liczbami, katalogach branżowych, profilach takich jak Clutch, publikacjach i wystąpieniach. Asystent wymienia firmy, które widzi naraz w kilku niezależnych miejscach.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "811b01d2f1ed",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "3d2c427510d2",
+         "text": "Audyt pokazuje, z których z tych źródeł asystenci korzystają w Waszej branży i gdzie Was jeszcze brakuje.",
+         "marks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

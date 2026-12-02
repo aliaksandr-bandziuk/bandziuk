@@ -12,23 +12,23 @@ import { Translation } from "@/types/homepage";
 import Footer from "../components/layout/Footer/Footer";
 import HeaderWrapper from "../components/wrappers/HeaderWrapper/HeaderWrapper";
 import { FormStandardDocument } from "@/types/formStandardDocument";
-import LogosCarousel from "../components/sections/LogosCarousel/LogosCarousel";
-import Hero from "../components/sections/Hero/Hero";
 import ModalFull from "../components/modals/ModalFull/ModalFull";
 import Header from "../components/layout/Header/Header";
-import About from "../components/sections/About/About";
-import Services from "../components/sections/Services/Services";
-import Problems from "../components/sections/Problems/Problems";
-import Portfolio from "../components/sections/Portfolio/Portfolio";
-import WorkProcess from "../components/sections/WorkProcess/WorkProcess";
 import Reviews from "../components/sections/Reviews/Reviews";
-import Contacts from "../components/sections/Contacts/Contacts";
-import FaqHomepage from "../components/sections/FaqHomepage/FaqHomepage";
-import PricingHomepage from "../components/sections/PricingHomepage/PricingHomepage";
-import Proof from "../components/sections/Proof/Proof";
-import DesignCode from "../components/sections/DesignCode/DesignCode";
-import CaseStudy from "../components/sections/CaseStudy/CaseStudy";
-import Compare from "../components/sections/Compare/Compare";
+import HomeMotion from "../components/home/HomeMotion";
+import HomeHero from "../components/home/HomeHero";
+import HomeMarquee from "../components/home/HomeMarquee";
+import HomeResults from "../components/home/HomeResults";
+import HomeServices from "../components/home/HomeServices";
+import HomeProblems from "../components/home/HomeProblems";
+import HomeDesign from "../components/home/HomeDesign";
+import HomeCase from "../components/home/HomeCase";
+import HomeAbout from "../components/home/HomeAbout";
+import HomeCompare from "../components/home/HomeCompare";
+import HomeProcess from "../components/home/HomeProcess";
+import HomeFaq from "../components/home/HomeFaq";
+import HomePrices from "../components/home/HomePrices";
+import homeStyles from "../components/home/Home.module.scss";
 
 type Props = {
   params: Promise<{ lang: string; slug: string }>;
@@ -125,29 +125,31 @@ export default async function Home(props: Props) {
   return (
     <>
       <Header params={params} translations={translations} />
-      <main>
-        <Hero heroSection={homePage?.heroSection} />
-        <Proof proofSection={homePage?.proofSection} />
-        <About aboutSection={homePage?.aboutSection} />
-        <Services servicesSection={homePage?.servicesSection} />
-        <Problems problemsSection={homePage?.problemsSection} />
-        <DesignCode designSection={homePage?.designSection} />
-        <CaseStudy caseSection={homePage?.caseSection} />
-        <Portfolio
-          portfolioSection={homePage?.portfolioSection}
-          lang={params.lang}
+      {/* All sections render on the server; HomeMotion is the <main> and
+          only adds the scroll and pointer effects to their markup. */}
+      <HomeMotion className={homeStyles.home}>
+        <HomeHero hero={homePage?.heroSection} seo={homePage?.seo} />
+        <HomeMarquee
+          label={homePage?.servicesSection?.assistantsLabel}
+          items={homePage?.servicesSection?.assistants}
         />
-        <Compare compareSection={homePage?.compareSection} />
-        <WorkProcess processSection={homePage?.processSection} />
-        <Reviews reviews={homePage?.reviewsSection} />
-        <FaqHomepage faqSection={homePage?.faqSection} />
+        <HomeResults section={homePage?.proofSection} lang={params.lang} />
+        <HomeServices section={homePage?.servicesSection} />
+        <HomeProblems section={homePage?.problemsSection} lang={params.lang} />
+        <HomeDesign section={homePage?.designSection} />
+        <HomeCase section={homePage?.caseSection} />
+        <HomeAbout section={homePage?.aboutSection} />
+        <HomeCompare section={homePage?.compareSection} />
+        <HomeProcess section={homePage?.processSection} />
+        {homePage?.reviewsSection && <Reviews reviews={homePage.reviewsSection} />}
+        <HomeFaq section={homePage?.faqSection} />
         {/* Directly before the footer's contact form: prices, then the form. */}
-        <PricingHomepage
+        <HomePrices
           section={homePage?.pricingSection}
           pricing={featuredPricing}
           lang={params.lang}
         />
-      </main>
+      </HomeMotion>
       <Footer params={params} formDocument={formDocument} />
       <ModalFull lang={params.lang} formDocument={formDocument} />
     </>

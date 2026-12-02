@@ -89,14 +89,37 @@ export default defineType({
                 defineField({
                   name: "value",
                   title: "Value",
+                  description: "The big figure; its digits roll in once (16+, 100+, 12).",
                   type: "string",
                   validation: (Rule) => Rule.required(),
+                }),
+                defineField({
+                  name: "rest",
+                  title: "Text after the figure",
+                  description: "years, since 2010 / websites and platforms",
+                  type: "string",
                 }),
               ],
               preview: {
                 select: { title: "label", subtitle: "value" },
               },
             }),
+          ],
+        }),
+        defineField({
+          name: "visual",
+          title: "Illustration: AI answer and Google result",
+          description:
+            "Right side of the hero on wide screens: a question to an AI assistant, an answer that types in word by word and names the site, source chips, then a Google result card made from this page's meta title and description. Labelled as an illustration; never name competitors here.",
+          type: "object",
+          fields: [
+            defineField({ name: "label", title: "Label above it", type: "string" }),
+            defineField({ name: "ai", title: "Assistant name in the card head", type: "string" }),
+            defineField({ name: "question", title: "Question", type: "string" }),
+            defineField({ name: "answer", title: "Answer", type: "text", rows: 4 }),
+            defineField({ name: "sourcesLabel", title: "Sources label", type: "string" }),
+            defineField({ name: "sources", title: "Sources", description: "The first one is highlighted (the site).", type: "array", of: [{ type: "string" }] }),
+            defineField({ name: "google", title: "Google card head", type: "string", initialValue: "Google" }),
           ],
         }),
         defineField({
@@ -224,7 +247,8 @@ export default defineType({
         }),
         defineField({
           name: "serviceItems",
-          title: "Service Items",
+          title: "Service Items (old cards, not shown)",
+          hidden: true,
           type: "array",
           of: [
             defineArrayMember({
@@ -631,6 +655,14 @@ export default defineType({
         defineField({ name: "pretitle", title: "Pretitle", type: "string" }),
         defineField({ name: "title", title: "Title", type: "string" }),
         defineField({
+          name: "ringLabels",
+          title: "PageSpeed ring labels",
+          description: "Shown under the rings of the card whose value is four scores (96 · 98 · 100 · 100): Performance, Accessibility, Best practices, SEO.",
+          type: "array",
+          of: [{ type: "string" }],
+          validation: (Rule) => Rule.max(4),
+        }),
+        defineField({
           name: "cards",
           title: "Cards",
           type: "array",
@@ -663,6 +695,7 @@ export default defineType({
       fields: [
         defineField({ name: "pretitle", title: "Pretitle", type: "string" }),
         defineField({ name: "title", title: "Title", type: "string" }),
+        defineField({ name: "image", title: "Picture of the case", type: "image", options: { hotspot: true } }),
         defineField({ name: "lead", title: "Lead", type: "text", rows: 3 }),
         defineField({ name: "text", title: "Text", type: "text", rows: 4 }),
         defineField({ name: "scopeLabel", title: "Scope label", type: "string" }),
@@ -734,7 +767,8 @@ export default defineType({
         defineField({ name: "title", title: "Title", type: "string" }),
         defineField({
           name: "study",
-          title: "Research card",
+          title: "Research card (not shown since 12.2026)",
+          hidden: true,
           type: "object",
           fields: [
             defineField({ name: "kicker", title: "Kicker", type: "string" }),
@@ -763,6 +797,35 @@ export default defineType({
           ],
         }),
         defineField({
+          name: "results",
+          title: "Results wall",
+          description: "Cases shown as results: picture, industry, one big figure from the case's card facts, and the other two facts. Up to 4.",
+          type: "array",
+          validation: (Rule) => Rule.max(4),
+          of: [
+            defineArrayMember({
+              name: "result",
+              type: "object",
+              fields: [
+                defineField({ name: "case", title: "Case", type: "reference", to: [{ type: "portfolio" }], validation: (Rule) => Rule.required() }),
+                defineField({
+                  name: "metric",
+                  title: "Big figure",
+                  description: "Which of the case's card facts is the big one: 1, 2 or 3.",
+                  type: "number",
+                  initialValue: 1,
+                  validation: (Rule) => Rule.min(1).max(3).integer(),
+                }),
+              ],
+              preview: { select: { title: "case.title", subtitle: "metric" }, prepare: ({ title, subtitle }) => ({ title, subtitle: `Big figure: fact ${subtitle ?? 1}` }) },
+            }),
+          ],
+        }),
+        defineField({ name: "viewLabel", title: "Link on each result", description: "View the case", type: "string" }),
+        defineField({ name: "allLabel", title: "Link to all projects", type: "string" }),
+        defineField({ name: "allLink", title: "All projects path", description: "/portfolio, /pl/portfolio", type: "string" }),
+        defineField({ name: "profilesLabel", title: "Label before the profiles", type: "string" }),
+        defineField({
           name: "profiles",
           title: "Verified profiles",
           type: "array",
@@ -780,7 +843,8 @@ export default defineType({
         }),
         defineField({
           name: "quotes",
-          title: "Client quotes",
+          title: "Client quotes (not shown since 12.2026)",
+          hidden: true,
           type: "array",
           validation: (Rule) => Rule.max(3),
           of: [
@@ -810,6 +874,9 @@ export default defineType({
         defineField({ name: "subtitle", title: "Subtitle", type: "string" }),
         defineField({ name: "linkLabel", title: "Link to the pricing page", type: "string" }),
         defineField({ name: "buttonLabel", title: "Button that opens the contact form", type: "string" }),
+        defineField({ name: "statusCity", title: "Live status: city", description: "Warsaw / Warszawa / Варшава — the time there is shown beside it.", type: "string" }),
+        defineField({ name: "statusOpen", title: "Live status in working hours (Mon–Sat 09–17 Warsaw)", type: "string" }),
+        defineField({ name: "statusClosed", title: "Live status outside working hours", type: "string" }),
       ],
     }),
     defineField({

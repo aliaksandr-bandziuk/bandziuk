@@ -120,10 +120,11 @@
 }
 
 // About page (main[data-page-type="about"], 2026-11-30) and the contacts
-// page (2026-12-01): no outer frame — each question is its own card
+// page (2026-12-01), and the homepage FAQ (2026-12): no outer frame — each question is its own card
 // (AccordionItem), set apart by air.
 :global(main[data-page-type="about"]),
-:global(main[data-page-type="contacts"]) {
+:global(main[data-page-type="contacts"]),
+:global(main[data-page-type="home"]) {
   .accordion {
     background: transparent;
     border: 0;

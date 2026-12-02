@@ -34,7 +34,10 @@ export async function getHomePageByLang(lang: string): Promise<Homepage> {
     seo,
     homepageTitle,
     heroSection,
-    proofSection,
+    proofSection{
+      ...,
+      results[]{ _key, metric, "case": case->{ title, "slug": slug[$lang].current, cardTags, previewImage, "industry": keyFeatures.industry } }
+    },
     designSection,
     caseSection,
     compareSection,

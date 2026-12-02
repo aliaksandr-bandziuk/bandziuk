@@ -100,6 +100,17 @@ export type HeroFact = {
   _key: string;
   label: string;
   value: string;
+  rest?: string;
+};
+
+export type HeroVisual = {
+  label?: string;
+  ai?: string;
+  question?: string;
+  answer?: string;
+  sourcesLabel?: string;
+  sources?: string[];
+  google?: string;
 };
 
 export type HeroSection = {
@@ -110,6 +121,7 @@ export type HeroSection = {
   subtitle: string;
   text: string;
   facts?: HeroFact[];
+  visual?: HeroVisual;
   heroButtons: HeroButton[];
 };
 // ====== End Hero Section =====
@@ -295,6 +307,15 @@ export type ProofSection = {
     chartLabel?: string;
     stats?: { _key: string; label: string; value: string }[];
   };
+  results?: {
+    _key: string;
+    metric?: number;
+    case?: { title?: string; slug?: string; cardTags?: string[]; industry?: string; previewImage?: Image };
+  }[];
+  viewLabel?: string;
+  allLabel?: string;
+  allLink?: string;
+  profilesLabel?: string;
   profiles?: { _key: string; label: string; url: string }[];
   quotes?: { _key: string; text: string; name?: string; attribution: string }[];
 };
@@ -304,6 +325,7 @@ export type ProofSection = {
 export type DesignSection = {
   pretitle?: string;
   title?: string;
+  ringLabels?: string[];
   cards?: {
     _key: string;
     value?: string;
@@ -319,6 +341,7 @@ export type DesignSection = {
 export type CaseSection = {
   pretitle?: string;
   title?: string;
+  image?: Image;
   lead?: string;
   text?: string;
   scopeLabel?: string;
@@ -349,6 +372,9 @@ export type PricingSection = {
   subtitle?: string;
   linkLabel?: string;
   buttonLabel?: string;
+  statusCity?: string;
+  statusOpen?: string;
+  statusClosed?: string;
 };
 
 export type FeaturedOffer = {

@@ -107,8 +107,10 @@
   }
 }
 
-// About page: each question is a card on the band, no rules between them.
-:global(main[data-page-type="about"]) {
+// About page and the homepage FAQ: each question is a card on the band, no
+// rules between them.
+:global(main[data-page-type="about"]),
+:global(main[data-page-type="home"]) {
   .item {
     border-bottom: 0;
     background: var(--bg-base);

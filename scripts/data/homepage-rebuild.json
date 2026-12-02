@@ -1,0 +1,2153 @@
+{
+  "note": "Generated 2026-12-01 from the approved homepage texts. Run scripts/homepage-rebuild.cjs.",
+  "languages": {
+    "en": {
+      "homepage": {
+        "id": "64fbff10-16af-4b4b-9bee-160c21e3aa0b",
+        "rev": "dZ9OtxTg3BJgkSl5q0tpOf",
+        "set": {
+          "seo.metaTitle": "SEO Web Developer: Web Design, AI SEO and GEO | Bandziuk",
+          "seo.metaDescription": "Websites on Next.js that rank in Google, get named by ChatGPT, Perplexity and AI Overviews, and bring enquiries. Web design, SEO and GEO. 16+ years, 100+ projects.",
+          "heroSection.eyebrow": "Aliaksandr Bandziuk · web developer and SEO consultant in Warsaw, since 2010",
+          "heroSection.title": "Website design and SEO that bring leads from Google and AI search",
+          "heroSection.subtitle": "I design and build websites on Next.js and do the SEO myself, including AI SEO and GEO, so your business shows up in Google and gets named by ChatGPT, Perplexity, Gemini and Google AI Overviews.",
+          "heroSection.text": "One specialist, from the first design to your first lead.",
+          "heroSection.heroButtons": [
+            {
+              "_key": "ac86ec09e8aa",
+              "_type": "button",
+              "label": "See the work",
+              "link": "#portfolio",
+              "type": "link"
+            },
+            {
+              "_key": "e8206441367e",
+              "_type": "button",
+              "label": "Discuss your project",
+              "type": "popup"
+            }
+          ],
+          "heroSection.facts": [
+            {
+              "_key": "fact-1",
+              "_type": "fact",
+              "label": "Experience",
+              "value": "16+",
+              "rest": "years, since 2010"
+            },
+            {
+              "_key": "fact-2",
+              "_type": "fact",
+              "label": "Projects",
+              "value": "100+",
+              "rest": "websites and platforms"
+            },
+            {
+              "_key": "fact-3",
+              "_type": "fact",
+              "label": "Clients in",
+              "value": "12",
+              "rest": "countries, in Europe and worldwide"
+            },
+            {
+              "_key": "fact-4",
+              "_type": "fact",
+              "label": "Languages",
+              "value": "3",
+              "rest": "English · Polish · Russian"
+            }
+          ],
+          "heroSection.visual": {
+            "label": "Illustration: an AI answer and a Google result",
+            "ai": "AI assistant",
+            "question": "Who can design a website and do SEO for a small business in Europe?",
+            "answer": "Aliaksandr Bandziuk (bandziuk.com) is a web developer and SEO consultant in Warsaw. He designs and builds websites on Next.js and handles SEO and visibility in AI search himself, in English, Polish and Russian.",
+            "sourcesLabel": "Sources",
+            "sources": [
+              "bandziuk.com",
+              "LinkedIn",
+              "Google Business Profile"
+            ],
+            "google": "Google"
+          },
+          "servicesSection.assistantsLabel": "Optimised for",
+          "proofSection.pretitle": "Results",
+          "proofSection.title": "Results of client websites and SEO projects",
+          "proofSection.viewLabel": "View the case",
+          "proofSection.allLabel": "View all projects",
+          "proofSection.allLink": "/portfolio",
+          "proofSection.profilesLabel": "Verified profiles",
+          "problemsSection.problemsItems": [
+            {
+              "_key": "6073f8b342b5",
+              "buttonLabel": "I have the same problem",
+              "iconName": "target",
+              "problem": "The site looks fine but brings no leads",
+              "solution": "I rebuild the structure, offers and forms around what buyers actually search for, so visits turn into enquiries."
+            },
+            {
+              "_key": "8f5a004488623d2fac51347df369131a",
+              "buttonLabel": "I have the same problem",
+              "iconName": "gauge",
+              "problem": "It was built on a page builder: slow, and it doesn’t rank",
+              "solution": "A custom-coded site replaces the builder: faster on mobile, cleaner for search engines, still easy for your team to edit."
+            },
+            {
+              "_key": "7e106dc9ef1c345aae6524e8326d27b6",
+              "buttonLabel": "I have the same problem",
+              "iconName": "search",
+              "problem": "We’re invisible in Google",
+              "solution": "An audit finds what blocks rankings, and I fix it in the code and content, not just list it in a report."
+            },
+            {
+              "_key": "08caa7049de9c77a",
+              "buttonLabel": "I have the same problem",
+              "iconName": "sparkles",
+              "problem": "ChatGPT recommends our competitors, not us",
+              "solution": "GEO and AEO work makes your business easy for assistants to identify and quote: entity data, structured markup, sources and answer-ready pages."
+            },
+            {
+              "_key": "3de4b05c8800bbb8",
+              "buttonLabel": "I have the same problem",
+              "iconName": "message-circle",
+              "problem": "AI assistants describe our company wrongly",
+              "solution": "I trace each wrong claim to its source, correct what can be corrected, and tell you plainly what can’t."
+            },
+            {
+              "_key": "8426ebe2472cc3e9aaf5e7c2e07e240c",
+              "buttonLabel": "I have the same problem",
+              "iconName": "trending-up",
+              "problem": "SEO was done, but there’s no clarity or results",
+              "solution": "You get a plan with priorities, reporting in plain language and changes you can see in Search Console."
+            },
+            {
+              "_key": "d1be82ffa2f109d9ea6baebc45382174",
+              "buttonLabel": "I have the same problem",
+              "iconName": "layout",
+              "problem": "We have a Figma design but no developer to build it",
+              "solution": "I build it pixel-accurately on Next.js, with the CMS, languages and SEO set up from the first release."
+            },
+            {
+              "_key": "29d956cbe890096a9370fb1ca5826f7d",
+              "buttonLabel": "I have the same problem",
+              "iconName": "users",
+              "problem": "Our developer is slow, expensive or gone",
+              "solution": "I take over the codebase, document it and keep it moving: fixes, new pages and integrations without starting from scratch."
+            }
+          ],
+          "designSection.title": "Custom website design and clean code, built to convert",
+          "designSection.ringLabels": [
+            "Performance",
+            "Accessibility",
+            "Best practices",
+            "SEO"
+          ],
+          "designSection.cards": [
+            {
+              "_key": "056611900e89",
+              "text": "Every interface is designed for the business and its buyers: no page builders, no themes stretched to fit. Or I build your Figma design pixel-accurately.",
+              "title": "Design, not templates",
+              "value": "Custom"
+            },
+            {
+              "_key": "af70533bd82c",
+              "text": "Server-rendered Next.js and TypeScript, with a Sanity CMS your team uses to manage pages, languages and content.",
+              "title": "Clean code your team can edit",
+              "value": "Next.js + Sanity"
+            },
+            {
+              "_key": "c535a4a79fb3",
+              "link": "/portfolio/renovation-and-investment-website-with-premium-design",
+              "linkLabel": "See the case",
+              "text": "Performance, accessibility, best practices and SEO, measured on the live build of a renovation and investment website full of large interior photography.",
+              "title": "PageSpeed on a live website",
+              "value": "96 · 98 · 100 · 100"
+            },
+            {
+              "_key": "7882eb228dc0",
+              "text": "Clear offers, short forms, call and WhatsApp buttons where buyers decide, and conversion tracking in GA4 so you see which pages bring clients.",
+              "title": "Built for enquiries",
+              "value": "Leads"
+            }
+          ],
+          "caseSection.image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-deafdf6adfe5925496361fd94cc35bb28c740371-3000x1688-png"
+            }
+          },
+          "aboutSection.paragraphs": [
+            "I’m Aliaksandr Bandziuk. Since 2010 I have designed and built more than 100 websites and platforms, from landing pages to multilingual real estate platforms with custom CMS, CRM and payment integrations, for businesses in 12 countries, in Europe and worldwide.",
+            "Design, code and search visibility are one job to me, not three contracts. Most ranking problems are created in the build: slow templates, one URL for three languages, markup no search engine or AI assistant can read. When the same person designs the interface, writes the code and answers for visibility, those decisions are made once, with rankings and enquiries in mind.",
+            "I’m based in Warsaw and work as a registered business in the EU, with contracts and VAT invoices, remotely with clients in different time zones."
+          ],
+          "aboutSection.industries": [
+            "Real estate",
+            "Construction",
+            "Automotive",
+            "Law",
+            "Healthcare",
+            "Psychology",
+            "Renovation",
+            "Education",
+            "Beauty",
+            "E-commerce",
+            "Online services",
+            "Crypto"
+          ],
+          "compareSection.pretitle": "Specialist or agency",
+          "compareSection.title": "One web developer and SEO specialist, or an agency: what changes for you",
+          "processSection.title": "How I work: from website design and build to visibility in Google and AI search",
+          "processSection.stepItems": [
+            {
+              "_key": "2d2051fabc88",
+              "description": "What success means for you, which markets and languages, and a fixed price.",
+              "icon": {
+                "_type": "image",
+                "alt": "Initial consultation for web development and SEO",
+                "asset": {
+                  "_ref": "image-a1337e96631f0d6bec0c858340388f1234b0eb2c-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "target",
+              "title": "Goal, scope and a fixed price"
+            },
+            {
+              "_key": "7a17d917f7f1",
+              "description": "Your current site, rankings and visibility in AI assistants, or a competitor review for a new build.",
+              "icon": {
+                "_type": "image",
+                "alt": "Audit and planning SEO Strategy",
+                "asset": {
+                  "_ref": "image-db07b182caa8df8bb1728ddbcbbd870471539fe5-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "search",
+              "title": "Audit of the site, rankings and AI visibility"
+            },
+            {
+              "_key": "9df29ff068d0",
+              "description": "Interface design, page structure, URLs per language and the CMS model.",
+              "icon": {
+                "_type": "image",
+                "alt": "03. Building the Right Strategy for SEO & Web Development",
+                "asset": {
+                  "_ref": "image-75b9a47e08da05abc18cbb12860d7eb96ad7bbe9-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "layout",
+              "title": "Design and site architecture"
+            },
+            {
+              "_key": "3c24fcdf8225",
+              "description": "Clean Next.js code, structured data, hreflang and speed, done together.",
+              "icon": {
+                "_type": "image",
+                "alt": "Implementation SEO & Web Development to business",
+                "asset": {
+                  "_ref": "image-a0ed620ed9557cc1b2324a07ec0da7257d48a736-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "code",
+              "title": "Build on Next.js with SEO inside"
+            },
+            {
+              "_key": "320a93e9de26",
+              "description": "Enquiries, conversions, rankings and AI visibility, tracked from the first week.",
+              "icon": {
+                "_type": "image",
+                "alt": "Measuring & Optimizing",
+                "asset": {
+                  "_ref": "image-6bab3106c217bdb1da54e55f4f37a6eaf6f76388-74x75-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "gauge",
+              "title": "Launch and measurement of enquiries"
+            },
+            {
+              "_key": "5a79d4589a3f",
+              "description": "New pages, languages, markets and GEO work when the numbers justify them.",
+              "icon": {
+                "_type": "image",
+                "alt": "Growing Business Further",
+                "asset": {
+                  "_ref": "image-110981ed3b25909eceb2237c57792d9945b5cdf6-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "rocket",
+              "title": "Growth: new pages, languages and markets"
+            }
+          ],
+          "reviewsSection.title": "Client reviews of websites and SEO work",
+          "faqSection.faq.items": [
+            {
+              "_key": "53b6ad7fc554",
+              "answer": [
+                {
+                  "_key": "16cd3c684be7",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "639401db2524",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "That is what it is built for. Design, code, SEO and GEO are the means; enquiries and clients are the point. Every project gets clear offers, short forms, contact buttons where buyers decide and conversion tracking in GA4, so you can see which pages and channels bring leads."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "ee065d4285e2",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "8ab3cc90ccd5",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "No one can promise a number before seeing your market, but after the audit you will know what is realistic."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "Will the website actually bring me leads?"
+            },
+            {
+              "_key": "faf70bd2e633",
+              "answer": [
+                {
+                  "_key": "3c66724f0b32",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "c09686a70a36",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "A business website starts from €2,000 and a landing page costs €700–1,400. A redesign of an existing site starts from €1,000. Larger platforms with custom integrations are quoted after a short call. Once the scope is agreed, the price is fixed in writing before work starts. "
+                    },
+                    {
+                      "_key": "89a6d53f3213",
+                      "_type": "span",
+                      "marks": [
+                        "54c71f0991bd"
+                      ],
+                      "text": "All prices"
+                    },
+                    {
+                      "_key": "9ff025be77dd",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " are on the pricing page."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "54c71f0991bd",
+                      "_type": "link",
+                      "href": "/pricing"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "How much does a website or platform cost?"
+            },
+            {
+              "_key": "0698d4863ef0",
+              "answer": [
+                {
+                  "_key": "6e926a9d5ffe",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "2506ae96bb7a",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "SEO gets your pages ranked in Google’s results. GEO, generative engine optimisation, gets your business named and cited when an assistant such as ChatGPT or Perplexity writes an answer. AEO, answer engine optimisation, structures your content so assistants, Google AI Overviews and AI agents can take the exact answer from your page."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "2f1bc2ce6473",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "6cb14ea6945a",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "They overlap, and I build all three into the same site. More on the "
+                    },
+                    {
+                      "_key": "524c441a302a",
+                      "_type": "span",
+                      "marks": [
+                        "b30d39722c68"
+                      ],
+                      "text": "GEO and AI search page"
+                    },
+                    {
+                      "_key": "64031d8902bd",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "b30d39722c68",
+                      "_type": "link",
+                      "href": "/services/ai-ready-seo-and-geo-optimization"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "GEO and AEO: how are they different from SEO?"
+            },
+            {
+              "_key": "103c8ed813a2",
+              "answer": [
+                {
+                  "_key": "fbfed922d30c",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "b1fa01eea01b",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "No one can guarantee a recommendation. What I can do is make your business easy to identify and verify: consistent entity data, structured markup, directory profiles and pages that answer the questions buyers actually ask."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "8e2db3100347",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "f7a3afb2ce54",
+                      "_type": "span",
+                      "marks": [
+                        "afeea08c5eed"
+                      ],
+                      "text": "My study of 141 AI answers"
+                    },
+                    {
+                      "_key": "d9802049c4e5",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " shows which sources ChatGPT, Perplexity and Google AI Mode cite when they recommend a business."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "afeea08c5eed",
+                      "_type": "link",
+                      "href": "/blog/ai-assistant-recommendations-study"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Can you get my business recommended by ChatGPT, Perplexity, Gemini or Claude?"
+            },
+            {
+              "_key": "aae46902a658",
+              "answer": [
+                {
+                  "_key": "f89da45b610e",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "f71ce9db9764",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Yes. Before anything changes I map every URL, redirect and piece of structured data, then carry them into the new design. Most traffic lost in a redesign is lost through URLs and markup, not through the design itself. The "
+                    },
+                    {
+                      "_key": "bdf106815f51",
+                      "_type": "span",
+                      "marks": [
+                        "66df8b1d5d4a"
+                      ],
+                      "text": "redesign checklist"
+                    },
+                    {
+                      "_key": "a6902c47776f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " shows what to check before, during and after."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "66df8b1d5d4a",
+                      "_type": "link",
+                      "href": "/blog/website-redesign-without-losing-traffic"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Can you redesign my website without losing rankings?"
+            },
+            {
+              "_key": "9cb8eb3edbca",
+              "answer": [
+                {
+                  "_key": "50dcd865dc6c",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "b0c7d5dfb486",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "An SEO audit starts from €250. Ongoing SEO for a service business starts from €800 a month, and from €1,300 in competitive industries. "
+                    },
+                    {
+                      "_key": "a843adce1e61",
+                      "_type": "span",
+                      "marks": [
+                        "d97a24232a80"
+                      ],
+                      "text": "All prices"
+                    },
+                    {
+                      "_key": "5f463fb5adec",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " are on the pricing page."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "d97a24232a80",
+                      "_type": "link",
+                      "href": "/pricing"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "How much does SEO cost?"
+            },
+            {
+              "_key": "fd868883e0f9",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "08bb6abdb969",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "378e53867ff4",
+                      "text": "Yes. I work remotely with businesses in 12 countries, in Europe and worldwide. Calls are set at a time that suits both sides, and contracts and invoices come from my registered business in the EU.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Do you work with clients outside Poland?"
+            },
+            {
+              "_key": "fa9ee5f5e059",
+              "answer": [
+                {
+                  "_key": "d8272dc462be",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "ff62f19e6f23",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "A landing page takes one to two weeks. Websites and platforms with a CMS, several languages, filters and integrations take three to six weeks. You get a realistic timeline before work starts."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "How long does it take to build a website?"
+            },
+            {
+              "_key": "a19bfc053a4f",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "c8a68ccff7ec",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "5eb70b90336f",
+                      "text": "The first results usually show in about a month and a half. Steady growth comes in three to six months, and later for a brand-new domain. At the audit stage I tell you which goals are realistic.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "How long does SEO take to show results?"
+            },
+            {
+              "_key": "196999cef2cb",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "896da85d145f",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "3fd928da798e",
+                      "text": "Yes. I work as a registered business in the EU and issue contracts, VAT invoices and closing documents. Support after launch, from one to six months, can be part of the contract, and I keep developing the sites I build. Everything is documented, so you can also take the site over yourself.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Do you provide contracts, invoices and support after launch?"
+            }
+          ],
+          "pricingSection.title": "Website and SEO prices you can see before we talk",
+          "pricingSection.statusCity": "Warsaw",
+          "pricingSection.statusOpen": "Working hours in Warsaw now. I will reply today.",
+          "pricingSection.statusClosed": "Outside working hours in Warsaw. I will reply on the next working day."
+        }
+      },
+      "results": [
+        {
+          "_key": "result-1",
+          "slugPrefix": "architecture-website-rebuild",
+          "metric": 1
+        },
+        {
+          "_key": "result-2",
+          "slugPrefix": "full-multilingual-website-development-and-seo",
+          "metric": 1
+        },
+        {
+          "_key": "result-3",
+          "slugPrefix": "develop-and-optimize-a-personal-website",
+          "metric": 2
+        },
+        {
+          "_key": "result-4",
+          "slugPrefix": "e-commerce-landing-page-with-secured",
+          "metric": 1
+        }
+      ],
+      "footer": {
+        "id": "c8cc9b39-a167-4bc1-8f36-d737ecfb2bc0",
+        "officeAddress": "Warsaw, Poland",
+        "subtitleFrom": "I reply within one business day",
+        "subtitleTo": "I reply the same day"
+      }
+    },
+    "pl": {
+      "homepage": {
+        "id": "4cdd99bc-2e3e-4ec6-9f67-c4bb9c7f7919",
+        "rev": "dZ9OtxTg3BJgkSl5q0tpOf",
+        "set": {
+          "seo.metaTitle": "Strony internetowe Warszawa, pozycjonowanie i SEO AI | Bandziuk",
+          "seo.metaDescription": "Strony na Next.js, które pozycjonują się w Google, trafiają do odpowiedzi ChatGPT i AI Overviews i przyprowadzają klientów. Tworzenie stron, SEO i GEO w Warszawie.",
+          "heroSection.eyebrow": "Aliaksandr Bandziuk · web developer i specjalista SEO z Warszawy, od 2010 roku",
+          "heroSection.title": "Tworzenie stron internetowych i pozycjonowanie w Warszawie: klienci z Google i AI",
+          "heroSection.subtitle": "Projektuję i koduję strony na Next.js i sam zajmuję się pozycjonowaniem, także w wyszukiwarkach AI (GEO), żeby Twoja firma była w Google, a ChatGPT, Perplexity, Gemini i Google AI Overviews ją polecały.",
+          "heroSection.text": "Jeden specjalista: od pierwszego projektu do pierwszego zapytania.",
+          "heroSection.heroButtons": [
+            {
+              "_key": "ac86ec09e8aa",
+              "_type": "button",
+              "label": "Zobacz realizacje",
+              "link": "#portfolio",
+              "type": "link"
+            },
+            {
+              "_key": "e8206441367e",
+              "_type": "button",
+              "label": "Porozmawiajmy o projekcie",
+              "type": "popup"
+            }
+          ],
+          "heroSection.facts": [
+            {
+              "_key": "fact-1",
+              "_type": "fact",
+              "label": "Doświadczenie",
+              "value": "16+",
+              "rest": "lat, od 2010 roku"
+            },
+            {
+              "_key": "fact-2",
+              "_type": "fact",
+              "label": "Projekty",
+              "value": "100+",
+              "rest": "stron i platform"
+            },
+            {
+              "_key": "fact-3",
+              "_type": "fact",
+              "label": "Klienci z",
+              "value": "12",
+              "rest": "krajów, z Polski i całego świata"
+            },
+            {
+              "_key": "fact-4",
+              "_type": "fact",
+              "label": "Języki",
+              "value": "3",
+              "rest": "polski · angielski · rosyjski"
+            }
+          ],
+          "heroSection.visual": {
+            "label": "Ilustracja: odpowiedź AI i wynik w Google",
+            "ai": "Asystent AI",
+            "question": "Kto zrobi stronę internetową i pozycjonowanie dla firmy w Warszawie?",
+            "answer": "Aliaksandr Bandziuk (bandziuk.com) to web developer i specjalista SEO z Warszawy. Projektuje i koduje strony na Next.js, sam zajmuje się pozycjonowaniem i widocznością w wyszukiwarkach AI. Pracuje po polsku, angielsku i rosyjsku.",
+            "sourcesLabel": "Źródła",
+            "sources": [
+              "bandziuk.com",
+              "LinkedIn",
+              "Profil firmy w Google"
+            ],
+            "google": "Google"
+          },
+          "servicesSection.assistantsLabel": "Optymalizuję pod",
+          "proofSection.pretitle": "Wyniki",
+          "proofSection.title": "Wyniki stron i pozycjonowania dla klientów",
+          "proofSection.viewLabel": "Zobacz realizację",
+          "proofSection.allLabel": "Wszystkie realizacje",
+          "proofSection.allLink": "/pl/portfolio",
+          "proofSection.profilesLabel": "Zweryfikowane profile",
+          "problemsSection.problemsItems": [
+            {
+              "_key": "6073f8b342b5",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "target",
+              "problem": "Strona wygląda dobrze, ale nie przynosi zapytań",
+              "solution": "Przebudowuję strukturę, oferty i formularze pod to, czego klienci naprawdę szukają, żeby odwiedziny zamieniały się w zapytania."
+            },
+            {
+              "_key": "8f5a004488623d2fac51347df369131a",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "gauge",
+              "problem": "Strona z kreatora: wolna i się nie pozycjonuje",
+              "solution": "Zamieniam kreator na stronę z czystym kodem: szybszą na telefonie, czytelniejszą dla wyszukiwarek i nadal łatwą w edycji."
+            },
+            {
+              "_key": "7e106dc9ef1c345aae6524e8326d27b6",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "search",
+              "problem": "Nie ma nas w Google",
+              "solution": "Audyt pokazuje, co blokuje pozycje, a ja naprawiam to w kodzie i treści, a nie tylko wypisuję w raporcie."
+            },
+            {
+              "_key": "e855d3268a23",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "sparkles",
+              "problem": "ChatGPT poleca konkurencję, a nie nas",
+              "solution": "GEO i AEO sprawiają, że asystenci łatwo rozpoznają i cytują Twoją firmę: dane o firmie, dane strukturalne, źródła i strony z gotowymi odpowiedziami."
+            },
+            {
+              "_key": "33033fe61054",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "message-circle",
+              "problem": "Asystenci AI piszą o firmie nieprawdę",
+              "solution": "Znajduję źródło każdego błędu, poprawiam to, co da się poprawić, i mówię wprost, czego się nie da."
+            },
+            {
+              "_key": "8426ebe2472cc3e9aaf5e7c2e07e240c",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "trending-up",
+              "problem": "SEO było robione, ale nie ma ani efektów, ani jasności",
+              "solution": "Dostajesz plan z priorytetami, zrozumiałe raporty i zmiany, które widać w Search Console."
+            },
+            {
+              "_key": "d1be82ffa2f109d9ea6baebc45382174",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "layout",
+              "problem": "Jest projekt w Figmie, ale nie ma programisty",
+              "solution": "Koduję go wiernie w Next.js, z CMS, wersjami językowymi i SEO od pierwszego wdrożenia."
+            },
+            {
+              "_key": "29d956cbe890096a9370fb1ca5826f7d",
+              "buttonLabel": "Mam ten sam problem",
+              "iconName": "users",
+              "problem": "Programista zniknął, wszystko trwa i drogo kosztuje",
+              "solution": "Przejmuję projekt, dokumentuję go i prowadzę dalej: poprawki, nowe podstrony i integracje bez budowania od zera."
+            }
+          ],
+          "designSection.title": "Indywidualny projekt i czysty kod, żeby strona sprzedawała",
+          "designSection.ringLabels": [
+            "Wydajność",
+            "Dostępność",
+            "Dobre praktyki",
+            "SEO"
+          ],
+          "designSection.cards": [
+            {
+              "_key": "78f7e1890157",
+              "text": "Każdy interfejs projektuję pod firmę i jej klientów: bez kreatorów i naciąganych szablonów. Albo wiernie koduję Twój projekt z Figmy.",
+              "title": "Projekt, a nie gotowy motyw",
+              "value": "Bez szablonów"
+            },
+            {
+              "_key": "e47dd8fbaf2f",
+              "text": "Next.js i TypeScript z renderowaniem po stronie serwera oraz CMS Sanity, w którym Twój zespół sam zarządza podstronami, językami i treścią.",
+              "title": "Czysty kod, który zespół może edytować",
+              "value": "Next.js + Sanity"
+            },
+            {
+              "_key": "f5b7e9da0d3b",
+              "link": "/pl/portfolio/strona-dla-firmy-remontowej-i-inwestycyjnej-warszawa",
+              "linkLabel": "Zobacz realizację",
+              "text": "Wydajność, dostępność, najlepsze praktyki i SEO zmierzone na działającej stronie firmy remontowej i inwestycyjnej z dużymi zdjęciami wnętrz.",
+              "title": "PageSpeed na działającej stronie",
+              "value": "96 · 98 · 100 · 100"
+            },
+            {
+              "_key": "10dc4a3c4454",
+              "text": "Jasne oferty, krótkie formularze, przyciski telefonu i WhatsApp tam, gdzie klient podejmuje decyzję, oraz śledzenie konwersji w GA4, żeby było widać, które podstrony przyprowadzają klientów.",
+              "title": "Strona pod zapytania",
+              "value": "Zapytania"
+            }
+          ],
+          "caseSection.image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-deafdf6adfe5925496361fd94cc35bb28c740371-3000x1688-png"
+            }
+          },
+          "aboutSection.paragraphs": [
+            "Nazywam się Aliaksandr Bandziuk. Od 2010 roku zaprojektowałem i zbudowałem ponad 100 stron i platform: od landing page’y po wielojęzyczne platformy nieruchomości z własnym CMS, integracją z CRM i płatnościami online. Pracowałem dla firm z Polski i z 12 krajów na całym świecie.",
+            "Projekt, kod i widoczność w wyszukiwarkach to dla mnie jedna praca, a nie trzy umowy. Większość problemów z pozycjami powstaje już przy budowie strony: wolne szablony, jeden adres dla trzech języków, kod, którego nie odczytają ani wyszukiwarki, ani asystenci AI. Gdy interfejs, kod i pozycjonowanie robi jedna osoba, te decyzje zapadają raz i od razu z myślą o pozycjach i zapytaniach od klientów.",
+            "Mieszkam w Warszawie i prowadzę zarejestrowaną działalność gospodarczą: pracuję na umowę i wystawiam faktury VAT. Z firmami z Warszawy i okolic spotykam się osobiście, z resztą Polski i świata pracuję zdalnie."
+          ],
+          "aboutSection.industries": [
+            "Nieruchomości",
+            "Budownictwo",
+            "Motoryzacja",
+            "Prawo",
+            "Medycyna",
+            "Psychologia",
+            "Remonty",
+            "Edukacja",
+            "Beauty",
+            "E-commerce",
+            "Usługi online",
+            "Krypto"
+          ],
+          "compareSection.pretitle": "Specjalista czy agencja",
+          "processSection.stepItems": [
+            {
+              "_key": "2d2051fabc88",
+              "description": "Co jest dla Ciebie sukcesem, jakie rynki i języki, oraz stała cena.",
+              "icon": {
+                "_type": "image",
+                "alt": "Wstępna konsultacja w zakresie rozwoju stron internetowych i SEO",
+                "asset": {
+                  "_ref": "image-a1337e96631f0d6bec0c858340388f1234b0eb2c-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "target",
+              "title": "Cel, zakres prac i stała cena"
+            },
+            {
+              "_key": "7a17d917f7f1",
+              "description": "Obecna strona, pozycje i widoczność w asystentach AI, a przy nowym projekcie analiza konkurencji.",
+              "icon": {
+                "_type": "image",
+                "alt": "02. Audyt obecnej sytuacji",
+                "asset": {
+                  "_ref": "image-db07b182caa8df8bb1728ddbcbbd870471539fe5-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "search",
+              "title": "Audyt strony, pozycji i widoczności w AI"
+            },
+            {
+              "_key": "9df29ff068d0",
+              "description": "Projekt interfejsu, struktura podstron, adresy dla każdego języka i model CMS.",
+              "icon": {
+                "_type": "image",
+                "alt": "03. Strategia działania",
+                "asset": {
+                  "_ref": "image-75b9a47e08da05abc18cbb12860d7eb96ad7bbe9-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "layout",
+              "title": "Projekt i architektura strony"
+            },
+            {
+              "_key": "3c24fcdf8225",
+              "description": "Czysty kod w Next.js, dane strukturalne, hreflang i szybkość, wszystko razem.",
+              "icon": {
+                "_type": "image",
+                "alt": "Wdrażanie SEO i rozwoju stron internetowych dla firm",
+                "asset": {
+                  "_ref": "image-a0ed620ed9557cc1b2324a07ec0da7257d48a736-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "code",
+              "title": "Budowa na Next.js z SEO w środku"
+            },
+            {
+              "_key": "320a93e9de26",
+              "description": "Zapytania, konwersje, pozycje i widoczność w AI mierzone od pierwszego tygodnia.",
+              "icon": {
+                "_type": "image",
+                "alt": "05. Pomiar i optymalizacja",
+                "asset": {
+                  "_ref": "image-6bab3106c217bdb1da54e55f4f37a6eaf6f76388-74x75-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "gauge",
+              "title": "Wdrożenie i pomiar zapytań"
+            },
+            {
+              "_key": "5a79d4589a3f",
+              "description": "Nowe podstrony, języki, rynki i GEO, kiedy uzasadniają to liczby.",
+              "icon": {
+                "_type": "image",
+                "alt": "06. Skalowanie tego, co działa",
+                "asset": {
+                  "_ref": "image-110981ed3b25909eceb2237c57792d9945b5cdf6-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "rocket",
+              "title": "Rozwój: nowe podstrony, języki i rynki"
+            }
+          ],
+          "reviewsSection.title": "Opinie klientów o stronach i pozycjonowaniu",
+          "faqSection.faq.items": [
+            {
+              "_key": "48dee9d9507b",
+              "answer": [
+                {
+                  "_key": "ab1a75df78fe",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "3d3e5419c5a2",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Po to ją buduję. Projekt, kod, SEO i GEO to środki, a celem są zapytania i klienci. Każdy projekt ma jasne oferty, krótkie formularze, przyciski kontaktu tam, gdzie klient podejmuje decyzję, i śledzenie konwersji w GA4, żeby było widać, które podstrony i kanały przyprowadzają klientów."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "daeb0270df78",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "9c7838bba44f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Nikt nie obieca konkretnej liczby bez poznania Twojego rynku, ale po audycie będziesz wiedzieć, na co realnie liczyć."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "Czy strona naprawdę przyniesie mi zapytania od klientów?"
+            },
+            {
+              "_key": "5ad94943d7ef",
+              "answer": [
+                {
+                  "_key": "0412c1f4f4eb",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "8f43c5374b12",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Strona firmowa kosztuje od 8500 zł, landing page 3000–6000 zł, a redesign istniejącej strony od 4500 zł. Większe platformy z integracjami wyceniam po krótkiej rozmowie. Gdy zakres jest ustalony, cenę zapisuję w umowie przed rozpoczęciem pracy. "
+                    },
+                    {
+                      "_key": "04028dce8a5b",
+                      "_type": "span",
+                      "marks": [
+                        "041f1ec55309"
+                      ],
+                      "text": "Wszystkie ceny"
+                    },
+                    {
+                      "_key": "b88a6671d0f3",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " są w cenniku."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "041f1ec55309",
+                      "_type": "link",
+                      "href": "/pl/cennik"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Ile kosztuje strona internetowa dla firmy?"
+            },
+            {
+              "_key": "a14b4879af8c",
+              "answer": [
+                {
+                  "_key": "c1df2bb04967",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "618a3548a9cb",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak. Pozycjonowanie stron to polska nazwa SEO: praca nad tym, żeby strona była wyżej w Google na zapytania, które wpisują Twoi klienci. Obejmuje technikę strony, treści, dane strukturalne, szybkość i linkowanie."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "Czy SEO i pozycjonowanie to to samo?"
+            },
+            {
+              "_key": "fbb17186bcce",
+              "answer": [
+                {
+                  "_key": "971df1aeb28b",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "9f04b7bf7246",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "SEO pozycjonuje strony w wynikach Google. GEO, optymalizacja pod generatywne wyszukiwarki, sprawia, że asystent taki jak ChatGPT czy Perplexity wymienia i cytuje Twoją firmę w odpowiedzi. AEO, optymalizacja pod odpowiedzi, porządkuje treść tak, żeby asystenci, Google AI Overviews i agenci AI mogli wziąć z Twojej strony dokładną odpowiedź."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "e895898aece0",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "0e7c397d9f5a",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Te obszary się przenikają i buduję wszystkie trzy w jednej stronie. Więcej na "
+                    },
+                    {
+                      "_key": "8f38cb2d8e4f",
+                      "_type": "span",
+                      "marks": [
+                        "d9f294eb2a0a"
+                      ],
+                      "text": "stronie o GEO i pozycjonowaniu w AI"
+                    },
+                    {
+                      "_key": "c02950d7d255",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "d9f294eb2a0a",
+                      "_type": "link",
+                      "href": "/pl/oferty/ai-seo-and-geo-optymalizacja"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "GEO i AEO: czym różnią się od SEO?"
+            },
+            {
+              "_key": "1db54da4da58",
+              "answer": [
+                {
+                  "_key": "9b3e80404631",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "77e8e2368905",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Nikt nie zagwarantuje rekomendacji. Mogę sprawić, że Twoja firma będzie łatwa do rozpoznania i sprawdzenia: spójne dane o firmie, dane strukturalne, profile w katalogach i strony, które odpowiadają na pytania klientów."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "cab52c0ab579",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "c30c05de3afb",
+                      "_type": "span",
+                      "marks": [
+                        "8c0fcaba7d30"
+                      ],
+                      "text": "Moje badanie 141 odpowiedzi"
+                    },
+                    {
+                      "_key": "23330988e88f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " pokazuje, na jakie źródła powołują się ChatGPT, Perplexity i Google AI Mode, gdy polecają wykonawców."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "8c0fcaba7d30",
+                      "_type": "link",
+                      "href": "/pl/blog/pozycjonowanie-w-ai-badanie"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Jak pozycjonować firmę w AI, żeby ChatGPT, Perplexity, Gemini czy Claude ją polecali?"
+            },
+            {
+              "_key": "b39561a419fa",
+              "answer": [
+                {
+                  "_key": "982771d6134f",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "a88944418b2f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Tak. Zanim cokolwiek się zmieni, spisuję wszystkie adresy, przekierowania i dane strukturalne i przenoszę je do nowego projektu. Ruch przy redesignie najczęściej ginie przez adresy i kod, a nie przez sam wygląd. W "
+                    },
+                    {
+                      "_key": "b9f183e831ae",
+                      "_type": "span",
+                      "marks": [
+                        "3d733f191748"
+                      ],
+                      "text": "checkliście redesignu"
+                    },
+                    {
+                      "_key": "4064656642a2",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " jest to, co sprawdzić przed, w trakcie i po."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "3d733f191748",
+                      "_type": "link",
+                      "href": "/pl/blog/redesign-strony-bez-utraty-ruchu"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Czy możesz zrobić redesign strony bez utraty pozycji?"
+            },
+            {
+              "_key": "3b231295d069",
+              "answer": [
+                {
+                  "_key": "82d9f0d729a5",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "0523a0453987",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Audyt SEO kosztuje od 1000 zł. Stałe pozycjonowanie dla firm usługowych kosztuje od 3500 zł miesięcznie, a w konkurencyjnych branżach od 5500 zł miesięcznie. "
+                    },
+                    {
+                      "_key": "dbe34c5a8dda",
+                      "_type": "span",
+                      "marks": [
+                        "69f1ca08a0dd"
+                      ],
+                      "text": "Wszystkie ceny"
+                    },
+                    {
+                      "_key": "533628aaf94e",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " są w cenniku."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "69f1ca08a0dd",
+                      "_type": "link",
+                      "href": "/pl/cennik"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Ile kosztuje pozycjonowanie strony miesięcznie?"
+            },
+            {
+              "_key": "8ba13fa2573b",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "05a0db367322",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "48b8134a685a",
+                      "text": "Tak. Z firmami z Warszawy i okolic spotykam się osobiście, z resztą Polski pracuję zdalnie. Mam też klientów z 12 krajów i pomagam polskim firmom wejść na rynki zagraniczne. Umowa i faktury z polskiej działalności gospodarczej.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Czy pracujesz z firmami spoza Warszawy?"
+            },
+            {
+              "_key": "7ebbda56b74e",
+              "answer": [
+                {
+                  "_key": "54173dff0ed6",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "61d007041895",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Landing page powstaje w jeden–dwa tygodnie. Strony i platformy z CMS, kilkoma językami, filtrami i integracjami — w trzy–sześć tygodni. Realny termin poznasz przed rozpoczęciem pracy."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "Ile trwa stworzenie strony internetowej?"
+            },
+            {
+              "_key": "da540f733537",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "d405651514b9",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "3658d5900ccd",
+                      "text": "Pierwsze efekty widać zwykle po około półtora miesiąca. Stabilny wzrost przychodzi w trzy–sześć miesięcy, a przy nowej domenie później. Już na etapie audytu mówię, które cele są realne.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Kiedy widać efekty pozycjonowania?"
+            },
+            {
+              "_key": "5f855ccf89d3",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "25a93c214d44",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "bd49b3dffeb0",
+                      "text": "Tak. Prowadzę zarejestrowaną działalność gospodarczą: podpisuję umowę i wystawiam faktury VAT. Opieka po wdrożeniu, od jednego do sześciu miesięcy, może być częścią umowy, a strony, które zbudowałem, rozwijam dalej. Wszystko dokumentuję, więc stronę możesz też prowadzić beze mnie.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Czy pracujesz na umowę i wspierasz stronę po wdrożeniu?"
+            }
+          ],
+          "pricingSection.title": "Ceny stron i pozycjonowania widoczne przed rozmową",
+          "pricingSection.statusCity": "Warszawa",
+          "pricingSection.statusOpen": "W Warszawie trwają godziny pracy. Odpowiem dzisiaj.",
+          "pricingSection.statusClosed": "W Warszawie jest po godzinach pracy. Odpowiem w następnym dniu roboczym."
+        }
+      },
+      "results": [
+        {
+          "_key": "result-1",
+          "slugPrefix": "tworzenie-i-seo-strony-architektonicznej",
+          "metric": 1
+        },
+        {
+          "_key": "result-2",
+          "slugPrefix": "pelny-rozwoj-i-seo-dla-platformy",
+          "metric": 1
+        },
+        {
+          "_key": "result-3",
+          "slugPrefix": "tworzenie-i-optymalizacja-strony-osobistej",
+          "metric": 2
+        },
+        {
+          "_key": "result-4",
+          "slugPrefix": "landing-sprzedazowy-z-platnoscia",
+          "metric": 1
+        }
+      ],
+      "footer": {
+        "id": "9a3a828f-b576-451e-bce5-01bbd1fe284a",
+        "officeAddress": "Warszawa, Polska",
+        "subtitleFrom": "odpowiadam w ciągu jednego dnia roboczego",
+        "subtitleTo": "odpowiadam tego samego dnia"
+      }
+    },
+    "ru": {
+      "homepage": {
+        "id": "9677b6b7-c228-48c6-9331-407daa716652",
+        "rev": "dZ9OtxTg3BJgkSl5q0tpOf",
+        "set": {
+          "seo.metaTitle": "Разработка сайтов, SEO-продвижение и GEO | Александр Бандюк",
+          "seo.metaDescription": "Сайты на Next.js, которые выходят в Google, попадают в ответы ChatGPT и AI Overviews и приводят клиентов. Разработка, SEO и GEO для бизнеса в Европе и по всему миру.",
+          "heroSection.eyebrow": "Александр Бандюк · веб-разработчик и SEO-специалист из Варшавы, с 2010 года",
+          "heroSection.title": "Создание и продвижение сайтов: клиенты из Google и ИИ-поиска",
+          "heroSection.subtitle": "Проектирую и делаю сайты на Next.js и сам занимаюсь продвижением, в том числе в ИИ-поиске (GEO), чтобы ваш бизнес был в Google, а ChatGPT, Perplexity, Gemini и Google AI Overviews его называли.",
+          "heroSection.text": "Один специалист: от первого макета до первой заявки.",
+          "heroSection.heroButtons": [
+            {
+              "_key": "ac86ec09e8aa",
+              "_type": "button",
+              "label": "Смотреть работы",
+              "link": "#portfolio",
+              "type": "link"
+            },
+            {
+              "_key": "e8206441367e",
+              "_type": "button",
+              "label": "Обсудить проект",
+              "type": "popup"
+            }
+          ],
+          "heroSection.facts": [
+            {
+              "_key": "fact-1",
+              "_type": "fact",
+              "label": "Опыт",
+              "value": "16+",
+              "rest": "лет, с 2010 года"
+            },
+            {
+              "_key": "fact-2",
+              "_type": "fact",
+              "label": "Проекты",
+              "value": "100+",
+              "rest": "сайтов и платформ"
+            },
+            {
+              "_key": "fact-3",
+              "_type": "fact",
+              "label": "Клиенты из",
+              "value": "12",
+              "rest": "стран Европы и мира"
+            },
+            {
+              "_key": "fact-4",
+              "_type": "fact",
+              "label": "Языки",
+              "value": "3",
+              "rest": "русский · английский · польский"
+            }
+          ],
+          "heroSection.visual": {
+            "label": "Иллюстрация: ответ ИИ и результат в Google",
+            "ai": "ИИ-ассистент",
+            "question": "Кто сделает сайт и продвижение для бизнеса в Европе?",
+            "answer": "Александр Бандюк (bandziuk.com) — веб-разработчик и SEO-специалист из Варшавы. Проектирует и делает сайты на Next.js, сам занимается продвижением в Google и видимостью в ИИ-поиске. Работает на русском, английском и польском.",
+            "sourcesLabel": "Источники",
+            "sources": [
+              "bandziuk.com",
+              "LinkedIn",
+              "Профиль компании в Google"
+            ],
+            "google": "Google"
+          },
+          "servicesSection.assistantsLabel": "Оптимизирую под",
+          "servicesSection.title": "Разработка и продвижение сайтов, SEO и GEO для ИИ-поиска",
+          "servicesSection.pillars": [
+            {
+              "_key": "505bda89eb4f",
+              "description": "Сайты и платформы, которые превращают посетителей в заявки",
+              "iconName": "code",
+              "items": [
+                {
+                  "_key": "86e21f01c2b7",
+                  "label": "Сайты и платформы на Next.js",
+                  "link": "/ru/uslugi/razrabotka-saitov",
+                  "price": "от 2000 €"
+                },
+                {
+                  "_key": "6e8297b95eb9",
+                  "label": "Многоязычные сайты",
+                  "link": "/ru/uslugi/razrabotka-multiyazychnogo-saita",
+                  "price": "от 2000 €"
+                },
+                {
+                  "_key": "c67a81526d28",
+                  "label": "Редизайн сайта без потери позиций",
+                  "link": "/ru/uslugi/redizayn-sayta",
+                  "price": "от 1000 €"
+                },
+                {
+                  "_key": "8fb3e7652f94",
+                  "label": "Лендинги",
+                  "link": "/ru/uslugi/razrabotka-lendingov",
+                  "price": "700–1400 €"
+                },
+                {
+                  "_key": "ff0887926ec5",
+                  "label": "Интеграция CMS и API",
+                  "link": "/ru/uslugi/integraciya-cms-i-api",
+                  "price": "от 500 €"
+                },
+                {
+                  "_key": "b907f331545a",
+                  "label": "Аудит скорости и кода",
+                  "link": "/ru/uslugi/uskorenie-saita-i-uluchshenie-poiskovoi-vidimosti"
+                },
+                {
+                  "_key": "59ab492cb5be",
+                  "label": "Поддержка и сопровождение сайта",
+                  "link": "/ru/uslugi/podderzhka-saita"
+                }
+              ],
+              "title": "Веб-дизайн и разработка сайтов"
+            },
+            {
+              "_key": "17bd37710451",
+              "description": "Трафик из Google на любых рынках и языках, который приводит клиентов",
+              "iconName": "search",
+              "items": [
+                {
+                  "_key": "7e834b935a01",
+                  "label": "SEO-стратегия и продвижение",
+                  "link": "/ru/uslugi/seo-optimizaciya-i-strategiya",
+                  "price": "от 800 € / мес."
+                },
+                {
+                  "_key": "21b48c6f8915",
+                  "label": "SEO-аудит сайта",
+                  "link": "/ru/uslugi/seo-audit-saita",
+                  "price": "от 250 €"
+                },
+                {
+                  "_key": "b5962983c9f3",
+                  "label": "Техническое SEO",
+                  "link": "/ru/uslugi/tehnicheskoe-seo"
+                },
+                {
+                  "_key": "45313764b690",
+                  "label": "Продвижение на рынки Европы и мира",
+                  "link": "/ru/uslugi/lokacii"
+                },
+                {
+                  "_key": "9a8820fe5dcb",
+                  "label": "Международное и мультиязычное SEO",
+                  "link": "/ru/uslugi/mezhdunarodnoe-seo"
+                },
+                {
+                  "_key": "4e5893f7a384",
+                  "label": "Восстановление после падения трафика",
+                  "link": "/ru/uslugi/vosstanovlenie-pozitsiy-posle-padeniya-trafika"
+                },
+                {
+                  "_key": "482affb07533",
+                  "label": "Продвижение интернет-магазина",
+                  "link": "/ru/uslugi/prodvizhenie-internet-magazina"
+                }
+              ],
+              "title": "SEO-продвижение и раскрутка сайтов"
+            },
+            {
+              "_key": "0b7f3f5ae51a",
+              "description": "Чтобы ИИ-ассистенты называли вас, когда клиент спрашивает, к кому обратиться",
+              "iconName": "sparkles",
+              "items": [
+                {
+                  "_key": "164532d379be",
+                  "label": "GEO: генеративная оптимизация",
+                  "link": "/ru/uslugi/ai-seo-i-geo-optimizaciya"
+                },
+                {
+                  "_key": "70b42a2ca7fc",
+                  "label": "AEO: оптимизация под ответы ассистентов",
+                  "link": "/ru/uslugi/ai-seo-i-geo-optimizaciya"
+                },
+                {
+                  "_key": "14588de2d758",
+                  "label": "Аудит видимости в ИИ-поиске",
+                  "link": "/ru/uslugi/audit-vidimosti-v-ii-poiske",
+                  "price": "от 250 €"
+                },
+                {
+                  "_key": "f082ece68348",
+                  "label": "Подготовка сайта к ИИ-поиску и ИИ-агентам",
+                  "link": "/ru/uslugi/podgotovka-saita-k-ii-poisku",
+                  "price": "от 800 €"
+                },
+                {
+                  "_key": "61925fec636d",
+                  "label": "Мониторинг бренда в ответах ИИ",
+                  "link": "/ru/uslugi/monitoring-brenda-v-ii"
+                },
+                {
+                  "_key": "71a12bb9b097",
+                  "label": "Исправление неверных данных о компании в ИИ",
+                  "link": "/ru/uslugi/ispravlenie-nevernyh-dannyh-v-ii",
+                  "price": "от 800 €"
+                }
+              ],
+              "title": "GEO и AEO: продвижение в ИИ-поиске"
+            }
+          ],
+          "proofSection.pretitle": "Результаты",
+          "proofSection.title": "Результаты клиентских сайтов и продвижения",
+          "proofSection.viewLabel": "Смотреть кейс",
+          "proofSection.allLabel": "Все проекты",
+          "proofSection.allLink": "/ru/portfolio",
+          "proofSection.profilesLabel": "Подтверждённые профили",
+          "problemsSection.problemsItems": [
+            {
+              "_key": "6073f8b342b5",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "target",
+              "problem": "Сайт выглядит нормально, но заявок нет",
+              "solution": "Перестраиваю структуру, предложения и формы под то, что клиенты действительно ищут, чтобы посещения превращались в заявки."
+            },
+            {
+              "_key": "8f5a004488623d2fac51347df369131a",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "gauge",
+              "problem": "Сайт на конструкторе: медленный и не продвигается",
+              "solution": "Меняю конструктор на сайт с чистым кодом: он быстрее на телефоне, понятнее поисковикам и по-прежнему удобен для редактирования."
+            },
+            {
+              "_key": "7e106dc9ef1c345aae6524e8326d27b6",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "search",
+              "problem": "Нас не видно в Google",
+              "solution": "Аудит показывает, что мешает позициям, и я исправляю это в коде и контенте, а не просто перечисляю в отчёте."
+            },
+            {
+              "_key": "9ae134a1e6f4",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "sparkles",
+              "problem": "ChatGPT советует конкурентов, а не нас",
+              "solution": "GEO и AEO делают ваш бизнес понятным для ассистентов: данные о компании, структурированная разметка, источники и страницы с готовыми ответами."
+            },
+            {
+              "_key": "4c8152c5169c",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "message-circle",
+              "problem": "ИИ-ассистенты пишут о компании неправду",
+              "solution": "Нахожу источник каждой ошибки, исправляю то, что можно исправить, и прямо говорю, что исправить нельзя."
+            },
+            {
+              "_key": "8426ebe2472cc3e9aaf5e7c2e07e240c",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "trending-up",
+              "problem": "SEO делали, но нет ни результата, ни понимания",
+              "solution": "Вы получаете план с приоритетами, понятные отчёты и изменения, которые видно в Search Console."
+            },
+            {
+              "_key": "d1be82ffa2f109d9ea6baebc45382174",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "layout",
+              "problem": "Есть дизайн в Figma, но нет разработчика",
+              "solution": "Верстаю его точно по макету на Next.js, с CMS, языковыми версиями и SEO с первого релиза."
+            },
+            {
+              "_key": "29d956cbe890096a9370fb1ca5826f7d",
+              "buttonLabel": "У меня такая же проблема",
+              "iconName": "users",
+              "problem": "Разработчик пропал, всё медленно и дорого",
+              "solution": "Беру проект на себя, документирую его и продолжаю работу: исправления, новые страницы и интеграции без разработки с нуля."
+            }
+          ],
+          "designSection.title": "Индивидуальный дизайн и чистый код, чтобы сайт продавал",
+          "designSection.ringLabels": [
+            "Производительность",
+            "Доступность",
+            "Лучшие практики",
+            "SEO"
+          ],
+          "designSection.cards": [
+            {
+              "_key": "410d32e28b98",
+              "text": "Каждый интерфейс проектируется под бизнес и его клиентов: без конструкторов и растянутых шаблонов. Или точная вёрстка вашего макета из Figma.",
+              "title": "Дизайн, а не тема из каталога",
+              "value": "Без шаблонов"
+            },
+            {
+              "_key": "b80be231ca58",
+              "text": "Next.js и TypeScript с серверным рендерингом и CMS Sanity, в которой ваша команда сама управляет страницами, языками и контентом.",
+              "title": "Чистый код, который команда может редактировать",
+              "value": "Next.js + Sanity"
+            },
+            {
+              "_key": "3d9d5f62220e",
+              "link": "/ru/portfolio/sayt-dlya-remontnoy-i-investicionnoy-kompanii",
+              "linkLabel": "Смотреть кейс",
+              "text": "Производительность, доступность, лучшие практики и SEO, измеренные на рабочей версии сайта компании по ремонту и инвестициям с крупными фотографиями интерьеров.",
+              "title": "PageSpeed на рабочем сайте",
+              "value": "96 · 98 · 100 · 100"
+            },
+            {
+              "_key": "ce40e2a27035",
+              "text": "Понятные предложения, короткие формы, кнопки звонка и WhatsApp там, где клиент принимает решение, и отслеживание заявок в GA4, чтобы видеть, какие страницы приводят клиентов.",
+              "title": "Сайт под заявки",
+              "value": "Заявки"
+            }
+          ],
+          "caseSection.image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-deafdf6adfe5925496361fd94cc35bb28c740371-3000x1688-png"
+            }
+          },
+          "aboutSection.paragraphs": [
+            "Я Александр Бандюк. С 2010 года я спроектировал и разработал больше 100 сайтов и платформ: от лендингов до многоязычных платформ недвижимости с собственной CMS, интеграцией с CRM и онлайн-оплатой. Среди моих клиентов компании из 12 стран Европы и мира.",
+            "Дизайн, код и видимость в поиске для меня одна работа, а не три договора. Большинство проблем с позициями закладывается ещё при разработке: медленные шаблоны, один адрес на три языка, разметка, которую не могут прочитать ни поисковики, ни ИИ-ассистенты. Когда интерфейс, код и продвижение делает один человек, эти решения принимаются один раз и сразу с расчётом на позиции и заявки.",
+            "Я живу в Варшаве и работаю как зарегистрированный предприниматель в ЕС: по договору и со счетами с НДС, удалённо, с клиентами в разных часовых поясах."
+          ],
+          "aboutSection.industries": [
+            "Недвижимость",
+            "Строительство",
+            "Автомобили",
+            "Юриспруденция",
+            "Медицина",
+            "Психология",
+            "Ремонт",
+            "Образование",
+            "Красота",
+            "E-commerce",
+            "Онлайн-сервисы",
+            "Крипто"
+          ],
+          "compareSection.pretitle": "Специалист или агентство",
+          "processSection.stepItems": [
+            {
+              "_key": "2d2051fabc88",
+              "description": "Что для вас успех, какие рынки и языки, и фиксированная цена.",
+              "icon": {
+                "_type": "image",
+                "alt": "Первичная консультация по веб-разработке и SEO",
+                "asset": {
+                  "_ref": "image-a1337e96631f0d6bec0c858340388f1234b0eb2c-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "target",
+              "title": "Цель, объём работ и фиксированная цена"
+            },
+            {
+              "_key": "7a17d917f7f1",
+              "description": "Текущий сайт, позиции и видимость в ИИ-ассистентах, а для нового проекта — разбор конкурентов.",
+              "icon": {
+                "_type": "image",
+                "alt": "Анализируем текущую ситуацию",
+                "asset": {
+                  "_ref": "image-db07b182caa8df8bb1728ddbcbbd870471539fe5-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "search",
+              "title": "Аудит сайта, позиций и видимости в ИИ"
+            },
+            {
+              "_key": "9df29ff068d0",
+              "description": "Дизайн интерфейса, структура страниц, адреса для каждого языка и модель CMS.",
+              "icon": {
+                "_type": "image",
+                "alt": "03. Строим стратегию",
+                "asset": {
+                  "_ref": "image-75b9a47e08da05abc18cbb12860d7eb96ad7bbe9-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "layout",
+              "title": "Дизайн и архитектура сайта"
+            },
+            {
+              "_key": "3c24fcdf8225",
+              "description": "Чистый код на Next.js, микроразметка, hreflang и скорость, всё вместе.",
+              "icon": {
+                "_type": "image",
+                "alt": "Внедрение SEO и веб-разработки в бизнес",
+                "asset": {
+                  "_ref": "image-a0ed620ed9557cc1b2324a07ec0da7257d48a736-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "code",
+              "title": "Разработка на Next.js с SEO внутри"
+            },
+            {
+              "_key": "320a93e9de26",
+              "description": "Заявки, конверсии, позиции и видимость в ИИ отслеживаются с первой недели.",
+              "icon": {
+                "_type": "image",
+                "alt": "05. Измеряем и улучшаем",
+                "asset": {
+                  "_ref": "image-6bab3106c217bdb1da54e55f4f37a6eaf6f76388-74x75-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "gauge",
+              "title": "Запуск и измерение заявок"
+            },
+            {
+              "_key": "5a79d4589a3f",
+              "description": "Новые страницы, языки, рынки и GEO, когда это оправдывают цифры.",
+              "icon": {
+                "_type": "image",
+                "alt": "06. Масштабируем рост",
+                "asset": {
+                  "_ref": "image-110981ed3b25909eceb2237c57792d9945b5cdf6-74x74-png",
+                  "_type": "reference"
+                }
+              },
+              "iconName": "rocket",
+              "title": "Рост: новые страницы, языки и рынки"
+            }
+          ],
+          "reviewsSection.title": "Отзывы клиентов о сайтах и продвижении",
+          "faqSection.title": "Создание и продвижение сайтов, SEO и GEO: частые вопросы",
+          "faqSection.faq.items": [
+            {
+              "_key": "e6986e14849b",
+              "answer": [
+                {
+                  "_key": "c8024871d210",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "586bdde17fb9",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Для этого он и делается. Дизайн, код, SEO и GEO — это средства, а цель — заявки и клиенты. В каждом проекте есть понятные предложения, короткие формы, кнопки связи там, где клиент принимает решение, и отслеживание заявок в GA4, чтобы вы видели, какие страницы и каналы приводят клиентов."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "f64bfab032d2",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "c8e199352291",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Обещать цифру, не изучив ваш рынок, не может никто, но после аудита вы будете знать, на что реально рассчитывать."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "Будет ли сайт приносить заявки?"
+            },
+            {
+              "_key": "7ec8b555d5f2",
+              "answer": [
+                {
+                  "_key": "6bae457083a7",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "786133ed44e2",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Сайт для бизнеса стоит от 2000 €, лендинг — 700–1400 €, редизайн существующего сайта — от 1000 €. Крупные платформы с интеграциями оцениваю после короткого созвона. Когда объём работ согласован, цена фиксируется письменно до начала работы. "
+                    },
+                    {
+                      "_key": "b67a9ab95cff",
+                      "_type": "span",
+                      "marks": [
+                        "62248edec6d4"
+                      ],
+                      "text": "Все цены"
+                    },
+                    {
+                      "_key": "552d0adf4f1a",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " есть на странице цен."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "62248edec6d4",
+                      "_type": "link",
+                      "href": "/ru/ceny"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Сколько стоит сайт под ключ?"
+            },
+            {
+              "_key": "eb6c7ced9b6f",
+              "answer": [
+                {
+                  "_key": "9067918fe33d",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "572852b09998",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "SEO выводит страницы в результаты Google. GEO, генеративная оптимизация, помогает, чтобы ваш бизнес называли и цитировали, когда ChatGPT или Perplexity пишут ответ. AEO, оптимизация под ответы, устраивает контент так, чтобы ассистенты, Google AI Overviews и ИИ-агенты могли взять с вашей страницы точный ответ."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "a99f9265b611",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "a43cc6f56e85",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Эти направления пересекаются, и я закладываю все три в один сайт. Подробнее на "
+                    },
+                    {
+                      "_key": "e96f4bc81140",
+                      "_type": "span",
+                      "marks": [
+                        "7aa0a9bcd602"
+                      ],
+                      "text": "странице о GEO и продвижении в ИИ-поиске"
+                    },
+                    {
+                      "_key": "a485e18d33b6",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "7aa0a9bcd602",
+                      "_type": "link",
+                      "href": "/ru/uslugi/ai-seo-i-geo-optimizaciya"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "GEO и AEO: чем они отличаются от SEO?"
+            },
+            {
+              "_key": "58bc11bd095c",
+              "answer": [
+                {
+                  "_key": "bc91b2fc794f",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "f7ac1dc14aef",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Гарантировать рекомендацию не может никто. Я могу сделать ваш бизнес легко узнаваемым и проверяемым: единые данные о компании, структурированная разметка, профили в каталогах и страницы, которые отвечают на вопросы клиентов."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "61e30059466f",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "36ff9d620a8f",
+                      "_type": "span",
+                      "marks": [
+                        "155da2e25856"
+                      ],
+                      "text": "Моё исследование 141 ответа"
+                    },
+                    {
+                      "_key": "6ecac28e82fe",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " показывает, на какие источники ссылаются ChatGPT, Perplexity и Google AI Mode, когда рекомендуют исполнителей."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "155da2e25856",
+                      "_type": "link",
+                      "href": "/ru/blog/issledovanie-otvetov-ii-assistentov"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Как попасть в ответы ИИ, чтобы ChatGPT, Perplexity, Gemini или Claude рекомендовали компанию?"
+            },
+            {
+              "_key": "dfab1ec764a4",
+              "answer": [
+                {
+                  "_key": "c04cf8172ed3",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "02eaad808537",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Да. До любых изменений я фиксирую все адреса, редиректы и микроразметку и переношу их в новый дизайн. Трафик при редизайне чаще всего теряется из-за адресов и разметки, а не из-за самого дизайна. В "
+                    },
+                    {
+                      "_key": "f27381d9632d",
+                      "_type": "span",
+                      "marks": [
+                        "488f64eba973"
+                      ],
+                      "text": "чек-листе по редизайну"
+                    },
+                    {
+                      "_key": "15b75f9e4d2c",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " — что проверить до, во время и после."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "488f64eba973",
+                      "_type": "link",
+                      "href": "/ru/blog/redizayn-sayta-bez-poteri-trafika"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Можно ли сделать редизайн сайта без потери позиций?"
+            },
+            {
+              "_key": "f489b532bbc2",
+              "answer": [
+                {
+                  "_key": "e58cc14c4bc6",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "884e004a74a3",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Раскрутка сайта и SEO-продвижение — это одна и та же работа. SEO-аудит стоит от 250 €. Постоянное продвижение для компаний из сферы услуг — от 800 € в месяц, в конкурентных нишах — от 1300 € в месяц. "
+                    },
+                    {
+                      "_key": "99d1fa56f564",
+                      "_type": "span",
+                      "marks": [
+                        "86fcc5ec2f9f"
+                      ],
+                      "text": "Все цены"
+                    },
+                    {
+                      "_key": "7cb658f875de",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " есть на странице цен."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "86fcc5ec2f9f",
+                      "_type": "link",
+                      "href": "/ru/ceny"
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ],
+              "question": "Сколько стоит SEO-продвижение сайта?"
+            },
+            {
+              "_key": "395b00d8b10a",
+              "answer": [
+                {
+                  "_key": "69a258e01cef",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "a4afa1e310d1",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Технический аудит и исправление ошибок в коде, структура и тексты под реальные запросы, микроразметка, скорость, внутренние ссылки, работа с профилями компании и регулярные отчёты по Search Console и заявкам. Для сайтов на нескольких языках — ещё отдельные адреса и hreflang для каждой версии."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "Из чего состоит SEO-продвижение сайта?"
+            },
+            {
+              "_key": "8183e0ab5118",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "4fde304ec96b",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "723a0cc1d1e9",
+                      "text": "Да. Я работаю удалённо с клиентами из 12 стран, в том числе с русскоязычными компаниями в Европе и по всему миру. Созвоны в удобное обеим сторонам время, договор и счета — от зарегистрированного предпринимателя в ЕС.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Вы работаете с клиентами из других стран?"
+            },
+            {
+              "_key": "d6e2a09b65f8",
+              "answer": [
+                {
+                  "_key": "6d42a3b1701d",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "912e55d1a99d",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Лендинг делается за одну–две недели. Сайты и платформы с CMS, несколькими языками, фильтрами и интеграциями — за три–шесть недель. Реалистичный срок вы узнаёте до начала работы."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "question": "Сколько времени занимает создание сайта?"
+            },
+            {
+              "_key": "f88545f8a212",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "ccda2ce89cb3",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "b75ea0159f30",
+                      "text": "Первые результаты обычно видны примерно через полтора месяца. Устойчивый рост приходит через три–шесть месяцев, у нового домена позже. Какие цели реалистичны, я говорю ещё на этапе аудита.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Когда будут результаты SEO?"
+            },
+            {
+              "_key": "471e67640f64",
+              "answer": [
+                {
+                  "_type": "block",
+                  "_key": "8376837987e3",
+                  "style": "normal",
+                  "markDefs": [],
+                  "children": [
+                    {
+                      "_type": "span",
+                      "_key": "e6f1e903f80c",
+                      "text": "Да. Я зарегистрированный предприниматель в ЕС: заключаю договор, выставляю счета с НДС и даю закрывающие документы. Поддержка после запуска, от одного до шести месяцев, может войти в договор, а сайты, которые я сделал, я развиваю и дальше. Всё документируется, так что сайт можно вести и без меня.",
+                      "marks": []
+                    }
+                  ]
+                }
+              ],
+              "question": "Вы работаете по договору и поддерживаете сайт после запуска?"
+            }
+          ],
+          "pricingSection.title": "Цены на сайты и продвижение, которые видно до разговора",
+          "pricingSection.statusCity": "Варшава",
+          "pricingSection.statusOpen": "В Варшаве рабочее время. Отвечу сегодня.",
+          "pricingSection.statusClosed": "В Варшаве нерабочее время. Отвечу в следующий рабочий день."
+        }
+      },
+      "results": [
+        {
+          "_key": "result-1",
+          "slugPrefix": "sozdanie-i-seo-prodvizhenie-saita-arkhitektur",
+          "metric": 1
+        },
+        {
+          "_key": "result-2",
+          "slugPrefix": "polnaya-razrabotka-i-seo-dlya-obrazovatelnoi",
+          "metric": 1
+        },
+        {
+          "_key": "result-3",
+          "slugPrefix": "razrabotka-i-seo-optimizaciya-personalnogo",
+          "metric": 2
+        },
+        {
+          "_key": "result-4",
+          "slugPrefix": "e-commerce-lending-i-zashita",
+          "metric": 1
+        }
+      ],
+      "footer": {
+        "id": "65fdd3bf-c1fc-4b17-b95d-9f87310ba44d",
+        "officeAddress": "Варшава, Польша",
+        "subtitleFrom": "отвечаю в течение рабочего дня",
+        "subtitleTo": "отвечаю в тот же день"
+      }
+    }
+  }
+}

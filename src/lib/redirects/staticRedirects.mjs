@@ -11,6 +11,17 @@
 // ──────────────────────────────────────────────────────────────────────────────
 export const STATIC_REDIRECTS = [
 
+  // Слияние статей «фрилансер или агентство» (03.12.2026). Июльская статья
+  // /blog/freelancer-vs-agency-web-development собрала за три месяца 730 показов,
+  // в том числе по «should i use a freelancer or an agency for my website?»;
+  // ноябрьская, написанная под этот запрос, — 11, Google так и показывал старую.
+  // Разделы, которых не было в старой (B2B-редизайн, договор, FAQ, а в PL и RU
+  // свои), перенесены в неё скриптом scripts/merge-freelancer-articles.cjs.
+  // После выката удалить документы новой статьи: тот же скрипт с --delete-merged.
+  { source: '/blog/freelancer-or-agency-for-your-website', destination: '/blog/freelancer-vs-agency-web-development', permanent: true },
+  { source: '/pl/blog/freelancer-czy-agencja-strona-internetowa', destination: '/pl/blog/freelancer-czy-agencja', permanent: true },
+  { source: '/ru/blog/frilanser-ili-studiya-dlya-saita', destination: '/ru/blog/frilanser-ili-agentstvo', permanent: true },
+
   // Сведение кипрского куста (24.11.2026). /web-design-cyprus и
   // /web-development-cyprus боролись за одни и те же запросы: за 28 дней по
   // Кипру основная страница собрала 1771 показ на позиции 29,3, а страница

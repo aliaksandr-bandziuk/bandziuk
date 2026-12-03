@@ -30,9 +30,12 @@ const EDITS = [
   { label: "meta title", path: "seo.metaTitle",
     from: "SEO Consultant for Early-Stage Startups | Bandziuk",
     to: "Startup SEO Consultant: SEO Services for Startups | Bandziuk" },
+  // The first H1 (74 characters, «SEO consultant for startups: SEO services for
+  // early-stage and tech startups») ran to five lines and pushed the hero
+  // buttons below the first screen; shortened the same day.
   { label: "H1", path: "heading",
-    from: "SEO for Startups",
-    to: "SEO consultant for startups: SEO services for early-stage and tech startups" },
+    from: "SEO consultant for startups: SEO services for early-stage and tech startups",
+    to: "SEO consultant for early-stage and tech startups" },
   { label: "H2", block: ["b0008tw", "h0008w5"],
     from: "AI search optimization for startups: how ChatGPT, Perplexity and Gemini shortlist tools (GEO, AEO)",
     to: "AI SEO consultant for startups: how ChatGPT, Perplexity and Gemini shortlist tools (GEO, AEO)" },

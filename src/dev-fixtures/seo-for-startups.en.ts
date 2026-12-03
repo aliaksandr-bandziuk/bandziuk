@@ -25,7 +25,7 @@ export const seoForStartupsEn = {
   group: "seo-for-startups",
   slug: "seo-for-startups",
   title: "SEO for startups",
-  heading: "SEO consultant for startups: SEO services for early-stage and tech startups",
+  heading: "SEO consultant for early-stage and tech startups",
   excerpt:
     "I provide SEO for startups and early-stage SaaS products: Next.js and React sites that render for Google, use-case, integration and comparison pages, and visibility in ChatGPT and Perplexity — paced to your stage and runway.",
   seo: {

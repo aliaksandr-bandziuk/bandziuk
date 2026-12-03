@@ -25,11 +25,11 @@ export const b2bSeoEn = {
   group: "b2b-seo",
   slug: "b2b-seo",
   title: "B2B SEO services",
-  heading: "B2B SEO Services",
+  heading: "B2B SEO services and consulting",
   excerpt:
     "I provide B2B SEO services for manufacturers, distributors, wholesalers and IT companies: industry and use-case pages, product and spec pages, language versions for export markets and visibility in AI answers, measured in qualified enquiries rather than traffic.",
   seo: {
-    metaTitle: "SEO for B2B Companies: Leads, Not Traffic | Bandziuk",
+    metaTitle: "B2B SEO Services and B2B SEO Consultant | Bandziuk",
     metaDescription:
       "B2B SEO consultant: industry and spec pages, export SEO in several languages, AI vendor shortlists and leads tracked in your CRM. Audit from 250 €.",
   },
@@ -170,6 +170,7 @@ export const b2bSeoEn = {
           " page.",
         ),
 
+        p("The AI search part on its own, without the rest of SEO, is what I do as an ", link("AI SEO consultant", "/services/ai-seo-consultant"), "."),
         h2("Lead quality and CRM attribution in B2B SEO"),
         p("In B2B the useful report is a list of enquiries and what became of them. I set this up at the start:"),
         li("conversions in GA4 for quote requests, demo bookings, calls and downloads, with the page where the visit began"),

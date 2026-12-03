@@ -19,7 +19,7 @@ export const aiVisibilityAuditPlatformsEn = {
       _type: "textContent",
       layout: "guide",
       content: [
-        h2("ChatGPT, Perplexity, Gemini and Google's AI Overviews: what the audit checks on each"),
+        h2("ChatGPT visibility audit, Perplexity, Gemini and Google AI Overviews: what the audit checks on each"),
         p("Assistants do not answer from one place, which is why a company can be described well in one and badly in another. Each is run as its own surface, with its own log:"),
         li("ChatGPT answers partly from the model and partly from what it retrieves during the conversation. A description that arrives with no source attached is the one worth catching here, because that is the kind no page edit reaches."),
         li("Google's AI Overviews are assembled from pages Google already ranks for the query, so what the index holds about you decides what appears. This is the surface most likely to respond to ordinary on-page work."),

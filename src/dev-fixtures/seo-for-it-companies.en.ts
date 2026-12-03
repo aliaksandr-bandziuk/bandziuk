@@ -34,11 +34,11 @@ export const seoForItCompaniesEn = {
   group: "seo-for-it-companies",
   slug: "seo-for-it-companies",
   title: "SEO for IT companies",
-  heading: "SEO for IT Companies",
+  heading: "SEO for IT companies and tech companies",
   excerpt:
     "I provide SEO for IT companies — software houses, managed service providers, IT outsourcing and cloud consultancies: pages for each service, technology and industry, case studies that rank, directory profiles that match the site, and a place on the vendor shortlists ChatGPT gives CTOs.",
   seo: {
-    metaTitle: "IT Company SEO: Services, Stack, AI Answers | Bandziuk",
+    metaTitle: "IT & Tech Company SEO: Services, Stack, AI | Bandziuk",
     metaDescription:
       "SEO for IT companies, software houses and MSPs: service, stack and industry pages, case studies, Clutch profiles, AI vendor lists, SQL tracking. From 250 €.",
   },
@@ -108,7 +108,7 @@ export const seoForItCompaniesEn = {
       content: [
         p("I provide SEO for IT companies, so that a CTO, an IT manager or an operations lead who searches for a service, a technology or a partner who knows their industry lands on your site and books a sales call. The work is done by one person, me, an SEO consultant who also builds sites in React and Next.js, and I take it on for software houses, managed service providers, IT outsourcing firms and cloud, DevOps and security consultancies."),
 
-        h2("SEO for IT companies: service, technology and industry in one search"),
+        h2("SEO for IT and tech companies: service, technology and industry in one search"),
         p("Buyers of IT services describe a need, not a vendor category: “Azure migration partner”, “React development company for fintech”, “managed IT services for dental practices”, “Kubernetes consulting Germany”, “SOC 2 readiness help”. Each phrase joins a service, often a technology, and sometimes an industry or a region. IT company SEO builds pages for the combinations you can deliver and prove."),
         p(
           "IT services share long sales cycles and buying committees with other B2B companies; that general side is on the ",
@@ -186,6 +186,7 @@ export const seoForItCompaniesEn = {
           " page.",
         ),
 
+        p("The AI search part on its own, without the rest of SEO, is what I do as an ", link("AI SEO consultant", "/services/ai-seo-consultant"), "."),
         h2("Measuring IT company SEO in sales-qualified leads"),
         p("IT company sites attract many visitors who will never buy: developers reading a technical post, job seekers, students, other vendors. The report keeps them apart:"),
         li("project and contact forms from search, with the landing page, passed into your CRM"),

@@ -155,6 +155,7 @@ export const seoForStartupsEn = {
           " page.",
         ),
 
+        p("The AI search part on its own, without the rest of SEO, is what I do as an ", link("AI SEO consultant", "/services/ai-seo-consultant"), "."),
         h2("SEO agency for startups or one SEO consultant: who does the work"),
         p("A typical SEO agency for startups sells a monthly retainer with a fixed number of articles and links, done by a team you rarely talk to. That suits a company with a marketing lead who manages vendors. For an early-stage startup I offer the other model: one SEO consultant for startups instead of an agency — the same person audits, plans, fixes the code or writes the tickets, and reports to the founder. Whoever you hire, ask:"),
         li("Will you report signups, trials and demo requests from search, or only rankings?"),

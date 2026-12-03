@@ -112,7 +112,7 @@ export const locksmithSeoPl = {
         li("dane firmy w katalogach takich jak Panorama Firm i pkt.pl, zgodne z wizytówką"),
         li("odpowiedzi ChatGPT i podsumowania AI w Google"),
 
-        h2("Fałszywe wizytówki ślusarzy w Mapach Google: jak wygrać uczciwą firmą"),
+        h2("Fałszywe wizytówki ślusarzy w Mapach Google: jak wygrać z nimi prawdziwym zakładem"),
         p("Wpisz „ślusarz 24h” w dużym mieście, a w Mapach zobaczysz wizytówki o nazwach złożonych z fraz i adresach w środku osiedla, gdzie nie ma żadnego zakładu. Często stoi za nimi jedna firma, która odbiera telefony i przekazuje zlecenia podwykonawcom. Klient słyszy przez telefon niską cenę, a przy drzwiach płaci znacznie więcej. Co działa:"),
         li("nazwa w wizytówce taka sama jak w CEIDG, bez dopisków w rodzaju „24h tanio”"),
         li("zgłaszanie fałszywych wizytówek przez „Zaproponuj zmianę” z dowodami: zdjęciem adresu ze Street View, informacją, że pod adresem nie działa żadna firma"),

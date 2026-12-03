@@ -112,7 +112,7 @@ export const orthodontistWebsiteDesignEn = {
         p("Adults compare options side by side, so a comparison table does more than three separate sales pages: visibility, typical length range, visit frequency, eating and cleaning, what the patient has to do every day. Each column links to the full page for that option, with the orthodontist who provides it."),
         p("The adult section uses photos of adult patients, shared with consent, not teenagers, and offers a way to ask a question in writing for people who cannot call during work hours. Discretion is part of the design, not only of the treatment."),
 
-        h2("Before-and-after smile galleries on an orthodontist website: consent and honest photos"),
+        h2("Before-and-after smile galleries on an orthodontist website: patient consent and real case photos"),
         p("The gallery is the most visited page on many orthodontic sites, and its design keeps it honest:"),
         li("written consent for every case, signed by a parent or guardian for minors, kept in the practice records"),
         li("the same views — front, both sides, bite — and the same lighting before and after"),

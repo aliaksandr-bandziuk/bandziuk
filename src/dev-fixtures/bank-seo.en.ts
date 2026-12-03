@@ -122,7 +122,7 @@ export const bankSeoEn = {
           " page.",
         ),
 
-        h2("How long results take at a bank, honestly stated"),
+        h2("Bank SEO timeline: how long results take in a regulated institution"),
         p("First movement is usually visible after about a month and a half, steady growth over three to six months. In a regulated institution the arithmetic has an extra term: if a text change waits three weeks for approval, the whole schedule stretches by three weeks. I plan around that rather than pretend it does not exist, and I do not promise positions — nobody can."),
       ],
     },

@@ -16,7 +16,7 @@
 //      long contracts, versus alarm and camera work sold to a small business
 //      or a household. Different searches, different cycle, usually one site
 //      trying to serve both.
-//   2. The honest limit: large guarding contracts are won through tender and
+//   2. Limits of security company SEO: large guarding contracts are won through tender and
 //      procurement, not through a website. Search brings installation work,
 //      small and mid-sized contracts, and inbound that shortcuts the tender —
 //      and saying so is the differentiator.
@@ -104,7 +104,7 @@ export const securityCompanySeoEn = {
         li("one page per type of site you protect, because a warehouse and a building site are different problems;"),
         li("and a separate page for events, which is a different purchase again — dated, short, and planned weeks ahead."),
 
-        h3("The honest limit: search will not win you a tender"),
+        h3("Limits of security company SEO: search will not win you a tender"),
         p("I would rather say this before you pay me than after. Large guarding contracts are awarded through procurement, and procurement does not find suppliers through a search engine — it runs a process, often with a shortlist assembled before anything is published. No amount of content changes that, and an agency that tells you otherwise has not worked with a procurement timetable."),
         p("What search does do is three things that are worth real money: it brings installation and monitoring work, which is the higher-margin half of most security businesses and is bought like any other local service; it brings the small and mid-sized guarding contracts that are awarded by one person making a decision rather than by a committee; and it makes you findable to the procurement officer who has your name from a reference and is checking whether you look like a serious company. That third one is not lead generation, and it decides shortlists."),
 

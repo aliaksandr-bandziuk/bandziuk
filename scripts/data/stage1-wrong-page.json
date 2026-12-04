@@ -1,0 +1,623 @@
+[
+ {
+  "op": "rename",
+  "doc": "blog-seo-cost.ru",
+  "key": "b3b7f9efc021",
+  "frm": "Почему SEO — это процесс, а не разовая услуга",
+  "to": "Цена продвижения сайта в месяц: SEO — это процесс, а не разовая услуга"
+ },
+ {
+  "op": "rename",
+  "doc": "blog-seo-cost.ru",
+  "key": "d31950afe510",
+  "frm": "Почему дешёвое SEO часто обходится дороже",
+  "to": "Дешёвое продвижение сайта: чем низкая цена оборачивается потом"
+ },
+ {
+  "op": "insert",
+  "doc": "blog-seo-cost.ru",
+  "where": "before",
+  "key": "f2e2afca6a21",
+  "blocks": [
+   [
+    "h2",
+    "Продвижение сайта по позициям, по трафику, по ключевым словам и статьями: как считают цену"
+   ],
+   [
+    "normal",
+    "Цену продвижения сайта на рынке считают четырьмя способами. Цифры у разных исполнителей сильно расходятся, поэтому полезнее понять, за что именно вы платите в каждом случае."
+   ],
+   [
+    "h3",
+    "Оплата по позициям: цена за место в топе"
+   ],
+   [
+    "normal",
+    "Вы платите за каждый запрос, который стоит в первой десятке. Звучит выгодно: платите только за результат. На деле исполнитель выбирает запросы, которые легко поднять, а по ним почти никто не ищет. Позиции есть, заявок нет."
+   ],
+   [
+    "h3",
+    "Оплата по трафику: цена за посетителя"
+   ],
+   [
+    "normal",
+    "Вы платите за каждого посетителя из поиска. Трафик легко набрать статьями, которые читают люди, никогда не купившие бы вашу услугу. Счёт растёт, а заявок столько же."
+   ],
+   [
+    "h3",
+    "Продвижение по ключевым словам: цена за список запросов"
+   ],
+   [
+    "normal",
+    "Вы платите за работу по согласованному списку запросов. Это ближе к делу, если список собран из того, что ищут ваши клиенты, а не из того, что проще поднять."
+   ],
+   [
+    "h3",
+    "Продвижение статьями: цена за текст"
+   ],
+   [
+    "normal",
+    "Вы платите за каждую опубликованную статью. Статьи нужны, но сами по себе сайт не продвигают: если на сайте технические ошибки или нет страниц под услуги, тексты не помогут."
+   ],
+   [
+    "normal",
+    "Я работаю по фиксированной цене в месяц: от 800 € для бизнеса в сфере услуг, от 1300 € в конкурентной нише. В неё входят аудит, правки в коде и текстах, страницы под запросы клиентов и отчёт по заявкам, а не по позициям. Сколько стоит раскрутка сайта на год вперёд, видно сразу: та же сумма каждый месяц, без доплат за запросы, «вышедшие в топ»."
+   ],
+   [
+    "h2",
+    "Сколько стоит создание и продвижение сайта вместе"
+   ],
+   [
+    "normal",
+    "Если сайта ещё нет или его пора переделывать, создание и продвижение выгоднее заказывать у одного человека. Сайт для бизнеса стоит от 2000 €, продвижение — от 800 € в месяц. Платить дважды за одну работу не приходится: структура сайта сразу строится под запросы, по которым вас будут искать, и после запуска её не нужно переделывать под SEO."
+   ],
+   [
+    "normal",
+    "Поддержка сайта первые месяцы после запуска входит в работу. Дальше её стоимость считается по задачам: если сайт работает, месяцами делать ничего не нужно. Подробно о цене самого сайта — в статье [«Сколько стоит создание сайта»](/ru/blog/skolko-stoit-sozdanie-saita)."
+   ]
+  ]
+ },
+ {
+  "op": "faq",
+  "doc": "blog-seo-cost.ru",
+  "q": "Сколько стоит продвижение сайта по позициям или по трафику?",
+  "a": "Я так не работаю. Оплата за позиции и за трафик подталкивает исполнителя поднимать запросы, по которым легко выйти в топ, а не те, по которым вам звонят. Моя цена фиксированная: от 800 € в месяц для бизнеса в сфере услуг, от 1300 € в конкурентной нише."
+ },
+ {
+  "op": "rename",
+  "doc": "blog-seo-cost",
+  "key": "7419be0cbfe4",
+  "frm": "Why SEO is a process, not a one-off service",
+  "to": "SEO cost per month: a process, not a one-off service"
+ },
+ {
+  "op": "rename",
+  "doc": "blog-seo-cost",
+  "key": "bbdac56b883a",
+  "frm": "Why cheap SEO often costs more in the end",
+  "to": "Cheap SEO: how a low price ends up costing more"
+ },
+ {
+  "op": "insert",
+  "doc": "blog-seo-cost",
+  "where": "before",
+  "key": "bcd792e2a997",
+  "blocks": [
+   [
+    "h2",
+    "SEO pricing models: pay per ranking, pay per traffic, per keyword and per article"
+   ],
+   [
+    "normal",
+    "SEO pricing comes in four models. Figures vary a lot between providers, so it helps to know what each model actually pays for."
+   ],
+   [
+    "h3",
+    "Pay per ranking: a price for each top-10 position"
+   ],
+   [
+    "normal",
+    "You pay for every keyword in the top ten. It sounds safe: you only pay for results. In practice the provider picks keywords that are easy to rank and that almost nobody searches. You get rankings and no enquiries."
+   ],
+   [
+    "h3",
+    "Pay per traffic: a price per visitor"
+   ],
+   [
+    "normal",
+    "You pay for every visitor from search. Traffic is easy to inflate with articles read by people who would never buy your service. The invoice grows, the enquiries stay the same."
+   ],
+   [
+    "h3",
+    "Per-keyword pricing: a fixed list of search terms"
+   ],
+   [
+    "normal",
+    "You pay for work on an agreed list of keywords. This is closer to what matters, as long as the list comes from what your customers search, not from what is easiest to rank."
+   ],
+   [
+    "h3",
+    "Per-article pricing: a price for each blog post"
+   ],
+   [
+    "normal",
+    "You pay for every published article. Articles help, but they do not rank a site on their own: if the site has technical errors or no pages for its services, the texts will not fix that."
+   ],
+   [
+    "normal",
+    "I charge a fixed monthly price: from €800 for a service business, from €1,300 in a competitive niche. It covers the audit, code and content fixes, pages for the searches your customers use, and a report in enquiries, not in rankings. The yearly cost is clear from day one: the same amount every month, with no extra charge when a keyword reaches the top."
+   ],
+   [
+    "h2",
+    "How much website design and SEO cost together"
+   ],
+   [
+    "normal",
+    "If you have no website yet, or yours needs rebuilding, ordering design and SEO from one person costs less. A business website starts at €2,000 and SEO at €800 a month. You do not pay twice for the same work: the site structure is built around the searches people will use to find you, so it does not need rebuilding for SEO after launch."
+   ],
+   [
+    "normal",
+    "Support for the first months after launch is included. After that it is priced per task: if the site works, there is often nothing to do for months. What the website itself costs is covered in the article on [small business website cost](/blog/small-business-website-cost)."
+   ]
+  ]
+ },
+ {
+  "op": "faq",
+  "doc": "blog-seo-cost",
+  "q": "How much does SEO cost per ranking or per visitor?",
+  "a": "I do not work that way. Paying per ranking or per visitor pushes a provider towards keywords that are easy to rank rather than the ones that bring calls. My price is fixed: from €800 a month for a service business, from €1,300 in a competitive niche."
+ },
+ {
+  "op": "rename",
+  "doc": "blog-seo-cost.pl",
+  "key": "2382fd8cf957",
+  "frm": "Dlaczego SEO to proces, a nie jednorazowa usługa",
+  "to": "Cena pozycjonowania strony miesięcznie: SEO to proces, a nie jednorazowa usługa"
+ },
+ {
+  "op": "rename",
+  "doc": "blog-seo-cost.pl",
+  "key": "a74f217d5d92",
+  "frm": "Dlaczego tanie SEO często kosztuje drożej",
+  "to": "Tanie pozycjonowanie stron: ile naprawdę kosztuje niska cena"
+ },
+ {
+  "op": "insert",
+  "doc": "blog-seo-cost.pl",
+  "where": "before",
+  "key": "b058e5e26cc4",
+  "blocks": [
+   [
+    "h2",
+    "Pozycjonowanie za efekt, za ruch, za frazy i za artykuły: jak liczy się cena"
+   ],
+   [
+    "normal",
+    "Cenę pozycjonowania stron liczy się na rynku na cztery sposoby. Kwoty u różnych wykonawców bardzo się różnią, więc bardziej przydaje się zrozumieć, za co dokładnie płacisz w każdym z nich."
+   ],
+   [
+    "h3",
+    "Pozycjonowanie za efekt: opłata za frazy w top 10"
+   ],
+   [
+    "normal",
+    "Płacisz za każdą frazę w pierwszej dziesiątce. Brzmi korzystnie: płacisz tylko za wynik. W praktyce wykonawca wybiera frazy, które łatwo wypozycjonować, a prawie nikt ich nie wpisuje. Pozycje są, zapytań nie ma."
+   ],
+   [
+    "h3",
+    "Pozycjonowanie za ruch: opłata za odwiedziny"
+   ],
+   [
+    "normal",
+    "Płacisz za każdego odwiedzającego z wyszukiwarki. Ruch łatwo napompować artykułami, które czytają ludzie, którzy nigdy nie kupią twojej usługi. Faktura rośnie, zapytań jest tyle samo."
+   ],
+   [
+    "h3",
+    "Abonament za listę fraz: cena za ustalone słowa kluczowe"
+   ],
+   [
+    "normal",
+    "Płacisz za pracę nad uzgodnioną listą fraz. To bliżej sedna, jeśli lista pochodzi z tego, czego szukają twoi klienci, a nie z tego, co najłatwiej wypozycjonować."
+   ],
+   [
+    "h3",
+    "Pozycjonowanie artykułami: cena za tekst"
+   ],
+   [
+    "normal",
+    "Płacisz za każdy opublikowany artykuł. Artykuły są potrzebne, ale same strony nie wypozycjonują: jeśli strona ma błędy techniczne albo brak na niej podstron usług, teksty nie pomogą."
+   ],
+   [
+    "normal",
+    "Pracuję w stałym abonamencie: od 3500 zł miesięcznie dla firmy usługowej, od 5500 zł w konkurencyjnej niszy. W cenie są audyt, poprawki w kodzie i tekstach, podstrony pod zapytania klientów i raport z zapytań ofertowych, a nie z pozycji. Koszt na cały rok widać od razu: ta sama kwota co miesiąc, bez dopłat za frazy, które „weszły do top 10”. Pełny cennik pozycjonowania stron jest na [stronie cennika](/pl/cennik)."
+   ],
+   [
+    "h2",
+    "Ile kosztuje strona internetowa i pozycjonowanie razem"
+   ],
+   [
+    "normal",
+    "Jeśli strony jeszcze nie ma albo trzeba ją przebudować, stronę i pozycjonowanie taniej zamówić u jednej osoby. Strona firmowa kosztuje od 8500 zł, pozycjonowanie od 3500 zł miesięcznie. Nie płacisz dwa razy za tę samą pracę: struktura strony od początku powstaje pod frazy, po których klienci będą cię szukać, więc po starcie nie trzeba jej przebudowywać pod SEO."
+   ],
+   [
+    "normal",
+    "Wsparcie przez pierwsze miesiące po uruchomieniu jest w cenie. Potem wycenia się je według zadań: jeśli strona działa, przez całe miesiące nic nie trzeba robić."
+   ]
+  ]
+ },
+ {
+  "op": "faq",
+  "doc": "blog-seo-cost.pl",
+  "q": "Ile kosztuje pozycjonowanie za efekt albo za ruch?",
+  "a": "Nie pracuję w ten sposób. Rozliczenie za pozycje albo za ruch skłania wykonawcę do fraz, które łatwo wypozycjonować, a nie tych, z których dzwonią klienci. Moja cena jest stała: od 3500 zł miesięcznie dla firmy usługowej, od 5500 zł w konkurencyjnej niszy."
+ },
+ {
+  "op": "priceAnswer",
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "key": "4f89efa39d35",
+  "frm": {
+   "href": "/ru/uslugi/seo-optimizaciya-i-strategiya",
+   "linkLabel": "Что входит в постоянное продвижение"
+  },
+  "to": {
+   "href": "/ru/blog/skolko-stoit-prodvizhenie-saita",
+   "linkLabel": "Сколько стоит продвижение сайта: все форматы оплаты"
+  }
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-poland-market.ru",
+  "key": "h0009ew",
+  "frm": "С чего начинается продвижение сайта на польском рынке",
+  "to": "Продвижение сайтов в Польше: с чего начинается работа на польском рынке"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-poland-market.ru",
+  "key": "h0009fg",
+  "frm": "Раскрутка сайта в Польше: локальный поиск и карты",
+  "to": "Раскрутка сайтов в Польше: локальный поиск, Google Карты и города"
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-pozycjonowanie-warszawa.ru",
+  "q": "Вы продвигаете сайты только в Варшаве или по всей Польше?",
+  "a": "По всей Польше. Если клиенты у вас в нескольких городах или по всей стране, это другая работа: запросы без города, страницы под регионы, польская и русская версии сайта. Подробно — на странице о [продвижении сайтов в Польше](/ru/uslugi/lokacii/prodvizhenie-na-polskiy-rynok)."
+ },
+ {
+  "op": "rename",
+  "doc": "service-international-seo.ru",
+  "key": "8c4cbbfcedaa",
+  "frm": "Несколько рынков — другая задача, чем один рынок, повторённый несколько раз",
+  "to": "Продвижение зарубежных сайтов: несколько рынков — другая задача, чем один рынок, повторённый несколько раз"
+ },
+ {
+  "op": "rename",
+  "doc": "service-international-seo.ru",
+  "key": "39636e3d52fc",
+  "frm": "Когда вам нужна страница страны, а не эта услуга",
+  "to": "Продвижение сайта в одной стране: когда нужна страница страны, а не эта услуга"
+ },
+ {
+  "op": "insert",
+  "doc": "service-international-seo.ru",
+  "where": "before",
+  "key": "357342df74c5",
+  "blocks": [
+   [
+    "h2",
+    "Продвижение сайтов в англоязычных странах: США, Великобритания, Ирландия и Австралия"
+   ],
+   [
+    "normal",
+    "Один язык не значит один рынок. Американец ищет «attorney», британец — «solicitor». В США пишут color и считают в долларах, в Великобритании — colour и фунты. Google показывает разным странам разные страницы, даже если текст почти одинаковый."
+   ],
+   [
+    "normal",
+    "Поэтому в англоязычных странах сайт получает отдельную версию под каждую страну, где вы работаете: свои запросы, валюта, адреса и отзывы, а разметка hreflang en-US, en-GB, en-IE и en-AU не даёт Google путать версии. Подробно по странам: [продвижение сайта в США](/ru/uslugi/lokacii/prodvizhenie-na-amerikanskiy-rynok), [в Великобритании](/ru/uslugi/lokacii/prodvizhenie-na-britanskiy-rynok), [в Ирландии](/ru/uslugi/lokacii/prodvizhenie-na-irlandskiy-rynok) и [в Австралии](/ru/uslugi/lokacii/prodvizhenie-na-avstraliyskiy-rynok)."
+   ]
+  ]
+ },
+ {
+  "op": "rename",
+  "doc": "service-international-seo",
+  "key": "165e3803f78f",
+  "frm": "Several markets are a different job from one market repeated",
+  "to": "International SEO for several markets: a different job from one market repeated"
+ },
+ {
+  "op": "rename",
+  "doc": "service-international-seo",
+  "key": "4b7b8928401b",
+  "frm": "When you need a country page instead of this service",
+  "to": "SEO for a single country: when you need a country page instead of this service"
+ },
+ {
+  "op": "insert",
+  "doc": "service-international-seo",
+  "where": "before",
+  "key": "b2b41e6971da",
+  "blocks": [
+   [
+    "h2",
+    "International SEO in English-speaking countries: the US, the UK, Ireland and Australia"
+   ],
+   [
+    "normal",
+    "One language is not one market. An American searches for an «attorney», a Briton for a «solicitor». The US writes color and prices in dollars, the UK writes colour and prices in pounds. Google shows different pages to each country even when the text is almost the same."
+   ],
+   [
+    "normal",
+    "So in English-speaking countries the site gets a separate version for each country you serve: its own keywords, currency, addresses and reviews, with hreflang en-US, en-GB, en-IE and en-AU so Google does not mix the versions up. Country by country: [SEO for the US market](/services/locations/seo-for-us-market), [the UK market](/services/locations/seo-for-uk-market), [the Irish market](/services/locations/seo-for-irish-market) and [the Australian market](/services/locations/seo-for-australian-market)."
+   ]
+  ]
+ },
+ {
+  "op": "rename",
+  "doc": "service-international-seo.pl",
+  "key": "578417871a12",
+  "frm": "Kilka rynków to inna robota niż jeden rynek powtórzony",
+  "to": "Pozycjonowanie stron za granicą: kilka rynków to inna robota niż jeden rynek powtórzony"
+ },
+ {
+  "op": "rename",
+  "doc": "service-international-seo.pl",
+  "key": "d1033349a40b",
+  "frm": "Kiedy potrzebujecie podstrony kraju zamiast tej usługi",
+  "to": "Pozycjonowanie w jednym kraju: kiedy potrzebujecie podstrony kraju zamiast tej usługi"
+ },
+ {
+  "op": "insert",
+  "doc": "service-international-seo.pl",
+  "where": "before",
+  "key": "d59b96e750f5",
+  "blocks": [
+   [
+    "h2",
+    "Pozycjonowanie stron w krajach anglojęzycznych: USA, Wielka Brytania, Irlandia i Australia"
+   ],
+   [
+    "normal",
+    "Jeden język to nie jeden rynek. Amerykanin szuka «attorney», Brytyjczyk «solicitor». W USA pisze się color i liczy w dolarach, w Wielkiej Brytanii colour i w funtach. Google pokazuje każdemu krajowi inne strony, nawet gdy tekst jest prawie taki sam."
+   ],
+   [
+    "normal",
+    "Dlatego w krajach anglojęzycznych strona dostaje osobną wersję dla każdego kraju, w którym działasz: własne frazy, walutę, adresy i opinie, a znaczniki hreflang en-US, en-GB, en-IE i en-AU nie pozwalają Google pomylić wersji. Szczegóły dla każdego kraju: pozycjonowanie na [rynek amerykański](/pl/oferty/lokalizacje/pozycjonowanie-na-rynek-amerykanski), [brytyjski](/pl/oferty/lokalizacje/pozycjonowanie-na-rynek-brytyjski), [irlandzki](/pl/oferty/lokalizacje/pozycjonowanie-na-rynek-irlandzki) i [australijski](/pl/oferty/lokalizacje/pozycjonowanie-na-rynek-australijski)."
+   ]
+  ]
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-seo-usa.ru",
+  "q": "Можно продвигать сайт сразу в США и в других странах?",
+  "a": "Можно. Если кроме США вы работаете в Великобритании, Европе или других странах, это международное продвижение: у каждой страны своя версия сайта, свои запросы и свой отчёт. Подробно — на странице о [продвижении зарубежных сайтов на нескольких рынках](/ru/uslugi/mezhdunarodnoe-seo)."
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-seo-uk.ru",
+  "q": "Можно продвигать сайт сразу в Великобритании и в США?",
+  "a": "Можно. Если кроме Великобритании вы работаете в США, Ирландии или других странах, это международное продвижение: у каждой страны своя версия сайта, свои запросы и свой отчёт. Подробно — на странице о [продвижении зарубежных сайтов на нескольких рынках](/ru/uslugi/mezhdunarodnoe-seo)."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-manufacturing-seo",
+  "key": "f9079853470b",
+  "frm": "SEO for brick and building materials manufacturers: product, format and certification pages",
+  "to": "SEO for brick, insulation and building materials manufacturers: product, format and certification pages"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-manufacturing-seo",
+  "where": "after",
+  "key": "68a7786a94fa",
+  "blocks": [
+   [
+    "normal",
+    "Insulation makers face the same problem with numbers. Buyers search by material and use: mineral wool, PIR boards, EPS for facades, acoustic insulation for partitions. They compare thermal conductivity, fire class and thickness. When those values sit only in a PDF, Google and AI assistants cannot read them, and the page loses to a merchant who copied them into plain text."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-manufacturing-seo.pl",
+  "where": "before",
+  "key": "h00007w",
+  "blocks": [
+   [
+    "h2",
+    "Pozycjonowanie producenta materiałów budowlanych: cegła, izolacja i wełna mineralna"
+   ],
+   [
+    "normal",
+    "Producent cegły, bloczków czy izolacji sprzedaje architektom, wykonawcom i hurtowniom, a każdy z nich szuka inaczej. Architekt szuka wykończenia, koloru albo formatu. Wykonawca sprawdza dostępność i obszar dostaw. Hurtownia szuka dostawcy, który obsłuży region."
+   ],
+   [
+    "normal",
+    "Dlatego strona potrzebuje podstrony na każdą rodzinę produktów, z formatami, klasą wytrzymałości, współczynnikiem lambda, klasą ogniową i certyfikatami zapisanymi tekstem, a nie zamkniętymi w karcie technicznej PDF. Te same dane biorą ChatGPT i Google AI Overviews, gdy kupujący pyta, kto w jego regionie produkuje wełnę mineralną albo płyty PIR."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-manufacturing-seo.ru",
+  "where": "before",
+  "key": "h0000c2",
+  "blocks": [
+   [
+    "h2",
+    "Продвижение сайта производителя стройматериалов: кирпич, утеплитель и теплоизоляция"
+   ],
+   [
+    "normal",
+    "Производитель кирпича, блоков или утеплителя продаёт архитекторам, строительным компаниям и оптовым базам, и каждый из них ищет по-своему. Архитектор ищет фактуру, цвет или формат. Строитель проверяет наличие и зону доставки. Оптовик ищет поставщика, который закроет регион."
+   ],
+   [
+    "normal",
+    "Поэтому сайту нужна страница на каждую группу продукции, где форматы, марка прочности, теплопроводность, класс горючести и сертификаты записаны текстом, а не спрятаны в PDF-паспорте. Те же данные берут ChatGPT и обзоры от ИИ в Google, когда покупатель спрашивает, кто в его регионе производит минеральную вату или плиты PIR."
+   ]
+  ]
+ },
+ {
+  "op": "rename",
+  "doc": "4238514d-8c66-4766-8b78-71675a466b7a",
+  "key": "h0003la",
+  "frm": "Запросы к автосервису устроены не так, как в других услугах",
+  "to": "Продвижение сайтов автосервиса: как клиенты ищут ремонт машины"
+ },
+ {
+  "op": "rename",
+  "doc": "4238514d-8c66-4766-8b78-71675a466b7a",
+  "key": "h0003lk",
+  "frm": "Карта решает раньше сайта, и это меняет порядок работ",
+  "to": "Продвижение автосервиса в Google Картах: карта решает раньше сайта"
+ },
+ {
+  "op": "rename",
+  "doc": "923390d3-cf00-427c-bef1-2fdf903a7808",
+  "key": "h0003dp",
+  "frm": "Searches for an auto repair shop work differently from other local services",
+  "to": "Auto repair shop SEO: how customers search for a car repair"
+ },
+ {
+  "op": "rename",
+  "doc": "923390d3-cf00-427c-bef1-2fdf903a7808",
+  "key": "h0003dz",
+  "frm": "The map pack decides before your website does",
+  "to": "Auto repair local SEO: the Google map pack decides before your website does"
+ },
+ {
+  "op": "rename",
+  "doc": "55f6003b-f543-4591-8bea-d1a327144c73",
+  "key": "h0003hf",
+  "frm": "Zapytania do warsztatu wyglądają inaczej niż w innych usługach",
+  "to": "Pozycjonowanie warsztatu samochodowego: jak klienci szukają naprawy auta"
+ },
+ {
+  "op": "rename",
+  "doc": "55f6003b-f543-4591-8bea-d1a327144c73",
+  "key": "h0003hp",
+  "frm": "Wizytówka Google decyduje wcześniej niż strona",
+  "to": "Pozycjonowanie warsztatu w Mapach Google: wizytówka decyduje wcześniej niż strona"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-car-dealer-seo.ru",
+  "where": "before",
+  "key": "h0003w6",
+  "blocks": [
+   [
+    "normal",
+    "Если у вас сервис и ремонт, а не продажа машин, это другая работа — [продвижение сайта автосервиса](/ru/seo-prodvizhenie-avtoservisa)."
+   ]
+  ]
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-cleaning-company",
+  "key": "32c029a7f81a",
+  "frm": "Two questions decide it, and most sites answer neither",
+  "to": "Cleaning company website design: price and trust decide, and most sites answer neither"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-cleaning-company",
+  "where": "before",
+  "key": "fc60e747d85a",
+  "blocks": [
+   [
+    "h2",
+    "Carpet cleaning website design: prices by room and rug size, photo quotes and booking"
+   ],
+   [
+    "normal",
+    "Carpet and upholstery cleaners need the same two answers, with their own inputs. The price depends on the number of rooms, the rug size, the fabric and stains such as pet urine. A good carpet cleaning website shows a price per room, accepts a photo of the stain with the request and books a slot straight away. Ranking that business in Google is a separate job, described on the [carpet cleaning SEO](/carpet-cleaning-seo) page."
+   ]
+  ]
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-cleaning-company",
+  "key": "fc60e747d85a",
+  "frm": "Carpet and upholstery cleaners search differently and have their own page: carpet cleaning SEO; exterior cleaning is covered on the pressure washing website design page.",
+  "to": "Exterior cleaning is covered on the [pressure washing website design](/pressure-washing-website-design) page."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-cleaning-company.pl",
+  "key": "5e84f9607f0b",
+  "frm": "Decydują dwa pytania, a większość stron nie odpowiada na żadne",
+  "to": "Strona dla firmy sprzątającej: decydują cena i zaufanie, a większość stron nie odpowiada na żadne"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-cleaning-company.pl",
+  "where": "before",
+  "key": "8a1ac006a40a",
+  "blocks": [
+   [
+    "h2",
+    "Strona internetowa dla firmy prania dywanów: cena za pokój i rozmiar dywanu, zdjęcia i rezerwacja"
+   ],
+   [
+    "normal",
+    "Firmy prania dywanów i tapicerki potrzebują tych samych dwóch odpowiedzi, tylko z innymi danymi. Cena zależy od liczby pokoi, rozmiaru dywanu, rodzaju tkaniny i plam, na przykład po zwierzętach. Dobra strona dla firmy prania dywanów pokazuje cenę za pokój, przyjmuje zdjęcie plamy razem z zapytaniem i od razu rezerwuje termin. Pozycjonowanie takiej firmy w Google to osobna praca, opisana na stronie o [pozycjonowaniu firmy prania dywanów](/pl/pozycjonowanie-strony-firmy-prania-dywanow)."
+   ]
+  ]
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-cleaning-company.pl",
+  "key": "8a1ac006a40a",
+  "frm": "Pralnie dywanów i tapicerki mają osobną stronę: pozycjonowanie strony firmy prania dywanów, a mycie kostki i elewacji — strona internetowa dla firmy mycia ciśnieniowego.",
+  "to": "Mycie kostki i elewacji opisuje [strona internetowa dla firmy mycia ciśnieniowego](/pl/strona-internetowa-dla-firmy-mycia-cisnieniowego)."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-cleaning-company.ru",
+  "key": "c1fe0d53946c",
+  "frm": "Решают два вопроса, и большинство сайтов не отвечает ни на один",
+  "to": "Сайт для клининговой компании: решают цена и доверие, а большинство сайтов не отвечает ни на то, ни на другое"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-cleaning-company.ru",
+  "where": "before",
+  "key": "d928db322610",
+  "blocks": [
+   [
+    "h2",
+    "Сайт для химчистки ковров: цена за комнату и размер ковра, фото и запись"
+   ],
+   [
+    "normal",
+    "Химчистке ковров и мебели нужны те же два ответа, только со своими данными. Цена зависит от числа комнат, размера ковра, ткани и пятен, например от домашних животных. Хороший сайт химчистки ковров показывает цену за комнату, принимает фото пятна вместе с заявкой и сразу записывает на время. Продвижение такой компании в Google — отдельная работа, она описана на странице о [продвижении химчистки ковров](/ru/prodvizhenie-himchistki-kovrov)."
+   ]
+  ]
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-cleaning-company.ru",
+  "key": "d928db322610",
+  "frm": "Химчистке ковров и мебели посвящена отдельная страница — продвижение химчистки ковров, а мойке фасадов и брусчатки — сайт для мойки высоким давлением.",
+  "to": "Мойке фасадов и брусчатки посвящена отдельная страница — [сайт для мойки высоким давлением](/ru/sait-dlya-moyki-vysokim-davleniem)."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-carpet-cleaning-seo",
+  "key": "p0002by",
+  "frm": "That is why a carpet cleaning business needs its own page structure and its own keywords. Maid services and janitorial firms have different needs, described on the cleaning company website page.",
+  "to": "That is why a carpet cleaning business needs its own page structure and its own keywords. Maid services and janitorial firms have different needs. The website side, including [carpet cleaning website design](/cleaning-company-website) with prices per room and online booking, is covered on the cleaning company website page."
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-advocate-seo.ru",
+  "q": "Можно ли вывести сайт адвоката в топ Google?",
+  "a": "Можно, но не по всем запросам сразу. Быстрее всего в топ выходят запросы с вашим именем и узкой специализацией в вашем городе: «адвокат по разводам Алматы» конкурирует меньше, чем просто «адвокат». Общие запросы заняты каталогами и крупными юрфирмами, туда сайт адвоката выходит позже и не всегда. Гарантировать место в топе не может никто, а исполнитель, который это обещает, обычно поднимает запросы, по которым никто не ищет."
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-seo-poland-market.ru",
+  "q": "Будет ли ChatGPT советовать нашу компанию в Польше?",
+  "a": "Гарантировать это не может никто. Шансы выше, когда ассистенту есть что прочитать: польские страницы с услугами и ценами текстом, одинаковые название, адрес и телефон на сайте, в Google Картах и справочниках, отзывы. До и после работы я проверяю, что ChatGPT, Perplexity, Gemini и обзоры от ИИ в Google отвечают по-польски на вопросы о ваших услугах."
+ }
+]

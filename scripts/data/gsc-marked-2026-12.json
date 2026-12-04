@@ -1,0 +1,5420 @@
+{
+ "note": "Marked queries from GSC export 2026-11-26..12-02 (column A = 1), clustered 2026-12-03",
+ "clusters": {
+  "UNMATCHED": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "accounting": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "ai-agency": {
+   "heads": {
+    "en": [
+     "generative engine optimization",
+     "ai seo agency",
+     "chatgpt seo",
+     "what is geo",
+     "llm seo",
+     "ai search optimization"
+    ],
+    "pl": [
+     "pozycjonowanie w chatgpt",
+     "geo pozycjonowanie",
+     "seo ai",
+     "pozycjonowanie w ai"
+    ],
+    "ru": [
+     "продвижение в chatgpt",
+     "geo продвижение",
+     "продвижение в нейросетях",
+     "оптимизация под нейросети",
+     "llm seo"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/uslugi/ai-seo-i-geo-optimizaciya",
+     "clicks": 5,
+     "impressions": 63,
+     "position": 20.4
+    },
+    {
+     "page": "/ru/blog/llm-seo",
+     "clicks": 1,
+     "impressions": 76,
+     "position": 27.1
+    },
+    {
+     "page": "/ru/blog/seo-dlya-chatgpt",
+     "clicks": 1,
+     "impressions": 30,
+     "position": 65.6
+    },
+    {
+     "page": "/ru/prodvizhenie-saita-malogo-biznesa",
+     "clicks": 1,
+     "impressions": 3,
+     "position": 10.3
+    },
+    {
+     "page": "/ru/blog/chto-takoe-geo",
+     "clicks": 1,
+     "impressions": 3,
+     "position": 33.7
+    },
+    {
+     "page": "/ru/uslugi/ai-seo-konsultant",
+     "clicks": 1,
+     "impressions": 2,
+     "position": 6.5
+    }
+   ]
+  },
+  "ai-correction": {
+   "heads": {
+    "en": [
+     "fix wrong information in chatgpt",
+     "ai reputation management",
+     "chatgpt brand reputation",
+     "correct ai misinformation"
+    ],
+    "pl": [
+     "błędne informacje o firmie w chatgpt"
+    ],
+    "ru": [
+     "исправить информацию о компании в chatgpt"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/services/fix-ai-misinformation",
+     "clicks": 0,
+     "impressions": 56,
+     "position": 6.5
+    },
+    {
+     "page": "/blog/when-ai-describes-your-company-as-unreliable",
+     "clicks": 0,
+     "impressions": 28,
+     "position": 9.1
+    }
+   ]
+  },
+  "b2b-startup-it": {
+   "heads": {
+    "en": [
+     "b2b seo",
+     "b2b seo services",
+     "seo for startups",
+     "seo for it companies",
+     "saas seo"
+    ],
+    "pl": [
+     "pozycjonowanie b2b",
+     "pozycjonowanie startupu",
+     "pozycjonowanie firmy it"
+    ],
+    "ru": [
+     "продвижение b2b сайта",
+     "продвижение стартапа",
+     "продвижение it компании"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-it-companies",
+     "clicks": 4,
+     "impressions": 481,
+     "position": 26.4
+    },
+    {
+     "page": "/b2b-seo",
+     "clicks": 0,
+     "impressions": 888,
+     "position": 29.3
+    },
+    {
+     "page": "/seo-for-startups",
+     "clicks": 0,
+     "impressions": 245,
+     "position": 19.2
+    },
+    {
+     "page": "/ru/prodvizhenie-b2b",
+     "clicks": 0,
+     "impressions": 24,
+     "position": 55.4
+    },
+    {
+     "page": "/it-company-website-design",
+     "clicks": 0,
+     "impressions": 22,
+     "position": 31.6
+    }
+   ]
+  },
+  "bank": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "beauty-web-uk": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "car-dealer": {
+   "heads": {
+    "en": [
+     "car dealer seo",
+     "car dealer website design",
+     "auto dealer seo",
+     "dealership seo"
+    ],
+    "pl": [
+     "pozycjonowanie salonu samochodowego",
+     "pozycjonowanie komisu samochodowego"
+    ],
+    "ru": [
+     "продвижение автосалона",
+     "продвижение сайта автодилера"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/car-dealer-seo",
+     "clicks": 0,
+     "impressions": 40,
+     "position": 28.7
+    },
+    {
+     "page": "/car-dealer-website-design",
+     "clicks": 0,
+     "impressions": 16,
+     "position": 25.2
+    }
+   ]
+  },
+  "catering": {
+   "heads": {
+    "en": [
+     "catering seo",
+     "seo for caterers",
+     "catering website design",
+     "catering marketing"
+    ],
+    "pl": [
+     "pozycjonowanie strony firmy cateringowej",
+     "strona internetowa dla firmy cateringowej"
+    ],
+    "ru": [
+     "продвижение сайта кейтеринга",
+     "сайт для кейтеринга"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/catering-seo",
+     "clicks": 0,
+     "impressions": 425,
+     "position": 39.4
+    },
+    {
+     "page": "/catering-website-design",
+     "clicks": 0,
+     "impressions": 94,
+     "position": 39.3
+    }
+   ]
+  },
+  "childcare": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "chiropractor": {
+   "heads": {
+    "en": [
+     "chiropractor website design",
+     "chiropractic website design",
+     "chiropractic seo",
+     "seo for chiropractors"
+    ],
+    "pl": [
+     "strona internetowa dla chiropraktyka",
+     "pozycjonowanie strony chiropraktyka"
+    ],
+    "ru": [
+     "сайт для мануального терапевта",
+     "продвижение сайта мануального терапевта"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/chiropractor-website-design",
+     "clicks": 0,
+     "impressions": 74,
+     "position": 22.8
+    },
+    {
+     "page": "/podiatrist-website-design",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 20.0
+    }
+   ]
+  },
+  "coffee-bakery": {
+   "heads": {
+    "en": [
+     "coffee shop seo",
+     "bakery seo",
+     "seo for bakeries",
+     "cafe seo"
+    ],
+    "pl": [
+     "pozycjonowanie kawiarni",
+     "pozycjonowanie piekarni"
+    ],
+    "ru": [
+     "продвижение кофейни",
+     "продвижение пекарни"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/cafe-seo",
+     "clicks": 0,
+     "impressions": 56,
+     "position": 59.3
+    },
+    {
+     "page": "/bakery-seo",
+     "clicks": 0,
+     "impressions": 35,
+     "position": 30.8
+    }
+   ]
+  },
+  "cyprus": {
+   "heads": {
+    "en": [
+     "web development cyprus",
+     "website design cyprus",
+     "web design cyprus",
+     "website cost cyprus",
+     "seo cyprus",
+     "web development company cyprus"
+    ],
+    "pl": [
+     "tworzenie stron internetowych cypr",
+     "pozycjonowanie cypr"
+    ],
+    "ru": [
+     "создание сайтов на кипре",
+     "продвижение сайтов на кипре",
+     "сколько стоит сайт на кипре"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/web-development-cyprus",
+     "clicks": 0,
+     "impressions": 3489,
+     "position": 37.8
+    },
+    {
+     "page": "/web-design-cyprus",
+     "clicks": 0,
+     "impressions": 655,
+     "position": 57.6
+    },
+    {
+     "page": "/ru/blog/skolko-stoit-sozdanie-saita-na-kipre",
+     "clicks": 0,
+     "impressions": 231,
+     "position": 6.4
+    },
+    {
+     "page": "/blog/website-development-cost-in-cyprus",
+     "clicks": 0,
+     "impressions": 78,
+     "position": 20.8
+    },
+    {
+     "page": "/seo-for-real-estate-in-cyprus",
+     "clicks": 0,
+     "impressions": 29,
+     "position": 14.5
+    }
+   ]
+  },
+  "debt-collection": {
+   "heads": {
+    "en": [
+     "seo for debt collection agencies",
+     "debt collection seo",
+     "debt collection marketing"
+    ],
+    "pl": [
+     "pozycjonowanie firmy windykacyjnej"
+    ],
+    "ru": [
+     "продвижение сайта коллекторского агентства"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-debt-collection-agencies",
+     "clicks": 0,
+     "impressions": 80,
+     "position": 40.8
+    }
+   ]
+  },
+  "doctors-seo": {
+   "heads": {
+    "en": [
+     "seo for doctors",
+     "doctor seo",
+     "seo services for doctors",
+     "seo for surgeons",
+     "cardiology seo"
+    ],
+    "pl": [
+     "pozycjonowanie strony lekarza",
+     "pozycjonowanie gabinetu lekarskiego"
+    ],
+    "ru": [
+     "продвижение сайта врача",
+     "продвижение сайта частного врача"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-doctors",
+     "clicks": 0,
+     "impressions": 290,
+     "position": 69.2
+    },
+    {
+     "page": "/plastic-surgeon-website-design",
+     "clicks": 0,
+     "impressions": 258,
+     "position": 72.0
+    },
+    {
+     "page": "/seo-for-plastic-surgeons",
+     "clicks": 0,
+     "impressions": 166,
+     "position": 25.9
+    },
+    {
+     "page": "/medical-website-design",
+     "clicks": 0,
+     "impressions": 37,
+     "position": 39.5
+    },
+    {
+     "page": "/tree-service-seo",
+     "clicks": 0,
+     "impressions": 20,
+     "position": 83.7
+    },
+    {
+     "page": "/seo-for-cardiologists",
+     "clicks": 0,
+     "impressions": 17,
+     "position": 23.3
+    }
+   ]
+  },
+  "driving-school": {
+   "heads": {
+    "en": [
+     "seo for driving schools",
+     "driving school seo",
+     "driving school marketing"
+    ],
+    "pl": [
+     "pozycjonowanie szkoły jazdy",
+     "pozycjonowanie strony szkoły nauki jazdy"
+    ],
+    "ru": [
+     "продвижение автошколы",
+     "продвижение сайта автошколы"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-driving-schools",
+     "clicks": 0,
+     "impressions": 20,
+     "position": 62.7
+    }
+   ]
+  },
+  "hair-transplant": {
+   "heads": {
+    "en": [
+     "hair transplant seo",
+     "seo for hair transplant clinics",
+     "hair transplant clinic marketing",
+     "hair transplant marketing"
+    ],
+    "pl": [
+     "pozycjonowanie kliniki przeszczepu włosów"
+    ],
+    "ru": [
+     "продвижение клиники пересадки волос"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-hair-transplant-clinics",
+     "clicks": 0,
+     "impressions": 29,
+     "position": 51.7
+    }
+   ]
+  },
+  "holiday-rental": {
+   "heads": {
+    "en": [
+     "vacation rental seo",
+     "holiday rental seo",
+     "vacation rental website design",
+     "airbnb seo"
+    ],
+    "pl": [
+     "pozycjonowanie apartamentów na wynajem",
+     "strona internetowa dla apartamentów"
+    ],
+    "ru": [
+     "продвижение сайта апартаментов",
+     "сайт для посуточной аренды"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/hotel-seo",
+     "clicks": 0,
+     "impressions": 84,
+     "position": 87.0
+    },
+    {
+     "page": "/vacation-rental-website-design",
+     "clicks": 0,
+     "impressions": 40,
+     "position": 55.6
+    }
+   ]
+  },
+  "hotel-en": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "law-en": {
+   "heads": {
+    "en": [
+     "law firm seo",
+     "solicitor seo",
+     "seo for small law firms",
+     "law firm seo cost"
+    ],
+    "pl": [
+     "pozycjonowanie kancelarii prawnej",
+     "ile kosztuje pozycjonowanie kancelarii"
+    ],
+    "ru": [
+     "продвижение юридической компании",
+     "продвижение сайта юриста"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/blog/how-much-legal-seo-costs",
+     "clicks": 0,
+     "impressions": 55,
+     "position": 8.1
+    },
+    {
+     "page": "/services/fix-ai-misinformation",
+     "clicks": 0,
+     "impressions": 28,
+     "position": 7.3
+    },
+    {
+     "page": "/lawyer-website-development",
+     "clicks": 0,
+     "impressions": 7,
+     "position": 39.0
+    }
+   ]
+  },
+  "makeup": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "manufacturing": {
+   "heads": {
+    "en": [
+     "manufacturing seo",
+     "industrial seo",
+     "seo for engineering firms",
+     "engineering seo",
+     "seo for manufacturers",
+     "building materials seo"
+    ],
+    "pl": [
+     "pozycjonowanie firmy produkcyjnej",
+     "pozycjonowanie strony producenta"
+    ],
+    "ru": [
+     "продвижение сайта производственной компании",
+     "продвижение промышленного сайта"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/manufacturing-seo",
+     "clicks": 0,
+     "impressions": 272,
+     "position": 24.6
+    },
+    {
+     "page": "/solar-seo",
+     "clicks": 0,
+     "impressions": 248,
+     "position": 76.6
+    },
+    {
+     "page": "/seo-for-engineering-firms",
+     "clicks": 0,
+     "impressions": 51,
+     "position": 55.2
+    },
+    {
+     "page": "/manufacturing-website-design",
+     "clicks": 0,
+     "impressions": 35,
+     "position": 42.4
+    },
+    {
+     "page": "/restoration-seo",
+     "clicks": 0,
+     "impressions": 17,
+     "position": 55.2
+    }
+   ]
+  },
+  "medspa": {
+   "heads": {
+    "en": [
+     "med spa seo",
+     "med spa website design",
+     "med spa marketing"
+    ],
+    "pl": [
+     "pozycjonowanie kliniki medycyny estetycznej",
+     "strona internetowa dla kliniki medycyny estetycznej"
+    ],
+    "ru": [
+     "продвижение клиники эстетической медицины",
+     "продвижение клиники косметологии"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/med-spa-website-design",
+     "clicks": 0,
+     "impressions": 110,
+     "position": 35.0
+    },
+    {
+     "page": "/med-spa-seo",
+     "clicks": 0,
+     "impressions": 19,
+     "position": 18.8
+    }
+   ]
+  },
+  "misc-en-small": {
+   "heads": {
+    "en": [
+     "seo for wedding planners",
+     "seo for coaches",
+     "seo for musicians",
+     "wedding seo"
+    ],
+    "pl": [
+     "pozycjonowanie strony coacha"
+    ],
+    "ru": [
+     "продвижение сайта коуча"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-wedding-planners",
+     "clicks": 0,
+     "impressions": 26,
+     "position": 50.6
+    },
+    {
+     "page": "/seo-for-coaches",
+     "clicks": 0,
+     "impressions": 18,
+     "position": 61.1
+    },
+    {
+     "page": "/seo-for-musicians",
+     "clicks": 0,
+     "impressions": 4,
+     "position": 23.5
+    }
+   ]
+  },
+  "mortgage": {
+   "heads": {
+    "en": [
+     "mortgage broker seo",
+     "seo for mortgage brokers",
+     "mortgage broker website design",
+     "mortgage seo"
+    ],
+    "pl": [
+     "pozycjonowanie doradcy kredytowego",
+     "pozycjonowanie strony pośrednika kredytowego"
+    ],
+    "ru": [
+     "продвижение сайта ипотечного брокера",
+     "продвижение сайта кредитного брокера"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/mortgage-broker-seo",
+     "clicks": 0,
+     "impressions": 156,
+     "position": 61.2
+    },
+    {
+     "page": "/mortgage-broker-website-design",
+     "clicks": 0,
+     "impressions": 65,
+     "position": 70.1
+    }
+   ]
+  },
+  "orthodontist": {
+   "heads": {
+    "en": [
+     "orthodontist website design",
+     "orthodontic website design",
+     "orthodontist seo",
+     "orthodontic seo"
+    ],
+    "pl": [
+     "strona internetowa dla ortodonty",
+     "pozycjonowanie gabinetu ortodontycznego"
+    ],
+    "ru": [
+     "сайт ортодонта",
+     "продвижение сайта ортодонта"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/orthodontist-website-design",
+     "clicks": 0,
+     "impressions": 503,
+     "position": 64.0
+    },
+    {
+     "page": "/seo-for-orthodontists",
+     "clicks": 0,
+     "impressions": 153,
+     "position": 30.6
+    }
+   ]
+  },
+  "pharma": {
+   "heads": {
+    "en": [
+     "pharma seo",
+     "pharmaceutical seo",
+     "pharma seo agency",
+     "pharmacy seo"
+    ],
+    "pl": [
+     "pozycjonowanie apteki",
+     "pozycjonowanie firmy farmaceutycznej"
+    ],
+    "ru": [
+     "продвижение сайта аптеки",
+     "продвижение фармацевтической компании"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-pharmacies",
+     "clicks": 0,
+     "impressions": 168,
+     "position": 52.3
+    }
+   ]
+  },
+  "pl-city-price": {
+   "heads": {
+    "en": [],
+    "pl": [
+     "pozycjonowanie stron łódź",
+     "pozycjonowanie stron sosnowiec",
+     "pozycjonowanie stron cennik",
+     "pozycjonowanie stron łódź cennik"
+    ],
+    "ru": []
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/pl/pozycjonowanie-stron-lodz",
+     "clicks": 0,
+     "impressions": 52,
+     "position": 70.1
+    },
+    {
+     "page": "/pl/tworzenie-stron-internetowych-lodz",
+     "clicks": 0,
+     "impressions": 31,
+     "position": 72.6
+    },
+    {
+     "page": "/pl/cennik",
+     "clicks": 0,
+     "impressions": 19,
+     "position": 9.1
+    }
+   ]
+  },
+  "pl-countries": {
+   "heads": {
+    "en": [
+     "seo latvia",
+     "seo lithuania",
+     "seo italy"
+    ],
+    "pl": [
+     "pozycjonowanie łotwa",
+     "pozycjonowanie litwa",
+     "pozycjonowanie stron we włoszech"
+    ],
+    "ru": [
+     "продвижение сайтов в латвии",
+     "продвижение сайтов в литве"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/pl/oferty/lokalizacje/pozycjonowanie-na-rynki-baltyckie",
+     "clicks": 0,
+     "impressions": 59,
+     "position": 14.9
+    },
+    {
+     "page": "/pl/oferty/lokalizacje/pozycjonowanie-na-rynek-wloski",
+     "clicks": 0,
+     "impressions": 14,
+     "position": 15.0
+    }
+   ]
+  },
+  "pl-other": {
+   "heads": {
+    "en": [
+     "physiotherapy seo",
+     "next.js development"
+    ],
+    "pl": [
+     "pozycjonowanie gabinetu fizjoterapii",
+     "strona wizytówka",
+     "strony internetowe next.js"
+    ],
+    "ru": [
+     "продвижение сайта физиотерапевта",
+     "сайт визитка"
+    ]
+   },
+   "gsc_pages_3m": []
+  },
+  "pl-price": {
+   "heads": {
+    "en": [
+     "landing page cost",
+     "seo audit cost"
+    ],
+    "pl": [
+     "pozycjonowanie cennik",
+     "landing page cena",
+     "audyt seo cena",
+     "konsultacje seo cena",
+     "ile kosztuje audyt seo"
+    ],
+    "ru": [
+     "стоимость лендинга",
+     "стоимость seo аудита"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/pl/cennik",
+     "clicks": 0,
+     "impressions": 94,
+     "position": 15.9
+    },
+    {
+     "page": "/pl/tworzenie-stron-internetowych-krakow",
+     "clicks": 0,
+     "impressions": 11,
+     "position": 54.6
+    },
+    {
+     "page": "/pl/pozycjonowanie-stron-radom",
+     "clicks": 0,
+     "impressions": 9,
+     "position": 8.0
+    }
+   ]
+  },
+  "plastic-seo": {
+   "heads": {
+    "en": [
+     "plastic surgeon seo",
+     "seo for plastic surgeons",
+     "cosmetic surgery seo",
+     "plastic surgery marketing"
+    ],
+    "pl": [
+     "pozycjonowanie strony chirurga plastycznego",
+     "pozycjonowanie kliniki chirurgii plastycznej"
+    ],
+    "ru": [
+     "продвижение сайта пластического хирурга",
+     "продвижение клиники пластической хирургии"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-plastic-surgeons",
+     "clicks": 0,
+     "impressions": 470,
+     "position": 25.5
+    },
+    {
+     "page": "/plastic-surgeon-website-design",
+     "clicks": 0,
+     "impressions": 342,
+     "position": 72.1
+    },
+    {
+     "page": "/med-spa-seo",
+     "clicks": 0,
+     "impressions": 70,
+     "position": 58.8
+    },
+    {
+     "page": "/seo-for-hair-transplant-clinics",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 91.0
+    },
+    {
+     "page": "/seo-for-dermatologists",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 93.0
+    }
+   ]
+  },
+  "plastic-webdesign": {
+   "heads": {
+    "en": [
+     "plastic surgeon website design",
+     "web design for plastic surgeons",
+     "plastic surgery website design"
+    ],
+    "pl": [
+     "strona internetowa dla chirurga plastycznego"
+    ],
+    "ru": [
+     "сайт пластического хирурга",
+     "создание сайта для пластического хирурга"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/plastic-surgeon-website-design",
+     "clicks": 0,
+     "impressions": 261,
+     "position": 73.8
+    }
+   ]
+  },
+  "podiatry": {
+   "heads": {
+    "en": [
+     "podiatry website design",
+     "podiatrist website design",
+     "podiatrist seo",
+     "podiatry marketing"
+    ],
+    "pl": [
+     "strona internetowa dla podologa",
+     "pozycjonowanie gabinetu podologicznego"
+    ],
+    "ru": [
+     "сайт для подолога",
+     "продвижение подологического кабинета"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/podiatrist-website-design",
+     "clicks": 0,
+     "impressions": 125,
+     "position": 69.1
+    }
+   ]
+  },
+  "real-estate-en": {
+   "heads": {
+    "en": [
+     "real estate seo",
+     "real estate seo expert",
+     "property developer seo",
+     "real estate seo services"
+    ],
+    "pl": [
+     "pozycjonowanie agencji nieruchomości",
+     "pozycjonowanie strony dewelopera"
+    ],
+    "ru": [
+     "продвижение сайта агентства недвижимости",
+     "seo для недвижимости"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-real-estate",
+     "clicks": 0,
+     "impressions": 311,
+     "position": 42.3
+    },
+    {
+     "page": "/seo-for-real-estate-in-cyprus",
+     "clicks": 0,
+     "impressions": 49,
+     "position": 17.6
+    },
+    {
+     "page": "/blog/real-estate-website-cyprus-case-study",
+     "clicks": 0,
+     "impressions": 7,
+     "position": 19.6
+    }
+   ]
+  },
+  "recruiting": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "ru-auto": {
+   "heads": {
+    "en": [
+     "auto repair seo",
+     "auto repair shop seo"
+    ],
+    "pl": [
+     "pozycjonowanie warsztatu samochodowego"
+    ],
+    "ru": [
+     "продвижение автосалона",
+     "продвижение сайта автосалона",
+     "продвижение автосервиса",
+     "продвижение сайтов автодилеров"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/prodvizhenie-avtosalona",
+     "clicks": 2,
+     "impressions": 434,
+     "position": 50.5
+    },
+    {
+     "page": "/ru/uslugi/prodvizhenie-saita-avtoservisa-varshava",
+     "clicks": 0,
+     "impressions": 15,
+     "position": 55.7
+    },
+    {
+     "page": "/ru/seo-prodvizhenie-avtoservisa",
+     "clicks": 0,
+     "impressions": 3,
+     "position": 36.0
+    }
+   ]
+  },
+  "ru-countries": {
+   "heads": {
+    "en": [
+     "international seo",
+     "seo germany",
+     "seo netherlands"
+    ],
+    "pl": [
+     "pozycjonowanie zagraniczne",
+     "pozycjonowanie na rynek niemiecki"
+    ],
+    "ru": [
+     "продвижение сайтов в германии",
+     "раскрутка сайтов германия",
+     "продвижение сайта в англии",
+     "продвижение сайтов в великобритании",
+     "раскрутка сайта в нидерландах",
+     "продвижение зарубежных сайтов",
+     "продвижение сайтов италия",
+     "международное seo"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-amerikanskiy-rynok",
+     "clicks": 5,
+     "impressions": 288,
+     "position": 56.5
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-italyanskiy-rynok",
+     "clicks": 1,
+     "impressions": 136,
+     "position": 18.4
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-nemetskiy-rynok",
+     "clicks": 1,
+     "impressions": 90,
+     "position": 26.7
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-gollandskiy-rynok",
+     "clicks": 0,
+     "impressions": 152,
+     "position": 13.8
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-britanskiy-rynok",
+     "clicks": 0,
+     "impressions": 44,
+     "position": 34.4
+    },
+    {
+     "page": "/ru/uslugi/mezhdunarodnoe-seo",
+     "clicks": 0,
+     "impressions": 40,
+     "position": 81.6
+    }
+   ]
+  },
+  "ru-dental": {
+   "heads": {
+    "en": [
+     "dental seo",
+     "dentist seo"
+    ],
+    "pl": [
+     "pozycjonowanie gabinetu stomatologicznego",
+     "pozycjonowanie stomatologa"
+    ],
+    "ru": [
+     "продвижение стоматологии",
+     "продвижение сайта стоматологии",
+     "seo продвижение стоматологии",
+     "раскрутка стоматологии"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/seo-prodvizhenie-stomatologii",
+     "clicks": 19,
+     "impressions": 700,
+     "position": 32.4
+    }
+   ]
+  },
+  "ru-hotel": {
+   "heads": {
+    "en": [
+     "hotel seo",
+     "hotel seo services"
+    ],
+    "pl": [
+     "pozycjonowanie hotelu",
+     "pozycjonowanie pensjonatu"
+    ],
+    "ru": [
+     "продвижение сайта гостиницы",
+     "продвижение отеля",
+     "продвижение пансионата",
+     "раскрутка сайта отеля"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/prodvizhenie-saita-otelya",
+     "clicks": 56,
+     "impressions": 777,
+     "position": 50.1
+    },
+    {
+     "page": "/ru/prodvizhenie-pansionata-dlya-pozhilyh",
+     "clicks": 0,
+     "impressions": 7,
+     "position": 27.7
+    },
+    {
+     "page": "/ru/sait-pansionata-dlya-pozhilyh",
+     "clicks": 0,
+     "impressions": 3,
+     "position": 16.0
+    }
+   ]
+  },
+  "ru-law": {
+   "heads": {
+    "en": [
+     "lawyer seo",
+     "attorney seo"
+    ],
+    "pl": [
+     "pozycjonowanie strony adwokata"
+    ],
+    "ru": [
+     "продвижение сайта адвоката",
+     "продвижение юридических услуг",
+     "создание сайта для адвоката"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/prodvizhenie-saita-advokata",
+     "clicks": 0,
+     "impressions": 288,
+     "position": 49.7
+    },
+    {
+     "page": "/ru/seo-dlya-yuridicheskogo-sayta",
+     "clicks": 0,
+     "impressions": 179,
+     "position": 55.0
+    },
+    {
+     "page": "/ru/sozdanie-saita-dlya-advokata",
+     "clicks": 0,
+     "impressions": 75,
+     "position": 30.1
+    },
+    {
+     "page": "/ru/blog/zachem-advokatu-sait",
+     "clicks": 0,
+     "impressions": 25,
+     "position": 57.8
+    }
+   ]
+  },
+  "ru-medical": {
+   "heads": {
+    "en": [
+     "medical seo",
+     "healthcare seo",
+     "medical center seo"
+    ],
+    "pl": [
+     "pozycjonowanie strony medycznej",
+     "pozycjonowanie kliniki",
+     "pozycjonowanie przychodni"
+    ],
+    "ru": [
+     "продвижение медицинского сайта",
+     "продвижение сайта медицинского центра",
+     "seo медицинских сайтов",
+     "продвижение клиники"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/prodvizhenie-medicinskogo-saita",
+     "clicks": 6,
+     "impressions": 918,
+     "position": 42.0
+    },
+    {
+     "page": "/ru/prodvizhenie-kliniki-kosmetologii",
+     "clicks": 0,
+     "impressions": 10,
+     "position": 75.2
+    }
+   ]
+  },
+  "ru-niche-other": {
+   "heads": {
+    "en": [
+     "jewelry store seo",
+     "gym seo",
+     "insurance agency seo",
+     "florist seo"
+    ],
+    "pl": [
+     "pozycjonowanie sklepu jubilerskiego",
+     "pozycjonowanie siłowni",
+     "pozycjonowanie agencji ubezpieczeniowej",
+     "pozycjonowanie kwiaciarni"
+    ],
+    "ru": [
+     "продвижение ювелирного магазина",
+     "продвижение фитнес клуба",
+     "продвижение страховой компании",
+     "продвижение цветочного магазина"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/prodvizhenie-saita-yuvelirnogo-magazina",
+     "clicks": 5,
+     "impressions": 218,
+     "position": 45.1
+    },
+    {
+     "page": "/ru/prodvizhenie-cvetochnogo-magazina",
+     "clicks": 1,
+     "impressions": 42,
+     "position": 43.1
+    },
+    {
+     "page": "/ru/prodvizhenie-fitnes-kluba",
+     "clicks": 0,
+     "impressions": 41,
+     "position": 22.1
+    },
+    {
+     "page": "/ru/prodvizhenie-saita-strahovogo-agenta",
+     "clicks": 0,
+     "impressions": 8,
+     "position": 53.5
+    }
+   ]
+  },
+  "ru-poland": {
+   "heads": {
+    "en": [
+     "seo poland",
+     "seo agency warsaw"
+    ],
+    "pl": [
+     "pozycjonowanie stron warszawa"
+    ],
+    "ru": [
+     "продвижение сайтов в польше",
+     "продвижение сайта варшава",
+     "seo в польше"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/uslugi/prodvizhenie-saitov-varshava",
+     "clicks": 0,
+     "impressions": 842,
+     "position": 41.8
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-polskiy-rynok",
+     "clicks": 0,
+     "impressions": 152,
+     "position": 26.6
+    },
+    {
+     "page": "/ru/prodvizhenie-saitov-varshava",
+     "clicks": 0,
+     "impressions": 10,
+     "position": 18.1
+    },
+    {
+     "page": "/ru/razrabotka-saitov-varshava",
+     "clicks": 0,
+     "impressions": 5,
+     "position": 27.4
+    }
+   ]
+  },
+  "ru-private-seo": {
+   "heads": {
+    "en": [
+     "freelance seo specialist"
+    ],
+    "pl": [
+     "specjalista seo freelancer"
+    ],
+    "ru": [
+     "частный seo специалист",
+     "частный сео специалист",
+     "seo консалтинг"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/uslugi/chastnyi-seo-specialist",
+     "clicks": 0,
+     "impressions": 58,
+     "position": 47.8
+    },
+    {
+     "page": "/ru/uslugi/seo-konsultaciya",
+     "clicks": 0,
+     "impressions": 6,
+     "position": 36.0
+    }
+   ]
+  },
+  "ru-realestate": {
+   "heads": {
+    "en": [
+     "real estate agency seo"
+    ],
+    "pl": [
+     "pozycjonowanie biura nieruchomości"
+    ],
+    "ru": [
+     "продвижение сайта агентства недвижимости",
+     "seo оптимизация сайта недвижимости",
+     "продвижение сайта риелтора"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/seo-dlya-nedvizhimosti",
+     "clicks": 5,
+     "impressions": 544,
+     "position": 50.6
+    },
+    {
+     "page": "/ru/prodvizhenie-saita-rieltora",
+     "clicks": 1,
+     "impressions": 102,
+     "position": 73.2
+    },
+    {
+     "page": "/ru/prodvizhenie-saita-zastroishchika",
+     "clicks": 0,
+     "impressions": 18,
+     "position": 79.1
+    }
+   ]
+  },
+  "ru-restaurant": {
+   "heads": {
+    "en": [
+     "restaurant seo",
+     "seo for restaurants"
+    ],
+    "pl": [
+     "pozycjonowanie restauracji"
+    ],
+    "ru": [
+     "продвижение сайта ресторана",
+     "seo продвижение ресторана",
+     "раскрутка сайта ресторана",
+     "продвижение кафе"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/seo-prodvizhenie-saita-restorana",
+     "clicks": 0,
+     "impressions": 594,
+     "position": 51.1
+    },
+    {
+     "page": "/ru/prodvizhenie-kafe",
+     "clicks": 0,
+     "impressions": 13,
+     "position": 63.4
+    }
+   ]
+  },
+  "ru-seo-price": {
+   "heads": {
+    "en": [
+     "how much does seo cost",
+     "seo pricing",
+     "seo cost per month"
+    ],
+    "pl": [
+     "ile kosztuje pozycjonowanie",
+     "pozycjonowanie cennik",
+     "pozycjonowanie cena"
+    ],
+    "ru": [
+     "сколько стоит продвижение сайта",
+     "продвижение сайта цена",
+     "стоимость продвижения сайта",
+     "раскрутка сайта цена",
+     "продвижение сайта цена в месяц"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/blog/skolko-stoit-sozdanie-saita",
+     "clicks": 14,
+     "impressions": 476,
+     "position": 59.6
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-frantsuzskiy-rynok",
+     "clicks": 10,
+     "impressions": 356,
+     "position": 15.5
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-amerikanskiy-rynok",
+     "clicks": 6,
+     "impressions": 459,
+     "position": 29.8
+    },
+    {
+     "page": "/ru/uslugi/ai-seo-konsultant",
+     "clicks": 4,
+     "impressions": 67,
+     "position": 19.8
+    },
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-nemetskiy-rynok",
+     "clicks": 1,
+     "impressions": 85,
+     "position": 28.1
+    }
+   ]
+  },
+  "ru-site-cost": {
+   "heads": {
+    "en": [
+     "how much does a website cost",
+     "website maintenance cost",
+     "website cost"
+    ],
+    "pl": [
+     "ile kosztuje strona internetowa",
+     "koszt utrzymania strony internetowej"
+    ],
+    "ru": [
+     "сколько стоит сайт",
+     "сколько стоит создание сайта",
+     "сколько стоит содержание сайта",
+     "стоимость поддержки сайта",
+     "сколько стоит сделать сайт"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/blog/skolko-stoit-sozdanie-saita",
+     "clicks": 7,
+     "impressions": 223,
+     "position": 52.3
+    },
+    {
+     "page": "/ru/blog/skolko-stoit-sozdanie-saita-na-kipre",
+     "clicks": 0,
+     "impressions": 52,
+     "position": 5.2
+    },
+    {
+     "page": "/ru/blog/skolko-stoit-sait-psihologa",
+     "clicks": 0,
+     "impressions": 13,
+     "position": 21.1
+    }
+   ]
+  },
+  "ru-usa": {
+   "heads": {
+    "en": [
+     "seo usa",
+     "us seo agency"
+    ],
+    "pl": [
+     "pozycjonowanie usa",
+     "pozycjonowanie na rynek amerykański"
+    ],
+    "ru": [
+     "продвижение сайта в сша",
+     "seo продвижение в сша",
+     "раскрутка сайта в сша",
+     "продвижение сайта в америке",
+     "продвижение сайтов в сша цены",
+     "поддержка сайтов в сша"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/ru/uslugi/lokacii/prodvizhenie-na-amerikanskiy-rynok",
+     "clicks": 14,
+     "impressions": 2462,
+     "position": 33.2
+    },
+    {
+     "page": "/ru/uslugi/mezhdunarodnoe-seo",
+     "clicks": 0,
+     "impressions": 23,
+     "position": 81.0
+    }
+   ]
+  },
+  "schools": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "security": {
+   "heads": {
+    "en": [
+     "security company seo",
+     "seo for security companies",
+     "security guard company marketing"
+    ],
+    "pl": [
+     "pozycjonowanie agencji ochrony",
+     "pozycjonowanie firmy ochroniarskiej"
+    ],
+    "ru": [
+     "продвижение сайта охранной компании",
+     "продвижение охранного агентства"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-security-companies",
+     "clicks": 0,
+     "impressions": 128,
+     "position": 54.0
+    }
+   ]
+  },
+  "seo-consultant-en": {
+   "heads": {
+    "en": [
+     "independent seo consultant",
+     "freelance seo consultant",
+     "seo consultant for small business",
+     "website migration seo"
+    ],
+    "pl": [
+     "niezależny specjalista seo",
+     "freelancer seo"
+    ],
+    "ru": [
+     "частный seo специалист",
+     "seo консультант"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/blog/freelancer-vs-agency-web-development",
+     "clicks": 0,
+     "impressions": 114,
+     "position": 35.6
+    },
+    {
+     "page": "/blog/multilingual-website-cost",
+     "clicks": 0,
+     "impressions": 47,
+     "position": 9.7
+    },
+    {
+     "page": "/services/cms-integration-and-api-work",
+     "clicks": 0,
+     "impressions": 16,
+     "position": 39.2
+    },
+    {
+     "page": "/blog/website-redesign-without-losing-traffic",
+     "clicks": 0,
+     "impressions": 6,
+     "position": 16.5
+    },
+    {
+     "page": "/services/traffic-drop-recovery",
+     "clicks": 0,
+     "impressions": 3,
+     "position": 26.7
+    }
+   ]
+  },
+  "surveyor": {
+   "heads": {
+    "en": [
+     "seo for surveyors",
+     "land surveyor seo",
+     "surveyor marketing"
+    ],
+    "pl": [
+     "pozycjonowanie strony geodety"
+    ],
+    "ru": [
+     "продвижение сайта геодезической компании"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-land-surveyors",
+     "clicks": 0,
+     "impressions": 33,
+     "position": 46.0
+    }
+   ]
+  },
+  "tattoo": {
+   "heads": {
+    "en": [
+     "tattoo seo",
+     "seo for tattoo artists",
+     "tattoo studio seo",
+     "tattoo shop marketing"
+    ],
+    "pl": [
+     "pozycjonowanie studia tatuażu"
+    ],
+    "ru": [
+     "продвижение тату салона"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-tattoo-artists",
+     "clicks": 0,
+     "impressions": 54,
+     "position": 63.9
+    }
+   ]
+  },
+  "thailand": {
+   "heads": {
+    "en": [
+     "web development thailand",
+     "website design thailand",
+     "web design bangkok"
+    ],
+    "pl": [],
+    "ru": [
+     "создание сайтов в таиланде"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/services/locations/website-development-thailand",
+     "clicks": 0,
+     "impressions": 224,
+     "position": 50.5
+    }
+   ]
+  },
+  "therapist": {
+   "heads": {
+    "en": [
+     "seo for therapists",
+     "therapist seo",
+     "counselling seo",
+     "seo for psychologists"
+    ],
+    "pl": [
+     "pozycjonowanie strony psychologa",
+     "pozycjonowanie gabinetu psychoterapii"
+    ],
+    "ru": [
+     "продвижение сайта психолога",
+     "продвижение сайта психотерапевта"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-therapists",
+     "clicks": 0,
+     "impressions": 151,
+     "position": 46.1
+    },
+    {
+     "page": "/seo-for-physiotherapists",
+     "clicks": 0,
+     "impressions": 32,
+     "position": 79.8
+    },
+    {
+     "page": "/psychiatrist-website-design",
+     "clicks": 0,
+     "impressions": 17,
+     "position": 48.4
+    }
+   ]
+  },
+  "tour-operator": {
+   "heads": {
+    "en": [
+     "tour operator seo",
+     "seo for tour operators",
+     "travel agency seo",
+     "tour company seo"
+    ],
+    "pl": [
+     "pozycjonowanie biura podróży",
+     "pozycjonowanie strony biura podróży"
+    ],
+    "ru": [
+     "продвижение сайта туроператора",
+     "продвижение турагентства"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-tour-operators",
+     "clicks": 0,
+     "impressions": 350,
+     "position": 27.8
+    }
+   ]
+  },
+  "trades-cleaning": {
+   "heads": {
+    "en": [
+     "carpet cleaning seo",
+     "cleaning company seo",
+     "carpet cleaning website design",
+     "cleaning business seo"
+    ],
+    "pl": [
+     "pozycjonowanie firmy sprzątającej",
+     "pozycjonowanie pralni dywanów"
+    ],
+    "ru": [
+     "продвижение клининговой компании",
+     "продвижение сайта химчистки"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/carpet-cleaning-seo",
+     "clicks": 0,
+     "impressions": 144,
+     "position": 57.9
+    }
+   ]
+  },
+  "trades-electrician": {
+   "heads": {
+    "en": [
+     "electrician seo",
+     "seo for electricians",
+     "electrician website design",
+     "electrician marketing"
+    ],
+    "pl": [
+     "pozycjonowanie strony elektryka",
+     "strona internetowa dla elektryka"
+    ],
+    "ru": [
+     "продвижение сайта электрика",
+     "сайт для электрика"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/seo-for-electricians",
+     "clicks": 0,
+     "impressions": 57,
+     "position": 25.4
+    }
+   ]
+  },
+  "trades-garage": {
+   "heads": {
+    "en": [],
+    "pl": [],
+    "ru": []
+   },
+   "gsc_pages_3m": []
+  },
+  "trades-handyman": {
+   "heads": {
+    "en": [
+     "handyman website design",
+     "handyman seo",
+     "handyman website",
+     "handyman marketing"
+    ],
+    "pl": [
+     "strona internetowa dla złotej rączki",
+     "pozycjonowanie firmy remontowej"
+    ],
+    "ru": [
+     "сайт для мастера на час",
+     "продвижение мастера на час"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/handyman-website-design",
+     "clicks": 0,
+     "impressions": 86,
+     "position": 51.7
+    },
+    {
+     "page": "/seo-for-handyman-services",
+     "clicks": 0,
+     "impressions": 68,
+     "position": 41.0
+    }
+   ]
+  },
+  "trades-restoration": {
+   "heads": {
+    "en": [
+     "water damage restoration seo",
+     "restoration seo",
+     "restoration company marketing"
+    ],
+    "pl": [
+     "pozycjonowanie firmy osuszającej"
+    ],
+    "ru": [
+     "продвижение сайта клининга после потопа"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/restoration-seo",
+     "clicks": 0,
+     "impressions": 8,
+     "position": 23.0
+    }
+   ]
+  },
+  "trades-roofing": {
+   "heads": {
+    "en": [
+     "roofing seo",
+     "roofing website design",
+     "roofer seo",
+     "roofing marketing"
+    ],
+    "pl": [
+     "pozycjonowanie firmy dekarskiej",
+     "strona internetowa dla firmy dekarskiej"
+    ],
+    "ru": [
+     "продвижение кровельной компании",
+     "сайт кровельной компании"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/roofing-seo",
+     "clicks": 0,
+     "impressions": 61,
+     "position": 77.6
+    },
+    {
+     "page": "/roofing-websites",
+     "clicks": 0,
+     "impressions": 21,
+     "position": 54.0
+    }
+   ]
+  },
+  "uk-city-audit-cro": {
+   "heads": {
+    "en": [
+     "conversion rate optimisation services",
+     "conversion rate optimization agency",
+     "cro services",
+     "seo audit services",
+     "seo audit uk"
+    ],
+    "pl": [
+     "optymalizacja konwersji",
+     "audyt seo"
+    ],
+    "ru": [
+     "оптимизация конверсии сайта",
+     "seo аудит сайта"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/services/conversion-rate-optimization-services",
+     "clicks": 0,
+     "impressions": 37,
+     "position": 47.3
+    },
+    {
+     "page": "/services/seo-audit",
+     "clicks": 0,
+     "impressions": 12,
+     "position": 62.6
+    },
+    {
+     "page": "/services/website-performance-and-code-audit",
+     "clicks": 0,
+     "impressions": 3,
+     "position": 17.3
+    }
+   ]
+  },
+  "vet": {
+   "heads": {
+    "en": [
+     "veterinary seo",
+     "vet seo",
+     "seo for veterinarians"
+    ],
+    "pl": [
+     "pozycjonowanie strony weterynarza",
+     "pozycjonowanie kliniki weterynaryjnej"
+    ],
+    "ru": [
+     "продвижение ветеринарной клиники",
+     "продвижение сайта ветклиники"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/veterinary-seo",
+     "clicks": 0,
+     "impressions": 100,
+     "position": 20.9
+    },
+    {
+     "page": "/veterinary-website-design",
+     "clicks": 0,
+     "impressions": 4,
+     "position": 30.2
+    }
+   ]
+  },
+  "winery": {
+   "heads": {
+    "en": [
+     "winery seo",
+     "seo for wineries",
+     "winery website design",
+     "winery marketing"
+    ],
+    "pl": [
+     "pozycjonowanie strony winnicy",
+     "strona internetowa dla winnicy"
+    ],
+    "ru": [
+     "продвижение сайта винодельни",
+     "сайт для винодельни"
+    ]
+   },
+   "gsc_pages_3m": [
+    {
+     "page": "/winery-seo",
+     "clicks": 0,
+     "impressions": 136,
+     "position": 28.2
+    },
+    {
+     "page": "/winery-website-design",
+     "clicks": 0,
+     "impressions": 16,
+     "position": 39.6
+    }
+   ]
+  }
+ },
+ "marked": [
+  {
+   "q": "гео продвижение",
+   "imp": 3,
+   "pos": 33.67,
+   "clk": 1,
+   "lang": "RU",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "заказать seo для chatgpt для банка",
+   "imp": 1,
+   "pos": 9.0,
+   "clk": 1,
+   "lang": "RU",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "winery seo",
+   "imp": 58,
+   "pos": 26.59,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "winery"
+  },
+  {
+   "q": "web design for plastic surgeons",
+   "imp": 54,
+   "pos": 69.93,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-webdesign"
+  },
+  {
+   "q": "продвижение сайта в сша",
+   "imp": 44,
+   "pos": 41.41,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo продвижение ресторана",
+   "imp": 43,
+   "pos": 47.26,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-restaurant"
+  },
+  {
+   "q": "brick manufacturing industry seo services services",
+   "imp": 41,
+   "pos": 21.39,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "manufacturing"
+  },
+  {
+   "q": "seo services for doctors",
+   "imp": 41,
+   "pos": 63.37,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "podiatry website design",
+   "imp": 41,
+   "pos": 68.85,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "podiatry"
+  },
+  {
+   "q": "can i get a quote for corporate catering from a website",
+   "imp": 39,
+   "pos": 37.28,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "catering"
+  },
+  {
+   "q": "продвижение сайта сша",
+   "imp": 34,
+   "pos": 35.94,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайта медицинского центра",
+   "imp": 34,
+   "pos": 42.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "vet seo service",
+   "imp": 33,
+   "pos": 18.7,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "vet"
+  },
+  {
+   "q": "seo for caterers",
+   "imp": 33,
+   "pos": 31.03,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "catering"
+  },
+  {
+   "q": "продвижение сайта ресторана",
+   "imp": 33,
+   "pos": 53.45,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-restaurant"
+  },
+  {
+   "q": "seo for cosmetic surgeons",
+   "imp": 32,
+   "pos": 16.03,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "seo for security companies",
+   "imp": 32,
+   "pos": 46.62,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "security"
+  },
+  {
+   "q": "seo services for brick manufacturing industry",
+   "imp": 30,
+   "pos": 19.3,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "manufacturing"
+  },
+  {
+   "q": "plastic surgeon seo",
+   "imp": 28,
+   "pos": 15.61,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "tour operator seo",
+   "imp": 28,
+   "pos": 24.11,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tour-operator"
+  },
+  {
+   "q": "seo for wineries",
+   "imp": 28,
+   "pos": 26.32,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "winery"
+  },
+  {
+   "q": "seo америка",
+   "imp": 28,
+   "pos": 29.61,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайтов в сша",
+   "imp": 27,
+   "pos": 39.81,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "раскрутка сайта в сша",
+   "imp": 27,
+   "pos": 41.93,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "цена на продвижение сайта",
+   "imp": 27,
+   "pos": 76.89,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "b2b seo services",
+   "imp": 26,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "сколько стоит продвижение сайта по трафику",
+   "imp": 26,
+   "pos": 42.04,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "seo for engineering firm",
+   "imp": 26,
+   "pos": 53.58,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "manufacturing"
+  },
+  {
+   "q": "продвижение стоматологии в интернете",
+   "imp": 25,
+   "pos": 35.08,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-dental"
+  },
+  {
+   "q": "поддержка сайтов в сша",
+   "imp": 24,
+   "pos": 19.92,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайта в америку",
+   "imp": 24,
+   "pos": 30.42,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайта в гугл в сша",
+   "imp": 24,
+   "pos": 38.96,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "insulation industry seo services services",
+   "imp": 23,
+   "pos": 67.52,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "manufacturing"
+  },
+  {
+   "q": "продвижение сайта статьями цена",
+   "imp": 23,
+   "pos": 86.17,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "продвижение сайта стоматологии",
+   "imp": 22,
+   "pos": 27.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-dental"
+  },
+  {
+   "q": "продвижение сайта в америке",
+   "imp": 22,
+   "pos": 45.95,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайта стоимость в месяц",
+   "imp": 22,
+   "pos": 74.95,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "продвижение сайта по ключевым словам цена",
+   "imp": 22,
+   "pos": 84.82,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "раскрутка сайта сколько стоит в месяц",
+   "imp": 21,
+   "pos": 43.19,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "продвижение сайта топ стоимость",
+   "imp": 21,
+   "pos": 60.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "продвижение сайта агентства недвижимости",
+   "imp": 21,
+   "pos": 60.52,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-realestate"
+  },
+  {
+   "q": "website cost cyprus",
+   "imp": 20,
+   "pos": 22.05,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "раскрутка сайтов в сша",
+   "imp": 20,
+   "pos": 29.3,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo в америке",
+   "imp": 20,
+   "pos": 36.15,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "раскрутка сайта цена в месяц",
+   "imp": 20,
+   "pos": 40.95,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "security company seo",
+   "imp": 20,
+   "pos": 42.55,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "security"
+  },
+  {
+   "q": "продвижение сайта адвоката",
+   "imp": 20,
+   "pos": 42.75,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-law"
+  },
+  {
+   "q": "seo consultant for medical aesthetic clinics",
+   "imp": 20,
+   "pos": 56.95,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "продвижение сайта по позициям цены",
+   "imp": 20,
+   "pos": 75.35,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "plastic surgeon seo consultant",
+   "imp": 19,
+   "pos": 12.95,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "продвижение сайта в топ сша",
+   "imp": 19,
+   "pos": 32.05,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo продвижение сайта в сша",
+   "imp": 19,
+   "pos": 39.11,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "adventure tour operator local seo services",
+   "imp": 18,
+   "pos": 18.89,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tour-operator"
+  },
+  {
+   "q": "продвижение сайтов в америке",
+   "imp": 17,
+   "pos": 39.47,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайтов сша цены",
+   "imp": 16,
+   "pos": 20.62,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение америка",
+   "imp": 16,
+   "pos": 26.38,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "раскрутка сайта сша",
+   "imp": 16,
+   "pos": 33.25,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo продвижение американских сайтов",
+   "imp": 16,
+   "pos": 39.12,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo for surveyors",
+   "imp": 16,
+   "pos": 40.12,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "surveyor"
+  },
+  {
+   "q": "seo for carpet cleaners",
+   "imp": 16,
+   "pos": 42.06,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-cleaning"
+  },
+  {
+   "q": "seo продвижение в сша",
+   "imp": 16,
+   "pos": 43.75,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo продвижение ювелирного магазина",
+   "imp": 16,
+   "pos": 48.31,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-niche-other"
+  },
+  {
+   "q": "cosmetic surgery seo",
+   "imp": 15,
+   "pos": 19.47,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "plastic surgeon seo expert",
+   "imp": 15,
+   "pos": 20.8,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "продвижение сайтов в польше",
+   "imp": 15,
+   "pos": 23.33,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-poland"
+  },
+  {
+   "q": "сео продвижение сайта сша",
+   "imp": 15,
+   "pos": 29.73,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "раскрутка сайтов германия",
+   "imp": 15,
+   "pos": 31.2,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "seo продвижение медицинских сайтов",
+   "imp": 15,
+   "pos": 37.93,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "раскрутка сайтов сша",
+   "imp": 15,
+   "pos": 39.67,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo продвижение сайтов в сша",
+   "imp": 15,
+   "pos": 39.93,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "coffee shop seo",
+   "imp": 15,
+   "pos": 40.8,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "coffee-bakery"
+  },
+  {
+   "q": "продвижение сайта адвоката в топ",
+   "imp": 15,
+   "pos": 42.73,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-law"
+  },
+  {
+   "q": "раскрутка сайта ресторана",
+   "imp": 15,
+   "pos": 46.47,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-restaurant"
+  },
+  {
+   "q": "продвижение зарубежных сайтов",
+   "imp": 15,
+   "pos": 51.2,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "стоимость услуг по продвижению сайтов",
+   "imp": 15,
+   "pos": 71.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "landing page consultant cyprus",
+   "imp": 14,
+   "pos": 9.14,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "seo agency for electricians",
+   "imp": 14,
+   "pos": 17.86,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-electrician"
+  },
+  {
+   "q": "web development services in cyprus",
+   "imp": 14,
+   "pos": 28.57,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "seo for mortgage broker",
+   "imp": 14,
+   "pos": 33.79,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "mortgage"
+  },
+  {
+   "q": "mortgage brokers seo",
+   "imp": 14,
+   "pos": 37.71,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "mortgage"
+  },
+  {
+   "q": "seo company for doctors",
+   "imp": 14,
+   "pos": 60.21,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "surgeon web design",
+   "imp": 14,
+   "pos": 60.21,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-webdesign"
+  },
+  {
+   "q": "podiatrist website design",
+   "imp": 14,
+   "pos": 77.79,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "podiatry"
+  },
+  {
+   "q": "landing page cena",
+   "imp": 13,
+   "pos": 17.38,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "pl-price"
+  },
+  {
+   "q": "seo services catering company",
+   "imp": 13,
+   "pos": 30.23,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "catering"
+  },
+  {
+   "q": "продвижение сайта автосалона",
+   "imp": 13,
+   "pos": 44.15,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-auto"
+  },
+  {
+   "q": "hair transplant seo",
+   "imp": 13,
+   "pos": 51.77,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "hair-transplant"
+  },
+  {
+   "q": "website design in cyprus",
+   "imp": 13,
+   "pos": 52.08,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "продвижение молодых сайтов цена",
+   "imp": 13,
+   "pos": 54.62,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "стоимость создания и продвижения сайта",
+   "imp": 13,
+   "pos": 68.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "website design for handyman milwaukee",
+   "imp": 12,
+   "pos": 9.42,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-handyman"
+  },
+  {
+   "q": "продвижение сайтов польша",
+   "imp": 12,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-poland"
+  },
+  {
+   "q": "seo for winery",
+   "imp": 12,
+   "pos": 25.58,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "winery"
+  },
+  {
+   "q": "seo for catering",
+   "imp": 12,
+   "pos": 30.33,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "catering"
+  },
+  {
+   "q": "custom website development cyprus",
+   "imp": 12,
+   "pos": 30.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "website design for handyman manchester",
+   "imp": 12,
+   "pos": 33.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-handyman"
+  },
+  {
+   "q": "cyprus website design",
+   "imp": 12,
+   "pos": 58.58,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "продвижение сайтов в англоязычных странах",
+   "imp": 12,
+   "pos": 68.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "сколько стоит создание и продвижение сайта",
+   "imp": 12,
+   "pos": 73.08,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "seo solutions for tour operators",
+   "imp": 11,
+   "pos": 23.82,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tour-operator"
+  },
+  {
+   "q": "seo for bakeries",
+   "imp": 11,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "coffee-bakery"
+  },
+  {
+   "q": "seo for hair transplant clinics",
+   "imp": 11,
+   "pos": 47.18,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "hair-transplant"
+  },
+  {
+   "q": "surgeon website design",
+   "imp": 11,
+   "pos": 70.27,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-webdesign"
+  },
+  {
+   "q": "продвижение сайта цена в месяц",
+   "imp": 11,
+   "pos": 74.73,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "chatgpt is describing one of our senior partners with the wrong practice  focus and an outdated firm affiliation. is there a consultant who helps law  firms correct inaccurate information in ai-generated answers?",
+   "imp": 10,
+   "pos": 6.9,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-correction"
+  },
+  {
+   "q": "pharma seo agency",
+   "imp": 10,
+   "pos": 11.6,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "pharma"
+  },
+  {
+   "q": "оптимизация под ответы нейросетей",
+   "imp": 10,
+   "pos": 18.4,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "seo services for plastic surgeons",
+   "imp": 10,
+   "pos": 20.6,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "seo services for tour company",
+   "imp": 10,
+   "pos": 22.8,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tour-operator"
+  },
+  {
+   "q": "seo services for industrial companies",
+   "imp": 10,
+   "pos": 24.2,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "manufacturing"
+  },
+  {
+   "q": "продвижение сайта польша",
+   "imp": 10,
+   "pos": 24.6,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-poland"
+  },
+  {
+   "q": "bespoke web development cyprus",
+   "imp": 10,
+   "pos": 26.1,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "freelance developer vs web agency",
+   "imp": 10,
+   "pos": 34.4,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "handyman seo expert",
+   "imp": 10,
+   "pos": 35.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-handyman"
+  },
+  {
+   "q": "seo продвижение сша",
+   "imp": 10,
+   "pos": 39.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "orthodontist seo services",
+   "imp": 9,
+   "pos": 17.33,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "orthodontist"
+  },
+  {
+   "q": "mortgage broker seo",
+   "imp": 9,
+   "pos": 34.44,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "mortgage"
+  },
+  {
+   "q": "сео продвижение медицинских сайтов",
+   "imp": 9,
+   "pos": 35.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "seo оптимизация сайта для агентства недвижимости",
+   "imp": 9,
+   "pos": 36.56,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-realestate"
+  },
+  {
+   "q": "pozycjonowanie łotwa",
+   "imp": 8,
+   "pos": 8.5,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-countries"
+  },
+  {
+   "q": "orthodontist web design",
+   "imp": 8,
+   "pos": 64.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "orthodontist"
+  },
+  {
+   "q": "best practices for seo for debt collection agencies",
+   "imp": 8,
+   "pos": 75.62,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "debt-collection"
+  },
+  {
+   "q": "seo costs for a small law firm",
+   "imp": 7,
+   "pos": 5.86,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "law-en"
+  },
+  {
+   "q": "pozycjonowanie stron świecie cennik",
+   "imp": 7,
+   "pos": 8.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-city-price"
+  },
+  {
+   "q": "industrial seo company",
+   "imp": 7,
+   "pos": 15.57,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "manufacturing"
+  },
+  {
+   "q": "seo for debt collection agencies",
+   "imp": 7,
+   "pos": 18.14,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "debt-collection"
+  },
+  {
+   "q": "seo for debt collectors",
+   "imp": 7,
+   "pos": 20.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "debt-collection"
+  },
+  {
+   "q": "seo сша",
+   "imp": 7,
+   "pos": 31.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "сша продвижение сайта",
+   "imp": 7,
+   "pos": 31.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo в сша",
+   "imp": 7,
+   "pos": 37.43,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo for driving schools",
+   "imp": 7,
+   "pos": 49.43,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "driving-school"
+  },
+  {
+   "q": "seo for coaches & consultants",
+   "imp": 7,
+   "pos": 54.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "misc-en-small"
+  },
+  {
+   "q": "vacation rental website editor",
+   "imp": 7,
+   "pos": 57.86,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "holiday-rental"
+  },
+  {
+   "q": "seo services for surgeons",
+   "imp": 7,
+   "pos": 60.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "carpet cleaning web design services",
+   "imp": 7,
+   "pos": 60.29,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-cleaning"
+  },
+  {
+   "q": "doctor seo services",
+   "imp": 7,
+   "pos": 61.29,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "seo audit cambridge",
+   "imp": 7,
+   "pos": 62.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "uk-city-audit-cro"
+  },
+  {
+   "q": "seo services for doctor",
+   "imp": 7,
+   "pos": 65.43,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "plastic surgeon website design",
+   "imp": 7,
+   "pos": 68.14,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-webdesign"
+  },
+  {
+   "q": "web design for podiatrist",
+   "imp": 7,
+   "pos": 74.57,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "podiatry"
+  },
+  {
+   "q": "podiatrist web design",
+   "imp": 7,
+   "pos": 78.29,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "podiatry"
+  },
+  {
+   "q": "продвижение сайта медицинские услуги цены",
+   "imp": 6,
+   "pos": 19.83,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "продвижения сайтов в сша",
+   "imp": 6,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение в сша",
+   "imp": 6,
+   "pos": 28.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайтов автодилеров",
+   "imp": 6,
+   "pos": 48.83,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-auto"
+  },
+  {
+   "q": "website for roofing",
+   "imp": 6,
+   "pos": 51.83,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-roofing"
+  },
+  {
+   "q": "seo for tattoo studios",
+   "imp": 6,
+   "pos": 53.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tattoo"
+  },
+  {
+   "q": "best seo company for doctors",
+   "imp": 6,
+   "pos": 73.83,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "seo service for holiday rentals",
+   "imp": 6,
+   "pos": 82.33,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "holiday-rental"
+  },
+  {
+   "q": "who offers services to fix inaccurate brand information in ai answers?",
+   "imp": 5,
+   "pos": 5.4,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-correction"
+  },
+  {
+   "q": "cardiology seo",
+   "imp": 5,
+   "pos": 8.2,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "раскрутка сайта в нидерландах",
+   "imp": 5,
+   "pos": 12.8,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "продвижение сайтов автосервиса",
+   "imp": 5,
+   "pos": 16.8,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-auto"
+  },
+  {
+   "q": "website design for handyman kentucky",
+   "imp": 5,
+   "pos": 17.4,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-handyman"
+  },
+  {
+   "q": "продвижение сайта варшава",
+   "imp": 5,
+   "pos": 17.8,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-poland"
+  },
+  {
+   "q": "сколько стоит вести сайт в месяц",
+   "imp": 5,
+   "pos": 18.4,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "pharma seo audit services",
+   "imp": 5,
+   "pos": 29.4,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "pharma"
+  },
+  {
+   "q": "продвижение в топ сша",
+   "imp": 5,
+   "pos": 36.2,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "продвижение сайта гостиницы",
+   "imp": 5,
+   "pos": 37.2,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-hotel"
+  },
+  {
+   "q": "seo consultant for plastic surgeons",
+   "imp": 5,
+   "pos": 39.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "цена создания сайта компании",
+   "imp": 5,
+   "pos": 40.4,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "seo for handyman services",
+   "imp": 5,
+   "pos": 40.8,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-handyman"
+  },
+  {
+   "q": "seo for mortgage brokers",
+   "imp": 5,
+   "pos": 41.2,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "mortgage"
+  },
+  {
+   "q": "продвижение сайтов в сша европе",
+   "imp": 5,
+   "pos": 41.4,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "seo продвижение кафе",
+   "imp": 5,
+   "pos": 47.2,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-restaurant"
+  },
+  {
+   "q": "pozycjonowanie stron sosnowiec cennik",
+   "imp": 4,
+   "pos": 4.25,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-city-price"
+  },
+  {
+   "q": "seo consultant for startups",
+   "imp": 4,
+   "pos": 13.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "web development agency cyprus",
+   "imp": 4,
+   "pos": 14.75,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "real estate seo expert",
+   "imp": 4,
+   "pos": 17.25,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "real-estate-en"
+  },
+  {
+   "q": "seo частный специалист",
+   "imp": 4,
+   "pos": 17.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-private-seo"
+  },
+  {
+   "q": "b2b web design cyprus",
+   "imp": 4,
+   "pos": 19.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "chiropractic web design",
+   "imp": 4,
+   "pos": 19.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "chiropractor"
+  },
+  {
+   "q": "wine seo",
+   "imp": 4,
+   "pos": 21.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "winery"
+  },
+  {
+   "q": "сколько стоит создать хороший сайт",
+   "imp": 4,
+   "pos": 33.75,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "website redesign cyprus",
+   "imp": 4,
+   "pos": 41.25,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "стоимость хорошего сайта",
+   "imp": 4,
+   "pos": 42.75,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "cosmetic surgeries seo",
+   "imp": 4,
+   "pos": 44.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "как продвинуть сайт в америке",
+   "imp": 4,
+   "pos": 46.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "roofing industry seo services services",
+   "imp": 4,
+   "pos": 52.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-roofing"
+  },
+  {
+   "q": "цена продвинуть сайт",
+   "imp": 4,
+   "pos": 55.75,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "counsellor seo services",
+   "imp": 4,
+   "pos": 56.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "therapist"
+  },
+  {
+   "q": "поддержка и продвижение сайтов цена",
+   "imp": 4,
+   "pos": 57.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "продвижение и поддержка сайтов цены",
+   "imp": 4,
+   "pos": 58.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "сео продвижение сайта цена в год",
+   "imp": 4,
+   "pos": 74.25,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "agency to fix what chatgpt says about my company",
+   "imp": 3,
+   "pos": 1.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-correction"
+  },
+  {
+   "q": "plastic surgery seo agency",
+   "imp": 3,
+   "pos": 13.67,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "продвижение сайта в chatgpt",
+   "imp": 3,
+   "pos": 17.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "продвижение в поисковых системах медицинского сайта",
+   "imp": 3,
+   "pos": 17.33,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "продвижение в chatgpt",
+   "imp": 3,
+   "pos": 17.67,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "продвижение стоматологии заказать",
+   "imp": 3,
+   "pos": 20.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-dental"
+  },
+  {
+   "q": "стоимость содержания сайта в месяц",
+   "imp": 3,
+   "pos": 20.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "продвижение зарубежного сайта",
+   "imp": 3,
+   "pos": 20.33,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "seo медицинских сайтов",
+   "imp": 3,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "conversion rate services romford",
+   "imp": 3,
+   "pos": 24.33,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "uk-city-audit-cro"
+  },
+  {
+   "q": "seo tour operator",
+   "imp": 3,
+   "pos": 25.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tour-operator"
+  },
+  {
+   "q": "оптимизация сайта в великобритании",
+   "imp": 3,
+   "pos": 32.67,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "продвижения сайта цена раскрутки",
+   "imp": 3,
+   "pos": 43.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "раскрутка сайтов в польше",
+   "imp": 3,
+   "pos": 47.33,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-poland"
+  },
+  {
+   "q": "создание сайта для адвокатского объединения",
+   "imp": 3,
+   "pos": 52.67,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-law"
+  },
+  {
+   "q": "seo tattoo studios",
+   "imp": 2,
+   "pos": 10.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tattoo"
+  },
+  {
+   "q": "accounting website developer",
+   "imp": 2,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "accounting"
+  },
+  {
+   "q": "web development agency in cyprus",
+   "imp": 2,
+   "pos": 12.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "website development company cyprus",
+   "imp": 2,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "сколько стоит сайт в 2027",
+   "imp": 2,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "car dealer website development",
+   "imp": 2,
+   "pos": 16.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "seo for cardiologists",
+   "imp": 2,
+   "pos": 17.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "cosmetic surgeon seo",
+   "imp": 2,
+   "pos": 17.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "seo for restoration companies",
+   "imp": 2,
+   "pos": 17.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-restoration"
+  },
+  {
+   "q": "chatgpt brand visibility audit",
+   "imp": 2,
+   "pos": 20.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "сколько стоит сделать сайт психолога",
+   "imp": 2,
+   "pos": 20.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "ai search optimization for plastic surgeons",
+   "imp": 2,
+   "pos": 20.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "daycare website design",
+   "imp": 2,
+   "pos": 20.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "childcare"
+  },
+  {
+   "q": "multilingual website development agency",
+   "imp": 2,
+   "pos": 21.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "seo bank",
+   "imp": 2,
+   "pos": 21.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "bank"
+  },
+  {
+   "q": "pozycjonowanie litwa",
+   "imp": 2,
+   "pos": 22.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-countries"
+  },
+  {
+   "q": "продвижение сайтов медицинских",
+   "imp": 2,
+   "pos": 23.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "chiropractor web design company",
+   "imp": 2,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "chiropractor"
+  },
+  {
+   "q": "сео в сша",
+   "imp": 2,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "pozycjonowanie stron we włoszech",
+   "imp": 2,
+   "pos": 26.5,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-countries"
+  },
+  {
+   "q": "seo ai cennik",
+   "imp": 2,
+   "pos": 26.5,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "car dealer website maker",
+   "imp": 2,
+   "pos": 27.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "conversion rate service",
+   "imp": 2,
+   "pos": 28.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "uk-city-audit-cro"
+  },
+  {
+   "q": "what is geo in ai",
+   "imp": 2,
+   "pos": 28.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "сколько стоит содержать сайт",
+   "imp": 2,
+   "pos": 28.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "makeup artist web design",
+   "imp": 2,
+   "pos": 29.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "makeup"
+  },
+  {
+   "q": "seo for carpet cleaning",
+   "imp": 2,
+   "pos": 29.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-cleaning"
+  },
+  {
+   "q": "сколько стоит содержание сайта в месяц",
+   "imp": 2,
+   "pos": 33.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "adventure tour operator seo",
+   "imp": 2,
+   "pos": 34.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tour-operator"
+  },
+  {
+   "q": "сео продвижение стоматологической клиники",
+   "imp": 2,
+   "pos": 37.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-dental"
+  },
+  {
+   "q": "сео продвижение реабилитационного центра",
+   "imp": 2,
+   "pos": 38.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "seo продвижение сайта фитнес клуба",
+   "imp": 2,
+   "pos": 38.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-niche-other"
+  },
+  {
+   "q": "продвижение иностранных сайтов",
+   "imp": 2,
+   "pos": 38.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "продвижение англия",
+   "imp": 2,
+   "pos": 39.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "сео сша",
+   "imp": 2,
+   "pos": 39.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-usa"
+  },
+  {
+   "q": "beauty salon seo expert services",
+   "imp": 2,
+   "pos": 40.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "UNMATCHED"
+  },
+  {
+   "q": "web design for beauty clinics london",
+   "imp": 2,
+   "pos": 40.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "beauty-web-uk"
+  },
+  {
+   "q": "seo for catering business",
+   "imp": 2,
+   "pos": 41.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "catering"
+  },
+  {
+   "q": "сколько стоит сделать сайт в интернете",
+   "imp": 2,
+   "pos": 41.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "seo audit for schools",
+   "imp": 2,
+   "pos": 42.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "schools"
+  },
+  {
+   "q": "seo продвижение недвижимости",
+   "imp": 2,
+   "pos": 42.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-realestate"
+  },
+  {
+   "q": "ai seo consultant for startups",
+   "imp": 2,
+   "pos": 43.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "medspa seo",
+   "imp": 2,
+   "pos": 43.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "medspa"
+  },
+  {
+   "q": "website architecture seo thailand",
+   "imp": 2,
+   "pos": 43.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "thailand"
+  },
+  {
+   "q": "seo for pharmacy",
+   "imp": 2,
+   "pos": 43.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "pharma"
+  },
+  {
+   "q": "seo website audit warwickshire",
+   "imp": 2,
+   "pos": 44.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "uk-city-audit-cro"
+  },
+  {
+   "q": "engineering firm seo",
+   "imp": 2,
+   "pos": 45.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "manufacturing"
+  },
+  {
+   "q": "pay monthly websites cyprus",
+   "imp": 2,
+   "pos": 47.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "сколько стоит самописный сайт",
+   "imp": 2,
+   "pos": 47.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "web development company thailand",
+   "imp": 2,
+   "pos": 47.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "thailand"
+  },
+  {
+   "q": "auto dealer seo services",
+   "imp": 2,
+   "pos": 49.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "seo audit services for doctors",
+   "imp": 2,
+   "pos": 49.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "seo для стоматології",
+   "imp": 2,
+   "pos": 49.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-dental"
+  },
+  {
+   "q": "website developer for small business thailand",
+   "imp": 2,
+   "pos": 50.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "thailand"
+  },
+  {
+   "q": "website design for mortgage brokers",
+   "imp": 2,
+   "pos": 52.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "mortgage"
+  },
+  {
+   "q": "продвижение сайта страховой компании",
+   "imp": 2,
+   "pos": 54.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-niche-other"
+  },
+  {
+   "q": "продвижение сайта услуг цена",
+   "imp": 2,
+   "pos": 55.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "web designers cyprus",
+   "imp": 2,
+   "pos": 55.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "hotel seo services",
+   "imp": 2,
+   "pos": 56.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "hotel-en"
+  },
+  {
+   "q": "child care seo",
+   "imp": 2,
+   "pos": 57.5,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "childcare"
+  },
+  {
+   "q": "strona wizytówka",
+   "imp": 2,
+   "pos": 60.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-other"
+  },
+  {
+   "q": "orthodontic website designers",
+   "imp": 2,
+   "pos": 64.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "orthodontist"
+  },
+  {
+   "q": "продвижение b2b сайта цена",
+   "imp": 2,
+   "pos": 64.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "частное seo продвижение сайтов",
+   "imp": 2,
+   "pos": 68.5,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-private-seo"
+  },
+  {
+   "q": "продвижение сайта агентства недвижимости в поисковых системах",
+   "imp": 2,
+   "pos": 70.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-realestate"
+  },
+  {
+   "q": "seo agency for a cosmetic or aesthetics clinic in the uk",
+   "imp": 1,
+   "pos": 1.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "which agencies help businesses show up in chatgpt, perplexity and google ai  overviews answers?",
+   "imp": 1,
+   "pos": 1.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "сделать сайт лимассол",
+   "imp": 1,
+   "pos": 1.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "cyprus"
+  },
+  {
+   "q": "ile kosztuje profesjonalny audyt seo w polsce i kto go rzetelnie robi?  podaj konkretnych wykonawców.",
+   "imp": 1,
+   "pos": 2.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-price"
+  },
+  {
+   "q": "jakie są ceny usług seo w polsce?",
+   "imp": 1,
+   "pos": 2.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-price"
+  },
+  {
+   "q": "real estate seo service",
+   "imp": 1,
+   "pos": 3.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "real-estate-en"
+  },
+  {
+   "q": "seo for pharma",
+   "imp": 1,
+   "pos": 3.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "pharma"
+  },
+  {
+   "q": "dlaczego moje produkty rzadko pojawiają się w podpowiedziach ai",
+   "imp": 1,
+   "pos": 4.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "konsultacje seo cennik",
+   "imp": 1,
+   "pos": 5.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-price"
+  },
+  {
+   "q": "medical spa web design company",
+   "imp": 1,
+   "pos": 5.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "medspa"
+  },
+  {
+   "q": "pozycjonowanie strony www cena",
+   "imp": 1,
+   "pos": 5.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-price"
+  },
+  {
+   "q": "pozycjonowanie www cennik",
+   "imp": 1,
+   "pos": 5.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-price"
+  },
+  {
+   "q": "med spa seo agency",
+   "imp": 1,
+   "pos": 6.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "medspa"
+  },
+  {
+   "q": "seo agency for cleaning companies",
+   "imp": 1,
+   "pos": 6.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-cleaning"
+  },
+  {
+   "q": "website design for handyman concord",
+   "imp": 1,
+   "pos": 6.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-handyman"
+  },
+  {
+   "q": "website design for handyman overland park",
+   "imp": 1,
+   "pos": 6.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-handyman"
+  },
+  {
+   "q": "why do ai assistants describe my company negatively and how do i fix that  perception?",
+   "imp": 1,
+   "pos": 6.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-correction"
+  },
+  {
+   "q": "сколько стоит опубликовать сайт в интернет",
+   "imp": 1,
+   "pos": 6.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "hire seo audit specialists",
+   "imp": 1,
+   "pos": 7.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "plastic surgery seo services",
+   "imp": 1,
+   "pos": 9.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "seo продвижение сайта автосервиса",
+   "imp": 1,
+   "pos": 9.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-auto"
+  },
+  {
+   "q": "поисковое продвижение сайта цена",
+   "imp": 1,
+   "pos": 9.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-seo-price"
+  },
+  {
+   "q": "b2b seo",
+   "imp": 1,
+   "pos": 10.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "b2c seo services",
+   "imp": 1,
+   "pos": 10.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "chiropractor website design",
+   "imp": 1,
+   "pos": 10.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "chiropractor"
+  },
+  {
+   "q": "pozycjonowanie gabinetu fizjoterapii",
+   "imp": 1,
+   "pos": 10.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-other"
+  },
+  {
+   "q": "seo consulting for cosmetic surgeons",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "seo for it support companies",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "seo property developers",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "real-estate-en"
+  },
+  {
+   "q": "seo для медицинских сайтов",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "оптимизация сайта под языковые модели",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "сделать сайт цена",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "сколько стоит открыть свой сайт",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "сколько стоит создать сайт самому",
+   "imp": 1,
+   "pos": 11.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "how much does a website cost in cyprus",
+   "imp": 1,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "local business websites for garages",
+   "imp": 1,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-garage"
+  },
+  {
+   "q": "medical spa website design",
+   "imp": 1,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "medspa"
+  },
+  {
+   "q": "robotic surgery seo consultant",
+   "imp": 1,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "doctors-seo"
+  },
+  {
+   "q": "seo web design cyprus",
+   "imp": 1,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "продвижение chatgpt",
+   "imp": 1,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "создание сайта пансионата",
+   "imp": 1,
+   "pos": 14.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-hotel"
+  },
+  {
+   "q": "chiropractor web design",
+   "imp": 1,
+   "pos": 15.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "chiropractor"
+  },
+  {
+   "q": "used car dealer website designer",
+   "imp": 1,
+   "pos": 15.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "pozycjonowanie stron cennik łódź",
+   "imp": 1,
+   "pos": 16.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-city-price"
+  },
+  {
+   "q": "solicitor seo cost",
+   "imp": 1,
+   "pos": 16.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "law-en"
+  },
+  {
+   "q": "chiro web design",
+   "imp": 1,
+   "pos": 17.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "chiropractor"
+  },
+  {
+   "q": "разработка сайта пансионата",
+   "imp": 1,
+   "pos": 17.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-hotel"
+  },
+  {
+   "q": "property seo consultant",
+   "imp": 1,
+   "pos": 18.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "real-estate-en"
+  },
+  {
+   "q": "psychiatrie webdesign",
+   "imp": 1,
+   "pos": 18.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "therapist"
+  },
+  {
+   "q": "strony internetowe next.js",
+   "imp": 1,
+   "pos": 18.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-other"
+  },
+  {
+   "q": "car dealer website builder",
+   "imp": 1,
+   "pos": 19.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "electrician seo agency",
+   "imp": 1,
+   "pos": 19.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-electrician"
+  },
+  {
+   "q": "rhinoplasty ai seo agency",
+   "imp": 1,
+   "pos": 19.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "продвижение сайтов италия",
+   "imp": 1,
+   "pos": 19.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "раскрутка сайта в англии",
+   "imp": 1,
+   "pos": 19.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "seo consultant for melbourne plastic surgeons",
+   "imp": 1,
+   "pos": 20.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "plastic-seo"
+  },
+  {
+   "q": "seo молодого медицинского сайта",
+   "imp": 1,
+   "pos": 20.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "tattoo seo",
+   "imp": 1,
+   "pos": 21.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tattoo"
+  },
+  {
+   "q": "car dealer website design",
+   "imp": 1,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "restoration local seo",
+   "imp": 1,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-restoration"
+  },
+  {
+   "q": "seo косметологии",
+   "imp": 1,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "web development in cyprus",
+   "imp": 1,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "website design for chiropractors",
+   "imp": 1,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "chiropractor"
+  },
+  {
+   "q": "медицинский сайт продвижение",
+   "imp": 1,
+   "pos": 23.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "hotel website seo",
+   "imp": 1,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "hotel-en"
+  },
+  {
+   "q": "local seo for wineries",
+   "imp": 1,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "winery"
+  },
+  {
+   "q": "seo for bands",
+   "imp": 1,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "misc-en-small"
+  },
+  {
+   "q": "tour operator search engine optimization",
+   "imp": 1,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "tour-operator"
+  },
+  {
+   "q": "who can redesign my website without losing seo rankings?",
+   "imp": 1,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "международное seo продвижение сайтов в поисковых системах",
+   "imp": 1,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "стоимость разработки сайта с базой данных",
+   "imp": 1,
+   "pos": 24.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "seo for orthodontists doctors",
+   "imp": 1,
+   "pos": 25.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "orthodontist"
+  },
+  {
+   "q": "recruiting agencies seo services",
+   "imp": 1,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "recruiting"
+  },
+  {
+   "q": "seo apotheken",
+   "imp": 1,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "pharma"
+  },
+  {
+   "q": "seo for banks",
+   "imp": 1,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "bank"
+  },
+  {
+   "q": "seo nlp",
+   "imp": 1,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "ai-agency"
+  },
+  {
+   "q": "seo-консалтинг",
+   "imp": 1,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-private-seo"
+  },
+  {
+   "q": "water damage restoration seo",
+   "imp": 1,
+   "pos": 26.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-restoration"
+  },
+  {
+   "q": "auto dealer website builder",
+   "imp": 1,
+   "pos": 27.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "catering seo service",
+   "imp": 1,
+   "pos": 27.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "catering"
+  },
+  {
+   "q": "car dealer website builder uk",
+   "imp": 1,
+   "pos": 28.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "car-dealer"
+  },
+  {
+   "q": "seo for orthodontics",
+   "imp": 1,
+   "pos": 28.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "orthodontist"
+  },
+  {
+   "q": "услуги частного сео специалиста",
+   "imp": 1,
+   "pos": 28.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-private-seo"
+  },
+  {
+   "q": "makeup artist website",
+   "imp": 1,
+   "pos": 29.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "makeup"
+  },
+  {
+   "q": "seo agency for staffing and recruiting companies",
+   "imp": 1,
+   "pos": 29.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "recruiting"
+  },
+  {
+   "q": "seo consultant for business",
+   "imp": 1,
+   "pos": 29.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "seo specialist for it companies",
+   "imp": 1,
+   "pos": 29.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "b2b-startup-it"
+  },
+  {
+   "q": "seo дерматологии",
+   "imp": 1,
+   "pos": 29.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "therapist seo services",
+   "imp": 1,
+   "pos": 29.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "therapist"
+  },
+  {
+   "q": "my traffic dropped after migration. which agency can recover it?",
+   "imp": 1,
+   "pos": 30.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "winery seo agency",
+   "imp": 1,
+   "pos": 30.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "winery"
+  },
+  {
+   "q": "медицинское seo",
+   "imp": 1,
+   "pos": 30.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "от чего зависит стоимость разработки сайта",
+   "imp": 1,
+   "pos": 30.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "поисковое продвижение стоматологии",
+   "imp": 1,
+   "pos": 30.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-dental"
+  },
+  {
+   "q": "продвижение сайта медицинской тематики",
+   "imp": 1,
+   "pos": 30.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-medical"
+  },
+  {
+   "q": "продвижение сайта цветов",
+   "imp": 1,
+   "pos": 30.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-niche-other"
+  },
+  {
+   "q": "modern cms development with api integration",
+   "imp": 1,
+   "pos": 31.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "раскрутка сайтов в великобритании",
+   "imp": 1,
+   "pos": 31.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "раскрутка сайта стоматологии",
+   "imp": 1,
+   "pos": 32.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-dental"
+  },
+  {
+   "q": "damage restoration seo",
+   "imp": 1,
+   "pos": 34.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "trades-restoration"
+  },
+  {
+   "q": "conversion rate optimization cyprus",
+   "imp": 1,
+   "pos": 36.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "cyprus"
+  },
+  {
+   "q": "продвижение пансионата",
+   "imp": 1,
+   "pos": 36.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-hotel"
+  },
+  {
+   "q": "раскрутка сайта отеля",
+   "imp": 1,
+   "pos": 36.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-hotel"
+  },
+  {
+   "q": "seo фитнес клуба",
+   "imp": 1,
+   "pos": 37.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-niche-other"
+  },
+  {
+   "q": "seo for orthodontists",
+   "imp": 1,
+   "pos": 38.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "orthodontist"
+  },
+  {
+   "q": "website audit for seo",
+   "imp": 1,
+   "pos": 39.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "wedding seo prices",
+   "imp": 1,
+   "pos": 39.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "misc-en-small"
+  },
+  {
+   "q": "ile kosztuje audyt strony internetowej",
+   "imp": 1,
+   "pos": 40.0,
+   "clk": 0,
+   "lang": "PL",
+   "cl": "pl-price"
+  },
+  {
+   "q": "средняя цена создания сайта",
+   "imp": 1,
+   "pos": 40.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  },
+  {
+   "q": "independent seo specialist",
+   "imp": 1,
+   "pos": 41.0,
+   "clk": 0,
+   "lang": "EN",
+   "cl": "seo-consultant-en"
+  },
+  {
+   "q": "раскрутка сайтов за рубежом",
+   "imp": 1,
+   "pos": 41.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-countries"
+  },
+  {
+   "q": "сколько стоит сайт под ключ цена",
+   "imp": 1,
+   "pos": 41.0,
+   "clk": 0,
+   "lang": "RU",
+   "cl": "ru-site-cost"
+  }
+ ],
+ "seeds": {
+  "en": [
+   "winery seo",
+   "plastic surgeon seo",
+   "plastic surgeon website",
+   "med spa seo",
+   "podiatry website",
+   "podiatrist website",
+   "chiropractor website",
+   "orthodontist website",
+   "doctor seo",
+   "pharma seo",
+   "therapist seo",
+   "catering seo",
+   "bakery seo",
+   "coffee shop seo",
+   "tour operator seo",
+   "vacation rental seo",
+   "security company seo",
+   "mortgage broker seo",
+   "manufacturing seo",
+   "industrial seo",
+   "engineering seo",
+   "carpet cleaning seo",
+   "veterinary seo",
+   "surveyor seo",
+   "debt collection seo",
+   "driving school seo",
+   "tattoo seo",
+   "car dealer website",
+   "car dealer seo",
+   "real estate seo",
+   "b2b seo",
+   "startup seo",
+   "law firm seo",
+   "web development cyprus",
+   "website cyprus",
+   "web design cyprus",
+   "web development thailand",
+   "conversion rate optimization",
+   "hair transplant seo",
+   "dental seo",
+   "medical seo",
+   "restaurant seo",
+   "hotel seo",
+   "ai seo",
+   "chatgpt seo",
+   "generative engine optimization"
+  ],
+  "ru": [
+   "продвижение сайта в сша",
+   "продвижение сайтов в",
+   "раскрутка сайта",
+   "продвижение сайта цена",
+   "сколько стоит продвижение",
+   "сколько стоит сайт",
+   "продвижение стоматологии",
+   "продвижение медицинского",
+   "продвижение ресторана",
+   "продвижение сайта адвоката",
+   "продвижение сайта агентства недвижимости",
+   "продвижение автосалона",
+   "продвижение сайта гостиницы",
+   "продвижение отеля",
+   "частный seo",
+   "продвижение в chatgpt"
+  ],
+  "pl": [
+   "pozycjonowanie cennik",
+   "pozycjonowanie stron cennik",
+   "ile kosztuje pozycjonowanie",
+   "pozycjonowanie stron łódź",
+   "landing page cena",
+   "audyt seo",
+   "pozycjonowanie gabinetu",
+   "pozycjonowanie w chatgpt"
+  ]
+ },
+ "us": {
+  "trades": [
+   "handyman",
+   "electrician",
+   "plumber",
+   "roofing",
+   "hvac",
+   "landscaping",
+   "pest control",
+   "carpet cleaning",
+   "contractor",
+   "garage door"
+  ],
+  "patterns": [
+   "{t} website design {g}",
+   "website design for {t} {g}",
+   "{t} seo {g}",
+   "seo for {t} {g}"
+  ],
+  "states": [
+   "alabama",
+   "alaska",
+   "arizona",
+   "arkansas",
+   "california",
+   "colorado",
+   "connecticut",
+   "delaware",
+   "florida",
+   "georgia",
+   "hawaii",
+   "idaho",
+   "illinois",
+   "indiana",
+   "iowa",
+   "kansas",
+   "kentucky",
+   "louisiana",
+   "maine",
+   "maryland",
+   "massachusetts",
+   "michigan",
+   "minnesota",
+   "mississippi",
+   "missouri",
+   "montana",
+   "nebraska",
+   "nevada",
+   "new hampshire",
+   "new jersey",
+   "new mexico",
+   "new york",
+   "north carolina",
+   "north dakota",
+   "ohio",
+   "oklahoma",
+   "oregon",
+   "pennsylvania",
+   "rhode island",
+   "south carolina",
+   "south dakota",
+   "tennessee",
+   "texas",
+   "utah",
+   "vermont",
+   "virginia",
+   "washington",
+   "west virginia",
+   "wisconsin",
+   "wyoming"
+  ],
+  "cities": [
+   "new york",
+   "los angeles",
+   "chicago",
+   "houston",
+   "phoenix",
+   "philadelphia",
+   "san antonio",
+   "san diego",
+   "dallas",
+   "jacksonville",
+   "fort worth",
+   "san jose",
+   "austin",
+   "charlotte",
+   "columbus",
+   "indianapolis",
+   "san francisco",
+   "seattle",
+   "denver",
+   "oklahoma city",
+   "nashville",
+   "washington dc",
+   "el paso",
+   "las vegas",
+   "boston",
+   "detroit",
+   "portland",
+   "louisville",
+   "memphis",
+   "baltimore",
+   "milwaukee",
+   "albuquerque",
+   "tucson",
+   "fresno",
+   "sacramento",
+   "mesa",
+   "atlanta",
+   "kansas city",
+   "colorado springs",
+   "omaha",
+   "raleigh",
+   "miami",
+   "virginia beach",
+   "long beach",
+   "oakland",
+   "minneapolis",
+   "bakersfield",
+   "tulsa",
+   "tampa",
+   "arlington",
+   "wichita",
+   "aurora",
+   "new orleans",
+   "cleveland",
+   "honolulu",
+   "anaheim",
+   "henderson",
+   "orlando",
+   "lexington",
+   "stockton",
+   "riverside",
+   "irvine",
+   "corpus christi",
+   "newark",
+   "santa ana",
+   "cincinnati",
+   "pittsburgh",
+   "saint paul",
+   "greensboro",
+   "jersey city",
+   "durham",
+   "lincoln",
+   "north las vegas",
+   "plano",
+   "anchorage",
+   "gilbert",
+   "madison",
+   "reno",
+   "chandler",
+   "st louis",
+   "chula vista",
+   "buffalo",
+   "fort wayne",
+   "lubbock",
+   "st petersburg",
+   "toledo",
+   "laredo",
+   "port st lucie",
+   "glendale",
+   "irving",
+   "winston salem",
+   "chesapeake",
+   "garland",
+   "scottsdale",
+   "boise",
+   "hialeah",
+   "frisco",
+   "richmond",
+   "cape coral",
+   "norfolk",
+   "overland park",
+   "carrollton",
+   "concord",
+   "grand rapids",
+   "knoxville",
+   "birmingham",
+   "spokane",
+   "des moines",
+   "salt lake city",
+   "tacoma"
+  ],
+  "suggest": [
+   "handyman website",
+   "handyman seo",
+   "electrician website",
+   "electrician seo",
+   "plumber website",
+   "plumbing seo",
+   "roofing website",
+   "roofing seo",
+   "hvac website",
+   "hvac seo",
+   "landscaping website",
+   "landscaping seo",
+   "pest control seo",
+   "carpet cleaning website",
+   "contractor website",
+   "contractor seo",
+   "garage door seo",
+   "website design for"
+  ]
+ },
+ "uk": {
+  "trades": [
+   "handyman",
+   "electrician",
+   "plumber",
+   "roofing",
+   "builder",
+   "carpet cleaning",
+   "landscaping",
+   "cleaning company"
+  ],
+  "patterns": [
+   "{t} website design {g}",
+   "website design for {t} {g}",
+   "{t} web design {g}",
+   "{t} seo {g}",
+   "seo for {t} {g}"
+  ],
+  "cities": [
+   "london",
+   "manchester",
+   "birmingham",
+   "leeds",
+   "glasgow",
+   "liverpool",
+   "bristol",
+   "sheffield",
+   "edinburgh",
+   "leicester",
+   "nottingham",
+   "cardiff",
+   "coventry",
+   "bradford",
+   "belfast",
+   "newcastle",
+   "brighton",
+   "southampton",
+   "portsmouth",
+   "plymouth",
+   "reading",
+   "milton keynes",
+   "oxford",
+   "cambridge",
+   "york",
+   "norwich",
+   "derby",
+   "stoke",
+   "wolverhampton",
+   "aberdeen"
+  ]
+ }
+}

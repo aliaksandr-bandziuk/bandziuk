@@ -80,13 +80,13 @@ export const autoRepairSeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Zapytania do warsztatu wyglądają inaczej niż w innych usługach"),
+        h2("Pozycjonowanie warsztatu samochodowego: jak klienci szukają naprawy auta"),
         p("Zajmuję się pozycjonowaniem stron warsztatów samochodowych i serwisów sam: audyt, poprawki w kodzie i treściach oraz miesięczny raport o zapytaniach."),
         p("Klient warsztatu prawie nigdy nie wybiera spokojnie. Auto albo już stoi, albo zaczęło wydawać dźwięk, z którym strach jechać dalej. Dlatego zapytanie jest pilne i bardzo konkretne: nie „naprawa samochodu”, tylko marka plus podzespół plus objaw — „wymiana sprzęgła Octavia”, „stuka zawieszenie Focus”, „błąd P0171 co to znaczy”."),
         p("Wynikają z tego dwie rzeczy, które zmieniają całą pracę. Po pierwsze, nikt nie będzie czytał Waszej strony: otworzy dwie, trzy karty i zadzwoni tam, gdzie szybciej znalazł odpowiedź. Po drugie, jedna podstrona „usługi” nie odpowiada na żadne z tych zapytań, więc się w nich nie pojawia."),
         p("Jest też druga grupa, zupełnie niepodobna do pierwszej: przeglądy, przygotowanie auta do sprzedaży, diagnostyka przed zakupem. Ci szukają wcześniej, porównują i czytają. Jeden tekst napisany „uniwersalnie” zwykle traci obie grupy."),
 
-        h2("Wizytówka Google decyduje wcześniej niż strona"),
+        h2("Pozycjonowanie warsztatu w Mapach Google: wizytówka decyduje wcześniej niż strona"),
         p("Przy pilnych zapytaniach większość osób nie dochodzi do zwykłych wyników: decyzja zapada w bloku map, na podstawie odległości, oceny i tego, czy jest otwarte. Strona w tym momencie nie jest witryną, tylko potwierdzeniem — wchodzi się na nią sprawdzić, czy robicie dokładnie to, i ile to mniej więcej kosztuje."),
         p("Dlatego pozycjonowanie lokalne zaczyna się tu od wizytówki, a nie od tekstów: właściwa kategoria główna, usługi z opisami, prawdziwe zdjęcia hali i podnośników, godziny i telefon, pod którym ktoś odbiera. I mówię wprost, czego nie da się zoptymalizować: odległości. Jeśli warsztat stoi za miastem, a konkurencja za rogiem, zapytanie „warsztat w pobliżu” wygra konkurencja i żadna praca tego nie zmieni. Za to zapytania o konkretną naprawę i o markę zależą od odległości znacznie mniej — i tam jest co wygrywać."),
         p(

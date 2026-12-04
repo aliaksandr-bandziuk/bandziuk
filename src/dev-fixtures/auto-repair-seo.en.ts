@@ -74,13 +74,13 @@ export const autoRepairSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Searches for an auto repair shop work differently from other local services"),
+        h2("Auto repair shop SEO: how customers search for a car repair"),
         p("I do SEO for auto repair shops and garages myself: audit, the fixes in the code and the text, and a monthly report on enquiries."),
         p("A driver almost never chooses calmly. The car is already off the road, or it started making a noise nobody wants to drive on. So the search is urgent and very specific: not «car repair» but make plus part plus symptom — «clutch replacement Golf», «suspension noise Focus», «P0171 code what to do»."),
         p("Two things follow. The driver will not read your site; they will open two or three tabs and call whoever answered fastest. And a single «our services» page answers none of those searches, so it does not appear for them."),
         p("There is a second audience that behaves nothing like the first: scheduled maintenance, pre-purchase inspections, getting a car ready to sell. They search ahead, compare and read. One page written to serve both usually loses both."),
 
-        h2("The map pack decides before your website does"),
+        h2("Auto repair local SEO: the Google map pack decides before your website does"),
         p("On urgent searches most people never reach the regular results: the decision happens in the map pack, on distance, rating and whether you are open now. At that moment the site is not a showroom, it is confirmation — people open it to check that you do the specific repair and roughly what it costs."),
         p("So local SEO here starts with the Google Business Profile, not the copy: the right primary category, services with descriptions, real photos of the bays and the lifts, hours, and a phone somebody answers. And I will say plainly what cannot be fixed: distance is not optimisable. If you are out of town and a competitor is round the corner, «auto repair near me» goes to the competitor whatever anyone does. Repair-specific and make-specific searches depend on distance far less — and that is where there is something to win."),
 

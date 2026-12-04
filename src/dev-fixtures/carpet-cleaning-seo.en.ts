@@ -101,11 +101,7 @@ export const carpetCleaningSeoEn = {
 
         h2("Carpet cleaning SEO is a different search from house cleaning SEO"),
         p("Someone who types “carpet cleaning near me” or “couch cleaning” wants a van with a wand and a specific stain gone, not a weekly maid. Google treats these as separate markets: the results for carpet cleaning SEO and for cleaning company SEO share almost no pages. The competitors are different too — Chem-Dry, Stanley Steemer and Zerorez franchises, local truck-mount operators and lead platforms — and so are the words customers use: hot water extraction, low-moisture, drying time, pet urine, rug pickup."),
-        p(
-          "That is why a carpet cleaning business needs its own page structure and its own keywords. Maid services and janitorial firms have different needs, described on the ",
-          link("cleaning company website", "/cleaning-company-website"),
-          " page.",
-        ),
+        p("That is why a carpet cleaning business needs its own page structure and its own keywords. Maid services and janitorial firms have different needs. The website side, including ", link("carpet cleaning website design", "/cleaning-company-website"), " with prices per room and online booking, is covered on the cleaning company website page."),
 
         h2("Carpet cleaning SEO keywords: how homeowners search for each job"),
         p("Before anything is written I pull search data for your services and towns. In carpet cleaning, searches split by what is dirty and why:"),

@@ -153,9 +153,10 @@ export const manufacturingSeoEn = {
         li("general industry — ISO 9001, material certificates, certificates of conformance"),
         p("Certifications are written as text with the standard, the scope and the certifying body, with the certificate file linked. A row of logos in the footer cannot be read by search engines or quoted by AI assistants."),
 
-        h2("SEO for brick and building materials manufacturers: product, format and certification pages"),
+        h2("SEO for brick, insulation and building materials manufacturers: product, format and certification pages"),
         p("Brick, block and building materials makers sell to architects, contractors and merchants, and each of them searches differently. An architect looks for a finish, a colour or a format. A contractor looks for availability and the delivery area. A merchant looks for a supplier who can cover a region."),
         p("So the site needs one page per product family, with formats, finishes, strength classes and certifications written as text, not locked in a PDF datasheet. Add pages for the regions you deliver to. ChatGPT and Google AI Overviews use the same facts when a buyer asks which manufacturers supply a given brick in their area."),
+        p("Insulation makers face the same problem with numbers. Buyers search by material and use: mineral wool, PIR boards, EPS for facades, acoustic insulation for partitions. They compare thermal conductivity, fire class and thickness. When those values sit only in a PDF, Google and AI assistants cannot read them, and the page loses to a merchant who copied them into plain text."),
         h2("Local SEO for manufacturers: regional and “contract manufacturing near me” searches"),
         p("Many buyers prefer a supplier they can drive to for an audit, a first-article review or an urgent rework, and shorter shipping matters when supply chains are under strain. That shows up in searches like “CNC machine shop near me”, “sheet metal fabrication Midwest” or “contract manufacturer Texas”. What helps:"),
         li("a Google Business Profile for each plant, with the right category and a link to the matching capability page"),

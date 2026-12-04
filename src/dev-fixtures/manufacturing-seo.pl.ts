@@ -146,6 +146,10 @@ export const manufacturingSeoPl = {
         h2("Certyfikaty ISO w pozycjonowaniu podwykonawcy"),
         p("Dla wielu zakupowców certyfikat to warunek wejścia, więc wpisują go w wyszukiwarkę: „spawanie ISO 3834”, „obróbka CNC ISO 9001”, „dostawca IATF 16949”, „produkcja wyrobów medycznych ISO 13485”. Strona, która ma certyfikaty tylko w pliku PDF w stopce, na te frazy nie wychodzi. Nazwa i zakres certyfikatu zapisane tekstem na podstronach procesów i branż, których dotyczy, to jedna z najprostszych poprawek w pozycjonowaniu producenta."),
 
+        h2("Pozycjonowanie producenta materiałów budowlanych: cegła, izolacja i wełna mineralna"),
+        p("Producent cegły, bloczków czy izolacji sprzedaje architektom, wykonawcom i hurtowniom, a każdy z nich szuka inaczej. Architekt szuka wykończenia, koloru albo formatu. Wykonawca sprawdza dostępność i obszar dostaw. Hurtownia szuka dostawcy, który obsłuży region."),
+        p("Dlatego strona potrzebuje podstrony na każdą rodzinę produktów, z formatami, klasą wytrzymałości, współczynnikiem lambda, klasą ogniową i certyfikatami zapisanymi tekstem, a nie zamkniętymi w karcie technicznej PDF. Te same dane biorą ChatGPT i Google AI Overviews, gdy kupujący pyta, kto w jego regionie produkuje wełnę mineralną albo płyty PIR."),
+
         h2("Lokalne i regionalne pozycjonowanie podwykonawcy"),
         p("Część zleceń przychodzi z okolicy, bo transport i wizyty w zakładzie są łatwiejsze: „obróbka CNC Śląsk”, „cięcie laserem Bydgoszcz”, „spawalnia Rzeszów”. Pomaga wizytówka Google zakładu z właściwą kategorią i zdjęciami hali oraz podstrona, która mówi, w jakim promieniu dostarczacie. Tworzenie osobnych podstron dla miast, w których nie macie zakładu, rzadko się opłaca. W lokalnych wynikach liczą się też opinie: kilka rzeczowych opinii od firm, z którymi pracujecie, robi w wizytówce zakładu dużą różnicę, bo w przemyśle mało kto o nie prosi."),
 

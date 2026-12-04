@@ -99,7 +99,7 @@ export const chiropractorWebsiteDesignEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        p("I do chiropractor website design and build the site myself, so the layout, the code and the launch come from one person at one price. A chiropractic website is often opened by someone whose back hurts right now, on a phone, in a short break. The design has one job above the rest: show that person that you treat their problem, let them trust the doctor and get them to a booked first visit in under a minute."),
+        p("I do website design for chiropractors, from the chiropractor web design to the build, myself, so the layout, the code and the launch come from one person at one price. A chiropractic website is often opened by someone whose back hurts right now, on a phone, in a short break. The design has one job above the rest: show that person that you treat their problem, let them trust the doctor and get them to a booked first visit in under a minute."),
 
         h2("Chiropractor website design: the first screen a patient in pain sees"),
         p("On a phone, the visible part of the first screen has room for four things, and they go in this order:"),
@@ -109,14 +109,14 @@ export const chiropractorWebsiteDesignEn = {
         li("a real photo of the doctor or the office instead of a stock illustration of a spine"),
         p("Everything else — mission, the full list of techniques, the blog — goes below. Sliders, autoplay video and pop-up offers push the booking button out of view; they are the first things I remove from existing chiropractic websites."),
 
-        h2("Chiropractic websites from vendor platforms and templates vs a custom design"),
+        h2("Chiropractic web design: vendor platforms and templates vs a custom design"),
         p("Search for “chiropractic websites” and most results are platforms made for chiropractors — a monthly plan with a theme, hosting, a newsletter and a library of pre-written articles — plus galleries of chiropractic website templates. They launch fast, and for a new solo office that only needs hours, a phone number and a booking link online, a template can be enough."),
         p("The limits appear later:"),
         li("the pre-written articles are on hundreds of other chiropractors’ sites, so they add little in search"),
         li("the layout changes only as far as the theme allows"),
         li("the content, and sometimes the domain, stays with the platform when you cancel"),
         li("the monthly fee runs for as long as the site exists"),
-        p("A custom chiropractor website costs more at the start, belongs to you in full and is built around how your office works: your techniques, your doctors, your scheduler."),
+        p("A custom chiropractor website costs more at the start, belongs to you in full and is built around how your office works: your techniques, your doctors, your scheduler. Whether you hire a chiropractor web design company or a single developer like me, check that the domain, the content and the code are transferred to you; with platforms that sell chiro web design as a subscription, they may not be."),
 
         h2("Design for patients in pain: calm layout, large buttons and plain words"),
         p("Someone with acute low back pain may be lying on the floor with the phone held above their face. That sets the design rules: large buttons with space between them, body text of at least 16 pixels, strong contrast and one accent color reserved for booking. Nothing moves unless the visitor asks it to."),

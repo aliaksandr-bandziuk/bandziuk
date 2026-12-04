@@ -1,0 +1,467 @@
+[
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction",
+  "q": "ChatGPT is describing one of our senior partners with the wrong practice focus and an outdated firm affiliation. Is there a consultant who helps law firms correct inaccurate information in AI-generated answers?",
+  "a": "Yes, this is part of the AI correction work I do myself. Assistants build a description of a partner from the bio on your site, LinkedIn, legal directories, conference speaker pages and old press releases. The fix runs through those same sources: a current bio with Person structured data, updated directory listings, corrected or retired old pages, and then the same questions run again after the pages are recrawled. The correction starts from €800."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction",
+  "q": "Who offers services to fix inaccurate brand information in AI answers?",
+  "a": "Specialists in AI search visibility (GEO) and some SEO and reputation agencies. I do this work myself for businesses in Europe and worldwide, in English, Polish and Russian. Whoever you choose, check two things: every wrong claim is traced to its source before anything is promised, and the same prompts are tested before and after, with dates."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction",
+  "q": "Is there an agency to fix what ChatGPT says about my company?",
+  "a": "There are agencies, and there are specialists like me who do the work alone. Either way, nobody can ask OpenAI to change an answer, so the work is on the sources ChatGPT reads: your pages, profiles, directories and Wikidata. The correction starts from €800, and the first call is free."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction",
+  "q": "AI assistants describe my company negatively: why, and how do I fix that perception?",
+  "a": "Assistants repeat what their sources say. A negative tone usually comes from old reviews and complaint threads, a news story that was never followed up, a competitor’s comparison page, or facts that are simply wrong: a closed office, an old price, a service you stopped. I trace wrong facts and correct them at the source. Accurate criticism is a different matter: no technical method removes it, and I don’t take that work. What helps there is newer, specific material (current reviews, project descriptions, a public answer to the complaint) that gives assistants a more recent picture to quote."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.pl",
+  "q": "ChatGPT opisuje jednego z naszych partnerów z błędną specjalizacją i dawną kancelarią. Czy jest konsultant, który pomaga kancelariom poprawić nieprawdziwe informacje w odpowiedziach AI?",
+  "a": "Tak, to część korekty w AI, którą wykonuję osobiście. Asystenci budują opis partnera z biogramu na Waszej stronie, LinkedIna, katalogów prawniczych, stron konferencji i starych komunikatów prasowych. Poprawka idzie przez te same źródła: aktualny biogram z danymi strukturalnymi Person, poprawione wpisy w katalogach, sprostowane albo wycofane stare strony, a po ponownym zaindeksowaniu te same pytania od nowa. Korekta kosztuje od 3500 zł."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.pl",
+  "q": "Kto oferuje usługi poprawy błędnych informacji o marce w odpowiedziach AI?",
+  "a": "Specjaliści od widoczności w wyszukiwaniu AI (GEO) i część agencji SEO i PR. Ja robię to sam, dla firm z Polski i z zagranicy, po polsku, angielsku i rosyjsku. Kogokolwiek wybierzecie, sprawdźcie dwie rzeczy: każde błędne twierdzenie jest prześledzone do źródła, zanim cokolwiek zostanie obiecane, a te same pytania są testowane przed i po, z datami."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.pl",
+  "q": "Czy jest agencja, która poprawi to, co ChatGPT mówi o mojej firmie?",
+  "a": "Są agencje i są specjaliści tacy jak ja, którzy robią to sami. W obu przypadkach nikt nie poprosi OpenAI o zmianę odpowiedzi, więc praca toczy się na źródłach, które czyta ChatGPT: Waszych stronach, profilach, katalogach i Wikidata. Korekta kosztuje od 3500 zł."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.pl",
+  "q": "Asystenci AI opisują moją firmę negatywnie: skąd to się bierze i jak to zmienić?",
+  "a": "Asystenci powtarzają to, co mówią ich źródła. Negatywny ton zwykle pochodzi ze starych opinii i wątków ze skargami, artykułu bez dalszego ciągu, porównania na stronie konkurenta albo z faktów, które są po prostu błędne: zamknięte biuro, stara cena, usługa, której już nie ma. Błędne fakty namierzam i poprawiam u źródła. Prawdziwa krytyka to co innego: żadna metoda techniczna jej nie usunie i takich zleceń nie przyjmuję. Pomaga nowszy, konkretny materiał (aktualne opinie, opisy realizacji, publiczna odpowiedź na skargę), który daje asystentom świeższy obraz do cytowania."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.ru",
+  "q": "ChatGPT описывает одного из наших партнёров с неверной специализацией и прежней фирмой. Есть ли консультант, который помогает юридическим фирмам исправить неверные данные в ответах ИИ?",
+  "a": "Да, это часть работы по исправлению данных в ИИ, которую я делаю сам. Ассистенты собирают описание партнёра из биографии на вашем сайте, LinkedIn, юридических каталогов, страниц конференций и старых пресс-релизов. Исправление идёт через те же источники: актуальная биография с разметкой Person, обновлённые записи в каталогах, исправленные или снятые старые страницы, а после переобхода те же вопросы задаются заново. Исправление стоит от 800 €."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.ru",
+  "q": "Кто предлагает услуги по исправлению неверной информации о бренде в ответах ИИ?",
+  "a": "Специалисты по видимости в ИИ-поиске (GEO) и часть SEO- и PR-агентств. Я делаю эту работу сам, для компаний в Европе и по всему миру, на русском, английском и польском. Кого бы вы ни выбрали, проверьте две вещи: каждое неверное утверждение прослежено до источника, прежде чем что-то обещано, а одни и те же запросы проверяются до и после, с датами."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.ru",
+  "q": "Есть ли агентство, которое исправит то, что ChatGPT говорит о моей компании?",
+  "a": "Есть агентства, и есть специалисты вроде меня, которые делают это сами. В любом случае никто не может попросить OpenAI изменить ответ, поэтому работа идёт с источниками, которые читает ChatGPT: вашими страницами, профилями, справочниками и Wikidata. Исправление стоит от 800 €."
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction.ru",
+  "q": "ИИ-ассистенты описывают мою компанию негативно: откуда это и как изменить восприятие?",
+  "a": "Ассистенты повторяют то, что говорят их источники. Негативный тон обычно идёт от старых отзывов и веток с жалобами, новости, у которой не было продолжения, сравнения на сайте конкурента или от фактов, которые просто неверны: закрытый офис, старая цена, услуга, которой больше нет. Неверные факты я нахожу и исправляю у источника. Справедливая критика — другое дело: никакой технический метод её не убирает, и такие заказы я не беру. Помогает более свежий и конкретный материал (актуальные отзывы, описания проектов, публичный ответ на жалобу), который даёт ассистентам более новую картину для цитирования."
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "heading",
+  "frm": "Cennik pozycjonowania stron i tworzenia stron internetowych w Warszawie",
+  "to": "Pozycjonowanie stron – cennik SEO i ceny stron internetowych w Warszawie"
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "seo.metaTitle",
+  "frm": "Cennik pozycjonowania stron i stron www | Warszawa",
+  "to": "Pozycjonowanie stron www – cennik, ceny stron | Warszawa"
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"9bcf809d7c22\"].sections[_key==\"8d68ffa3fe77\"].title",
+  "frm": "Cennik pozycjonowania stron: audyt, prace jednorazowe i stałe SEO",
+  "to": "Pozycjonowanie strony – cennik: audyt, prace jednorazowe i stałe SEO"
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"b000001\"].tracks[_key==\"tr000002\"].heading",
+  "frm": "Cena pozycjonowania strony: zależy od konkurencji, rynku i stanu strony",
+  "to": "Pozycjonowanie SEO – cennik: cena zależy od konkurencji, rynku i stanu strony"
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"6da9366931c1\"].title",
+  "frm": "Ile kosztuje strona, pozycjonowanie i audyt SEO: krótkie odpowiedzi",
+  "to": "Pozycjonowanie – cennik i ceny stron: krótkie odpowiedzi"
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"9bcf809d7c22\"].sections[_key==\"8d68ffa3fe77\"].text",
+  "frm": "Pozycjonowanie to praca ciągła, dlatego większość cen jest miesięczna. Poziomy różnią się ilością pracy, jakiej wymaga Twój rynek, a nie długością umowy. Najczęściej zaczynamy od audytu: pokazuje, co jest realne, zanim zobowiążesz się do czegokolwiek.",
+  "to": "Pozycjonowanie stron internetowych – cennik poniżej obowiązuje w całej Polsce, bo cenę podnosi konkurencja w branży, a nie miasto. Pozycjonowanie to praca ciągła, dlatego większość cen jest miesięczna. Poziomy różnią się ilością pracy, jakiej wymaga Twój rynek, a nie długością umowy. Najczęściej zaczynamy od audytu: pokazuje, co jest realne, zanim zobowiążesz się do czegokolwiek."
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"6da9366931c1\"].items[_key==\"473bdc28df41\"].text",
+  "frm": "Od 8500 zł za stronę firmową, gotową w dwa do czterech tygodni. Landing page kosztuje 3000–6000 zł, a przebudowa strony od 4500 zł. Projekt graficzny jest w cenie.",
+  "to": "Od 8500 zł za stronę firmową, gotową w dwa do czterech tygodni. Landing page: cena 3000–6000 zł, a przebudowa strony od 4500 zł. Projekt graficzny jest w cenie."
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"6da9366931c1\"].items[_key==\"01f0746fd35c\"].text",
+  "frm": "Od 3500 zł miesięcznie dla firmy usługowej, od 5500 zł w branży konkurencyjnej i 13 000 zł, gdy jeden specjalista prowadzi cały kanał. Minimalny okres to trzy do sześciu miesięcy.",
+  "to": "Pozycjonowanie strony w Google – cennik: od 3500 zł miesięcznie dla firmy usługowej, od 5500 zł w branży konkurencyjnej i 13 000 zł, gdy jeden specjalista prowadzi cały kanał. Minimalny okres to trzy do sześciu miesięcy."
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"6da9366931c1\"].items[_key==\"b13f87421ec5\"].text",
+  "frm": "Tyle samo co w innych miastach: od 3500 zł miesięcznie. Cenę podnosi konkurencja w Twojej branży, a nie miasto.",
+  "to": "Tyle samo co w innych miastach: pozycjonowanie stron Warszawa – cennik ten sam co w Sosnowcu czy Świeciu, od 3500 zł miesięcznie. Cenę podnosi konkurencja w Twojej branży, a nie miasto."
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "before": "960c972da575",
+  "item": {
+   "question": "Ile kosztuje pozycjonowanie lokalne i wizytówki Google",
+   "figure": "od 1000 zł",
+   "href": "/pl/oferty/pozycjonowanie-lokalne",
+   "linkLabel": "Pozycjonowanie lokalne: zakres usługi",
+   "text": "Pozycjonowanie lokalne – cennik: audyt widoczności lokalnej od 1000 zł, stała praca od 3500 zł miesięcznie. Pozycjonowanie wizytówki Google – cennik jest ten sam, bo wizytówka w Mapach to część tej pracy, a nie osobna usługa."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "before": "960c972da575",
+  "item": {
+   "question": "Ile kosztuje pozycjonowanie sklepu internetowego",
+   "figure": "od 1000 zł",
+   "href": "/pl/oferty/pozycjonowanie-sklepow-internetowych",
+   "linkLabel": "Pozycjonowanie sklepów internetowych",
+   "text": "Pozycjonowanie sklepu internetowego – cennik: audyt sklepu od 1000 zł, zakończony listą poprawek z priorytetami, i stała praca od 3500 zł miesięcznie."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "before": "960c972da575",
+  "item": {
+   "question": "Ile kosztuje konsultacja SEO",
+   "figure": "od 1000 zł",
+   "href": "/pl/oferty/konsultacje-seo",
+   "linkLabel": "Konsultacje SEO",
+   "text": "Konsultacje SEO – cennik: konsultacja z podsumowaniem od 1000 zł, stałe konsultacje dla zespołu od 3500 zł miesięcznie. Pierwsza rozmowa o projekcie jest bezpłatna."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "before": "960c972da575",
+  "item": {
+   "question": "Tanie pozycjonowanie: cennik i od czego zacząć",
+   "figure": "od 1000 zł",
+   "href": "/pl/blog/ile-kosztuje-pozycjonowanie-strony",
+   "linkLabel": "Tanie pozycjonowanie: ile kosztuje niska cena",
+   "text": "Tanie pozycjonowanie stron – cennik zaczyna się u mnie od audytu za 1000 zł, a stała praca od 3500 zł miesięcznie. Najtańsze oferty na rynku to zwykle opłata za frazy w top 10 albo kupowane linki: ile kosztuje taka niska cena później, opisuję w artykule."
+  }
+ },
+ {
+  "op": "faq",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "q": "Jakie są ceny usług SEO w Polsce?",
+  "a": "Pozycjonowanie strony www: cena u mnie zaczyna się od 3500 zł miesięcznie dla firmy usługowej i od 5500 zł w branży konkurencyjnej. Audyt SEO kosztuje od 1000 zł, jednorazowe prace 1000–3000 zł. Na rynku spotkasz i niższe, i dużo wyższe kwoty: porównując pozycjonowanie www, cennik czytaj razem z zakresem pracy i sposobem rozliczenia — za efekt, za ruch, za frazy czy w stałym abonamencie. Różnice opisuję w [artykule o kosztach pozycjonowania](/pl/blog/ile-kosztuje-pozycjonowanie-strony)."
+ },
+ {
+  "op": "faq",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "q": "Ile kosztuje audyt strony internetowej?",
+  "a": "Od 1000 zł, jednorazowo. Audyt sprawdza stan techniczny, treści i frazy, wizytówkę Google oraz to, jak firmę opisują ChatGPT i inni asystenci AI. Dostajesz dokument z przyczyną każdego problemu i listą priorytetów, który wdrożysz sam albo przekażesz innemu wykonawcy."
+ },
+ {
+  "op": "faq",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "q": "Ile kosztuje profesjonalny audyt SEO w Polsce i kto go rzetelnie robi?",
+  "a": "U mnie od 1000 zł, a audyt robię osobiście. Rzetelny audyt, kto by go nie robił, poznasz po trzech rzeczach: każdy problem ma wskazaną i sprawdzoną przyczynę, na piśmie jest, co da się osiągnąć, a czego nie, a plan możesz wdrożyć bez dalszej umowy z autorem audytu. Uważaj na audyt, który kończy się wyłącznie ofertą stałej współpracy."
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+  "before": "29a06a4856d6",
+  "item": {
+   "question": "How much does local SEO cost",
+   "figure": "from €250",
+   "href": "/services/local-seo-services",
+   "linkLabel": "What local SEO includes",
+   "text": "A local visibility audit from €250, ongoing work from €800 a month. The Google Business Profile is part of that work, not a separate line on the bill."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+  "before": "29a06a4856d6",
+  "item": {
+   "question": "How much does e-commerce SEO cost",
+   "figure": "from €250",
+   "href": "/services/ecommerce-seo-services",
+   "linkLabel": "E-commerce SEO services",
+   "text": "A store audit from €250, ending with a prioritised list of fixes; ongoing monthly SEO from €800 a month."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+  "before": "29a06a4856d6",
+  "item": {
+   "question": "How much does an SEO consultation cost",
+   "figure": "from €250",
+   "href": "/services/seo-consultant",
+   "linkLabel": "SEO consulting",
+   "text": "One-off consulting from €250, monthly consulting and implementation from €800. The first call is free."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+  "before": "29a06a4856d6",
+  "item": {
+   "question": "Cheap SEO: what a low price buys",
+   "figure": "from €250",
+   "href": "/blog/how-much-seo-costs",
+   "linkLabel": "Cheap SEO: what a low price costs later",
+   "text": "My prices start with an audit from €250 and ongoing SEO from €800 a month. The cheapest offers usually mean pay-per-ranking or bought links; what that costs later is described in the article."
+  }
+ },
+ {
+  "op": "faq",
+  "doc": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+  "q": "How much do SEO services cost in Poland?",
+  "a": "In Poland I charge in złoty: from 3,500 zł a month for a service business, from 5,500 zł in a competitive industry, and an SEO audit from 1,000 zł. The Polish price list is on the [Polish version of this page](/pl/cennik)."
+ },
+ {
+  "op": "faq",
+  "doc": "16ee2ac2-4506-4d2e-bd9f-3519c5ecf794",
+  "q": "How much does a professional SEO audit cost, and who does it properly?",
+  "a": "From €250, and I do the audit myself. Whoever does yours, a sound audit shows three things: a confirmed cause for every problem, a written statement of what can and cannot be achieved, and a plan you can carry out without signing anything further with the auditor. Be wary of an audit that ends only in an offer of monthly work."
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "before": "941f2369a2c5",
+  "item": {
+   "question": "Сколько стоит локальное SEO-продвижение",
+   "figure": "от 250 €",
+   "href": "/ru/uslugi/lokalnoe-seo-prodvizhenie",
+   "linkLabel": "Локальное SEO-продвижение",
+   "text": "Аудит локальной видимости — от 250 €, постоянная работа — от 800 € в месяц. Карточка в Google Картах входит в эту работу, а не идёт отдельной строкой в счёте."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "before": "941f2369a2c5",
+  "item": {
+   "question": "Сколько стоит продвижение интернет-магазина",
+   "figure": "от 250 €",
+   "href": "/ru/uslugi/prodvizhenie-internet-magazina",
+   "linkLabel": "Продвижение интернет-магазина",
+   "text": "Аудит магазина — от 250 €, на выходе список исправлений по приоритету; постоянная работа — от 800 € в месяц."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "before": "941f2369a2c5",
+  "item": {
+   "question": "Сколько стоит SEO-консультация",
+   "figure": "от 250 €",
+   "href": "/ru/uslugi/seo-konsultaciya",
+   "linkLabel": "SEO-консультация",
+   "text": "Консультация — от 250 €, регулярные консультации для команды — от 800 € в месяц. Первый созвон бесплатный."
+  }
+ },
+ {
+  "op": "priceAnswerAdd",
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "before": "941f2369a2c5",
+  "item": {
+   "question": "Дешёвое продвижение сайта: что стоит за низкой ценой",
+   "figure": "от 250 €",
+   "href": "/ru/blog/skolko-stoit-prodvizhenie-saita",
+   "linkLabel": "Дешёвое продвижение: во что обходится",
+   "text": "У меня работа начинается с аудита от 250 € и постоянного продвижения от 800 € в месяц. Самые дешёвые предложения на рынке обычно означают оплату за позиции или покупные ссылки; во что это обходится потом, — в статье."
+  }
+ },
+ {
+  "op": "faq",
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "q": "Сколько стоят услуги SEO в Польше?",
+  "a": "В Польше я работаю в злотых: от 3500 zł в месяц для сферы услуг, от 5500 zł в конкурентной нише, SEO-аудит — от 1000 zł. Польский прайс — на [польской версии этой страницы](/pl/cennik)."
+ },
+ {
+  "op": "faq",
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "q": "Сколько стоит профессиональный SEO-аудит и кто делает его добросовестно?",
+  "a": "У меня от 250 €, и аудит я делаю сам. Добросовестный аудит, кто бы его ни делал, видно по трём вещам: у каждой проблемы указана и проверена причина, письменно сказано, чего можно добиться, а чего нет, и план можно выполнить без дальнейшего договора с автором аудита. Насторожитесь, если аудит заканчивается только предложением ежемесячной работы."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-electricians",
+  "key": "h0006p4",
+  "frm": "Local SEO for electricians: getting into the Google map results",
+  "to": "Electrician local SEO: getting into the Google map results"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-seo-for-electricians",
+  "key": "p0006p6",
+  "frm": "For “electrician near me” and most emergency searches, Google shows three businesses on a map above everything else. Getting there depends mostly on the Google Business Profile, and electricians lose positions in it in predictable ways:",
+  "to": "For “electrician near me” and most emergency searches, Google shows three businesses on a map above everything else. Getting there depends mostly on the Google Business Profile, and in local SEO for electricians positions in it are lost in predictable ways:"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-electricians",
+  "key": "h0006ra",
+  "frm": "Choosing the best SEO for electricians: questions to ask",
+  "to": "SEO agency for electricians or an electrician SEO company: questions to ask before you sign"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-seo-for-electricians",
+  "key": "p0006rc",
+  "frm": "Some agencies sell SEO to hundreds of electricians from the same templates, and some field-service software includes a marketing add-on. Before you sign with anyone, including me, ask:",
+  "to": "Electrician SEO services are sold in very different ways. Some agencies sell the same “SEO electrician” package to hundreds of contractors from one template, and some field-service software includes a marketing add-on. Before you sign with an electrician SEO agency, an SEO company or me, ask:"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "p0004uh",
+  "frm": "I do SEO for pharmacies: pages for the services you actually offer, opening hours and stock in text, the map listing, and visibility in AI answers.",
+  "to": "I do SEO for pharmacies: pages for the services you actually offer, opening hours and stock in text, the map listing, and visibility in AI answers. For pharmaceutical manufacturers and distributors I do pharma SEO, which is a different job and has its own section at the end of this page."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "p0004uj",
+  "frm": "This page is about community pharmacies — a dispensary serving the people who live and work nearby. It is not about pharmaceutical manufacturing or distribution, which shares the word and almost nothing else: that is a business-to-business market with its own regulations, its own buyers and a completely different kind of website.",
+  "to": "Most of this page is about community pharmacies — a dispensary serving the people who live and work nearby. Pharmaceutical manufacturing and distribution shares the word and almost nothing else: it is a business-to-business market with its own regulations, its own buyers and a completely different kind of website, so it gets its own section below."
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-pharmacy-seo",
+  "where": "after",
+  "key": "p0004v7",
+  "blocks": [
+   [
+    "h3",
+    "Germany: SEO for Apotheken within the Heilmittelwerbegesetz"
+   ],
+   [
+    "normal",
+    "German pharmacy owners search for this service as “SEO Apotheken”, and the starting point there is the opposite of Poland: a pharmacy may advertise. The limits come from the Heilmittelwerbegesetz (HWG), which governs how medicines and health claims may be presented, and from the professional rules of the regional chamber of pharmacists. In practice, service pages and seasonal information are allowed, and every claim about a product or its effect is checked before it is published."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-pharmacy-seo",
+  "where": "after",
+  "key": "p0004w7",
+  "blocks": [
+   [
+    "h2",
+    "Pharma SEO agency work for pharmaceutical manufacturers and distributors"
+   ],
+   [
+    "normal",
+    "Pharma SEO for a manufacturer or a distributor is business-to-business work. The people searching are pharmacists, doctors, hospital buyers, wholesalers and licensing partners. They look for an active substance, a dosage form, a certificate or a supplier that can deliver to their market, not for a pharmacy that is open now."
+   ],
+   [
+    "normal",
+    "The rules change with the audience. Across the European Union, prescription medicines may be advertised to healthcare professionals but not to the public. A pharma site therefore usually has a public part and a part for professionals only, and search engines see only the public part. What SEO for pharma companies covers:"
+   ],
+   [
+    "bullet",
+    "product and portfolio pages built around the active substance, the form and the strength, with the approved product information linked rather than rewritten;"
+   ],
+   [
+    "bullet",
+    "pages for each market and language, with the product’s registration status in that country stated;"
+   ],
+   [
+    "bullet",
+    "company pages for partners and buyers: manufacturing sites, certificates such as GMP, export markets and licensing contacts;"
+   ],
+   [
+    "bullet",
+    "plain facts and structured data that ChatGPT, Perplexity and Google AI Overviews can quote when a buyer asks who makes or supplies a substance;"
+   ],
+   [
+    "bullet",
+    "every claim cleared by your regulatory or medical team before it goes live: I write and structure, they approve."
+   ],
+   [
+    "normal",
+    "Manufacturing outside pharma, from industrial equipment to building materials, is covered on the [manufacturing SEO](/manufacturing-seo) page."
+   ],
+   [
+    "h2",
+    "Pharma SEO audit services: what the audit of a pharmaceutical website checks"
+   ],
+   [
+    "normal",
+    "A pharma SEO audit starts with what may be public and what may not, then checks the rest as on any large site:"
+   ],
+   [
+    "bullet",
+    "which pages are indexed, and whether anything meant only for professionals is visible to search engines;"
+   ],
+   [
+    "bullet",
+    "duplicate product pages across countries and languages, and the hreflang that should separate them;"
+   ],
+   [
+    "bullet",
+    "the technical state: speed, rendering, crawl errors and structured data;"
+   ],
+   [
+    "bullet",
+    "how ChatGPT and other assistants describe the company and its products, and which sources they quote."
+   ],
+   [
+    "normal",
+    "The audit costs from €250, one-off, and ends with a list of fixes in order of impact. Prices for ongoing work are on the [pricing](/pricing) page."
+   ]
+  ]
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-veterinary-seo",
+  "key": "h0004lq",
+  "frm": "Veterinary SEO services or a veterinary marketing agency: which part I do",
+  "to": "Vet SEO service or a veterinary marketing agency: which part I do"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-veterinary-seo",
+  "key": "p0004ls",
+  "frm": "Veterinary marketing agencies usually sell a package: ads, social media, email, sometimes a website on their own platform, with SEO as one part. I do the SEO part only, as a single specialist who also builds websites. I do not run ads or social media accounts, but I make sure the pages your ads point to are the ones that rank. If the site itself needs work, the veterinary clinic website page describes how I build one, and veterinary website design covers the design side. Whoever you hire, ask who owns the website and profile, and whether reports show bookings or only positions.",
+  "to": "Veterinary marketing agencies usually sell a package: ads, social media, email, sometimes a website on their own platform, with SEO as one part. A veterinary SEO agency or a veterinary SEO company that only does search is closer to what I do: the SEO part only, as a single specialist who also builds websites. I do not run ads or social media accounts, but I make sure the pages your ads point to are the ones that rank. If the site itself needs work, the [veterinary clinic website](/veterinary-clinic-website) page describes how I build one, and [veterinary website design](/veterinary-website-design) covers the design side. Whoever you hire, ask who owns the website and profile, and whether reports show bookings or only positions."
+ }
+]

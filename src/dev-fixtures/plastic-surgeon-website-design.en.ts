@@ -97,7 +97,7 @@ export const plasticSurgeonWebsiteDesignEn = {
       content: [
         p("I design and build plastic surgeon websites — for solo surgeons, group practices and surgery centers — and I do both the design and the code, so one person answers for how the site looks and how it works. A plastic surgery website has a narrow job: help someone who is considering an operation decide that your surgeon is the right one and ask for a consultation. Every page is measured against that job."),
 
-        h2("Plastic surgeon website design: what a patient checks before requesting a consultation"),
+        h2("Web design for plastic surgeons: what a patient checks before requesting a consultation"),
         p("Visitors arrive with specific doubts: is this surgeon trained for my operation, do the results look natural, how long will I be off work, can I afford it. The home page and the menu are built around those doubts, not around how the practice is organized:"),
         li("the surgeon’s name, specialty and board on the first screen, with a real photograph"),
         li("procedures grouped by face, breast and body, with reconstructive work shown on its own if you do it"),
@@ -156,7 +156,7 @@ export const plasticSurgeonWebsiteDesignEn = {
           ".",
         ),
 
-        h2("Plastic surgery website templates, vendor platforms or a custom design"),
+        h2("Surgeon web design: plastic surgery website templates, vendor platforms or a custom design"),
         p(
           "Vendors of plastic surgery websites offer polished templates with galleries built in, often with a monthly fee and a contract that keeps the site on their platform. For a new solo practice a template is a fair start. A custom design pays off with several surgeons, a large gallery, patients from other states or countries, more than one language, or rankings you cannot afford to lose. With a custom build the code, the content and the domain stay yours. Practices that also run injectables and laser will find the ",
           link("med spa website design", "/med-spa-website-design"),

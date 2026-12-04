@@ -134,7 +134,7 @@ export const winerySeoPl = {
           ".",
         ),
 
-        h2("Wizytówka Google winnicy: godziny w sezonie, dojazd i opinie"),
+        h2("Pozycjonowanie lokalne winnicy: wizytówka Google, godziny w sezonie, dojazd i opinie"),
         p("Na frazy „winnica blisko mnie” i „degustacja wina w okolicy” Google najpierw pokazuje mapę, a wielu gości sprawdza ją już w drodze. W wizytówce winnicy liczą się:"),
         li("kategoria „Winnica” jako główna i dodatkowe tylko dla tego, co naprawdę prowadzisz: noclegi, restauracja, sala na przyjęcia"),
         li("godziny w sezonie i poza nim oraz informacja, czy przyjmujecie bez rezerwacji — nikt nie powinien całować klamki"),

@@ -151,8 +151,8 @@ export const veterinarySeoEn = {
           " page.",
         ),
 
-        h2("Veterinary SEO services or a veterinary marketing agency: which part I do"),
-        p("Veterinary marketing agencies usually sell a package: ads, social media, email, sometimes a website on their own platform, with SEO as one part. I do the SEO part only, as a single specialist who also builds websites. I do not run ads or social media accounts, but I make sure the pages your ads point to are the ones that rank. If the site itself needs work, the ",
+        h2("Vet SEO service or a veterinary marketing agency: which part I do"),
+        p("Veterinary marketing agencies usually sell a package: ads, social media, email, sometimes a website on their own platform, with SEO as one part. A veterinary SEO agency or a veterinary SEO company that only does search is closer to what I do: the SEO part only, as a single specialist who also builds websites. I do not run ads or social media accounts, but I make sure the pages your ads point to are the ones that rank. If the site itself needs work, the ",
           link("veterinary clinic website", "/veterinary-clinic-website"),
           " page describes how I build one, and ",
           link("veterinary website design", "/veterinary-website-design"),

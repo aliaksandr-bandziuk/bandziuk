@@ -93,8 +93,8 @@ export const pharmacySeoEn = {
       layout: "guide",
       content: [
         h2("Which pharmacies this page is for, and what it deliberately leaves out"),
-        p("I do SEO for pharmacies: pages for the services you actually offer, opening hours and stock in text, the map listing, and visibility in AI answers."),
-        p("This page is about community pharmacies — a dispensary serving the people who live and work nearby. It is not about pharmaceutical manufacturing or distribution, which shares the word and almost nothing else: that is a business-to-business market with its own regulations, its own buyers and a completely different kind of website."),
+        p("I do SEO for pharmacies: pages for the services you actually offer, opening hours and stock in text, the map listing, and visibility in AI answers. For pharmaceutical manufacturers and distributors I do pharma SEO, which is a different job and has its own section at the end of this page."),
+        p("Most of this page is about community pharmacies — a dispensary serving the people who live and work nearby. Pharmaceutical manufacturing and distribution shares the word and almost nothing else: it is a business-to-business market with its own regulations, its own buyers and a completely different kind of website, so it gets its own section below."),
         p(
           "If you run a clinic or a practice rather than a pharmacy, the governing rules are different and the pages for that are ",
           link("medical SEO", "/medical-seo"),
@@ -112,6 +112,8 @@ export const pharmacySeoEn = {
         p("Poland has one of the strictest regimes in the European Union. Article 94a of the Pharmaceutical Law states that advertising of pharmacies and pharmacy points, and of their activity, is prohibited, and that information about the location and opening hours of a pharmacy does not constitute advertising. That exception is the whole of it — two items. Supervision sits with the voivodeship pharmaceutical inspector, who orders the advertising stopped by a decision that is immediately enforceable, and the penalty today runs to fifty thousand złoty."),
         p("That regime is in the middle of being replaced. A law lifting the total ban passed the Sejm in September 2026, was amended by the Senate in October, and went to the President on 23 October 2026 for a decision within twenty-one days; it takes effect fourteen days after publication. The replacement is not simply a liberalisation: the penalty ceiling rises from fifty thousand złoty to a million, and where a breach covers several pharmacies, a separate fine applies to each one."),
         p("The practical consequence for anyone commissioning work on a Polish pharmacy right now is that the answer depends on the date the page goes live, and the cost of getting it wrong is going up twentyfold. This is a reason to check the position on the day rather than to rely on what an agency wrote in a blog post last spring — including what is written here, which I will keep current but which is dated by definition."),
+        h3("Germany: SEO for Apotheken within the Heilmittelwerbegesetz"),
+        p("German pharmacy owners search for this service as “SEO Apotheken”, and the starting point there is the opposite of Poland: a pharmacy may advertise. The limits come from the Heilmittelwerbegesetz (HWG), which governs how medicines and health claims may be presented, and from the professional rules of the regional chamber of pharmacists. In practice, service pages and seasonal information are allowed, and every claim about a product or its effect is checked before it is published."),
 
         h2("Being findable rather than advertised: what stays legal and still works"),
         p("Strip out everything promotional and a surprising amount is left, because the searches that bring somebody to a pharmacy are not persuadable. Nobody is talked into needing a dispensary. They need one now, near where they are standing, that is open, and the pharmacy that answers those three things first gets the visit."),
@@ -140,6 +142,24 @@ export const pharmacySeoEn = {
           link("SEO audit", "/services/seo-audit"),
           ".",
         ),
+
+        h2("Pharma SEO agency work for pharmaceutical manufacturers and distributors"),
+        p("Pharma SEO for a manufacturer or a distributor is business-to-business work. The people searching are pharmacists, doctors, hospital buyers, wholesalers and licensing partners. They look for an active substance, a dosage form, a certificate or a supplier that can deliver to their market, not for a pharmacy that is open now."),
+        p("The rules change with the audience. Across the European Union, prescription medicines may be advertised to healthcare professionals but not to the public. A pharma site therefore usually has a public part and a part for professionals only, and search engines see only the public part. What SEO for pharma companies covers:"),
+        li("product and portfolio pages built around the active substance, the form and the strength, with the approved product information linked rather than rewritten;"),
+        li("pages for each market and language, with the product’s registration status in that country stated;"),
+        li("company pages for partners and buyers: manufacturing sites, certificates such as GMP, export markets and licensing contacts;"),
+        li("plain facts and structured data that ChatGPT, Perplexity and Google AI Overviews can quote when a buyer asks who makes or supplies a substance;"),
+        li("every claim cleared by your regulatory or medical team before it goes live: I write and structure, they approve."),
+        p("Manufacturing outside pharma, from industrial equipment to building materials, is covered on the ", link("manufacturing SEO", "/manufacturing-seo"), " page."),
+
+        h2("Pharma SEO audit services: what the audit of a pharmaceutical website checks"),
+        p("A pharma SEO audit starts with what may be public and what may not, then checks the rest as on any large site:"),
+        li("which pages are indexed, and whether anything meant only for professionals is visible to search engines;"),
+        li("duplicate product pages across countries and languages, and the hreflang that should separate them;"),
+        li("the technical state: speed, rendering, crawl errors and structured data;"),
+        li("how ChatGPT and other assistants describe the company and its products, and which sources they quote."),
+        p("The audit costs from €250, one-off, and ends with a list of fixes in order of impact. Prices for ongoing work are on the ", link("pricing", "/pricing"), " page."),
       ],
     },
 

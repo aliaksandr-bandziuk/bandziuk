@@ -102,7 +102,7 @@ export const winerySeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        p("I do winery SEO: the work that puts your tasting room, events and wines in front of people planning a day in wine country — in Google results, on Maps and in AI answers. A winery visit is usually planned ahead: a weekend away, a birthday, a bachelorette party, a client outing. The search starts days or weeks before anyone parks by your tasting room. I work alone and build websites myself, so whoever spots a slow page or broken markup on your site is also the one who repairs it."),
+        p("I do winery SEO, or wine SEO, as some owners call it: the work that puts your tasting room, events and wines in front of people planning a day in wine country — in Google results, on Maps and in AI answers. A winery visit is usually planned ahead: a weekend away, a birthday, a bachelorette party, a client outing. The search starts days or weeks before anyone parks by your tasting room. I work alone and build websites myself, so whoever spots a slow page or broken markup on your site is also the one who repairs it."),
 
         h2("Winery SEO keywords: how wine tourists search before a trip"),
         p("Few people search for a winery by name until someone has told them about it. Before I write anything I collect search data for your region and your experiences, and the phrases fall into four groups:"),
@@ -128,7 +128,7 @@ export const winerySeoEn = {
           " page.",
         ),
 
-        h2("Google Maps for wineries: Business Profile, tasting room hours and reviews"),
+        h2("Local SEO for wineries: Google Maps, Business Profile, tasting room hours and reviews"),
         p("For “wineries near me” and “wine tasting near me” the map decides most visits, and travelers often check it from the car. A winery profile needs:"),
         li("“Winery” as the primary category, with secondary categories only for what you really run — a wine bar, a restaurant, an event venue"),
         li("tasting room hours including seasonal and holiday changes, so nobody drives out to a closed gate"),
@@ -170,7 +170,7 @@ export const winerySeoEn = {
         ),
 
         h2("Reservation platforms, wine trails and winery marketing agencies: where SEO fits"),
-        p("Reservation platforms such as Tock, Resy or Commerce7 have discovery pages of their own, regional wine associations list member wineries, and tour companies sell your tasting as part of a day trip. They all bring visitors, and they all keep part of the relationship. Your own site and profile are where a guest comes straight to you and can join your list. Winery marketing agencies often bundle SEO with social media, email and ads. Whoever you hire, ask whether reports show reservations, club sign-ups and event inquiries rather than rankings alone, and keep the website, domain and Google profile in your name."),
+        p("Reservation platforms such as Tock, Resy or Commerce7 have discovery pages of their own, regional wine associations list member wineries, and tour companies sell your tasting as part of a day trip. They all bring visitors, and they all keep part of the relationship. Your own site and profile are where a guest comes straight to you and can join your list. Winery marketing agencies and a typical winery SEO agency often bundle SEO with social media, email and ads. Whoever you hire, ask whether reports show reservations, club sign-ups and event inquiries rather than rankings alone, and keep the website, domain and Google profile in your name."),
 
         h2("How much winery SEO costs"),
         li("Audit of your winery site, map listing and the wineries that outrank you: from 250 €, paid once, with a ranked list of fixes."),
@@ -200,7 +200,7 @@ export const winerySeoEn = {
           ["Should a winery publish tasting prices on its website?", "Yes. Price per person, what is poured and whether the fee is waived with a purchase are among the first things visitors check. A winery that hides them loses the comparison to one that shows them, and assistants have no figure to quote."],
           ["Can ChatGPT recommend my winery to travelers?", "Yes, when someone asks for wineries in your area. It names the ones it can find clear facts about: experiences, prices, policies, hours and reviews. Nobody can promise a mention; clear facts raise the odds, and I record the answers before the changes and again afterwards."],
           ["Should old event pages and sold-out wine pages be deleted?", "Usually not. A recurring event keeps one page and gets new dates each year; a sold-out vintage keeps its page with a link to the current release. Deleting them throws away links and search history built over seasons."],
-          ["Can you handle SEO for a winery in California or Oregon from Warsaw?", "Yes. We work online, in English. When it is mid-afternoon or evening here, it is morning in California and midday in New York, so we can talk before the tasting room fills up. I invoice in EUR."],
+          ["Can you handle SEO for a winery in California or Oregon from Warsaw?", "Yes. If you searched for “winery SEO near me” or for SEO for a winery nearby, distance matters less than it seems: we work online, in English. When it is mid-afternoon or evening here, it is morning in California and midday in New York, so we can talk before the tasting room fills up. I invoice in EUR."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },
     },

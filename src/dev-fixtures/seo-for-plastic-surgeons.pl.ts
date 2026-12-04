@@ -173,6 +173,14 @@ export const seoForPlasticSurgeonsPl = {
           ".",
         ),
 
+        h2("Ekspert SEO dla chirurga plastycznego, konsultant czy agencja: kto wykonuje pracę"),
+        p("Pozycjonowanie klinik chirurgii plastycznej oferują trzy rodzaje wykonawców: agencje obsługujące wiele gabinetów, firmy sprzedające gotowy pakiet miesięczny i niezależni konsultanci. Ja jestem tym trzecim: sam robię audyt, piszę z chirurgiem podstrony operacji i cen, wdrażam je i raportuję w zapytaniach o konsultację."),
+        p("Zanim wybierzecie agencję, konsultanta albo mnie, zapytajcie:"),
+        li("Kto pisze podstrony operacji i czy chirurg czyta je przed publikacją?"),
+        li("Czy zdjęcia przed i po są publikowane wyłącznie za pisemną zgodą pacjenta?"),
+        li("Czy raport pokazuje zapytania o konsultację, czy tylko pozycje?"),
+        li("Czy po zakończeniu współpracy strona, wizytówka Google i teksty zostają przy klinice?"),
+
         h2("Ile kosztuje pozycjonowanie strony chirurga plastycznego"),
         li("Audyt SEO strony, wizytówki Google i profilu w ZnanyLekarz: od 1000 zł, jednorazowo, z listą poprawek uszeregowaną według wpływu na liczbę konsultacji."),
         li("Jednorazowe prace — podstrony operacji i kosztów, profile chirurgów, oznaczenia schema.org i naprawy techniczne: od 1000 do 3000 zł."),
@@ -199,6 +207,7 @@ export const seoForPlasticSurgeonsPl = {
           ["Ile trwa pozycjonowanie kliniki chirurgii plastycznej?", "Poprawki wizytówki i istniejących podstron dają efekt w kilka tygodni. Nowe podstrony operacji potrzebują zwykle trzech–sześciu miesięcy, w Warszawie i Krakowie często dłużej."],
           ["Czy pacjenci znajdą klinikę przez ChatGPT?", "Coraz częściej, jeśli jest co zacytować: operacje, rekonwalescencja i ceny nazwane tekstem razem z cenami, każdy chirurg ze specjalizacją i numerem prawa wykonywania zawodu, godziny i języki. Asystent powtarza to, co przeczyta, więc cennik na obrazku wyklucza klinikę z odpowiedzi."],
           ["Czy współpraca zdalna z kliniką w innym mieście działa?", "Działa: audyt, podstrony, wizytówkę i raporty robię zdalnie dla klinik w całej Polsce i za granicą, a rozmowy prowadzimy w dogodnych godzinach. Klinikę w Warszawie mogę też odwiedzić osobiście."],
+          ["Czy pracujesz z klinikami chirurgii plastycznej i medycyny estetycznej w Wielkiej Brytanii i Australii?", "Tak, zdalnie i po angielsku. W obu krajach obowiązują własne zasady. W Wielkiej Brytanii reklamę zabiegów estetycznych, także na stronie kliniki, ocenia Advertising Standards Authority według kodeksu CAP. W Australii od 1 lipca 2023 roku obowiązują wytyczne Medical Board of Australia dla lekarzy reklamujących chirurgię kosmetyczną. Podstrony planuję pod te zasady, zanim powstanie pierwszy tekst."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },
     },

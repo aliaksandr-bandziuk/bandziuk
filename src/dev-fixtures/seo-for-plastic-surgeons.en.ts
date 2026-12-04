@@ -101,13 +101,14 @@ export const seoForPlasticSurgeonsEn = {
       content: [
         p("I do SEO for plastic surgeons — solo surgeons, group practices and plastic surgery centers — so that people researching an operation find your practice, read about your surgeons and request a consultation. The work covers procedure pages, credentials, before-and-after galleries, cost and financing pages, your Google profile and AI answers, and I do it myself, from the audit to the code."),
 
-        h2("SEO for plastic surgeons: what it covers, and how it differs from med spa SEO"),
+        h2("Cosmetic surgery SEO and SEO for plastic surgeons: what it covers and how it differs from med spa SEO"),
         p("Nobody books a facelift after one search. A patient reads for weeks, compares two or three surgeons, looks through hundreds of photos, checks credentials and asks about cost and time off work. SEO for a plastic surgery practice follows that research: your practice should appear at each step, and each page should answer the question the patient had when they arrived."),
         p(
           "This is a different job from SEO for a med spa. Injectables, laser and body contouring are frequent, lower-cost visits, often chosen by distance and price; surgery is one large decision made on the surgeon. Practices that offer both need both kinds of pages, and the non-surgical side is covered on the ",
           link("med spa SEO", "/med-spa-seo"),
           " page.",
         ),
+        p("Everything on this page applies to SEO for cosmetic surgeons as well: the operations, the patient’s research and the pages are the same, and the difference between the two titles is explained in the questions below."),
 
         h2("Procedure pages in SEO for plastic surgeons: one page per operation"),
         p("Patients search by operation and often by detail: “deep plane facelift”, “breast lift without implants”, “revision rhinoplasty”, “mommy makeover cost Houston”. A single “Procedures” page does not rank for searches this specific. Each operation you want more cases of gets its own page, and the main ones get supporting pages for variants and common questions. A procedure page that ranks and leads to consultations usually covers:"),
@@ -151,7 +152,7 @@ export const seoForPlasticSurgeonsEn = {
         h2("Plastic surgery cost and financing pages that answer price searches"),
         p("“How much is a breast augmentation”, “tummy tuck cost near me” and “facelift financing” are among the most searched plastic surgery questions, and practices that hide prices lose them to directories and price articles. A cost page per procedure gives a range, explains what moves the price — technique, anesthesia, facility fee, garments, follow-up visits — and says that the exact fee is set at consultation. A financing page lists the medical credit providers you accept, such as CareCredit, and how to apply. Prices stay in text, not inside an image."),
 
-        h2("Plastic surgeon SEO in ChatGPT and Google AI Overviews (GEO, AEO)"),
+        h2("AI search optimization for plastic surgeons: ChatGPT and Google AI Overviews (GEO, AEO)"),
         p("Before opening a single site, many patients type into ChatGPT, Perplexity or Gemini “which surgeon in Dallas specializes in revision rhinoplasty” or “what is recovery like after a deep plane facelift”. This work goes by two names, GEO (generative engine optimization) and AEO (answer engine optimization). Assistants quote facts they can read and confirm in several places, so the work is:"),
         li("surgeons, boards, training, procedures, locations and languages written as plain facts"),
         li("short answers to procedure questions, reviewed by a surgeon"),
@@ -162,6 +163,7 @@ export const seoForPlasticSurgeonsEn = {
           link("AI SEO and GEO optimization", "/services/ai-ready-seo-and-geo-optimization"),
           " page.",
         ),
+        p("Practices sometimes look for a specialist by procedure, a “rhinoplasty AI SEO agency”, for example. The method does not change with the operation: what changes is which questions patients ask the assistants and which pages answer them."),
 
         h2("SEO for a private medical practice under strict advertising rules: the Milan case"),
         p("Plastic surgery marketing works inside rules: medical board advertising rules, FTC endorsement rules, privacy rules for patient photos. My strongest case comes from a practice with stricter rules than most. For Giuseppe, a psychologist and psychotherapist in Milan, I moved the site from WordPress to Next.js and Sanity, migrated all 468 blog posts with 301 redirects from every old URL, and built pillar pages, pages for Milan, Monza and online therapy, and 150 FAQ entries with structured data. His CMS flags any sentence that breaks Italian rules on advertising health services, such as a promised result, a testimonial or a discount."),
@@ -178,6 +180,14 @@ export const seoForPlasticSurgeonsEn = {
           link("plastic surgeon website design", "/plastic-surgeon-website-design"),
           ".",
         ),
+
+        h2("Plastic surgeon SEO expert, consultant or plastic surgery SEO agency: who does the work"),
+        p("Plastic surgery SEO services come from three kinds of providers: agencies that serve many practices, plastic surgeon SEO companies that sell a fixed monthly package, and independent consultants. I am the third kind: a plastic surgeon SEO consultant who audits the site, writes the procedure and cost pages with the surgeon, builds them and reports in consultation requests. The same applies to SEO consulting for cosmetic surgeons."),
+        p("Before you hire an SEO consultant for plastic surgeons, an agency or me, ask:"),
+        li("Who writes the procedure pages, and does a surgeon review them before they go live?"),
+        li("Are before-and-after photos published only with the patient’s written consent?"),
+        li("Will reports show consultation requests, or only rankings?"),
+        li("If we part ways, do the site, the Google profile and the texts stay with the practice?"),
 
         h2("How much SEO for plastic surgeons costs"),
         li("SEO audit of the site, galleries and Google Business Profile: from 250 €, one-off, with fixes ranked by the consultations they can bring."),
@@ -205,6 +215,8 @@ export const seoForPlasticSurgeonsEn = {
           ["Do you write the procedure content?", "I prepare the outline, the search data and a draft; a surgeon from your practice corrects and approves anything clinical, and the page shows who approved it and when. Medical advice stays with your surgeons."],
           ["Will patients find the practice through ChatGPT?", "Increasingly, when there is something to quote: procedures, recovery and prices named in text with prices, each surgeon with a specialisation and registration, hours and languages. ChatGPT, Perplexity and Gemini repeat what they can read, so a price list kept as an image leaves the practice out of the answer."],
           ["Can a US plastic surgery practice work with an SEO consultant in Poland?", "Yes. I work remotely from Warsaw; my working afternoon and evening fall on the East Coast morning and the West Coast early morning, so calls are easy to schedule. Invoices are in euros, calls and reports in English."],
+          ["Is there an SEO agency for a cosmetic or aesthetics clinic in the UK?", "I am a single specialist rather than an agency, and I work with UK practices remotely, in English. In the UK, advertising for cosmetic procedures falls under the CAP Code, enforced by the Advertising Standards Authority, and claims on a clinic’s own website count as advertising. So procedure pages, offers and before-and-after photos are written to those rules from the start. How UK search differs is described on the SEO for the UK market page."],
+          ["Do you work as an SEO consultant for Melbourne plastic surgeons and other Australian practices?", "Yes, remotely and in English. Australia has its own rules: since 1 July 2023 the Medical Board of Australia’s guidelines for doctors who advertise cosmetic surgery apply, and they cover before-and-after images and how procedures are described. The pages are planned around them before the first text is written. More on the SEO for the Australian market page."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },
     },

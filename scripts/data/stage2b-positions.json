@@ -1,0 +1,426 @@
+[
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-plastic-surgeons",
+  "key": "h0007ax",
+  "frm": "SEO for plastic surgeons: what it covers, and how it differs from med spa SEO",
+  "to": "Cosmetic surgery SEO and SEO for plastic surgeons: what it covers and how it differs from med spa SEO"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-plastic-surgeons",
+  "where": "after",
+  "key": "p0007b1",
+  "blocks": [
+   [
+    "normal",
+    "Everything on this page applies to SEO for cosmetic surgeons as well: the operations, the patient’s research and the pages are the same, and the difference between the two titles is explained in the questions below."
+   ]
+  ],
+  "anchorText": "This is a different job from SEO for a med spa. Injectables, laser and body contouring are frequent, lower-cost visits, often chosen by distance and price; surgery is one large decision made on the surgeon. Practices that offer both need both kinds of pages, and the non-surgical side is covered on the med spa SEO page."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-plastic-surgeons",
+  "key": "h0007d4",
+  "frm": "Plastic surgeon SEO in ChatGPT and Google AI Overviews (GEO, AEO)",
+  "to": "AI search optimization for plastic surgeons: ChatGPT and Google AI Overviews (GEO, AEO)"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-plastic-surgeons",
+  "where": "after",
+  "key": "p0007dg",
+  "blocks": [
+   [
+    "normal",
+    "Practices sometimes look for a specialist by procedure, a “rhinoplasty AI SEO agency”, for example. The method does not change with the operation: what changes is which questions patients ask the assistants and which pages answer them."
+   ]
+  ],
+  "anchorText": "It works for medical practices: Giuseppe, a psychotherapist in Milan, found me through ChatGPT, and the new pages of his rebuilt site are already quoted in ChatGPT answers. The method is described on the AI SEO and GEO optimization page."
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-plastic-surgeons",
+  "where": "before",
+  "key": "h0007e6",
+  "blocks": [
+   [
+    "h2",
+    "Plastic surgeon SEO expert, consultant or plastic surgery SEO agency: who does the work"
+   ],
+   [
+    "normal",
+    "Plastic surgery SEO services come from three kinds of providers: agencies that serve many practices, plastic surgeon SEO companies that sell a fixed monthly package, and independent consultants. I am the third kind: a plastic surgeon SEO consultant who audits the site, writes the procedure and cost pages with the surgeon, builds them and reports in consultation requests. The same applies to SEO consulting for cosmetic surgeons."
+   ],
+   [
+    "normal",
+    "Before you hire an SEO consultant for plastic surgeons, an agency or me, ask:"
+   ],
+   [
+    "bullet",
+    "Who writes the procedure pages, and does a surgeon review them before they go live?"
+   ],
+   [
+    "bullet",
+    "Are before-and-after photos published only with the patient’s written consent?"
+   ],
+   [
+    "bullet",
+    "Will reports show consultation requests, or only rankings?"
+   ],
+   [
+    "bullet",
+    "If we part ways, do the site, the Google profile and the texts stay with the practice?"
+   ]
+  ],
+  "anchorText": "How much SEO for plastic surgeons costs"
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-seo-for-plastic-surgeons",
+  "q": "Is there an SEO agency for a cosmetic or aesthetics clinic in the UK?",
+  "a": "I am a single specialist rather than an agency, and I work with UK practices remotely, in English. In the UK, advertising for cosmetic procedures falls under the CAP Code, enforced by the Advertising Standards Authority, and claims on a clinic’s own website count as advertising. So procedure pages, offers and before-and-after photos are written to those rules from the start. How UK search differs is described on the [SEO for the UK market](/services/locations/seo-for-uk-market) page."
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-seo-for-plastic-surgeons",
+  "q": "Do you work as an SEO consultant for Melbourne plastic surgeons and other Australian practices?",
+  "a": "Yes, remotely and in English. Australia has its own rules: since 1 July 2023 the Medical Board of Australia’s guidelines for doctors who advertise cosmetic surgery apply, and they cover before-and-after images and how procedures are described. The pages are planned around them before the first text is written. More on the [SEO for the Australian market](/services/locations/seo-for-australian-market) page."
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-plastic-surgeons.pl",
+  "where": "before",
+  "key": "h0001k6",
+  "blocks": [
+   [
+    "h2",
+    "Ekspert SEO dla chirurga plastycznego, konsultant czy agencja: kto wykonuje pracę"
+   ],
+   [
+    "normal",
+    "Pozycjonowanie klinik chirurgii plastycznej oferują trzy rodzaje wykonawców: agencje obsługujące wiele gabinetów, firmy sprzedające gotowy pakiet miesięczny i niezależni konsultanci. Ja jestem tym trzecim: sam robię audyt, piszę z chirurgiem podstrony operacji i cen, wdrażam je i raportuję w zapytaniach o konsultację."
+   ],
+   [
+    "normal",
+    "Zanim wybierzecie agencję, konsultanta albo mnie, zapytajcie:"
+   ],
+   [
+    "bullet",
+    "Kto pisze podstrony operacji i czy chirurg czyta je przed publikacją?"
+   ],
+   [
+    "bullet",
+    "Czy zdjęcia przed i po są publikowane wyłącznie za pisemną zgodą pacjenta?"
+   ],
+   [
+    "bullet",
+    "Czy raport pokazuje zapytania o konsultację, czy tylko pozycje?"
+   ],
+   [
+    "bullet",
+    "Czy po zakończeniu współpracy strona, wizytówka Google i teksty zostają przy klinice?"
+   ]
+  ],
+  "anchorText": "Ile kosztuje pozycjonowanie strony chirurga plastycznego"
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-seo-for-plastic-surgeons.pl",
+  "q": "Czy pracujesz z klinikami chirurgii plastycznej i medycyny estetycznej w Wielkiej Brytanii i Australii?",
+  "a": "Tak, zdalnie i po angielsku. W obu krajach obowiązują własne zasady. W Wielkiej Brytanii reklamę zabiegów estetycznych, także na stronie kliniki, ocenia Advertising Standards Authority według kodeksu CAP. W Australii od 1 lipca 2023 roku obowiązują wytyczne Medical Board of Australia dla lekarzy reklamujących chirurgię kosmetyczną. Podstrony planuję pod te zasady, zanim powstanie pierwszy tekst."
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-plastic-surgeons.ru",
+  "where": "before",
+  "key": "h0001os",
+  "blocks": [
+   [
+    "h2",
+    "SEO-специалист, консультант или агентство для клиники пластической хирургии: кто делает работу"
+   ],
+   [
+    "normal",
+    "Продвижение клиник пластической хирургии предлагают три вида исполнителей: агентства, которые ведут много клиник, компании с готовым ежемесячным пакетом и независимые консультанты. Я — третий вариант: сам делаю аудит, пишу вместе с хирургом страницы операций и цен, внедряю их и отчитываюсь в заявках на консультацию."
+   ],
+   [
+    "normal",
+    "Прежде чем выбрать агентство, консультанта или меня, спросите:"
+   ],
+   [
+    "bullet",
+    "Кто пишет страницы операций и читает ли их хирург до публикации?"
+   ],
+   [
+    "bullet",
+    "Публикуются ли фото до и после только с письменного согласия пациента?"
+   ],
+   [
+    "bullet",
+    "Показывает ли отчёт заявки на консультацию или только позиции?"
+   ],
+   [
+    "bullet",
+    "Остаются ли сайт, карточка в Google и тексты у клиники, если вы расстанетесь?"
+   ]
+  ],
+  "anchorText": "Сколько стоит раскрутка сайта пластического хирурга"
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-seo-for-plastic-surgeons.ru",
+  "q": "Работаете ли вы с клиниками пластической хирургии и эстетической медицины в Великобритании и Австралии?",
+  "a": "Да, удалённо и на английском. В обеих странах свои правила. В Великобритании рекламу эстетических процедур, в том числе на сайте клиники, оценивает Advertising Standards Authority по кодексу CAP. В Австралии с 1 июля 2023 года действуют правила Medical Board of Australia для врачей, которые рекламируют косметическую хирургию. Страницы я планирую под эти правила до того, как написан первый текст."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-plastic-surgeon-website-design",
+  "key": "h0005aa",
+  "frm": "Plastic surgeon website design: what a patient checks before requesting a consultation",
+  "to": "Web design for plastic surgeons: what a patient checks before requesting a consultation"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-plastic-surgeon-website-design",
+  "key": "h0005cr",
+  "frm": "Plastic surgery website templates, vendor platforms or a custom design",
+  "to": "Surgeon web design: plastic surgery website templates, vendor platforms or a custom design"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-tour-operators",
+  "key": "h00094a",
+  "frm": "SEO for tour operators covers: tour pages, destination searches and direct bookings",
+  "to": "SEO solutions for tour operators: tour pages, destination searches and direct bookings"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-seo-for-tour-operators",
+  "key": "p00094c",
+  "frm": "A tour company sells dated seats in an experience nobody can try in advance. Search work covers the places where travelers make that decision:",
+  "to": "A tour company sells dated seats in an experience nobody can try in advance. Tour operator search engine optimization covers the places where travelers make that decision:"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-tour-operators",
+  "key": "h000970",
+  "frm": "Google reviews, Tripadvisor and the Google Business Profile of a tour operator",
+  "to": "Adventure tour operator local SEO services: Google Business Profile, reviews and Tripadvisor"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-tour-operators",
+  "where": "after",
+  "key": "p000972",
+  "blocks": [
+   [
+    "normal",
+    "Adventure tour operator SEO depends on this more than most: the meeting point is often a trailhead, a beach or a river launch, and the profile should mark that place, not a back office."
+   ]
+  ],
+  "anchorText": "Reviews often decide between two similar tours. Ask every group after the tour, by email or with a QR card, and reply on Google and Tripadvisor. The Google Business Profile marks where tours start — an office, a dock or a meeting point — so travelers find it on the map that morning, with the same name, phone and website as everywhere else. Map rankings and reviews in more depth are on the local SEO services page."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-tour-operators",
+  "key": "h00097o",
+  "frm": "Measuring tour company SEO in bookings and choosing who does it",
+  "to": "SEO services for a tour company: measuring bookings and choosing who does it"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-tour-operators.pl",
+  "where": "after",
+  "key": "p0009c2",
+  "blocks": [
+   [
+    "normal",
+    "Organizator turystyki aktywnej — spływów kajakowych, wspinaczki, wypraw rowerowych czy trekkingu — potrzebuje wizytówki Google jeszcze bardziej niż biuro w centrum miasta: zbiórka bywa na przystani, przy szlaku albo na plaży i to właśnie to miejsce powinna wskazywać wizytówka, a nie biuro na zapleczu."
+   ]
+  ],
+  "anchorText": "Organizator turystyki w Polsce działa po wpisie do rejestru organizatorów turystyki prowadzonego przez marszałka województwa i ma zabezpieczenie finansowe; odprowadza też składki do Turystycznego Funduszu Gwarancyjnego. Numer wpisu, nazwa ubezpieczyciela lub gwaranta i link do rejestru, zapisane tekstem w stopce i na stronie „O nas”, budują zaufanie klientów i są faktami, które czytają asystenci AI. To informacja ogólna, nie porada prawna. Do tego wizytówka Google z prawdziwym adresem biura i opinie zbierane po każdym wyjeździe — więcej o mapach na stronie pozycjonowanie lokalne."
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-tour-operators.ru",
+  "where": "after",
+  "key": "p0001wm",
+  "blocks": [
+   [
+    "normal",
+    "Туроператору активного туризма — сплавы, восхождения, велотуры, треккинг — карточка нужна ещё больше: сбор часто у причала, у начала тропы или на пляже, и карточка должна показывать именно это место, а не офис."
+   ]
+  ],
+  "anchorText": "Карточка в Google Картах показывает, где начинается тур — офис, причал или точка сбора, — чтобы утром туристы нашли её на карте. В Казахстане и в других местах, где ваши клиенты пользуются 2GIS, к Google добавляется 2GIS. Просите отзыв после каждой поездки и отвечайте на каждый. В ряде стран туроператорская деятельность или работа гида требует лицензии или регистрации — номер, указанный текстом на сайте, повышает доверие и читается ассистентами ИИ; это общая информация, требования уточните у регулятора своей страны. Подробнее о картах — на странице локальное SEO-продвижение."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-winery-seo",
+  "key": "p0006ss",
+  "frm": "I do winery SEO: the work that puts your tasting room, events and wines in front of people planning a day in wine country — in Google results, on Maps and in AI answers. A winery visit is usually planned ahead: a weekend away, a birthday, a bachelorette party, a client outing. The search starts days or weeks before anyone parks by your tasting room. I work alone and build websites myself, so whoever spots a slow page or broken markup on your site is also the one who repairs it.",
+  "to": "I do winery SEO, or wine SEO, as some owners call it: the work that puts your tasting room, events and wines in front of people planning a day in wine country — in Google results, on Maps and in AI answers. A winery visit is usually planned ahead: a weekend away, a birthday, a bachelorette party, a client outing. The search starts days or weeks before anyone parks by your tasting room. I work alone and build websites myself, so whoever spots a slow page or broken markup on your site is also the one who repairs it."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-winery-seo",
+  "key": "h0006tv",
+  "frm": "Google Maps for wineries: Business Profile, tasting room hours and reviews",
+  "to": "Local SEO for wineries: Google Maps, Business Profile, tasting room hours and reviews"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-winery-seo",
+  "key": "p0006vj",
+  "frm": "Reservation platforms such as Tock, Resy or Commerce7 have discovery pages of their own, regional wine associations list member wineries, and tour companies sell your tasting as part of a day trip. They all bring visitors, and they all keep part of the relationship. Your own site and profile are where a guest comes straight to you and can join your list. Winery marketing agencies often bundle SEO with social media, email and ads. Whoever you hire, ask whether reports show reservations, club sign-ups and event inquiries rather than rankings alone, and keep the website, domain and Google profile in your name.",
+  "to": "Reservation platforms such as Tock, Resy or Commerce7 have discovery pages of their own, regional wine associations list member wineries, and tour companies sell your tasting as part of a day trip. They all bring visitors, and they all keep part of the relationship. Your own site and profile are where a guest comes straight to you and can join your list. Winery marketing agencies and a typical winery SEO agency often bundle SEO with social media, email and ads. Whoever you hire, ask whether reports show reservations, club sign-ups and event inquiries rather than rankings alone, and keep the website, domain and Google profile in your name."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-winery-seo",
+  "path": "contentBlocks[_key==\"b0006w4\"].faq.items[_key==\"q0006wn\"].answer[_key==\"p0006wo\"].children[_key==\"s0006wp\"].text",
+  "frm": "Yes. We work online, in English. When it is mid-afternoon or evening here, it is morning in California and midday in New York, so we can talk before the tasting room fills up. I invoice in EUR.",
+  "to": "Yes. If you searched for “winery SEO near me” or for SEO for a winery nearby, distance matters less than it seems: we work online, in English. When it is mid-afternoon or evening here, it is morning in California and midday in New York, so we can talk before the tasting room fills up. I invoice in EUR."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-winery-seo.pl",
+  "key": "h0006yq",
+  "frm": "Wizytówka Google winnicy: godziny w sezonie, dojazd i opinie",
+  "to": "Pozycjonowanie lokalne winnicy: wizytówka Google, godziny w sezonie, dojazd i opinie"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-winery-seo.ru",
+  "key": "h00073p",
+  "frm": "Google Карты и 2GIS для винодельни: часы дегустаций, точка на карте, отзывы",
+  "to": "Локальное продвижение винодельни: Google Карты и 2GIS, часы дегустаций, точка на карте, отзывы"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-chiropractor-website-design",
+  "key": "p0003nb",
+  "frm": "I do chiropractor website design and build the site myself, so the layout, the code and the launch come from one person at one price. A chiropractic website is often opened by someone whose back hurts right now, on a phone, in a short break. The design has one job above the rest: show that person that you treat their problem, let them trust the doctor and get them to a booked first visit in under a minute.",
+  "to": "I do website design for chiropractors, from the chiropractor web design to the build, myself, so the layout, the code and the launch come from one person at one price. A chiropractic website is often opened by someone whose back hurts right now, on a phone, in a short break. The design has one job above the rest: show that person that you treat their problem, let them trust the doctor and get them to a booked first visit in under a minute."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-chiropractor-website-design",
+  "key": "h0003nr",
+  "frm": "Chiropractic websites from vendor platforms and templates vs a custom design",
+  "to": "Chiropractic web design: vendor platforms and templates vs a custom design"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-chiropractor-website-design",
+  "key": "p0003o5",
+  "frm": "A custom chiropractor website costs more at the start, belongs to you in full and is built around how your office works: your techniques, your doctors, your scheduler.",
+  "to": "A custom chiropractor website costs more at the start, belongs to you in full and is built around how your office works: your techniques, your doctors, your scheduler. Whether you hire a chiropractor web design company or a single developer like me, check that the domain, the content and the code are transferred to you; with platforms that sell chiro web design as a subscription, they may not be."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.pl",
+  "key": "5f78206929ac",
+  "frm": "„Kraje bałtyckie\" to etykieta, a nie rynek",
+  "to": "Pozycjonowanie Litwa, Łotwa, Estonia: trzy osobne rynki zamiast jednego regionu"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.pl",
+  "key": "0547c5d07f42",
+  "frm": "Dlatego sekwencja bije tu jednoczesność",
+  "to": "Pozycjonowanie stron na Litwie, Łotwie i w Estonii po kolei, a nie naraz"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.pl",
+  "key": "9c936ce092a3",
+  "frm": "Kwestia języka na Łotwie i w Estonii",
+  "to": "Pozycjonowanie Łotwa i Estonia: wyszukiwania po rosyjsku obok języka państwowego"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.pl",
+  "key": "5a98b4d5dd14",
+  "frm": "Uwaga o rejestracji w Estonii",
+  "to": "Rejestracja firmy w Estonii a wybór rynku do pozycjonowania"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.pl",
+  "key": "fdea7115acf8",
+  "frm": "Małe pule źródeł czynią odpowiedzi AI nietypowo osiągalnymi",
+  "to": "Odpowiedzi ChatGPT i AI po litewsku, łotewsku i estońsku: mało źródeł, łatwiej o cytowanie (GEO, AEO)"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics",
+  "key": "cebd0a2eff81",
+  "frm": "\"The Baltics\" is a label, not a market",
+  "to": "SEO in Lithuania, Latvia and Estonia: three separate markets, not one Baltic region"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics",
+  "key": "a886e86e61a9",
+  "frm": "Which is why sequence beats simultaneity here",
+  "to": "Baltic SEO one country at a time: Lithuania, Latvia and Estonia in sequence"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics",
+  "key": "45f188d64e08",
+  "frm": "The language question in Latvia and Estonia",
+  "to": "SEO in Latvia and Estonia: searches in Russian next to the state language"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics",
+  "key": "00e78ce05188",
+  "frm": "A note on Estonian registration",
+  "to": "Estonian company registration and choosing which market SEO should target"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics",
+  "key": "5650e396bfc1",
+  "frm": "Small source pools make AI answers unusually reachable",
+  "to": "AI answers in Lithuanian, Latvian and Estonian: small source pools make citations reachable (GEO, AEO)"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.ru",
+  "key": "c11c4b4324fa",
+  "frm": "«Балтия» — это ярлык, а не рынок",
+  "to": "Продвижение сайта в Литве, Латвии и Эстонии: три отдельных рынка, а не один регион"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.ru",
+  "key": "7b427fafb1c6",
+  "frm": "Отчего последовательность здесь лучше одновременности",
+  "to": "Продвижение сайта в странах Балтии по очереди, а не во всех сразу"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.ru",
+  "key": "18d949023dfd",
+  "frm": "Языковой вопрос в Латвии и Эстонии",
+  "to": "Продвижение сайта в Латвии и Эстонии: поиск на русском рядом с государственным языком"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.ru",
+  "key": "f8f49f9d3712",
+  "frm": "Замечание об эстонской регистрации",
+  "to": "Регистрация компании в Эстонии и выбор рынка для продвижения"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-baltics.ru",
+  "key": "41f10f44f707",
+  "frm": "Малые базы источников делают ИИ-ответы необычно достижимыми (GEO, AEO)",
+  "to": "Ответы ChatGPT и нейросетей на литовском, латышском и эстонском: мало источников — проще попасть в ответ (GEO, AEO)"
+ }
+]

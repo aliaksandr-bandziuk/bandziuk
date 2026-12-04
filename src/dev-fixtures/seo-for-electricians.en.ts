@@ -99,8 +99,8 @@ export const seoForElectriciansEn = {
         li("a project — a renovation, an addition, a shop fit-out or a lighting retrofit in an office. Here the buyer is often a general contractor or a property manager, not a homeowner"),
         p("A site that answers all three with one “Services” page loses each of them to a competitor who answers one well. Electrician SEO starts by deciding which of these you want more of, and building for that first."),
 
-        h2("Local SEO for electricians: getting into the Google map results"),
-        p("For “electrician near me” and most emergency searches, Google shows three businesses on a map above everything else. Getting there depends mostly on the Google Business Profile, and electricians lose positions in it in predictable ways:"),
+        h2("Electrician local SEO: getting into the Google map results"),
+        p("For “electrician near me” and most emergency searches, Google shows three businesses on a map above everything else. Getting there depends mostly on the Google Business Profile, and in local SEO for electricians positions in it are lost in predictable ways:"),
         li("“Electrician” as the primary category, with secondary categories only for work you actually do, such as lighting or electrical installation"),
         li("each service listed in the profile — panel upgrades, EV chargers, generators, rewiring, inspections — with a short description"),
         li("a service area drawn around the towns your vans really reach, not the whole state"),
@@ -151,8 +151,8 @@ export const seoForElectriciansEn = {
           " page.",
         ),
 
-        h2("Choosing the best SEO for electricians: questions to ask"),
-        p("Some agencies sell SEO to hundreds of electricians from the same templates, and some field-service software includes a marketing add-on. Before you sign with anyone, including me, ask:"),
+        h2("SEO agency for electricians or an electrician SEO company: questions to ask before you sign"),
+        p("Electrician SEO services are sold in very different ways. Some agencies sell the same “SEO electrician” package to hundreds of contractors from one template, and some field-service software includes a marketing add-on. Before you sign with an electrician SEO agency, an SEO company or me, ask:"),
         li("Will reports show calls and booked jobs, or only rankings?"),
         li("If we part ways, do the site, the Google profile and the texts stay with me?"),
         li("Are service-area pages written with real jobs from those towns?"),

@@ -164,6 +164,7 @@ export const seoForTourOperatorsPl = {
           link("pozycjonowanie lokalne", "/pl/oferty/pozycjonowanie-lokalne"),
           ".",
         ),
+        p("Organizator turystyki aktywnej — spływów kajakowych, wspinaczki, wypraw rowerowych czy trekkingu — potrzebuje wizytówki Google jeszcze bardziej niż biuro w centrum miasta: zbiórka bywa na przystani, przy szlaku albo na plaży i to właśnie to miejsce powinna wskazywać wizytówka, a nie biuro na zapleczu."),
 
         h2("Pozycjonowanie strony biura podróży w wersjach językowych dla turystów z zagranicy"),
         p("Firma pokazująca Kraków, Zakopane czy Mazury gościom z zagranicy potrzebuje stron w ich językach — angielskim, niemieckim, czasem hiszpańskim. Każda wersja jest pisana pod frazy danego rynku, a nie tłumaczona słowo w słowo, i połączona z pozostałymi tagami hreflang. Dodaję tylko te języki, w których przewodnicy naprawdę prowadzą wycieczki."),

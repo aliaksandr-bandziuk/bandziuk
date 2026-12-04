@@ -107,8 +107,8 @@ export const seoForTourOperatorsEn = {
       content: [
         p("SEO for tour operators is the work that gets a tour company found when travelers search for things to do in your destination, for the activity they want or for your name after seeing you on Viator, and that turns those visits into bookings on your own site. I do it myself — audit, tour pages, code changes and reports — for small and mid-sized tour and activity companies, so the person who spots a problem is the one who fixes it."),
 
-        h2("SEO for tour operators covers: tour pages, destination searches and direct bookings"),
-        p("A tour company sells dated seats in an experience nobody can try in advance. Search work covers the places where travelers make that decision:"),
+        h2("SEO solutions for tour operators: tour pages, destination searches and direct bookings"),
+        p("A tour company sells dated seats in an experience nobody can try in advance. Tour operator search engine optimization covers the places where travelers make that decision:"),
         li("your website: tour pages, destination and activity pages, planning guides"),
         li("Google Search, Maps and the Things to do results for your destination"),
         li("reviews on Google and Tripadvisor, and your OTA listings"),
@@ -169,12 +169,13 @@ export const seoForTourOperatorsEn = {
         li("pages for paused tours stay live with the next season’s dates instead of being deleted"),
         p("Deleting a tour page each winter throws away the rankings it earned; keeping it with “next departures from May” keeps them."),
 
-        h2("Google reviews, Tripadvisor and the Google Business Profile of a tour operator"),
+        h2("Adventure tour operator local SEO services: Google Business Profile, reviews and Tripadvisor"),
         p(
           "Reviews often decide between two similar tours. Ask every group after the tour, by email or with a QR card, and reply on Google and Tripadvisor. The Google Business Profile marks where tours start — an office, a dock or a meeting point — so travelers find it on the map that morning, with the same name, phone and website as everywhere else. Map rankings and reviews in more depth are on the ",
           link("local SEO services", "/services/local-seo-services"),
           " page.",
         ),
+        p("Adventure tour operator SEO depends on this more than most: the meeting point is often a trailhead, a beach or a river launch, and the profile should mark that place, not a back office."),
 
         h2("SEO for tour operators in ChatGPT and Google AI Overviews (GEO, AEO)"),
         p("More travelers plan with an assistant: “plan three days in Charleston with a food tour”, “best small-group tour of Zion from Springdale”. ChatGPT, Perplexity and Google AI Overviews name a few companies and give reasons. Shaping those answers goes by two names, GEO (generative engine optimization) and AEO (answer engine optimization), and for a tour operator it comes down to:"),
@@ -188,7 +189,7 @@ export const seoForTourOperatorsEn = {
           " page.",
         ),
 
-        h2("Measuring tour company SEO in bookings and choosing who does it"),
+        h2("SEO services for a tour company: measuring bookings and choosing who does it"),
         p(
           "My report counts bookings and revenue from organic search by tour page, the split between direct and OTA bookings, calls and messages from the Google profile, and rankings for your chosen searches beside those numbers. Before hiring anyone, ask who writes the tour pages, whether reports show bookings, and whether the content stays yours if you leave. I do the audit, pages, code changes and reports myself; the general approach is on the ",
           link("SEO optimization and strategy", "/services/seo-optimization-and-strategy"),

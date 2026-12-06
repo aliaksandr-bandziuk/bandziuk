@@ -32,12 +32,12 @@ export const lawyerWebsiteDevelopmentPl = {
   lang: "pl",
   group: "lawyer-website-development",
   slug: "strona-internetowa-dla-adwokata",
-  title: "Strona internetowa dla kancelarii adwokackiej i prawnej",
-  heading: "Strona internetowa dla kancelarii adwokackiej i prawnej",
+  title: "Tworzenie strony internetowej dla kancelarii adwokackiej i prawnej",
+  heading: "Tworzenie strony internetowej dla kancelarii adwokackiej i prawnej",
   excerpt:
     "Tworzę strony internetowe dla kancelarii adwokackich i radcowskich: specjalizacje, sylwetki prawników, artykuły z autorem, formularz zgodny z RODO i tajemnicą zawodową oraz wersje językowe dla klientów z zagranicy — rzeczowo, zgodnie z kodeksami etyki, za cenę z cennika.",
   seo: {
-    metaTitle: "Strona kancelarii i radcy prawnego od 3000 zł",
+    metaTitle: "Tworzenie strony kancelarii i radcy prawnego od 3000 zł",
     metaDescription:
       "Strona internetowa dla kancelarii adwokackiej i radcy prawnego: specjalizacje, zespół, formularz zgodny z RODO, wersje językowe, odpowiedzi AI. Od 3000 zł.",
   },

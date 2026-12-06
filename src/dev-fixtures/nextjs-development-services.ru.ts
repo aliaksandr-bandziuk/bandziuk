@@ -36,7 +36,7 @@ export const nextjsDevelopmentServicesRu = {
   excerpt:
     "Разработка на Next.js — это то, чем я занимаюсь каждый день: сайты на React и TypeScript с headless CMS Sanity, SEO в коде, несколько языков и перенос с WordPress без потери позиций. Один разработчик, цены опубликованы.",
   seo: {
-    metaTitle: "Сайт на Next.js и Sanity под ключ от 700 € | Bandziuk",
+    metaTitle: "Создание сайта на Next.js и Sanity под ключ от 700 €",
     metaDescription:
       "Сайт на Next.js от разработчика, а не студии: React, Sanity CMS, SEO в коде, перенос с WordPress с 301-редиректами, заявки в Telegram. Дизайн включён, от 700 €.",
   },

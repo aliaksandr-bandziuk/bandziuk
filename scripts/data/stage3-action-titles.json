@@ -1,0 +1,415 @@
+[
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.ru",
+  "path": "title",
+  "frm": "Сайт кровельной компании",
+  "to": "Создание сайта для кровельной компании"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.ru",
+  "path": "heading",
+  "frm": "Сайт кровельной компании и кровельщика: дизайн, разработка и заявки на расчёт",
+  "to": "Создание сайта для кровельной компании и кровельщика"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.ru",
+  "path": "seo.metaTitle",
+  "frm": "Сайт кровельной компании и кровельщика | Bandziuk",
+  "to": "Создание сайта для кровельной компании — от 700 €"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.ru",
+  "path": "excerpt",
+  "frm": "Сайт кровельной компании под ключ от одного исполнителя: отдельный путь для срочного ремонта и для замены кровли, фото крыш до и после, цены за квадратный метр, заявка на расчёт с фото и размерами, гарантия рядом с кнопками и два языка — дизайн включён.",
+  "to": "Создание сайта для кровельной компании под ключ от одного исполнителя: отдельный путь для срочного ремонта и для замены кровли, фото крыш до и после, цены за квадратный метр, заявка на расчёт с фото и размерами, гарантия рядом с кнопками и два языка — дизайн включён."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-roofing-website-design.ru",
+  "key": "h0000a7",
+  "frm": "Сайт кровельной компании: срочный ремонт и плановая замена кровли",
+  "to": "Создание сайта для кровельной компании: срочный ремонт и плановая замена кровли"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-roofing-website-design.ru",
+  "key": "h0000cj",
+  "frm": "Сколько стоит сайт кровельной компании",
+  "to": "Сколько стоит создание сайта для кровельной компании"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.ru",
+  "path": "contentBlocks[_key==\"b0000d7\"].title",
+  "frm": "Сайт кровельной компании: частые вопросы",
+  "to": "Создание сайта для кровельной компании: частые вопросы"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.ru",
+  "path": "contentBlocks[_key==\"b0000d7\"].faq.items[_key==\"q0000d8\"].question",
+  "frm": "Сколько стоит сайт кровельной компании?",
+  "to": "Сколько стоит создание сайта для кровельной компании?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.ru",
+  "path": "title",
+  "frm": "Сайт электрика",
+  "to": "Создание сайта для электрика"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.ru",
+  "path": "heading",
+  "frm": "Сайт электрика и электромонтажной компании",
+  "to": "Создание сайта для электрика и электромонтажной компании"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.ru",
+  "path": "seo.metaTitle",
+  "frm": "Сайт электрика и электромонтажной компании | Bandziuk",
+  "to": "Создание сайта для электрика — от 700 € | Bandziuk"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.ru",
+  "path": "excerpt",
+  "frm": "Сайт электрика под ключ от одного исполнителя: отдельный путь для аварийного вызова и для плановых работ, цены за точку и за замену проводки, фото щитов до и после, допуски рядом с кнопками, заявка с фото в WhatsApp и два языка — дизайн включён.",
+  "to": "Создание сайта для электрика под ключ от одного исполнителя: отдельный путь для аварийного вызова и для плановых работ, цены за точку и за замену проводки, фото щитов до и после, допуски рядом с кнопками, заявка с фото в WhatsApp и два языка — дизайн включён."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-electrician-website-design.ru",
+  "key": "h00009r",
+  "frm": "Сайт электрика: путь для аварийного вызова и путь для плановых работ",
+  "to": "Создание сайта для электрика: путь для аварийного вызова и путь для плановых работ"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-electrician-website-design.ru",
+  "key": "h0000br",
+  "frm": "Сколько стоит сайт электрика",
+  "to": "Сколько стоит создание сайта для электрика"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.ru",
+  "path": "contentBlocks[_key==\"b0000cf\"].title",
+  "frm": "Сайт электрика: частые вопросы",
+  "to": "Создание сайта для электрика: частые вопросы"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.ru",
+  "path": "contentBlocks[_key==\"b0000cf\"].faq.items[_key==\"q0000cg\"].question",
+  "frm": "Сколько стоит сайт электрика?",
+  "to": "Сколько стоит создание сайта для электрика?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.ru",
+  "path": "title",
+  "frm": "Сайт климатической компании",
+  "to": "Создание сайта для климатической компании"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.ru",
+  "path": "heading",
+  "frm": "Сайт климатической компании: кондиционеры, отопление и вентиляция",
+  "to": "Создание сайта для климатической компании: кондиционеры, отопление и вентиляция"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.ru",
+  "path": "seo.metaTitle",
+  "frm": "Сайт климатической компании и HVAC | Bandziuk",
+  "to": "Создание сайта для климатической компании — от 700 €"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.ru",
+  "path": "excerpt",
+  "frm": "Сайт климатической компании под ключ от одного исполнителя: первый экран, который меняется с сезоном, отдельный путь для поломки и для монтажа, сервисные договоры, цены монтажа с рассрочкой, сертификаты рядом с кнопками и два языка — дизайн включён.",
+  "to": "Создание сайта для климатической компании под ключ от одного исполнителя: первый экран, который меняется с сезоном, отдельный путь для поломки и для монтажа, сервисные договоры, цены монтажа с рассрочкой, сертификаты рядом с кнопками и два языка — дизайн включён."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-hvac-website-design.ru",
+  "key": "h0000ao",
+  "frm": "Сайт климатической компании: первый экран, который меняется с сезоном",
+  "to": "Создание сайта для климатической компании: первый экран, который меняется с сезоном"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-hvac-website-design.ru",
+  "key": "h0000cm",
+  "frm": "Сколько стоит сайт климатической компании",
+  "to": "Сколько стоит создание сайта для климатической компании"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.ru",
+  "path": "contentBlocks[_key==\"b0000da\"].title",
+  "frm": "Сайт климатической компании: частые вопросы",
+  "to": "Создание сайта для климатической компании: частые вопросы"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.ru",
+  "path": "contentBlocks[_key==\"b0000da\"].faq.items[_key==\"q0000db\"].question",
+  "frm": "Сколько стоит сайт климатической компании?",
+  "to": "Сколько стоит создание сайта для климатической компании?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.pl",
+  "path": "title",
+  "frm": "Strona internetowa dla firmy dekarskiej",
+  "to": "Tworzenie strony internetowej dla firmy dekarskiej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.pl",
+  "path": "heading",
+  "frm": "Strona internetowa dla firmy dekarskiej: projekt, wykonanie i wyceny dachów",
+  "to": "Tworzenie strony internetowej dla firmy dekarskiej i dekarza"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.pl",
+  "path": "seo.metaTitle",
+  "frm": "Strona internetowa dla firmy dekarskiej — od 3000 zł",
+  "to": "Tworzenie strony dla firmy dekarskiej — od 3000 zł"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-roofing-website-design.pl",
+  "key": "h00005z",
+  "frm": "Strona internetowa dla firmy dekarskiej: pilna naprawa i planowana wymiana dachu",
+  "to": "Tworzenie strony internetowej dla firmy dekarskiej: pilna naprawa i planowana wymiana dachu"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-roofing-website-design.pl",
+  "key": "h00008e",
+  "frm": "Ile kosztuje strona internetowa dla firmy dekarskiej",
+  "to": "Ile kosztuje stworzenie strony internetowej dla firmy dekarskiej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.pl",
+  "path": "contentBlocks[_key==\"b00008r\"].title",
+  "frm": "Strona internetowa dla firmy dekarskiej: najczęstsze pytania",
+  "to": "Tworzenie strony internetowej dla firmy dekarskiej: najczęstsze pytania"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design.pl",
+  "path": "contentBlocks[_key==\"b00008r\"].faq.items[_key==\"q00008s\"].question",
+  "frm": "Ile kosztuje strona internetowa dla firmy dekarskiej?",
+  "to": "Ile kosztuje stworzenie strony internetowej dla firmy dekarskiej?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.pl",
+  "path": "title",
+  "frm": "Strona internetowa dla elektryka",
+  "to": "Tworzenie strony internetowej dla elektryka"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.pl",
+  "path": "heading",
+  "frm": "Strona internetowa dla elektryka i firmy elektroinstalacyjnej",
+  "to": "Tworzenie strony internetowej dla elektryka i firmy elektroinstalacyjnej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.pl",
+  "path": "seo.metaTitle",
+  "frm": "Strona internetowa dla elektryka — projekt w cenie",
+  "to": "Tworzenie strony internetowej dla elektryka — od 3000 zł"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-electrician-website-design.pl",
+  "key": "h00005p",
+  "frm": "Strona internetowa dla elektryka: droga dla awarii i droga dla zaplanowanych prac",
+  "to": "Tworzenie strony internetowej dla elektryka: droga dla awarii i droga dla zaplanowanych prac"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-electrician-website-design.pl",
+  "key": "h00007y",
+  "frm": "Ile kosztuje strona internetowa dla elektryka",
+  "to": "Ile kosztuje stworzenie strony internetowej dla elektryka"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.pl",
+  "path": "contentBlocks[_key==\"b00008b\"].title",
+  "frm": "Strona internetowa dla elektryka: najczęstsze pytania",
+  "to": "Tworzenie strony internetowej dla elektryka: najczęstsze pytania"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design.pl",
+  "path": "contentBlocks[_key==\"b00008b\"].faq.items[_key==\"q00008c\"].question",
+  "frm": "Ile kosztuje strona internetowa dla elektryka?",
+  "to": "Ile kosztuje stworzenie strony internetowej dla elektryka?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.pl",
+  "path": "title",
+  "frm": "Strona internetowa dla firmy klimatyzacyjnej",
+  "to": "Tworzenie strony internetowej dla firmy klimatyzacyjnej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.pl",
+  "path": "heading",
+  "frm": "Strona internetowa dla firmy klimatyzacyjnej i grzewczej (HVAC)",
+  "to": "Tworzenie strony internetowej dla firmy klimatyzacyjnej i grzewczej (HVAC)"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.pl",
+  "path": "seo.metaTitle",
+  "frm": "Strona dla firmy klimatyzacyjnej i HVAC — od 3000 zł",
+  "to": "Tworzenie strony dla firmy klimatyzacyjnej — od 3000 zł"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-hvac-website-design.pl",
+  "key": "h00006w",
+  "frm": "Strona internetowa dla firmy klimatyzacyjnej: pierwszy ekran, który zmienia się z sezonem",
+  "to": "Tworzenie strony internetowej dla firmy klimatyzacyjnej: pierwszy ekran, który zmienia się z sezonem"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-hvac-website-design.pl",
+  "key": "h00008v",
+  "frm": "Ile kosztuje strona internetowa dla firmy klimatyzacyjnej",
+  "to": "Ile kosztuje stworzenie strony internetowej dla firmy klimatyzacyjnej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.pl",
+  "path": "contentBlocks[_key==\"b000098\"].title",
+  "frm": "Strona internetowa dla firmy klimatyzacyjnej: najczęstsze pytania",
+  "to": "Tworzenie strony internetowej dla firmy klimatyzacyjnej: najczęstsze pytania"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design.pl",
+  "path": "contentBlocks[_key==\"b000098\"].faq.items[_key==\"q000099\"].question",
+  "frm": "Ile kosztuje strona internetowa dla firmy klimatyzacyjnej?",
+  "to": "Ile kosztuje stworzenie strony internetowej dla firmy klimatyzacyjnej?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-plumbing-website-design.pl",
+  "path": "title",
+  "frm": "Strona internetowa dla hydraulika",
+  "to": "Tworzenie strony internetowej dla hydraulika"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-plumbing-website-design.pl",
+  "path": "heading",
+  "frm": "Strona internetowa dla hydraulika i firmy hydraulicznej",
+  "to": "Tworzenie strony internetowej dla hydraulika i firmy hydraulicznej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-plumbing-website-design.pl",
+  "path": "seo.metaTitle",
+  "frm": "Strona internetowa dla hydraulika — od 3000 zł",
+  "to": "Tworzenie strony internetowej dla hydraulika — od 3000 zł"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-plumbing-website-design.pl",
+  "key": "h00006m",
+  "frm": "Strona internetowa dla hydraulika: droga dla awarii i droga dla zaplanowanych prac",
+  "to": "Tworzenie strony internetowej dla hydraulika: droga dla awarii i droga dla zaplanowanych prac"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-plumbing-website-design.pl",
+  "key": "h000093",
+  "frm": "Ile kosztuje strona internetowa dla hydraulika",
+  "to": "Ile kosztuje stworzenie strony internetowej dla hydraulika"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-plumbing-website-design.pl",
+  "path": "contentBlocks[_key==\"b00009g\"].title",
+  "frm": "Strona internetowa dla hydraulika: najczęstsze pytania",
+  "to": "Tworzenie strony internetowej dla hydraulika: najczęstsze pytania"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-plumbing-website-design.pl",
+  "path": "contentBlocks[_key==\"b00009g\"].faq.items[_key==\"q00009h\"].question",
+  "frm": "Ile kosztuje strona internetowa dla hydraulika?",
+  "to": "Ile kosztuje stworzenie strony internetowej dla hydraulika?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-landscaping-website-design.pl",
+  "path": "title",
+  "frm": "Strona internetowa dla firmy ogrodniczej",
+  "to": "Tworzenie strony internetowej dla firmy ogrodniczej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-landscaping-website-design.pl",
+  "path": "heading",
+  "frm": "Strona internetowa dla firmy ogrodniczej: projektowanie, zakładanie i pielęgnacja ogrodów",
+  "to": "Tworzenie strony internetowej dla firmy ogrodniczej: projektowanie, zakładanie i pielęgnacja ogrodów"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-landscaping-website-design.pl",
+  "path": "seo.metaTitle",
+  "frm": "Strona internetowa dla firmy ogrodniczej — od 3000 zł",
+  "to": "Tworzenie strony dla firmy ogrodniczej — od 3000 zł"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-landscaping-website-design.pl",
+  "key": "h00006r",
+  "frm": "Strona internetowa dla firmy ogrodniczej: ogród sprzedany przed wizją lokalną",
+  "to": "Tworzenie strony internetowej dla firmy ogrodniczej: ogród sprzedany przed wizją lokalną"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-landscaping-website-design.pl",
+  "key": "h000096",
+  "frm": "Ile kosztuje strona internetowa dla firmy ogrodniczej",
+  "to": "Ile kosztuje stworzenie strony internetowej dla firmy ogrodniczej"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-landscaping-website-design.pl",
+  "path": "contentBlocks[_key==\"b00009j\"].title",
+  "frm": "Strona internetowa dla firmy ogrodniczej: najczęstsze pytania",
+  "to": "Tworzenie strony internetowej dla firmy ogrodniczej: najczęstsze pytania"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-landscaping-website-design.pl",
+  "path": "contentBlocks[_key==\"b00009j\"].faq.items[_key==\"q00009k\"].question",
+  "frm": "Ile kosztuje strona internetowa dla firmy ogrodniczej?",
+  "to": "Ile kosztuje stworzenie strony internetowej dla firmy ogrodniczej?"
+ }
+]

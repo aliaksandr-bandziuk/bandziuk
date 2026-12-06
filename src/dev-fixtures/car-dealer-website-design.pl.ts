@@ -31,12 +31,12 @@ export const carDealerWebsiteDesignPl = {
   lang: "pl",
   group: "car-dealer-website-design",
   slug: "strona-internetowa-dla-komisu-samochodowego",
-  title: "Strona internetowa dla komisu samochodowego",
-  heading: "Strona internetowa dla komisu samochodowego",
+  title: "Tworzenie strony internetowej dla komisu samochodowego",
+  heading: "Tworzenie strony internetowej dla komisu samochodowego",
   excerpt:
     "Strona internetowa dla komisu samochodowego, zaprojektowana i zbudowana przez jedną osobę: auta pobierane automatycznie z Otomoto albo programu komisu, karta auta z ceną, VIN i rodzajem faktury, formularze kredytu, leasingu i zamiany oraz setki zdjęć, które w telefonie ładują się szybko.",
   seo: {
-    metaTitle: "Strona dla komisu i salonu samochodowego | Bandziuk",
+    metaTitle: "Tworzenie strony dla komisu i salonu samochodowego",
     metaDescription:
       "Strona dla komisu samochodowego: import aut z Otomoto, karta auta z VIN i fakturą, kredyt, leasing i zamiana, odpowiedzi AI. Projekt w cenie, od 3000 zł.",
   },

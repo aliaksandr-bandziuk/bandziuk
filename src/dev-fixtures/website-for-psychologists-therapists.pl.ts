@@ -27,12 +27,12 @@ export const websiteForPsychologistsTherapistsPl = {
   lang: "pl",
   group: "website-for-psychologists-therapists",
   slug: "strona-dla-psychologow-terapeutow",
-  title: "Strona internetowa dla psychologa i psychoterapeuty",
-  heading: "Strona internetowa dla psychologa i psychoterapeuty",
+  title: "Tworzenie strony internetowej dla psychologa i psychoterapeuty",
+  heading: "Tworzenie strony internetowej dla psychologa i psychoterapeuty",
   excerpt:
     "Tworzę strony internetowe dla psychologów, psychoterapeutów i gabinetów psychologicznych: spokojny projekt dla osoby w trudnym momencie, prosta droga do pierwszej konsultacji, formularze zgodne z RODO i panel, w którym trudno coś zepsuć.",
   seo: {
-    metaTitle: "Strona www dla gabinetu psychologicznego | Bandziuk",
+    metaTitle: "Tworzenie strony www dla gabinetu psychologicznego",
     metaDescription:
       "Strona dla psychologa i psychoterapeuty: spokojny projekt, droga do pierwszej wizyty, RODO, odpowiedzi AI. Od 3000 zł.",
   },

@@ -28,7 +28,7 @@ export const tworzenieStronInternetowychRadomPl = {
   excerpt:
     "Tworzenie stron internetowych w Radomiu dla firm usługowych, budowlanych i produkcyjnych: projekt graficzny w cenie, podstrony usług i miejscowości, telefon jednym dotknięciem i panel do samodzielnych zmian — jeden wykonawca, praca zdalna, cena znana z cennika.",
   seo: {
-    metaTitle: "Strony internetowe Radom, projekt w cenie | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Radom, projekt w cenie",
     metaDescription:
       "Strony internetowe w Radomiu: projekt w cenie, podstrony usług i okolicznych miejscowości, szybkie na telefonie, czytelne dla Google i AI. Od 3000 zł.",
   },

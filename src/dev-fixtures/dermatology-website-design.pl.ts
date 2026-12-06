@@ -37,12 +37,12 @@ export const dermatologyWebsiteDesignPl = {
   lang: "pl",
   group: "dermatology-website-design",
   slug: "strona-internetowa-dla-gabinetu-dermatologicznego",
-  title: "Strona internetowa dla gabinetu dermatologicznego",
-  heading: "Strona internetowa dla gabinetu dermatologicznego",
+  title: "Tworzenie strony internetowej dla gabinetu dermatologicznego",
+  heading: "Tworzenie strony internetowej dla gabinetu dermatologicznego",
   excerpt:
     "Tworzę strony internetowe dla prywatnych gabinetów dermatologicznych: osobne ścieżki dla leczenia chorób skóry i dermatologii estetycznej, podstrony chorób sprawdzone przez lekarza, zapisy według rodzaju wizyty, także przez ZnanyLekarz, i zdjęcia zmian skórnych przesyłane poza stroną — projekt w cenie.",
   seo: {
-    metaTitle: "Strona gabinetu dermatologicznego: wizyty i cennik",
+    metaTitle: "Tworzenie strony gabinetu dermatologicznego: wizyty i cennik",
     metaDescription:
       "Strona dla gabinetu dermatologicznego: leczenie i dermatologia estetyczna osobno, zapisy według wizyty, ZnanyLekarz, odpowiedzi AI. Od 3000 zł.",
   },

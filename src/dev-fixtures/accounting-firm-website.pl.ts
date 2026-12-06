@@ -22,8 +22,8 @@ export const accountingFirmWebsitePl = {
   lang: "pl",
   group: "accounting-firm-website",
   slug: "strona-dla-biura-rachunkowego",
-  title: "Strona internetowa dla biura rachunkowego",
-  heading: "Strona internetowa dla biura rachunkowego: taka, po której klient widzi, że prowadzisz właśnie jego przypadek",
+  title: "Tworzenie strony internetowej dla biura rachunkowego",
+  heading: "Tworzenie strony internetowej dla biura rachunkowego: taka, po której klient widzi, że prowadzisz właśnie jego przypadek",
   excerpt:
     "Większość stron biur rachunkowych to ten sam szablon z innym logo, i czytają się jako wymienne, bo są wymienne. Ta strona jest o budowie: podstrona na każdy typ klienta, ceny na tyle, na ile jesteś gotów, przekazywanie dokumentów bez tworzenia ryzyka i strona, którą zmieniasz sam. Od 8500 zł.",
   seo: {

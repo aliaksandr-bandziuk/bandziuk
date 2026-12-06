@@ -50,7 +50,7 @@ export const beautyIndustryWebsitesPl = {
   excerpt:
     "Buduję strony internetowe dla branży beauty — salonów kosmetycznych, fryzjerskich, spa, gabinetów kosmetologii, studiów tatuażu i salonów optycznych. Formaty różnią się mocniej, niż wygląda: to, co rozstrzyga rezerwację u fryzjera, nie rozstrzyga jej w gabinecie kosmetologii. Ta podstrona mówi, który format jest Wasz, co mają wspólnego wszystkie i ile to kosztuje.",
   seo: {
-    metaTitle: "Strony internetowe dla branży beauty — formaty i ceny",
+    metaTitle: "Tworzenie stron dla branży beauty — formaty i ceny",
     metaDescription:
       "Tworzenie stron internetowych dla branży beauty: salon kosmetyczny, fryzjer, spa, kosmetologia, tatuaż, odpowiedzi AI. Czego wymaga każdy format i ile kosztuje.",
   },

@@ -35,12 +35,12 @@ export const bakeryWebsiteDesignPl = {
   lang: "pl",
   group: "bakery-website-design",
   slug: "strona-internetowa-dla-piekarni",
-  title: "Strona internetowa dla piekarni",
-  heading: "Strona internetowa dla piekarni i cukierni",
+  title: "Tworzenie strony internetowej dla piekarni",
+  heading: "Tworzenie strony internetowej dla piekarni i cukierni",
   excerpt:
     "Tworzę strony internetowe dla piekarni i cukierni: katalog pieczywa i ciast z dniami wypieku, zamawianie tortów z liczbą porcji, zdjęciem wzoru i zaliczką BLIK, odbiór o wybranej godzinie na tłusty czwartek i Wielkanoc, alergeny przy każdym produkcie i podstronę dla odbiorców hurtowych.",
   seo: {
-    metaTitle: "Strona www piekarni z zamawianiem tortów | Bandziuk",
+    metaTitle: "Tworzenie strony www piekarni z zamawianiem tortów",
     metaDescription:
       "Strona internetowa dla piekarni i cukierni: katalog wypieków, torty na zamówienie z zaliczką BLIK, odbiór o wybranej godzinie, odpowiedzi AI. Od 3000 zł.",
   },

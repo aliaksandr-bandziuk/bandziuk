@@ -30,7 +30,7 @@ export const tworzenieStronInternetowychGdanskPl = {
   excerpt:
     "Tworzenie stron internetowych w Gdańsku dla firm usługowych, turystycznych i B2B: projekt graficzny w cenie, wersje językowe dla gości z zagranicy, rezerwacja lub zapytanie jednym dotknięciem i podstawy SEO — jeden wykonawca, praca online, cena z cennika.",
   seo: {
-    metaTitle: "Strony internetowe Gdańsk: od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Gdańsk: od 3000 zł",
     metaDescription:
       "Strony internetowe w Gdańsku: projekt w cenie, wersje językowe dla turystów i kontrahentów, szybkie na telefonie, czytelne dla Google i AI. Od 3000 zł.",
   },

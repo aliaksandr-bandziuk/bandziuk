@@ -33,12 +33,12 @@ export const homeBuilderWebsiteDesignPl = {
   lang: "pl",
   group: "home-builder-website-design",
   slug: "strona-internetowa-dla-firmy-budujacej-domy",
-  title: "Strona internetowa dla firmy budującej domy",
-  heading: "Strona internetowa dla firmy budującej domy",
+  title: "Tworzenie strony internetowej dla firmy budującej domy",
+  heading: "Tworzenie strony internetowej dla firmy budującej domy",
   excerpt:
     "Projektuję i buduję strony internetowe dla firm budujących domy: porównanie pakietów od stanu surowego do domu pod klucz, formularz wyceny z załącznikiem projektu, realizacje z relacjami z budowy, podstrony osiedli z cenami i dane czytelne dla AI — projekt graficzny w cenie, od 3000 zł.",
   seo: {
-    metaTitle: "Strona dla firmy budującej domy od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie strony dla firmy budującej domy od 3000 zł",
     metaDescription:
       "Strona internetowa dla firmy budującej domy: pakiety od stanu surowego do pod klucz, wycena projektu, realizacje, odpowiedzi AI. Projekt w cenie, od 3000 zł.",
   },

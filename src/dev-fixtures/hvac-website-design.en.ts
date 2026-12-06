@@ -48,7 +48,7 @@ export const hvacWebsiteDesignEn = {
       _type: "offerListBlock",
       _key: k("b"),
       eyebrow: "Scope of work",
-      title: "Which pages and features should an HVAC website have?",
+      title: "Which design elements does an HVAC website design need?",
       answer: "An HVAC website needs a first screen that follows the season, two paths for repair today or replacement later, maintenance plans that compare at a glance, monthly payments shown next to system prices and license, certifications and warranties in view. A simple site costs 700–1,400 €, one with a seasonal home page, plans, financing, service pages and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "trending-up", title: "A first screen that follows the season", text: "Heating in winter, cooling in summer, tune-ups between" },

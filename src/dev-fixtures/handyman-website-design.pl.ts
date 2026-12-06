@@ -31,12 +31,12 @@ export const handymanWebsiteDesignPl = {
   lang: "pl",
   group: "handyman-website-design",
   slug: "strona-internetowa-dla-zlotej-raczki",
-  title: "Strona internetowa dla złotej rączki",
-  heading: "Strona internetowa dla złotej rączki",
+  title: "Tworzenie strony internetowej dla złotej rączki",
+  heading: "Tworzenie strony internetowej dla złotej rączki",
   excerpt:
     "Strona internetowa dla złotej rączki, zaprojektowana i zbudowana przez jedną osobę: lista drobnych napraw z cenami „od”, formularz, w którym klient dołącza zdjęcia usterki, obszar dojazdu i wszystko, czego obcy człowiek potrzebuje, żeby wpuścić Cię do mieszkania.",
   seo: {
-    metaTitle: "Strona dla złotej rączki i męża na godzinę | Bandziuk",
+    metaTitle: "Tworzenie strony dla złotej rączki i męża na godzinę",
     metaDescription:
       "Strona dla złotej rączki: cennik drobnych napraw z cenami „od”, formularz ze zdjęciami usterki, obszar dojazdu, odpowiedzi AI. Projekt w cenie, od 3000 zł.",
   },

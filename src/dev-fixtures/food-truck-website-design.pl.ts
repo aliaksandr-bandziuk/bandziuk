@@ -36,12 +36,12 @@ export const foodTruckWebsiteDesignPl = {
   lang: "pl",
   group: "food-truck-website-design",
   slug: "strona-internetowa-dla-food-trucka",
-  title: "Strona internetowa dla food trucka",
-  heading: "Strona internetowa dla food trucka",
+  title: "Tworzenie strony internetowej dla food trucka",
+  heading: "Tworzenie strony internetowej dla food trucka",
   excerpt:
     "Tworzę strony internetowe dla food trucków: dzisiejszy postój i grafik na tydzień, który zmieniacie z telefonu, menu z cenami i oznaczeniem „wyprzedane”, formularz rezerwacji na wesela, imprezy firmowe i festiwale z zaliczką BLIK oraz strony, które otwierają się szybko nawet przy słabym zasięgu.",
   seo: {
-    metaTitle: "Strona food trucka: grafik postojów i rezerwacje",
+    metaTitle: "Tworzenie strony food trucka: grafik postojów i rezerwacje",
     metaDescription:
       "Strona internetowa dla food trucka: dzisiejszy postój i grafik zmieniany z telefonu, menu z cenami, odpowiedzi AI. Od 3000 zł.",
   },

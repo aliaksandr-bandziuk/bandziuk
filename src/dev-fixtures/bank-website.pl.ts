@@ -28,12 +28,12 @@ export const bankWebsitePl = {
   lang: "pl",
   group: "bank-website",
   slug: "strona-internetowa-dla-banku",
-  title: "Strona internetowa dla banku",
-  heading: "Strona internetowa dla banku i banku spółdzielczego: witryna, która stoi obok logowania",
+  title: "Tworzenie strony internetowej dla banku",
+  heading: "Tworzenie strony internetowej dla banku i banku spółdzielczego: witryna, która stoi obok logowania",
   excerpt:
     "Projektuję i buduję strony dla banków i banków spółdzielczych: warunki produktów trzymane jako dane, jedna domena bez podobnych adresów, dokumenty możliwe do przeczytania, dostępność jako wymóg i budowa, która przechodzi audyt bezpieczeństwa dostawcy. Projekt w cenie, od 8500 zł.",
   seo: {
-    metaTitle: "Strona dla banku: budowa i projekt od 8500 zł",
+    metaTitle: "Tworzenie strony dla banku: budowa i projekt od 8500 zł",
     metaDescription:
       "Strona internetowa dla banku: warunki produktów jako dane, jedna domena, czytelne dokumenty, odpowiedzi AI. Projekt w cenie, od 8500 zł.",
   },

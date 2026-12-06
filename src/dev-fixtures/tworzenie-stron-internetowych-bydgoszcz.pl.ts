@@ -34,7 +34,7 @@ export const tworzenieStronInternetowychBydgoszczPl = {
   excerpt:
     "Tworzenie stron internetowych w Bydgoszczy prowadzę dla zakładów produkcyjnych, ich poddostawców i lokalnych firm usługowych: projekt graficzny, wykonanie, teksty, formularz zapytania ofertowego i podstawy SEO. Jedna osoba za całość, zdalnie z Warszawy, ceny w cenniku.",
   seo: {
-    metaTitle: "Strony internetowe Bydgoszcz: od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Bydgoszcz: od 3000 zł",
     metaDescription:
       "Strony internetowe dla firm z Bydgoszczy: zakłady produkcyjne, usługi w Fordonie i okolicach. Projekt w cenie, odpowiedzi AI. Od 3000 zł.",
   },

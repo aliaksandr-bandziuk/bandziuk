@@ -31,12 +31,12 @@ export const artistWebsiteDesignPl = {
   lang: "pl",
   group: "artist-website-design",
   slug: "strona-internetowa-dla-artysty",
-  title: "Strona internetowa dla artysty",
-  heading: "Strona internetowa dla artysty",
+  title: "Tworzenie strony internetowej dla artysty",
+  heading: "Tworzenie strony internetowej dla artysty",
   excerpt:
     "Strona internetowa dla artysty malarza, grafika czy rzeźbiarza, zaprojektowana i zbudowana przez jedną osobę: portfolio z dużymi zdjęciami prac, karty prac z techniką, wymiarami i ceną, cykle, CV i wystawy, obrazy na zamówienie i sprzedaż grafik z płatnością BLIK.",
   seo: {
-    metaTitle: "Strona artysty malarza i portfolio prac | Bandziuk",
+    metaTitle: "Tworzenie strony artysty malarza i portfolio prac",
     metaDescription:
       "Strona internetowa dla artysty: portfolio w cyklach, karty prac z wymiarami i ceną, CV i wystawy, obrazy na zamówienie, odpowiedzi AI. Od 3000 zł.",
   },

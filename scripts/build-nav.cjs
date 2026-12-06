@@ -108,6 +108,7 @@ const MARKETS = {
   pl: [
     ["Rynek niemiecki", ["seo-for-german-market"]], ["Rynek brytyjski", ["seo-for-uk-market"]], ["Rynek amerykański", ["seo-for-us-market"]],
     ["Rynek francuski", ["seo-for-french-market"]], ["Rynek szwajcarski", ["seo-for-swiss-market"]], ["Rynek holenderski", ["seo-for-dutch-market"]],
+    ["Cypr", ["web-development-cyprus"]],
   ],
   ru: [
     ["Кипр", ["web-development-cyprus"]], ["Лимассол", ["web-development-limassol"]], ["Польша", ["ru:prodvizhenie-na-polskiy-rynok"]], ["ОАЭ", ["website-development-uae"]], ["Испания", ["website-development-spain"]],
@@ -160,7 +161,7 @@ const SECTORS = [
     [t("Cafes", "Kawiarnie", "Кафе"), ["cafe-website"], ["cafe-seo"]],
     [t("Bakeries", "Piekarnie", "Пекарни"), ["bakery-website-design"], ["bakery-seo"]],
     [t("Catering", "Catering", "Кейтеринг"), ["catering-website-design"], ["catering-seo"]],
-    [t("Vacation rentals", "Apartamenty na wynajem", "Апартаменты посуточно"), ["vacation-rental-website-design"], []],
+    [t("Vacation rentals", "Apartamenty na wynajem", "Апартаменты посуточно"), ["vacation-rental-website-design"], ["vacation-rental-seo"]],
     [t("Bed and breakfasts", "Pensjonaty", "Гостевые дома"), ["bed-and-breakfast-website-design"], []],
     [t("Travel agencies", "Biura podróży", "Турагентства"), ["travel-agency-website"], ["seo-for-tour-operators"]],
     [t("Wineries", "Winnice", "Винодельни"), ["winery-website-design"], ["winery-seo"]],
@@ -169,10 +170,10 @@ const SECTORS = [
   { title: t("Construction and home services", "Budownictwo i dom", "Стройка и услуги для дома"), icon: "build", items: [
     [t("Construction companies", "Firmy budowlane", "Строительные компании"), ["construction-website-design", "construction-company-website"], ["seo-for-construction-companies"]],
     [t("Contractors", "", "Ремонт квартир"), ["contractor-website-design", "website-for-contractors"], ["seo-for-contractors"]],
-    [t("Roofing", "", ""), ["roofing-website-design"], ["roofing-seo"]],
-    [t("HVAC", "", ""), ["hvac-website-design"], ["hvac-seo"]],
-    [t("Plumbers", "", ""), ["plumbing-website-design"], ["seo-for-plumbers"]],
-    [t("Electricians", "", ""), ["electrician-website-design"], ["seo-for-electricians"]],
+    [t("Roofing", "Firmy dekarskie", "Кровельные компании"), ["roofing-website-design"], ["roofing-seo"]],
+    [t("HVAC", "Klimatyzacja i ogrzewanie", "Климатические компании"), ["hvac-website-design"], ["hvac-seo"]],
+    [t("Plumbers", "Hydraulicy", "Сантехники"), ["plumbing-website-design"], ["seo-for-plumbers"]],
+    [t("Electricians", "Elektrycy", "Электрики"), ["electrician-website-design"], ["seo-for-electricians"]],
     [t("Home builders", "Budowa domów", "Строительство домов"), ["home-builder-website-design"], ["seo-for-home-builders"]],
     [t("Interior designers", "Projektanci wnętrz", "Дизайнеры интерьера"), ["interior-designer-website-design"], ["seo-for-interior-designers"]],
     [t("Carpenters", "Stolarze i meble na wymiar", "Столярные мастерские"), ["carpentry-website-design"], ["seo-for-carpenters"]],
@@ -226,7 +227,7 @@ const MORE_WEB = [
   [t("Language schools", "Szkoły językowe", "Языковые школы"), ["language-school-website"]],
   [t("Pest control", "Zwalczanie szkodników", "Борьба с вредителями"), ["pest-control-website-design"]],
   [t("Pressure washing", "Mycie ciśnieniowe", "Мойка высоким давлением"), ["pressure-washing-website-design"]],
-  [t("Landscaping", "", ""), ["landscaping-website-design"]],
+  [t("Landscaping", "Firmy ogrodnicze", "Ландшафтные компании"), ["landscaping-website-design"]],
   [t("Lawn care", "", ""), ["lawn-care-website"]],
   [t("Florists", "Kwiaciarnie", "Цветочные магазины"), ["florist-website-design"]],
   [t("Food trucks", "Food trucki", "Фудтраки"), ["food-truck-website-design"]],
@@ -259,7 +260,7 @@ const MORE_SEO = [
   [t("Water damage restoration", "Osuszanie po zalaniu", "Последствия затопления"), ["restoration-seo"]],
   [t("Home inspectors", "Inspektorzy budowlani", "Технадзор"), ["seo-for-home-inspectors"]],
   [t("Pest control", "Zwalczanie szkodników", "Борьба с вредителями"), ["pest-control-seo"]],
-  [t("Landscaping", "", ""), ["landscaping-seo"]],
+  [t("Landscaping", "Firmy ogrodnicze", "Ландшафтные компании"), ["landscaping-seo"]],
   [t("Painting contractors", "", ""), ["seo-for-painting-contractors"]],
   [t("Senior living", "Domy opieki", "Пансионаты для пожилых"), ["senior-living-seo"]],
   [t("Jewelry stores", "Sklepy jubilerskie", "Ювелирные магазины"), ["jewelry-store-seo"]],
@@ -271,24 +272,25 @@ const MORE_SEO = [
   [t("Local SEO for dentists", "", ""), ["local-seo-for-dentists"]],
   [t("Local SEO for lawyers", "", ""), ["local-seo-for-lawyers"]],
   [t("Personal injury SEO", "", ""), ["personal-injury-seo"]],
-  [t("SEO for doctors", "", ""), ["seo-for-doctors"]],
+  [t("SEO for doctors", "Lekarze", "Врачи"), ["seo-for-doctors"]],
   [t("Local SEO for small business", "", ""), ["local-seo-for-small-business"]],
   [t("", "", "Продвижение сайта адвоката"), ["ru:prodvizhenie-saita-advokata"]],
-  // Industry SEO pages created 04.11.2026 — English only, so PL and RU labels
-  // stay empty and the entries are skipped in those languages. The eight that
+  // Industry SEO pages created 04.11.2026 — English only at first, so PL and RU
+  // labels stayed empty and the entries were skipped in those languages; labels
+  // filled on 06.12.2026 where stage 3 added PL/RU versions. The eight that
   // have a website page of their own sit in the header SECTORS list instead.
   [t("Physiotherapists", "", ""), ["seo-for-physiotherapists"]],
-  [t("Pharmacies", "", ""), ["seo-for-pharmacies"]],
+  [t("Pharmacies", "Apteki", "Аптеки"), ["seo-for-pharmacies"]],
   [t("Massage therapists", "", ""), ["seo-for-massage-therapists"]],
   [t("Nail salons", "", ""), ["seo-for-nail-salons"]],
   [t("Daycares and nurseries", "", ""), ["seo-for-daycares"]],
   [t("Remodeling companies", "", ""), ["seo-for-remodeling-companies"]],
   [t("Furniture stores", "", ""), ["seo-for-furniture-stores"]],
-  [t("Security companies", "", ""), ["seo-for-security-companies"]],
+  [t("Security companies", "Agencje ochrony", "Охранные компании"), ["seo-for-security-companies"]],
   [t("Wedding planners", "", ""), ["seo-for-wedding-planners"]],
   [t("Driving schools", "", ""), ["seo-for-driving-schools"]],
   [t("Courier companies", "", ""), ["seo-for-courier-companies"]],
-  [t("Debt collection agencies", "", ""), ["seo-for-debt-collection-agencies"]],
+  [t("Debt collection agencies", "Firmy windykacyjne", "Коллекторские агентства"), ["seo-for-debt-collection-agencies"]],
 ];
 const WARSAW_NICHES = {
   pl: [

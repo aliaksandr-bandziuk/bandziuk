@@ -30,7 +30,7 @@ export const tworzenieStronInternetowychWroclawPl = {
   excerpt:
     "Tworzenie stron internetowych we Wrocławiu dla firm IT, producentów, firm logistycznych i usługowych: projekt graficzny w cenie, podstrony usług, osiedli i gmin, wersje angielska, ukraińska i niemiecka, panel do samodzielnej edycji — od 3000 zł, z jedną osobą od projektu do uruchomienia.",
   seo: {
-    metaTitle: "Strony internetowe Wrocław: od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Wrocław: od 3000 zł",
     metaDescription:
       "Strony internetowe dla firm z Wrocławia: projekt graficzny w cenie, podstrony usług i osiedli, wersje EN, UA i DE, odpowiedzi AI. Od 3000 zł, ceny jawne.",
   },

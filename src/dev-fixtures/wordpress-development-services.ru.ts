@@ -36,8 +36,8 @@ export const wordpressDevelopmentServicesRu = {
   slug: "sait-na-wordpress",
   parentPath: ["uslugi"],
   pageType: "service",
-  title: "Сайт на WordPress",
-  heading: "Сайт на WordPress под ключ",
+  title: "Создание сайта на WordPress",
+  heading: "Создание сайта на WordPress под ключ",
   excerpt:
     "Я делаю сайты на WordPress под ключ: лёгкая тема, написанная под ваш бизнес, только нужные плагины, версии на русском и языке вашей страны и админка, в которой вёрстка не ломается, — от 700 €, дизайн включён.",
   seo: {

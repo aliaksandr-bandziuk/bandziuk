@@ -25,7 +25,7 @@ export const autoRepairWebsitePl = {
   excerpt:
     "Tworzę strony internetowe dla warsztatów samochodowych i serwisów: podstrona pod każdą naprawę, widełki cenowe zamiast „ceny po telefonie”, zapis online i techniczna podstawa pod wyszukiwarkę. Robię to sam — od struktury po kod, bez pośredników między Wami a wykonawcą.",
   seo: {
-    metaTitle: "Strona dla warsztatu samochodowego — zakres, cena, termin",
+    metaTitle: "Tworzenie strony dla warsztatu samochodowego — cena",
     metaDescription:
       "Tworzenie strony dla warsztatu samochodowego: podstrona pod każdą naprawę, widełki cenowe, zapis online i struktura czytelna dla asystentów AI. Od 8500 zł.",
   },

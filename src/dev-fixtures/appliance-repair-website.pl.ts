@@ -13,13 +13,13 @@ export const applianceRepairWebsitePl = {
   lang: "pl",
   group: "appliance-repair-website",
   slug: "strona-internetowa-dla-serwisu-agd",
-  title: "Strona internetowa dla serwisu AGD",
+  title: "Tworzenie strony internetowej dla serwisu AGD",
   heading:
     "Tworzenie strony dla serwisu AGD: strona, która przyjmuje zgłoszenie i mówi serwisantowi, jaką część zabrać",
   excerpt:
     "Buduję strony dla serwisów AGD. Klient stoi przy cieknącej pralce i ma wolną jedną rękę. Strona ma przyjąć zgłoszenie w dwie minuty i przekazać wam model, usterkę i adres, żeby serwisant przyjechał z właściwą częścią. Strona od 8500 zł, audyt istniejącej 1000 zł.",
   seo: {
-    metaTitle: "Strona dla serwisu AGD: zgłoszenia, dojazd, AI",
+    metaTitle: "Tworzenie strony dla serwisu AGD: zgłoszenia, dojazd, AI",
     metaDescription:
       "Strona internetowa dla serwisu AGD: formularz zgłoszenia z modelem i usterką, koszt dojazdu wprost, szybkość na telefonie i gotowość na wyszukiwanie AI.",
   },

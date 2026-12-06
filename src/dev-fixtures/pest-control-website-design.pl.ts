@@ -29,12 +29,12 @@ export const pestControlWebsiteDesignPl = {
   lang: "pl",
   group: "pest-control-website-design",
   slug: "strona-internetowa-dla-firmy-ddd",
-  title: "Strona internetowa dla firmy DDD",
-  heading: "Strona internetowa dla firmy DDD",
+  title: "Tworzenie strony internetowej dla firmy DDD",
+  heading: "Tworzenie strony internetowej dla firmy DDD",
   excerpt:
     "Tworzę strony internetowe dla firm DDD: telefon i wybór szkodnika na pierwszym ekranie, formularz ze zdjęciem owada, osobne wejścia dla klientów prywatnych, gastronomii i wspólnot, informacje o środkach i dyskrecji przy każdym przycisku — projekt graficzny w cenie, ceny podane w cenniku.",
   seo: {
-    metaTitle: "Strona www dla dezynsekcji i deratyzacji | Bandziuk",
+    metaTitle: "Tworzenie strony www dla dezynsekcji i deratyzacji",
     metaDescription:
       "Strona internetowa dla firmy DDD: wybór szkodnika, zdjęcie owada w zgłoszeniu, oferta dla gastronomii i wspólnot, odpowiedzi AI. Od 3000 zł.",
   },

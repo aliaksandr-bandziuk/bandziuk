@@ -29,12 +29,12 @@ export const financialAdvisorWebsiteDesignPl = {
   lang: "pl",
   group: "financial-advisor-website-design",
   slug: "strona-internetowa-dla-doradcy-finansowego",
-  title: "Strona internetowa dla doradcy finansowego",
-  heading: "Strona internetowa dla doradcy finansowego",
+  title: "Tworzenie strony internetowej dla doradcy finansowego",
+  heading: "Tworzenie strony internetowej dla doradcy finansowego",
   excerpt:
     "Tworzę strony internetowe dla doradców finansowych: jasna informacja, z kim współpracujesz i jak zarabiasz, wpisy do rejestrów KNF i certyfikaty na widoku, podstrony dla Twoich grup klientów, formularz zgodny z RODO i umawianie spotkań jednym kliknięciem.",
   seo: {
-    metaTitle: "Strona dla doradcy finansowego od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie strony dla doradcy finansowego od 3000 zł",
     metaDescription:
       "Strona internetowa dla doradcy finansowego: uprawnienia i rejestry KNF, współpraca z bankami, grupy klientów, formularz RODO, odpowiedzi AI. Od 3000 zł.",
   },

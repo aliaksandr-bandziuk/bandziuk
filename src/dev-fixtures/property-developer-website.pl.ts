@@ -49,7 +49,7 @@ export const propertyDeveloperWebsitePl = {
   excerpt:
     "Buduję strony dla firm deweloperskich: podstrona na każdą inwestycję, szachownica mieszkań, która zostaje aktualna, plany otwierające się na telefonie, postęp budowy z datami, podłączenie zapytań do CRM per inwestycja i wersje językowe dla kupujących z zagranicy. Robię to sam, od struktury do kodu.",
   seo: {
-    metaTitle: "Strona dla dewelopera — zakres, cena i termin budowy",
+    metaTitle: "Tworzenie strony dla dewelopera — zakres, cena, termin",
     metaDescription:
       "Tworzenie strony dla dewelopera: katalog inwestycji i mieszkań, szachownica, plany, postęp budowy, odpowiedzi AI. Od 10 000 zł.",
   },

@@ -28,12 +28,12 @@ export const medicalWebsiteDesignPl = {
   lang: "pl",
   group: "medical-website-design",
   slug: "strona-internetowa-dla-lekarza",
-  title: "Strona internetowa dla lekarza",
-  heading: "Strona internetowa dla lekarza",
+  title: "Tworzenie strony internetowej dla lekarza",
+  heading: "Tworzenie strony internetowej dla lekarza",
   excerpt:
     "Tworzę strony internetowe dla lekarzy, gabinetów lekarskich i przychodni: rzetelna informacja zamiast reklamy, profile lekarzy z kwalifikacjami, rejestracja online i formularze, które chronią dane o zdrowiu zgodnie z RODO.",
   seo: {
-    metaTitle: "Strona www dla lekarza i przychodni | Bandziuk",
+    metaTitle: "Tworzenie strony www dla lekarza i przychodni | Bandziuk",
     metaDescription:
       "Strona dla lekarza i przychodni: informacja zamiast reklamy, profile lekarzy, rejestracja online, odpowiedzi AI. Od 3000 zł.",
   },

@@ -32,12 +32,12 @@ export const cateringWebsiteDesignPl = {
   lang: "pl",
   group: "catering-website-design",
   slug: "strona-internetowa-dla-firmy-cateringowej",
-  title: "Strona internetowa dla firmy cateringowej",
-  heading: "Strona internetowa dla firmy cateringowej",
+  title: "Tworzenie strony internetowej dla firmy cateringowej",
+  heading: "Tworzenie strony internetowej dla firmy cateringowej",
   excerpt:
     "Projektuję i wykonuję strony internetowe dla firm cateringowych: menu według okazji, cena za osobę i minimalne zamówienie, formularz wyceny z datą, liczbą gości, miejscem i dietami, zamawianie lunchy do biura z fakturą na firmę oraz zaliczka płacona BLIK-iem — w projekcie, który dobrze działa na telefonie.",
   seo: {
-    metaTitle: "Strona www cateringu z formularzem wyceny | Bandziuk",
+    metaTitle: "Tworzenie strony www cateringu z formularzem wyceny",
     metaDescription:
       "Strona internetowa dla firmy cateringowej: menu według okazji, cena za osobę, formularz wyceny, odpowiedzi AI. Od 3000 zł.",
   },

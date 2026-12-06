@@ -32,12 +32,12 @@ export const beautySalonWebsitePl = {
   lang: "pl",
   group: "beauty-salon-website",
   slug: "strona-salonu-kosmetycznego",
-  title: "Strona salonu kosmetycznego",
+  title: "Tworzenie strony salonu kosmetycznego",
   heading: "Tworzenie strony salonu kosmetycznego: strona, która zapisuje klientkę, a nie opowiada o sobie",
   excerpt:
     "Buduję strony salonów kosmetycznych: podstrona pod każdy zabieg z ceną i czasem trwania, rezerwacja podłączona do systemu, w którym już pracuje recepcja, podstrony osób z zespołu, prawdziwe zdjęcia Waszych gabinetów i baza techniczna, której potrzebuje wyszukiwarka i asystenci AI. Robię to sam, od struktury do kodu.",
   seo: {
-    metaTitle: "Strona salonu kosmetycznego — zakres, cena i termin",
+    metaTitle: "Tworzenie strony salonu kosmetycznego — zakres i cena",
     metaDescription:
       "Tworzenie strony salonu kosmetycznego: podstrona pod każdy zabieg z ceną i czasem, rezerwacja online, podstrony zespołu, odpowiedzi AI. Od 8500 zł.",
   },

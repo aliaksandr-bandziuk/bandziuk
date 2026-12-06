@@ -32,12 +32,12 @@ export const bedAndBreakfastWebsiteDesignPl = {
   lang: "pl",
   group: "bed-and-breakfast-website-design",
   slug: "strona-internetowa-dla-pensjonatu",
-  title: "Strona internetowa dla pensjonatu",
-  heading: "Strona internetowa dla pensjonatu",
+  title: "Tworzenie strony internetowej dla pensjonatu",
+  heading: "Tworzenie strony internetowej dla pensjonatu",
   excerpt:
     "Tworzę strony internetowe dla pensjonatów, gospodarstw agroturystycznych i domów gościnnych: więcej rezerwacji bezpośrednich zamiast prowizji dla portali, system rezerwacji z kalendarzem i zadatkiem, podstrona każdego pokoju, śniadania i przewodnik po okolicy oraz wersje językowe dla gości z zagranicy — projekt graficzny w cenie, od 3000 zł.",
   seo: {
-    metaTitle: "Strona dla pensjonatu i agroturystyki | Bandziuk",
+    metaTitle: "Tworzenie strony dla pensjonatu i agroturystyki",
     metaDescription:
       "Strona internetowa dla pensjonatu: rezerwacje bez prowizji portali, kalendarz z zadatkiem, pokoje, śniadania, odpowiedzi AI. Od 3000 zł.",
   },

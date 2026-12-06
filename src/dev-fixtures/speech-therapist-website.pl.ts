@@ -21,13 +21,13 @@ export const speechTherapistWebsitePl = {
   lang: "pl",
   group: "speech-therapist-website",
   slug: "strona-internetowa-dla-logopedy",
-  title: "Strona internetowa dla logopedy",
+  title: "Tworzenie strony internetowej dla logopedy",
   heading:
     "Strona internetowa dla logopedy: podstrony według wieku dziecka, dzieci dwujęzyczne i termin, na który rodzic nie czeka pół roku",
   excerpt:
     "Strony dla logopedów i gabinetów logopedycznych: podstrony napisane słowami rodzica, a nie nazwami diagnoz, podstrona o dzieciach dwujęzycznych, termin obok kolejki NFZ i jasna informacja o opinii logopedycznej. Projekt w cenie, od 8500 zł.",
   seo: {
-    metaTitle: "Strona internetowa dla logopedy i gabinetu od 8500 zł",
+    metaTitle: "Tworzenie strony dla logopedy i gabinetu od 8500 zł",
     metaDescription:
       "Strona dla logopedy: podstrony według wieku i wady wymowy, dzieci dwujęzyczne, termin obok NFZ, opinia logopedyczna, zajęcia online, odpowiedzi AI. Od 8500 zł.",
   },

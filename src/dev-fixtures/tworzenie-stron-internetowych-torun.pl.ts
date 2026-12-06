@@ -28,7 +28,7 @@ export const tworzenieStronInternetowychTorunPl = {
   excerpt:
     "Tworzenie stron internetowych w Toruniu dla hoteli, apartamentów, restauracji i firm usługowych: projekt graficzny w cenie, rezerwacja lub telefon jednym dotknięciem, wersja angielska i niemiecka dla gości, panel do samodzielnej edycji — od 3000 zł, z jedną osobą od projektu do uruchomienia.",
   seo: {
-    metaTitle: "Strony internetowe Toruń: projekt od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Toruń: projekt od 3000 zł",
     metaDescription:
       "Strony internetowe w Toruniu dla hoteli, restauracji i firm usługowych: projekt w cenie, wersje dla turystów, odpowiedzi AI. Od 3000 zł, ceny w cenniku.",
   },

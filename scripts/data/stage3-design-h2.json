@@ -1,0 +1,37 @@
+[
+ {
+  "op": "field",
+  "doc": "singlepage-roofing-website-design",
+  "path": "contentBlocks[_key==\"b0001sg\"].title",
+  "frm": "Which pages and features should a roofing website have?",
+  "to": "Which design elements does a roofing website design need?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-hvac-website-design",
+  "path": "contentBlocks[_key==\"b0003n2\"].title",
+  "frm": "Which pages and features should an HVAC website have?",
+  "to": "Which design elements does an HVAC website design need?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-electrician-website-design",
+  "path": "contentBlocks[_key==\"b0006w5\"].title",
+  "frm": "Which pages and features should an electrician website have?",
+  "to": "Which design elements does an electrician website design need?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-plumbing-website-design",
+  "path": "contentBlocks[_key==\"b0005f0\"].title",
+  "frm": "Which pages and features should a plumbing website have?",
+  "to": "Which design elements does a plumbing website design need?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-landscaping-website-design",
+  "path": "contentBlocks[_key==\"b00065o\"].title",
+  "frm": "Which pages and features should a landscaping website have?",
+  "to": "Which design elements does a landscaping website design need?"
+ }
+]

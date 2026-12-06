@@ -33,7 +33,7 @@ export const tworzenieStronInternetowychKatowicePl = {
   excerpt:
     "Tworzenie stron internetowych w Katowicach: projektuję i buduję strony dla firm z Katowic i całej metropolii — usługi i miasta na osobnych podstronach, telefon jednym dotknięciem, wersje językowe i panel do samodzielnej edycji. Projekt w cenie, ceny w cenniku.",
   seo: {
-    metaTitle: "Strony internetowe Katowice od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Katowice od 3000 zł",
     metaDescription:
       "Strony internetowe dla firm z Katowic i metropolii: projekt w cenie, podstrony usług i miast, wersje językowe, odpowiedzi AI. Od 3000 zł.",
   },

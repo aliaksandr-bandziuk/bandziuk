@@ -13,6 +13,8 @@
 //       alone, RU added later): existing documents are left untouched if
 //       their address matches the fixture, only the missing ones are
 //       created, and the translation.metadata link is created or extended
+//   ... --existing en=<id>,ru=<id>   with --add-languages: versions created
+//       before this script, under other ids (e.g. web-development-cyprus)
 //
 // Ids: EN `singlepage-<group>`, other languages `singlepage-<group>.<lang>`,
 // metadata `singlepage-<group>.i18n` (group = fixture.group ?? fixture.slug) —
@@ -51,7 +53,10 @@ const fixtures = NAMES.map((name) => {
 const groups = [...new Set(fixtures.map((fx) => fx.group ?? fx.slug))];
 if (groups.length !== 1) throw new Error(`Fixtures belong to different groups: ${groups.join(", ")}`);
 const BASE = `singlepage-${groups[0]}`;
-const docId = (lang) => (lang === "en" ? BASE : `${BASE}.${lang}`);
+// --existing en=<id>,ru=<id>: versions published before this script existed
+// carry other ids; they are used as they are (with --add-languages)
+const EXISTING = Object.fromEntries((flag("existing") || "").split(",").filter(Boolean).map((x) => x.split("=")));
+const docId = (lang) => EXISTING[lang] || (lang === "en" ? BASE : `${BASE}.${lang}`);
 const META_ID = `${BASE}.i18n`;
 const PARENT_PATH = new Map(fixtures.map((fx) => [docId(fx.lang), fx.parentPath || []]));
 const langs = fixtures.map((fx) => fx.lang);

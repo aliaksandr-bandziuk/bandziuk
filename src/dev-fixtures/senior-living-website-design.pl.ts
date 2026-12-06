@@ -32,12 +32,12 @@ export const seniorLivingWebsiteDesignPl = {
   lang: "pl",
   group: "senior-living-website-design",
   slug: "strona-internetowa-domu-opieki",
-  title: "Strona internetowa domu opieki",
-  heading: "Strona internetowa domu opieki",
+  title: "Tworzenie strony internetowej domu opieki",
+  heading: "Tworzenie strony internetowej domu opieki",
   excerpt:
     "Tworzę strony internetowe domów opieki i prywatnych domów seniora: prawdziwe zdjęcia i film z domu, osobna podstrona dla każdego rodzaju opieki, cennik podany tekstem, umówienie wizyty w kilku dotknięciach i duży, czytelny tekst — dla dzieci, które wybierają dom dla rodzica, i dla samych seniorów.",
   seo: {
-    metaTitle: "Strona dla domu seniora od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie strony dla domu seniora od 3000 zł | Bandziuk",
     metaDescription:
       "Strona internetowa domu opieki: rodzaje opieki, zdjęcia i film, cennik tekstem, umówienie wizyty, odpowiedzi AI. Od 3000 zł.",
   },

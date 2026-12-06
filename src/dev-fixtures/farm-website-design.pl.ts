@@ -33,12 +33,12 @@ export const farmWebsiteDesignPl = {
   lang: "pl",
   group: "farm-website-design",
   slug: "strona-internetowa-dla-gospodarstwa",
-  title: "Strona internetowa dla gospodarstwa",
-  heading: "Strona internetowa dla gospodarstwa rolnego",
+  title: "Tworzenie strony internetowej dla gospodarstwa",
+  heading: "Tworzenie strony internetowej dla gospodarstwa rolnego",
   excerpt:
     "Tworzę strony internetowe dla gospodarstw rolnych, które sprzedają bezpośrednio: lista „co mamy w tym tygodniu” zmieniana z telefonu, zamówienia paczek warzyw z odbiorem w gospodarstwie lub w punkcie w mieście, płatność BLIK-iem, zapisy do RWS, samozbiór, dojazd, który znajduje nawigacja, i oferta dla restauracji.",
   seo: {
-    metaTitle: "Strona gospodarstwa rolnego: sprzedaż bezpośrednia",
+    metaTitle: "Tworzenie strony gospodarstwa rolnego: sprzedaż bezpośrednia",
     metaDescription:
       "Strona internetowa dla gospodarstwa: lista produktów zmieniana z telefonu, zamówienia paczek z odbiorem, BLIK, RWS, samozbiór, odpowiedzi AI. Od 3000 zł.",
   },

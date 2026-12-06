@@ -38,12 +38,12 @@ export const bandWebsiteDesignPl = {
   lang: "pl",
   group: "band-website-design",
   slug: "strona-internetowa-dla-zespolu-muzycznego",
-  title: "Strona internetowa dla zespołu muzycznego",
-  heading: "Strona internetowa dla zespołu muzycznego",
+  title: "Tworzenie strony internetowej dla zespołu muzycznego",
+  heading: "Tworzenie strony internetowej dla zespołu muzycznego",
   excerpt:
     "Strona internetowa dla zespołu muzycznego od jednej osoby — projekt i wykonanie: koncerty z biletami, muzyka, która nie spowalnia strony, repertuar i wolne terminy dla zespołu weselnego, EPK z riderem, sklep z merchem i newsletter, który należy do Was.",
   seo: {
-    metaTitle: "Strona www dla zespołu muzycznego i DJ-a | Bandziuk",
+    metaTitle: "Tworzenie strony www dla zespołu muzycznego i DJ-a",
     metaDescription:
       "Strona internetowa dla zespołu muzycznego: koncerty i bilety, repertuar i terminy wesel, EPK i rider, sklep z merchem, newsletter, odpowiedzi AI. Od 3000 zł.",
   },

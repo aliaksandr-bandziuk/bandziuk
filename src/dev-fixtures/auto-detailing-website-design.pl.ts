@@ -30,12 +30,12 @@ export const autoDetailingWebsiteDesignPl = {
   lang: "pl",
   group: "auto-detailing-website-design",
   slug: "strona-internetowa-dla-studia-detailingu",
-  title: "Strona internetowa dla studia detailingu",
-  heading: "Strona internetowa dla studia detailingu",
+  title: "Tworzenie strony internetowej dla studia detailingu",
+  heading: "Tworzenie strony internetowej dla studia detailingu",
   excerpt:
     "Strona internetowa dla studia detailingu, zaprojektowana i zbudowana przez jedną osobę: pakiety od prania tapicerki po powłokę ceramiczną i folię PPF, zdjęcia przed i po, cennik według wielkości auta i rezerwacja terminu z zadatkiem, bez wymiany dziesięciu wiadomości.",
   seo: {
-    metaTitle: "Strona dla studia detailingu: zapisy i cennik usług",
+    metaTitle: "Tworzenie strony dla studia detailingu: zapisy i cennik",
     metaDescription:
       "Strona dla studia detailingu: pakiety od prania tapicerki po ceramikę i PPF, galerie przed i po, detailing mobilny, odpowiedzi AI. Od 3000 zł.",
   },

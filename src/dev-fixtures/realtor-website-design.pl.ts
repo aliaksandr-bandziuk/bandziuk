@@ -32,12 +32,12 @@ export const realtorWebsiteDesignPl = {
   lang: "pl",
   group: "realtor-website-design",
   slug: "strona-internetowa-dla-agenta-nieruchomosci",
-  title: "Strona internetowa dla agenta nieruchomości",
-  heading: "Strona internetowa dla agenta nieruchomości",
+  title: "Tworzenie strony internetowej dla agenta nieruchomości",
+  heading: "Tworzenie strony internetowej dla agenta nieruchomości",
   excerpt:
     "Tworzę strony internetowe dla agentów nieruchomości i pośredników na własnej działalności: marka osobista, podstrony dzielnic, oferty ze zdjęciami i wideo, strona dla sprzedających i formularz wyceny mieszkania — projekt w cenie, ceny podane w cenniku.",
   seo: {
-    metaTitle: "Strona pośrednika nieruchomości: oferty i wycena",
+    metaTitle: "Tworzenie strony pośrednika nieruchomości: oferty i wycena",
     metaDescription:
       "Strona internetowa dla agenta nieruchomości: marka osobista, dzielnice, oferty z wideo, wycena mieszkania, odpowiedzi AI. Projekt w cenie, od 3000 zł.",
   },

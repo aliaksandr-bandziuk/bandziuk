@@ -30,8 +30,8 @@ export const authorWebsiteDesignPl = {
   lang: "pl",
   group: "author-website-design",
   slug: "strona-internetowa-dla-pisarza",
-  title: "Strona internetowa dla pisarza",
-  heading: "Strona internetowa dla pisarza",
+  title: "Tworzenie strony internetowej dla pisarza",
+  heading: "Tworzenie strony internetowej dla pisarza",
   excerpt:
     "Strona internetowa dla pisarza od jednej osoby — projekt graficzny, wykonanie i teksty: podstrony książek z linkami do Empiku, Legimi i Storytela, tomy cyklu po kolei, newsletter zgodny z RODO, sprzedaż egzemplarzy z autografem i kalendarz spotkań autorskich.",
   seo: {

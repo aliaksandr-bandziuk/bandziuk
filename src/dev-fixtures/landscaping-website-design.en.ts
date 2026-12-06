@@ -50,7 +50,7 @@ export const landscapingWebsiteDesignEn = {
       _type: "offerListBlock",
       _key: k("b"),
       eyebrow: "Scope of work",
-      title: "Which pages and features should a landscaping website have?",
+      title: "Which design elements does a landscaping website design need?",
       answer: "A landscaping website needs a page for every finished project, two paths for a new landscape or upkeep, a first screen that follows the season, a consultation request with yard photos, and licenses, insurance and warranty in view. A simple site costs 700–1,400 €, one with project pages, two paths, a seasonal first screen and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "image", title: "A page for every finished project", text: "Wide photos, before and after, plan next to result" },

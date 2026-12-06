@@ -26,12 +26,12 @@ export const orthodontistWebsiteDesignPl = {
   lang: "pl",
   group: "orthodontist-website-design",
   slug: "strona-internetowa-dla-ortodonty",
-  title: "Strona internetowa dla ortodonty",
-  heading: "Strona internetowa dla ortodonty",
+  title: "Tworzenie strony internetowej dla ortodonty",
+  heading: "Tworzenie strony internetowej dla ortodonty",
   excerpt:
     "Projektuję i buduję strony internetowe dla ortodontów: osobne wejścia dla rodziców i dla dorosłych, opis leczenia aparatem i nakładkami, galeria ze zgodami, czytelny cennik z ratami, mapa placówek i rejestracja na konsultację — bez treści, które wyglądają jak reklama.",
   seo: {
-    metaTitle: "Strona www gabinetu ortodontycznego | Bandziuk",
+    metaTitle: "Tworzenie strony www gabinetu ortodontycznego | Bandziuk",
     metaDescription:
       "Strona internetowa dla ortodonty: ścieżki dla rodziców i dorosłych, aparaty i nakładki, cennik z ratami, mapa placówek, odpowiedzi AI. Od 3000 zł.",
   },

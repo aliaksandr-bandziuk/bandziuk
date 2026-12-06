@@ -12,12 +12,12 @@ export const constructionCompanyWebsitePl = {
   lang: "pl",
   group: "construction-company-website",
   slug: "strona-internetowa-dla-firmy-budowlanej",
-  title: "Strona internetowa dla firmy budowlanej",
-  heading: "Strona internetowa dla firmy budowlanej",
+  title: "Tworzenie strony internetowej dla firmy budowlanej",
+  heading: "Tworzenie strony internetowej dla firmy budowlanej",
   excerpt:
     "Tworzę strony internetowe dla firm budowlanych: podstrony usług i miejscowości, realizacje, które ekipa dodaje sama, i formularz wyceny ze zdjęciami i rysunkami — szybkie na telefonie i w całości Wasze.",
   seo: {
-    metaTitle: "Strona internetowa dla firmy budowlanej | Bandziuk",
+    metaTitle: "Tworzenie strony dla firmy budowlanej — od 3000 zł",
     metaDescription:
       "Strona internetowa dla firmy budowlanej: usługi i miejscowości, realizacje dodawane przez ekipę, formularz wyceny ze zdjęciami, odpowiedzi AI. Od 3000 zł.",
   },

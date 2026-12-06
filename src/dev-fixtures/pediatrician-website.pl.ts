@@ -31,12 +31,12 @@ export const pediatricianWebsitePl = {
   lang: "pl",
   group: "pediatrician-website",
   slug: "strona-internetowa-dla-pediatry",
-  title: "Strona internetowa dla pediatry",
-  heading: "Strona internetowa dla pediatry i poradni dziecięcej: dla rodzica z dzieckiem na ręku",
+  title: "Tworzenie strony internetowej dla pediatry",
+  heading: "Tworzenie strony internetowej dla pediatry i poradni dziecięcej: dla rodzica z dzieckiem na ręku",
   excerpt:
     "Strony dla pediatrów i poradni dziecięcych: pierwszy ekran, który odpowiada przestraszonemu rodzicowi w kilka sekund, podstrony według wieku dziecka, sekcja o szczepieniach i jasne zasady publikowania zdjęć dzieci. Informacja bez cech reklamy, projekt w cenie, od 8500 zł.",
   seo: {
-    metaTitle: "Strona dla pediatry i poradni dziecięcej od 8500 zł",
+    metaTitle: "Tworzenie strony dla pediatry i poradni od 8500 zł",
     metaDescription:
       "Strona internetowa dla pediatry: pierwszy ekran dla rodzica, podstrony według wieku dziecka, szczepienia, bilanse, zgody na zdjęcia, odpowiedzi AI. Od 8500 zł.",
   },

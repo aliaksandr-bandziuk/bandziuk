@@ -33,12 +33,12 @@ export const mortgageBrokerWebsiteDesignPl = {
   lang: "pl",
   group: "mortgage-broker-website-design",
   slug: "strona-internetowa-dla-posrednika-kredytowego",
-  title: "Strona internetowa dla pośrednika kredytowego",
-  heading: "Strona internetowa dla pośrednika kredytowego",
+  title: "Tworzenie strony internetowej dla pośrednika kredytowego",
+  heading: "Tworzenie strony internetowej dla pośrednika kredytowego",
   excerpt:
     "Tworzę strony internetowe dla pośredników kredytowych i ekspertów kredytowych: numer wpisu do rejestru KNF na każdej podstronie, krótki formularz z terminem rozmowy, dokumenty przez bezpieczny kanał zamiast maila i kalkulator raty z widocznymi założeniami — projekt graficzny w cenie.",
   seo: {
-    metaTitle: "Strona dla eksperta kredytowego od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie strony dla eksperta kredytowego od 3000 zł",
     metaDescription:
       "Strona internetowa dla pośrednika kredytowego: dane z rejestru KNF, krótki formularz z kalendarzem, bezpieczne dokumenty, odpowiedzi AI. Od 3000 zł.",
   },

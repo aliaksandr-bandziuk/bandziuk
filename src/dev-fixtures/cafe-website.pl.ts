@@ -35,8 +35,8 @@ export const cafeWebsitePl = {
   lang: "pl",
   group: "cafe-website",
   slug: "strona-internetowa-dla-kawiarni",
-  title: "Strona internetowa dla kawiarni",
-  heading: "Strona internetowa dla kawiarni",
+  title: "Tworzenie strony internetowej dla kawiarni",
+  heading: "Tworzenie strony internetowej dla kawiarni",
   excerpt:
     "Tworzę strony internetowe dla kawiarni: menu zapisane tekstem z rozmiarami i mlekiem roślinnym, aktualne godziny otwarcia i dni świąteczne, dojazd, zamówienia z odbiorem osobistym obok Pyszne.pl, Glovo i Wolt, sklep z kawą ziarnistą, vouchery i zapisy na warsztaty.",
   seo: {

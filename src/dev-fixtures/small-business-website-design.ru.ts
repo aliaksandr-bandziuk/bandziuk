@@ -30,12 +30,12 @@ export const smallBusinessWebsiteDesignRu = {
   lang: "ru",
   group: "small-business-website-design",
   slug: "sait-dlya-malogo-biznesa",
-  title: "Сайт для малого бизнеса",
-  heading: "Сайт для малого бизнеса",
+  title: "Создание сайта для малого бизнеса",
+  heading: "Создание сайта для малого бизнеса",
   excerpt:
     "Я делаю сайты для малого бизнеса: страница на каждую услугу, кнопки WhatsApp и Telegram на каждом экране, карточки в 2GIS и Google Maps с теми же данными и админка, где вы сами меняете цены, — по цене, опубликованной заранее.",
   seo: {
-    metaTitle: "Сайт для малого бизнеса под ключ от 700 € | Bandziuk",
+    metaTitle: "Создание сайта для малого бизнеса под ключ от 700 €",
     metaDescription:
       "Сайт для малого бизнеса под ключ: услуги с ценами, WhatsApp и Telegram, связка с 2GIS и Google Maps, ответы ИИ. Дизайн включён, от 700 €, цены открыты.",
   },

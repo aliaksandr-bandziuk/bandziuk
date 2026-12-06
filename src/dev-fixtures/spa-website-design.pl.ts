@@ -24,12 +24,12 @@ export const spaWebsiteDesignPl = {
   lang: "pl",
   group: "spa-website-design",
   slug: "strona-internetowa-dla-spa",
-  title: "Strona internetowa dla spa",
-  heading: "Strona internetowa dla spa i salonu masażu",
+  title: "Tworzenie strony internetowej dla spa",
+  heading: "Tworzenie strony internetowej dla spa i salonu masażu",
   excerpt:
     "Strona internetowa dla spa, salonu masażu i strefy wellness: menu zabiegów z czasem trwania i ceną, rytuały dla dwojga, vouchery kupowane online przez BLIK i wysyłane e-mailem oraz rezerwacja w systemie, którego już używasz.",
   seo: {
-    metaTitle: "Strona www dla spa, wellness i masażu | Bandziuk",
+    metaTitle: "Tworzenie strony www dla spa, wellness i masażu",
     metaDescription:
       "Strona internetowa dla spa i salonu masażu: menu zabiegów z czasem i ceną, rytuały dla dwojga, vouchery online z BLIK, odpowiedzi AI. Od 3000 zł.",
   },

@@ -31,12 +31,12 @@ export const floristWebsiteDesignPl = {
   lang: "pl",
   group: "florist-website-design",
   slug: "strona-internetowa-dla-kwiaciarni",
-  title: "Strona internetowa dla kwiaciarni",
-  heading: "Strona internetowa dla kwiaciarni",
+  title: "Tworzenie strony internetowej dla kwiaciarni",
+  heading: "Tworzenie strony internetowej dla kwiaciarni",
   excerpt:
     "Projektuję i wykonuję strony internetowe dla kwiaciarni: sklep z kwiatami online ze strefami i godzinami dostawy, prawdziwe zdjęcia Waszych bukietów, zamówienie z bilecikiem i płatnością BLIK, subskrypcje kwiatów dla domu i firm oraz formularz zapytań o florystykę ślubną i komunijną.",
   seo: {
-    metaTitle: "Strona www kwiaciarni ze sklepem i dostawą | Bandziuk",
+    metaTitle: "Tworzenie strony www kwiaciarni ze sklepem i dostawą",
     metaDescription:
       "Strona internetowa dla kwiaciarni: sklep z kwiatami, strefy i godziny dostawy, zdjęcia bukietów, bilecik i BLIK, subskrypcje, odpowiedzi AI. Od 3000 zł.",
   },

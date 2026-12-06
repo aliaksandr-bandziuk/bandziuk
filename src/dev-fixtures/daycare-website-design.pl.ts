@@ -39,12 +39,12 @@ export const daycareWebsiteDesignPl = {
   lang: "pl",
   group: "daycare-website-design",
   slug: "strona-internetowa-dla-przedszkola",
-  title: "Strona internetowa dla przedszkola i żłobka",
-  heading: "Strona internetowa dla przedszkola i żłobka",
+  title: "Tworzenie strony internetowej dla przedszkola i żłobka",
+  heading: "Tworzenie strony internetowej dla przedszkola i żłobka",
   excerpt:
     "Strona internetowa dla przedszkola niepublicznego albo żłobka, którą projektuję i wykonuję sam: grupy wiekowe i plan dnia, czesne z wpisowym i wyżywieniem podane wprost, wolne miejsca w każdej grupie, zapisy na dni otwarte i listę oczekujących, kadra oraz zdjęcia sal i ogrodu publikowane zgodnie ze zgodami rodziców.",
   seo: {
-    metaTitle: "Strona dla przedszkola i żłobka: zapisy i cennik",
+    metaTitle: "Tworzenie strony dla przedszkola i żłobka: zapisy i cennik",
     metaDescription:
       "Strona internetowa dla przedszkola i żłobka: grupy i plan dnia, czesne i wolne miejsca, odpowiedzi AI. Projekt w cenie, od 3000 zł.",
   },

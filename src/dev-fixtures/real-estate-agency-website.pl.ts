@@ -42,7 +42,7 @@ export const realEstateAgencyWebsitePl = {
   excerpt:
     "Buduję strony dla agencji nieruchomości: katalog ofert z filtrami, z których ktoś naprawdę korzysta, import ofert, który się nie psuje, połączenie z CRM, żeby żadne zapytanie nie przepadło, i drugą oraz trzecią wersję językową jako osobną pracę, a nie tłumaczenie. Robię to sam, od struktury do kodu.",
   seo: {
-    metaTitle: "Strona dla agencji nieruchomości — zakres, cena, termin",
+    metaTitle: "Tworzenie strony dla agencji nieruchomości — cena, termin",
     metaDescription:
       "Tworzenie strony dla agencji nieruchomości: katalog z filtrami, import ofert, połączenie z CRM, wersje językowe i struktura czytelna dla AI. Od 8500 zł.",
   },

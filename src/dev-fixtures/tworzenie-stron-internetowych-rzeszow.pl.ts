@@ -33,7 +33,7 @@ export const tworzenieStronInternetowychRzeszowPl = {
   excerpt:
     "Tworzenie stron internetowych w Rzeszowie dla firm z miasta i Podkarpacia: strony usługowe, techniczne strony B2B dla przemysłu, wersje ukraińska i angielska. Projekt graficzny, wykonanie i teksty robi jedna osoba, a ceny są w cenniku.",
   seo: {
-    metaTitle: "Strona internetowa Rzeszów od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Rzeszów od 3000 zł",
     metaDescription:
       "Strona internetowa dla firmy z Rzeszowa i Podkarpacia: projekt w cenie, podstrony usług i miejscowości, wersje UA i EN, odpowiedzi AI. Od 3000 zł.",
   },

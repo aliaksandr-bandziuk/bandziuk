@@ -30,12 +30,12 @@ export const personalTrainerWebsiteDesignPl = {
   lang: "pl",
   group: "personal-trainer-website-design",
   slug: "strona-internetowa-dla-trenera-personalnego",
-  title: "Strona internetowa dla trenera personalnego",
-  heading: "Strona internetowa dla trenera personalnego",
+  title: "Tworzenie strony internetowej dla trenera personalnego",
+  heading: "Tworzenie strony internetowej dla trenera personalnego",
   excerpt:
     "Tworzę strony internetowe dla trenerów personalnych: osobno treningi w klubie, z dojazdem i online, pakiety z cenami, zapisy z kalendarza, płatność BLIK-iem lub kartą, sprzedaż planów treningowych z chronionym wideo i podstrony dla dzielnic, w których pracujesz.",
   seo: {
-    metaTitle: "Strona trenera personalnego: zapisy i płatności",
+    metaTitle: "Tworzenie strony trenera personalnego: zapisy i płatności",
     metaDescription:
       "Strona internetowa dla trenera personalnego: klub, dojazd i online, pakiety, zapisy z kalendarza, BLIK i Przelewy24, odpowiedzi AI. Od 3000 zł.",
   },

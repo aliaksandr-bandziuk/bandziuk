@@ -25,13 +25,13 @@ export const podiatristWebsitePl = {
   lang: "pl",
   group: "podiatrist-website",
   slug: "strona-internetowa-dla-podologa",
-  title: "Strona internetowa dla podologa",
+  title: "Tworzenie strony internetowej dla podologa",
   heading:
     "Strona internetowa dla podologa: dla osoby, którą dziś boli stopa, i dla lekarza, który kieruje",
   excerpt:
     "Strony dla gabinetów podologicznych: najbliższy wolny termin na pierwszym ekranie, cennik za zabieg, zdjęcia przed i po opublikowane poprawnie, podstrona o stopie cukrzycowej i jasno nazwany tytuł zawodowy. Projekt w cenie, od 8500 zł.",
   seo: {
-    metaTitle: "Strona internetowa dla podologa i gabinetu od 8500 zł",
+    metaTitle: "Tworzenie strony dla podologa i gabinetu od 8500 zł",
     metaDescription:
       "Strona dla podologa: najbliższy termin na pierwszym ekranie, cennik za zabieg, zdjęcia przed i po, stopa cukrzycowa, wkładki, odpowiedzi AI. Od 8500 zł.",
   },

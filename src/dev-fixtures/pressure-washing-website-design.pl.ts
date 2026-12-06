@@ -29,12 +29,12 @@ export const pressureWashingWebsiteDesignPl = {
   lang: "pl",
   group: "pressure-washing-website-design",
   slug: "strona-internetowa-dla-firmy-mycia-cisnieniowego",
-  title: "Strona internetowa dla firmy mycia ciśnieniowego",
-  heading: "Strona internetowa dla firmy mycia ciśnieniowego",
+  title: "Tworzenie strony internetowej dla firmy mycia ciśnieniowego",
+  heading: "Tworzenie strony internetowej dla firmy mycia ciśnieniowego",
   excerpt:
     "Strona internetowa dla firmy mycia ciśnieniowego, zaprojektowana i zbudowana przez jedną osobę: zdjęcia przed i po z tego samego miejsca, wycena za m², osobne podstrony mycia kostki brukowej, elewacji i dachów oraz oferta dla wspólnot i zarządców.",
   seo: {
-    metaTitle: "Strona firmy mycia kostki, elewacji i dachów",
+    metaTitle: "Tworzenie strony firmy mycia kostki, elewacji i dachów",
     metaDescription:
       "Strona dla firmy mycia ciśnieniowego: zdjęcia przed i po, wycena za m², podstrony mycia kostki, elewacji i dachów, odpowiedzi AI. Od 3000 zł.",
   },

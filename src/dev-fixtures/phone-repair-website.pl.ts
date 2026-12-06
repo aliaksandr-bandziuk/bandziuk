@@ -19,13 +19,13 @@ export const phoneRepairWebsitePl = {
   lang: "pl",
   group: "phone-repair-website",
   slug: "strona-internetowa-dla-serwisu-gsm",
-  title: "Strona internetowa dla serwisu GSM i punktu naprawy telefonów",
+  title: "Tworzenie strony internetowej dla serwisu GSM i punktu naprawy telefonów",
   heading:
     "Tworzenie strony dla serwisu GSM: witryna, która doprowadza klienta z pękniętym ekranem do waszej lady",
   excerpt:
     "Buduję strony dla serwisów GSM i punktów naprawy elektroniki. Nikogo tu nie wysyłacie — klient przychodzi sam, i wchodzi do tego, kto pierwszy odpowie na cztery pytania: ile kosztuje naprawa jego modelu, czy część jest na miejscu, ile będzie czekał i na którym piętrze jesteście. Strona od 8500 zł, audyt istniejącej 1000 zł.",
   seo: {
-    metaTitle: "Strona dla serwisu GSM: cennik, części, dojście",
+    metaTitle: "Tworzenie strony dla serwisu GSM: cennik, części, dojście",
     metaDescription:
       "Strona internetowa dla serwisu GSM: cennik według modelu, dostępność części i czas naprawy, dojście do lady, szybkość na telefonie i gotowość na AI.",
   },

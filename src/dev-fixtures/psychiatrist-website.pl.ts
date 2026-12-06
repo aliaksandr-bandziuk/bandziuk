@@ -26,13 +26,13 @@ export const psychiatristWebsitePl = {
   lang: "pl",
   group: "psychiatrist-website",
   slug: "strona-internetowa-dla-psychiatry",
-  title: "Strona internetowa dla psychiatry",
+  title: "Tworzenie strony internetowej dla psychiatry",
   heading:
     "Strona internetowa dla psychiatry: kryteria przyjęć, lista oczekujących i podstrona dla lekarzy kierujących",
   excerpt:
     "Strony dla gabinetów psychiatrycznych: kryteria przyjęć i czas oczekiwania napisane wprost, podstrona, z której korzystają lekarze kierujący, blok o nagłym kryzysie i treści utrzymane w granicach informacji bez cech reklamy. Projekt w cenie, od 8500 zł.",
   seo: {
-    metaTitle: "Strona internetowa dla psychiatry i gabinetu od 8500 zł",
+    metaTitle: "Tworzenie strony dla psychiatry i gabinetu od 8500 zł",
     metaDescription:
       "Strona dla psychiatry: kryteria przyjęć i czas oczekiwania, podstrona dla lekarzy kierujących, informacja bez cech reklamy, odpowiedzi AI. Od 8500 zł.",
   },

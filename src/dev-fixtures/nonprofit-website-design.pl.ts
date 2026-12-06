@@ -33,12 +33,12 @@ export const nonprofitWebsiteDesignPl = {
   lang: "pl",
   group: "nonprofit-website-design",
   slug: "strona-internetowa-dla-fundacji",
-  title: "Strona internetowa dla fundacji i stowarzyszenia",
-  heading: "Strona internetowa dla fundacji i stowarzyszenia",
+  title: "Tworzenie strony internetowej dla fundacji i stowarzyszenia",
+  heading: "Tworzenie strony internetowej dla fundacji i stowarzyszenia",
   excerpt:
     "Tworzę strony internetowe dla fundacji i stowarzyszeń: dane z KRS, numer do przekazania 1,5% podatku, darowizny online, wolontariat, sprawozdania i projekty z informacją o dofinansowaniu — z panelem, w którym zarząd sam dodaje aktualności, za cenę z cennika.",
   seo: {
-    metaTitle: "Strona dla fundacji i stowarzyszenia: wpłaty i cele",
+    metaTitle: "Tworzenie strony fundacji i stowarzyszenia: wpłaty i cele",
     metaDescription:
       "Strona internetowa dla fundacji i stowarzyszenia: dane z KRS, 1,5% dla OPP, darowizny online, wolontariat, RODO, odpowiedzi AI. Od 3000 zł.",
   },

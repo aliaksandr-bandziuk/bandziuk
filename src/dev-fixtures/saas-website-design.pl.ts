@@ -35,8 +35,8 @@ export const saasWebsiteDesignPl = {
   lang: "pl",
   group: "saas-website-design",
   slug: "strona-internetowa-dla-firmy-saas",
-  title: "Strona internetowa dla firmy SaaS",
-  heading: "Strona internetowa dla firmy SaaS",
+  title: "Tworzenie strony internetowej dla firmy SaaS",
+  heading: "Tworzenie strony internetowej dla firmy SaaS",
   excerpt:
     "Projektuję i buduję strony internetowe dla firm SaaS, które mają już płacących klientów: podstrony funkcji i zastosowań, katalog integracji, osobne ścieżki do okresu próbnego i do prezentacji, stronę bezpieczeństwa z RODO i umową powierzenia, wersje po polsku, angielsku i niemiecku oraz CMS, w którym marketing publikuje bez programistów.",
   seo: {

@@ -31,12 +31,12 @@ export const medSpaWebsiteDesignPl = {
   lang: "pl",
   group: "med-spa-website-design",
   slug: "strona-internetowa-dla-kliniki-medycyny-estetycznej",
-  title: "Strona internetowa dla kliniki medycyny estetycznej",
-  heading: "Strona internetowa dla kliniki medycyny estetycznej",
+  title: "Tworzenie strony internetowej dla kliniki medycyny estetycznej",
+  heading: "Tworzenie strony internetowej dla kliniki medycyny estetycznej",
   excerpt:
     "Projektuję i wykonuję strony internetowe dla klinik i gabinetów medycyny estetycznej: menu zabiegów wygodne na telefonie, rezerwacja z Booksy lub Versum, cennik i karnety tekstem, galeria metamorfoz za zgodą pacjentów i formularze zgodne z RODO.",
   seo: {
-    metaTitle: "Strona www kliniki medycyny estetycznej | Bandziuk",
+    metaTitle: "Tworzenie strony www kliniki medycyny estetycznej",
     metaDescription:
       "Strona dla kliniki medycyny estetycznej: menu zabiegów, rezerwacja Booksy, profile lekarzy, karnety, odpowiedzi AI. Od 3000 zł.",
   },

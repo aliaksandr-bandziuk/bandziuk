@@ -174,10 +174,12 @@ export const vacationRentalWebsiteDesignEn = {
           " covers that case.",
         ),
 
-        h2("Vacation rental SEO: being found in Google Vacation Rentals and search"),
+        h2("Vacation rental website structure for Google Vacation Rentals and search"),
         p("Google shows vacation rentals in its own listings, with prices and availability. Properties get there through connectivity partners — usually channel managers and property-management systems that send Google your rates and availability — under eligibility rules Google sets. The website’s role is to be the official site those listings point to and the place where the guest completes the booking."),
         p(
-          "Ordinary vacation rental SEO does the rest: a page per property and per area with a clear title, VacationRental and LodgingBusiness structured data, fast pages and a Google Business Profile where your type of rental qualifies. “Apartments in [town] with parking” is a realistic target for a small site; “vacation rentals in [country]” usually is not. Ongoing search work for lodging businesses is described on the ",
+          "A website built for search does the rest: a page per property and per area with a clear title, VacationRental and LodgingBusiness structured data, fast pages and a Google Business Profile where your type of rental qualifies. Ongoing search work for rentals — keywords, Airbnb listings, direct bookings and AI answers — is described on the ",
+          link("vacation rental SEO", "/vacation-rental-seo"),
+          " page; hotels are on the ",
           link("hotel SEO", "/hotel-seo"),
           " page.",
         ),

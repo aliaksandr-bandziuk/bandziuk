@@ -33,8 +33,8 @@ export const fitnessStudioWebsitePl = {
   lang: "pl",
   group: "fitness-studio-website",
   slug: "strona-dla-studia-fitness",
-  title: "Strona internetowa dla siłowni i studia fitness",
-  heading: "Strona internetowa dla siłowni i studia fitness",
+  title: "Tworzenie strony internetowej dla siłowni i studia fitness",
+  heading: "Tworzenie strony internetowej dla siłowni i studia fitness",
   excerpt:
     "Projektuję i wykonuję strony internetowe dla siłowni, klubów fitness i studiów zajęć: grafik z eFitness, Perfect Gym albo WodGuru, cennik karnetów z kartami sportowymi, zakup karnetu i zapis na trening próbny z telefonu, profile instruktorów, zdjęcia stref klubu i szybkie ładowanie — projekt w cenie.",
   seo: {

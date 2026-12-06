@@ -32,8 +32,8 @@ export const nextjsDevelopmentServicesPl = {
   slug: "strony-w-nextjs",
   parentPath: ["oferty"],
   pageType: "service",
-  title: "Strony w Next.js",
-  heading: "Strony w Next.js: szybkie strony firmowe z headless CMS",
+  title: "Tworzenie stron w Next.js",
+  heading: "Tworzenie stron w Next.js: szybkie strony firmowe z headless CMS",
   excerpt:
     "Tworzę strony w Next.js: React i TypeScript, treści w headless CMS Sanity, SEO zapisane w kodzie i przeniesienie z WordPressa bez utraty pozycji w Google — jako jeden programista, z fakturą i ceną z cennika.",
   seo: {

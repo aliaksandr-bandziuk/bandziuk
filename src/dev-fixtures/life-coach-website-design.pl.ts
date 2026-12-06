@@ -29,12 +29,12 @@ export const lifeCoachWebsiteDesignPl = {
   lang: "pl",
   group: "life-coach-website-design",
   slug: "strona-internetowa-dla-coacha",
-  title: "Strona internetowa dla coacha",
-  heading: "Strona internetowa dla coacha",
+  title: "Tworzenie strony internetowej dla coacha",
+  heading: "Tworzenie strony internetowej dla coacha",
   excerpt:
     "Tworzę strony internetowe dla coachów kariery, biznesu, zdrowia i relacji: nisza nazwana w pierwszym zdaniu, programy z cenami, zapis na sesję zapoznawczą z kalendarza, lead magnet z newsletterem zgodnym z RODO i kurs online sprzedawany z Twojej własnej strony.",
   seo: {
-    metaTitle: "Strona coacha: nisza, programy i zapisy | Bandziuk",
+    metaTitle: "Tworzenie strony coacha: nisza, programy i zapisy",
     metaDescription:
       "Strona internetowa dla coacha: nisza w pierwszym zdaniu, programy i cennik, sesja zapoznawcza z kalendarza, newsletter zgodny z RODO, odpowiedzi AI. Od 3000 zł.",
   },

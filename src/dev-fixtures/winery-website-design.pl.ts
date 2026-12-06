@@ -31,12 +31,12 @@ export const wineryWebsiteDesignPl = {
   lang: "pl",
   group: "winery-website-design",
   slug: "strona-internetowa-dla-winnicy",
-  title: "Strona internetowa dla winnicy",
-  heading: "Strona internetowa dla winnicy",
+  title: "Tworzenie strony internetowej dla winnicy",
+  heading: "Tworzenie strony internetowej dla winnicy",
   excerpt:
     "Projektuję i wykonuję strony internetowe dla winnic: rezerwacja degustacji i zwiedzania z kalendarzem, klub wina, sprzedaż tylko w formie, na którą pozwalają przepisy, bramka 18+, kalendarz wydarzeń i wesel, wersje językowe dla gości z zagranicy i projekt oparty na zdjęciach z Twojej winnicy.",
   seo: {
-    metaTitle: "Strona www winnicy: degustacje i enoturystyka | Bandziuk",
+    metaTitle: "Tworzenie strony www winnicy: degustacje i enoturystyka",
     metaDescription:
       "Strona internetowa dla winnicy: rezerwacja degustacji, klub wina, wydarzenia i wesela, bramka 18+, wersje językowe i zdjęcia, odpowiedzi AI. Od 3000 zł.",
   },

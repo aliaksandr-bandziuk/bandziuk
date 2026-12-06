@@ -30,8 +30,8 @@ export const interiorDesignerWebsiteDesignPl = {
   lang: "pl",
   group: "interior-designer-website-design",
   slug: "strona-internetowa-dla-projektanta-wnetrz",
-  title: "Strona internetowa dla projektanta wnętrz",
-  heading: "Strona internetowa dla projektanta wnętrz",
+  title: "Tworzenie strony internetowej dla projektanta wnętrz",
+  heading: "Tworzenie strony internetowej dla projektanta wnętrz",
   excerpt:
     "Tworzę strony internetowe dla projektantów i architektów wnętrz oraz małych pracowni: portfolio z dużymi zdjęciami, które szybko się otwiera, opisy realizacji, zakres usług i sposób wyceny, projekt online i formularz zapytania zgodny z RODO — projekt graficzny w cenie, od 3000 zł.",
   seo: {

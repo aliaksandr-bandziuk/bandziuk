@@ -1,0 +1,86 @@
+[
+ {
+  "op": "field",
+  "doc": "singlepage-pharmacy-seo",
+  "path": "excerpt",
+  "frm": "Most of what agencies sell to pharmacies is illegal in some markets. In Poland advertising a pharmacy is prohibited outright today, and the law is mid-replacement. The work that remains is being findable rather than advertised — and it is substantial. Audit from €250.",
+  "to": "Most of what agencies sell to pharmacies is illegal in some markets. In Poland the total ban on pharmacy advertising ended on 3 December 2026, replaced by eight prohibitions and fines of up to a million złoty per pharmacy. The work is being found within those rules — and it is substantial. Audit from €250."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "p0004uv",
+  "frm": "In most of Europe a pharmacy cannot advertise itself the way a shop can, and in several markets it cannot advertise itself at all. That is not a detail to be managed later; it decides what the website is allowed to contain, and therefore what the work can consist of. An agency that sells a pharmacy the standard package — promotional landing pages, offers, product promotions, review campaigns — is selling something that in some markets carries an order to take it down and a fine.",
+  "to": "In most of Europe a pharmacy cannot advertise itself the way a shop can, and the rules differ sharply from one market to the next. That is not a detail to be managed later; it decides what the website is allowed to contain, and therefore what the work can consist of. An agency that sells a pharmacy the standard package — promotional landing pages, offers, product promotions, review campaigns — is selling something that in some markets carries an order to take it down and a fine."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "h0004v1",
+  "frm": "Poland: advertising a pharmacy is prohibited today, and the law is being replaced",
+  "to": "Poland: pharmacy advertising allowed since 3 December 2026, within eight prohibitions"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "p0004v3",
+  "frm": "Poland has one of the strictest regimes in the European Union. Article 94a of the Pharmaceutical Law states that advertising of pharmacies and pharmacy points, and of their activity, is prohibited, and that information about the location and opening hours of a pharmacy does not constitute advertising. That exception is the whole of it — two items. Supervision sits with the voivodeship pharmaceutical inspector, who orders the advertising stopped by a decision that is immediately enforceable, and the penalty today runs to fifty thousand złoty.",
+  "to": "Until 2 December 2026 Poland had one of the strictest regimes in the European Union: Article 94a of the Pharmaceutical Law prohibited advertising a pharmacy and its activity, and only information about location and opening hours was exempt. The amendment of 22 October 2026 (Journal of Laws 2026, item 1518), in force since 3 December 2026, replaced the ban with a definition. Advertising a pharmacy is now activity that encourages people to use its offer — its products, services and programmes — and it is allowed unless it breaks one of eight prohibitions in the new paragraph 1b."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "p0004v5",
+  "frm": "That regime is in the middle of being replaced. A law lifting the total ban passed the Sejm in September 2026, was amended by the Senate in October, and went to the President on 23 October 2026 for a decision within twenty-one days; it takes effect fourteen days after publication. The replacement is not simply a liberalisation: the penalty ceiling rises from fifty thousand złoty to a million, and where a breach covers several pharmacies, a separate fine applies to each one.",
+  "to": "The eight prohibitions are specific. Pharmacy advertising may not offer any benefit in exchange for a purchase, a service or proof of purchase, which rules out discounts, points, coupons and loyalty schemes. It may not compare the pharmacy with others, be aimed at under-18s, or use the image or voice of well-known people or of people with, or appearing to have, medical training; a pharmacist's image may be used only within the profession's rules, and digitally generated faces and voices count as real ones. It may not suggest that health will suffer without the offer, mislead or play on fear, or be combined with products and services unrelated to the pharmacy. The rules apply whoever runs the advertising, an agency included."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "p0004v7",
+  "frm": "The practical consequence for anyone commissioning work on a Polish pharmacy right now is that the answer depends on the date the page goes live, and the cost of getting it wrong is going up twentyfold. This is a reason to check the position on the day rather than to rely on what an agency wrote in a blog post last spring — including what is written here, which I will keep current but which is dated by definition.",
+  "to": "The liberalisation came with a much larger penalty. The voivodeship pharmaceutical inspector can fine anyone who runs, finances or organises unlawful pharmacy advertising up to a million złoty, against fifty thousand before, and where a breach covers several pharmacies the fine is imposed separately for each one — which matters for chains, where one template repeats on every branch page. The act does not mention websites by name, but its definition does not depend on the channel. Borderline cases, such as a free-delivery threshold in an online pharmacy, are for a lawyer or the inspectorate."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "89191d17582b",
+  "frm": "German pharmacy owners search for this service as “SEO Apotheken”, and the starting point there is the opposite of Poland: a pharmacy may advertise. The limits come from the Heilmittelwerbegesetz (HWG), which governs how medicines and health claims may be presented, and from the professional rules of the regional chamber of pharmacists. In practice, service pages and seasonal information are allowed, and every claim about a product or its effect is checked before it is published.",
+  "to": "German pharmacy owners search for this service as “SEO Apotheken”, and in Germany a pharmacy may advertise. The limits come from the Heilmittelwerbegesetz (HWG), which governs how medicines and health claims may be presented, and from the professional rules of the regional chamber of pharmacists. In practice, service pages and seasonal information are allowed, and every claim about a product or its effect is checked before it is published."
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-pharmacy-seo",
+  "key": "p0004w5",
+  "frm": "Where the regime does not — and Poland today is the clearest case, with an exception covering only location and hours — the honest answer is that those pages cannot go up yet, and that the work worth paying for is the permitted material plus the technical state of the site. I would rather tell a pharmacy owner that in the first conversation than build a set of service pages that an inspector orders taken down.",
+  "to": "In Poland this became possible on 3 December 2026: a pharmacy may now describe its services and encourage people to use them, provided the page offers no benefit for using them, makes no promise about health and does not use a model in a white coat to suggest a doctor's recommendation. Where a market's regime still does not permit it, the honest answer is that those pages cannot go up, and that the work worth paying for is the permitted material plus the technical state of the site. I would rather tell a pharmacy owner that in the first conversation than build a set of service pages that an inspector orders taken down."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-pharmacy-seo",
+  "path": "contentBlocks[_key==\"b0004ww\"].faq.items[_key==\"q0004wx\"].answer[_key==\"p0004wy\"].children[_key==\"s0004wz\"].text",
+  "frm": "Being findable is not advertising, and that distinction is what the work rests on. In Poland today the statute prohibits advertising a pharmacy and its activity, while stating that information about location and opening hours is not advertising. So accurate location data, correct hours, a working duty roster and a technically sound site are all available. Promotional pages and offers are not. Which side a specific page falls on is sometimes genuinely unclear, and that is a question for a lawyer rather than for me.",
+  "to": "Being findable is not advertising, and in Poland, since 3 December 2026, advertising a pharmacy is itself allowed within eight specific prohibitions. Accurate location data, correct hours, a working duty roster, service pages and a technically sound site are all available. Discounts, loyalty schemes, comparisons with other pharmacies and endorsements by well-known people or doctors are not. Which side a specific page falls on is sometimes genuinely unclear, and that is a question for a lawyer rather than for me."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-pharmacy-seo",
+  "path": "contentBlocks[_key==\"b0004ww\"].faq.items[_key==\"q0004x3\"].question",
+  "frm": "What changes with the new Polish law?",
+  "to": "What changed with the new Polish pharmacy advertising law?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-pharmacy-seo",
+  "path": "contentBlocks[_key==\"b0004ww\"].faq.items[_key==\"q0004x3\"].answer[_key==\"p0004x4\"].children[_key==\"s0004x5\"].text",
+  "frm": "It lifts the total ban and replaces it with narrower restrictions, and it raises the penalty ceiling from fifty thousand złoty to up to a million, applied separately to each pharmacy covered by a breach. As this page was written the bill was with the President, with a twenty-one-day decision window and entry into force fourteen days after publication. Before acting on any of it, check where the law stands on that day — mine included.",
+  "to": "Since 3 December 2026 the total ban is gone. Advertising a pharmacy means encouraging people to use its offer, and it is allowed unless it breaks one of eight prohibitions: benefits for a purchase, comparisons, targeting minors, endorsements by well-known people or medical professionals, a pharmacist's image used against professional rules, health fears, misleading content, and mixing with unrelated products. The penalty ceiling rose from fifty thousand złoty to a million, imposed separately for each pharmacy covered by a breach. The act is the amendment of 22 October 2026, Journal of Laws 2026, item 1518."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-pharmacy-seo",
+  "path": "contentBlocks[_key==\"b0004ww\"].faq.items[_key==\"q0004x9\"].answer[_key==\"p0004xa\"].children[_key==\"s0004xb\"].text",
+  "frm": "The profile matters enormously, because it is where the location and hours live and where the «open now» search is answered. Soliciting reviews is a different matter and is exactly the kind of activity that can be read as promotion in a restrictive market, so I would not run a review campaign for a Polish pharmacy without legal advice.",
+  "to": "The profile matters enormously, because it is where the location and hours live and where the «open now» search is answered. Asking for reviews is fine as long as nothing is offered in return: reviews for a discount break Google's rules, and in Poland a benefit tied to a purchase is one of the eight prohibitions for pharmacy advertising."
+ }
+]

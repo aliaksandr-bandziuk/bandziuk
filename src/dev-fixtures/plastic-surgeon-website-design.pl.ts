@@ -27,12 +27,12 @@ export const plasticSurgeonWebsiteDesignPl = {
   lang: "pl",
   group: "plastic-surgeon-website-design",
   slug: "strona-internetowa-dla-chirurga-plastycznego",
-  title: "Strona internetowa dla chirurga plastycznego",
-  heading: "Strona internetowa dla chirurga plastycznego",
+  title: "Tworzenie strony internetowej dla chirurga plastycznego",
+  heading: "Tworzenie strony internetowej dla chirurga plastycznego",
   excerpt:
     "Tworzę strony internetowe dla chirurgów plastycznych i klinik chirurgii plastycznej: profile chirurgów z rzetelnie zapisanymi kwalifikacjami, przejrzyste podstrony operacji, galerie oparte na zgodzie pacjentów, formularze konsultacji zgodne z RODO i wersje dla pacjentów z zagranicy.",
   seo: {
-    metaTitle: "Strona www kliniki chirurgii plastycznej | Bandziuk",
+    metaTitle: "Tworzenie strony www kliniki chirurgii plastycznej",
     metaDescription:
       "Strona dla chirurga plastycznego: profile chirurgów, podstrony operacji, galeria za zgodą, formularze RODO, odpowiedzi AI. Od 3000 zł.",
   },

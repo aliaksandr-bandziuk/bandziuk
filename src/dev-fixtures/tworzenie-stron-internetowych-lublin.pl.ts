@@ -35,7 +35,7 @@ export const tworzenieStronInternetowychLublinPl = {
   excerpt:
     "Tworzenie stron internetowych w Lublinie od jednej osoby: projekt graficzny w cenie, teksty, wersje ukraińska i angielska, formularz zgodny z RODO i panel do samodzielnych zmian — dla producentów, gabinetów i usług, za cenę z cennika.",
   seo: {
-    metaTitle: "Strony internetowe Lublin: projekt w cenie | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Lublin: projekt w cenie",
     metaDescription:
       "Strony internetowe dla firm z Lublina: projekt w cenie, teksty, wersje UA i EN, RODO, szybkie na telefonie i Wasze, odpowiedzi AI. Od 3000 zł, ceny w cenniku.",
   },

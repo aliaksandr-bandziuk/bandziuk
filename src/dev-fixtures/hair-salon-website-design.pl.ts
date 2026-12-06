@@ -26,12 +26,12 @@ export const hairSalonWebsiteDesignPl = {
   lang: "pl",
   group: "hair-salon-website-design",
   slug: "strona-internetowa-dla-salonu-fryzjerskiego",
-  title: "Strona internetowa dla salonu fryzjerskiego",
-  heading: "Strona internetowa dla salonu fryzjerskiego i barbershopu",
+  title: "Tworzenie strony internetowej dla salonu fryzjerskiego",
+  heading: "Tworzenie strony internetowej dla salonu fryzjerskiego i barbershopu",
   excerpt:
     "Strona internetowa dla salonu fryzjerskiego i barbershopu: cennik według usługi i długości włosów, profile fryzjerów z metamorfozami, przycisk rezerwacji prowadzący do Booksy i miejsce na szkolenia — projekt i wykonanie w jednej, stałej cenie.",
   seo: {
-    metaTitle: "Strona www dla fryzjera i barbershopu | Bandziuk",
+    metaTitle: "Tworzenie strony www dla fryzjera i barbershopu",
     metaDescription:
       "Strona internetowa dla salonu fryzjerskiego: cennik według długości włosów, fryzjerzy z portfolio, rezerwacja przez Booksy, odpowiedzi AI. Od 3000 zł.",
   },

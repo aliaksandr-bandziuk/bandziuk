@@ -33,12 +33,12 @@ export const businessCardWebsitePl = {
   slug: "strona-wizytowka",
   parentPath: ["oferty"],
   pageType: "service",
-  title: "Strona wizytówka",
+  title: "Tworzenie strony wizytówki",
   heading: "Strona wizytówka: projekt i wykonanie dla firmy i specjalisty",
   excerpt:
     "Tworzę strony wizytówki dla firm, specjalistów i freelancerów: kim jesteś, co oferujesz, ile to kosztuje i jak się z Tobą skontaktować — na jednej stronie albo kilku podstronach, z projektem graficznym w cenie i własną domeną.",
   seo: {
-    metaTitle: "Strona wizytówka dla firmy – cena od 3000 zł | Bandziuk",
+    metaTitle: "Tworzenie strony wizytówki dla firmy – cena od 3000 zł",
     metaDescription:
       "Strona wizytówka dla firmy lub specjalisty: jedna strona albo 3–7 podstron, projekt graficzny w cenie, odpowiedzi AI. Od 3000 do 6000 zł.",
   },

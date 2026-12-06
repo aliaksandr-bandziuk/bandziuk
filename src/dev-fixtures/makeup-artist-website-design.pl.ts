@@ -39,12 +39,12 @@ export const makeupArtistWebsiteDesignPl = {
   lang: "pl",
   group: "makeup-artist-website-design",
   slug: "strona-internetowa-dla-wizazystki",
-  title: "Strona internetowa dla wizażystki",
-  heading: "Strona internetowa dla wizażystki",
+  title: "Tworzenie strony internetowej dla wizażystki",
+  heading: "Tworzenie strony internetowej dla wizażystki",
   excerpt:
     "Strona internetowa dla wizażystki — zaprojektowana i wykonana przeze mnie: portfolio z osobnymi galeriami makijażu ślubnego, okolicznościowego i sesyjnego, cennik z kosztem dojazdu, rezerwacja daty z zadatkiem, podstrony na studniówki i lekcje oraz sprzedaż kursu makijażu online.",
   seo: {
-    metaTitle: "Strona www i portfolio dla wizażystki | Bandziuk",
+    metaTitle: "Tworzenie strony www i portfolio dla wizażystki",
     metaDescription:
       "Strona internetowa dla wizażystki: portfolio makijażu ślubnego i sesyjnego, cennik z dojazdem, rezerwacja daty z zadatkiem BLIK, odpowiedzi AI. Od 3000 zł.",
   },

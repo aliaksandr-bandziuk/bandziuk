@@ -25,12 +25,12 @@ export const optometristWebsiteDesignPl = {
   lang: "pl",
   group: "optometrist-website-design",
   slug: "strona-internetowa-dla-salonu-optycznego",
-  title: "Strona internetowa dla salonu optycznego",
-  heading: "Strona internetowa dla salonu optycznego",
+  title: "Tworzenie strony internetowej dla salonu optycznego",
+  heading: "Tworzenie strony internetowej dla salonu optycznego",
   excerpt:
     "Tworzę strony internetowe dla salonów optycznych i gabinetów optometrycznych: zapis na badanie wzroku w kilku kliknięciach, katalog opraw z Waszych półek, ponowne zamówienie soczewek i tekst, który przeczyta także ktoś, kto przyszedł do Was, bo słabo widzi.",
   seo: {
-    metaTitle: "Strona www dla salonu optycznego i optyka | Bandziuk",
+    metaTitle: "Tworzenie strony www dla salonu optycznego i optyka",
     metaDescription:
       "Strona internetowa dla salonu optycznego: zapis na badanie wzroku, katalog opraw, soczewki, czytelność dla słabowidzących, RODO, dane dla AI. Od 3000 zł.",
   },

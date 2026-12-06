@@ -1,0 +1,16 @@
+[
+ {
+  "op": "rename",
+  "doc": "singlepage-vacation-rental-website-design",
+  "key": "h0004gm",
+  "frm": "Vacation rental SEO: being found in Google Vacation Rentals and search",
+  "to": "Vacation rental website structure for Google Vacation Rentals and search"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-vacation-rental-website-design",
+  "key": "p0004gq",
+  "frm": "Ordinary vacation rental SEO does the rest: a page per property and per area with a clear title, VacationRental and LodgingBusiness structured data, fast pages and a Google Business Profile where your type of rental qualifies. “Apartments in [town] with parking” is a realistic target for a small site; “vacation rentals in [country]” usually is not. Ongoing search work for lodging businesses is described on the hotel SEO page.",
+  "to": "A website built for search does the rest: a page per property and per area with a clear title, VacationRental and LodgingBusiness structured data, fast pages and a Google Business Profile where your type of rental qualifies. Ongoing search work for rentals — keywords, Airbnb listings, direct bookings and AI answers — is described on the [vacation rental SEO](/vacation-rental-seo) page; hotels are on the [hotel SEO](/hotel-seo) page."
+ }
+]

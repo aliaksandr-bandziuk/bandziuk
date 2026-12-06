@@ -31,12 +31,12 @@ export const tattooWebsiteDesignPl = {
   lang: "pl",
   group: "tattoo-website-design",
   slug: "strona-internetowa-dla-studia-tatuazu",
-  title: "Strona internetowa dla studia tatuażu",
-  heading: "Strona internetowa dla studia tatuażu i tatuatora",
+  title: "Tworzenie strony internetowej dla studia tatuażu",
+  heading: "Tworzenie strony internetowej dla studia tatuażu i tatuatora",
   excerpt:
     "Strona internetowa dla studia tatuażu: portfolio według stylu i tatuatora, podstrony rezydentów i gości, formularz zapytania ze zdjęciami wzorów, zadatek przez BLIK, przyciski do Booksy i wersja angielska dla turystów. Projektuję i programuję całość sam, a kwotę ustalamy przed startem prac.",
   seo: {
-    metaTitle: "Strona www studia tatuażu z zadatkiem online | Bandziuk",
+    metaTitle: "Tworzenie strony www studia tatuażu z zadatkiem online",
     metaDescription:
       "Strona internetowa dla studia tatuażu: portfolio według stylu, tatuatorzy i guest spoty, zapytania ze wzorami, zadatek BLIK, Booksy, odpowiedzi AI. Od 3000 zł.",
   },

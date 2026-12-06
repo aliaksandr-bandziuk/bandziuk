@@ -43,12 +43,12 @@ export const websiteDesignForModelsPl = {
   lang: "pl",
   group: "website-design-for-models",
   slug: "strona-internetowa-dla-modelki",
-  title: "Strona internetowa dla modelki",
-  heading: "Strona internetowa dla modelki i modela",
+  title: "Tworzenie strony internetowej dla modelki",
+  heading: "Tworzenie strony internetowej dla modelki i modela",
   excerpt:
     "Strona internetowa dla modelki i modela — projekt i wykonanie w jednych rękach: portfolio podzielone na sesje modowe, komercyjne, e-commerce, fitness i pokazy, aktualne polaroidy, karta modelki z wymiarami, link do agencji i formularz zapytań, który od razu pyta o termin i zakres wykorzystania wizerunku.",
   seo: {
-    metaTitle: "Portfolio modelki online — strona www | Bandziuk",
+    metaTitle: "Tworzenie strony www i portfolio dla modelki | Bandziuk",
     metaDescription:
       "Strona internetowa dla modelki: portfolio online według rodzaju sesji, polaroidy, karta z wymiarami, link do agencji, odpowiedzi AI. Od 3000 zł.",
   },

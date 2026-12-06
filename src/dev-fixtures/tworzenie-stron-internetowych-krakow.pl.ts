@@ -33,7 +33,7 @@ export const tworzenieStronInternetowychKrakowPl = {
   excerpt:
     "Tworzenie stron internetowych w Krakowie dla firm turystycznych, usługowych i B2B: projekt graficzny w cenie, wersje językowe dla gości i obcokrajowców, podstrony usług i dzielnic, panel do samodzielnej edycji. Robi to jedna osoba, za cenę z cennika.",
   seo: {
-    metaTitle: "Strony internetowe Kraków: projekt i cennik | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Kraków: projekt i cennik",
     metaDescription:
       "Strony internetowe dla firm z Krakowa: projekt w cenie, wersje PL/EN, podstrony usług i dzielnic, formularz zgodny z RODO, odpowiedzi AI. Od 3000 zł.",
   },

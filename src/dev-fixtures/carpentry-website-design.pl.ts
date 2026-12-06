@@ -31,12 +31,12 @@ export const carpentryWebsiteDesignPl = {
   lang: "pl",
   group: "carpentry-website-design",
   slug: "strona-internetowa-dla-stolarza",
-  title: "Strona internetowa dla stolarza",
-  heading: "Strona internetowa dla stolarza i stolarni",
+  title: "Tworzenie strony internetowej dla stolarza",
+  heading: "Tworzenie strony internetowej dla stolarza i stolarni",
   excerpt:
     "Strona internetowa dla stolarza i stolarni, zaprojektowana i zbudowana przez jedną osobę: realizacje podzielone na kuchnie, szafy, schody i meble na wymiar, formularz wyceny, do którego klient dołącza wymiary, zdjęcia i rzut mieszkania, ceny „od” oraz osobna podstrona dla architektów wnętrz.",
   seo: {
-    metaTitle: "Strona www dla stolarni i mebli na wymiar | Bandziuk",
+    metaTitle: "Tworzenie strony www dla stolarni i mebli na wymiar",
     metaDescription:
       "Strona internetowa dla stolarza: realizacje według rodzaju prac, wycena mebli na wymiar z wymiarami i rzutem, ceny „od”, odpowiedzi AI. Od 3000 zł.",
   },

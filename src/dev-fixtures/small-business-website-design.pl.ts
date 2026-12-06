@@ -30,8 +30,8 @@ export const smallBusinessWebsiteDesignPl = {
   lang: "pl",
   group: "small-business-website-design",
   slug: "strona-internetowa-dla-malej-firmy",
-  title: "Strona internetowa dla małej firmy",
-  heading: "Strona internetowa dla małej firmy",
+  title: "Tworzenie strony internetowej dla małej firmy",
+  heading: "Tworzenie strony internetowej dla małej firmy",
   excerpt:
     "Tworzę strony internetowe dla małych firm: podstrona dla każdej usługi, telefon i WhatsApp jednym dotknięciem, formularz zgodny z RODO i panel, w którym sami zmieniacie ceny i godziny — za cenę podaną w cenniku.",
   seo: {

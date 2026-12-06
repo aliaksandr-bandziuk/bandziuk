@@ -42,7 +42,7 @@ export const electricianWebsiteDesignEn = {
       _type: "offerListBlock",
       _key: k("b"),
       eyebrow: "Scope of work",
-      title: "Which pages and features should an electrician website have?",
+      title: "Which design elements does an electrician website design need?",
       answer: "An electrician website needs one path for emergencies and one for planned work, license and insurance on the first screen, before-and-after panel and lighting photos, prices written as ranges and call and estimate buttons that stay on screen on a phone. A simple site costs 700–1,400 €, one with two paths, galleries, service areas and local SEO from 2,000 €.",
       items: [
         { _key: k("o"), iconName: "phone", title: "One path for emergencies, one for planned work", text: "No power now, or a panel upgrade next month" },

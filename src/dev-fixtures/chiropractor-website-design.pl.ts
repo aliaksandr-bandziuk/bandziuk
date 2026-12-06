@@ -28,12 +28,12 @@ export const chiropractorWebsiteDesignPl = {
   lang: "pl",
   group: "chiropractor-website-design",
   slug: "strona-internetowa-dla-fizjoterapeuty",
-  title: "Strona internetowa dla fizjoterapeuty",
-  heading: "Strona internetowa dla fizjoterapeuty",
+  title: "Tworzenie strony internetowej dla fizjoterapeuty",
+  heading: "Tworzenie strony internetowej dla fizjoterapeuty",
   excerpt:
     "Tworzę strony internetowe dla fizjoterapeutów, osteopatów i gabinetów terapii manualnej: podstrony terapii, profile z numerem PWZFz, cennik i pakiety tekstem, rezerwacja online z Waszego kalendarza i formularze, które nie zbierają danych o zdrowiu.",
   seo: {
-    metaTitle: "Strona www dla fizjoterapeuty i osteopaty | Bandziuk",
+    metaTitle: "Tworzenie strony www dla fizjoterapeuty i osteopaty",
     metaDescription:
       "Strona dla fizjoterapeuty i osteopaty: podstrony terapii, profile z PWZFz, cennik, rezerwacja online, odpowiedzi AI. Od 3000 zł.",
   },

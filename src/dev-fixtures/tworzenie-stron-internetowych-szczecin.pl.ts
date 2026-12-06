@@ -33,7 +33,7 @@ export const tworzenieStronInternetowychSzczecinPl = {
   excerpt:
     "Tworzenie stron internetowych dla firm ze Szczecina to moja usługa: projekt graficzny, wykonanie, teksty, wersja niemiecka i angielska tam, gdzie macie takich klientów, oraz podstawy SEO. Całość robi jedna osoba, zdalnie z Warszawy, a cena jest podana w cenniku.",
   seo: {
-    metaTitle: "Strony internetowe Szczecin: PL, DE, EN | Bandziuk",
+    metaTitle: "Tworzenie stron internetowych Szczecin: PL, DE, EN",
     metaDescription:
       "Strony internetowe dla firm ze Szczecina: projekt w cenie, wersja niemiecka dla klientów z Niemiec, formularz zgodny z RODO, odpowiedzi AI. Od 3000 zł.",
   },

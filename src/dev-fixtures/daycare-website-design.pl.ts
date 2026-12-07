@@ -178,8 +178,8 @@ export const daycareWebsiteDesignPl = {
           ".",
         ),
 
-        h2("Gotowa platforma, szablon czy strona przedszkola na zamówienie"),
-        p("Po wpisaniu „strona internetowa dla przedszkola” Google pokazuje głównie gotowe platformy dla placówek oświatowych. Wiele z nich powstało z myślą o przedszkolach publicznych, z modułami, których placówka niepubliczna nie potrzebuje, i z układem, przez który strony wyglądają podobnie. Szablon z kreatora albo taka platforma to rozsądny start dla małego punktu przedszkolnego czy klubu dziecięcego."),
+        h2("Strony internetowe dla przedszkoli i żłobków: gotowa platforma, szablon czy projekt na zamówienie"),
+        p("Po wpisaniu „strona internetowa dla przedszkola”, „strony internetowe dla przedszkoli” czy „strony internetowe dla żłobków” Google pokazuje głównie gotowe platformy dla placówek oświatowych. Wiele z nich powstało z myślą o przedszkolach publicznych, z modułami, których placówka niepubliczna nie potrzebuje, i z układem, przez który strony wyglądają podobnie. Szablon z kreatora albo taka platforma to rozsądny start dla małego punktu przedszkolnego czy klubu dziecięcego."),
         p("Strona na zamówienie opłaca się, gdy macie kilka grup z różnym planem dnia, listę oczekujących dla każdej z nich, drugi język albo kilka placówek pod jedną marką. Buduję ją na WordPressie lub Next.js, z panelem, który dyrekcja obsłuży bez pomocy, a domena i treści są zapisane na Was. W projekcie unikam tęczowych liter i bajkowych krojów: decyzję podejmują dorośli, którzy liczą pieniądze i pytają o bezpieczeństwo, więc wystarczą jeden–dwa kolory marki, czytelne pismo i miejsce na zdjęcia sal."),
         p(
           "Bardzo małej placówce, której wystarczy kilka podstron, prostszy wariant opisuję na stronie ",

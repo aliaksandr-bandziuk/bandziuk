@@ -115,7 +115,7 @@ export const daycareWebsiteDesignEn = {
         p("I build websites for daycares and preschools myself: structure, design, build and launch, with no handover between people."),
         p("Daycare website design is the service I offer owners of private daycares, preschools, nurseries and early learning centers: I plan the pages, draw the design and build the site myself, so the person who sketches the tour form is the one who makes it work. Parents choosing childcare are matching a child’s age, a start date and a commute against the places that might have room, and they leave a site the moment it makes them hunt for an answer."),
 
-        h2("Daycare and preschool website design: what parents look for first"),
+        h2("Daycare, preschool and childcare website design: what parents look for first"),
         p("Ask a center director what parents want to know on the first call, and the list is short. The home page answers it before anyone picks up the phone:"),
         li("the ages you take, in one line such as “Infant care, toddlers and pre-K in [neighborhood]”"),
         li("your opening and closing hours, and whether you follow the school calendar or stay open all year"),

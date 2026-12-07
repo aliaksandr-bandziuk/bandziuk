@@ -1,0 +1,37 @@
+[
+ {
+  "op": "rename",
+  "doc": "singlepage-daycare-website-design.pl",
+  "key": "h0005qj",
+  "frm": "Gotowa platforma, szablon czy strona przedszkola na zamówienie",
+  "to": "Strony internetowe dla przedszkoli i żłobków: gotowa platforma, szablon czy projekt na zamówienie"
+ },
+ {
+  "op": "replace",
+  "doc": "singlepage-daycare-website-design.pl",
+  "key": "p0005ql",
+  "frm": "Po wpisaniu „strona internetowa dla przedszkola” Google pokazuje głównie gotowe platformy dla placówek oświatowych. Wiele z nich powstało z myślą o przedszkolach publicznych, z modułami, których placówka niepubliczna nie potrzebuje, i z układem, przez który strony wyglądają podobnie. Szablon z kreatora albo taka platforma to rozsądny start dla małego punktu przedszkolnego czy klubu dziecięcego.",
+  "to": "Po wpisaniu „strona internetowa dla przedszkola”, „strony internetowe dla przedszkoli” czy „strony internetowe dla żłobków” Google pokazuje głównie gotowe platformy dla placówek oświatowych. Wiele z nich powstało z myślą o przedszkolach publicznych, z modułami, których placówka niepubliczna nie potrzebuje, i z układem, przez który strony wyglądają podobnie. Szablon z kreatora albo taka platforma to rozsądny start dla małego punktu przedszkolnego czy klubu dziecięcego."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-daycare-website-design",
+  "key": "h0005iz",
+  "frm": "Daycare and preschool website design: what parents look for first",
+  "to": "Daycare, preschool and childcare website design: what parents look for first"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-phone-repair-seo",
+  "key": "h0000io",
+  "frm": "Who does SEO for phone repair shops, and what they actually change",
+  "to": "Cell phone repair SEO experts: who does this work for repair shops and what they change"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-pozycjonowanie-warszawa.ru",
+  "path": "contentBlocks[_key==\"717a9ada66a1\"].faq.items[_key==\"0936bfbd4721\"].answer[_key==\"dc174a0fa2d0\"].children[_key==\"04efe3d5213f\"].text",
+  "frm": "Нет, и честно этого не сделает никто. Расстояние — один из главных факторов, и оптимизировать его нельзя: один и тот же запрос покажет вас по-разному из разных точек города. Всё остальное поправимо, и этого обычно хватает, чтобы изменить результат для тех, кто действительно рядом.",
+  "to": "Нет, и этого не сделает никто. Расстояние — один из главных факторов, и оптимизировать его нельзя: один и тот же запрос покажет вас по-разному из разных точек города. Всё остальное поправимо, и этого обычно хватает, чтобы изменить результат для тех, кто действительно рядом."
+ }
+]

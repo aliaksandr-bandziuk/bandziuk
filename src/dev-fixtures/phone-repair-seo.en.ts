@@ -95,7 +95,7 @@ export const phoneRepairSeoEn = {
         p("One page per model and repair, each with the price, the time, the warranty and whether the part is original, compatible or refurbished — because that difference is what he will argue about at the counter anyway."),
         p("This sounds like a lot of pages. It is, and it is exactly where a small shop beats a chain: the chain publishes one page about «screen repair», you publish forty about the forty models people actually bring in."),
 
-        h2("Who does SEO for phone repair shops, and what they actually change"),
+        h2("Cell phone repair SEO experts: who does this work for repair shops and what they change"),
         p("Almost nobody, which is why the niche is open."),
         p("Agencies sell these shops a city page, a profile and a monthly report. Meanwhile the three questions above stay unanswered on the site, and the shop keeps paying for ads to send people to a page that does not convert."),
         p("What I change, in order: the model pages, the published price list, the turnaround written per repair, the map listing and the photos, the booking form that asks for the model and the fault, and the pages for laptops and tablets that most shops never make."),

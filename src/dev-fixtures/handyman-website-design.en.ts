@@ -169,6 +169,17 @@ export const handymanWebsiteDesignEn = {
           link("local SEO services", "/services/local-seo-services"),
           " page.",
         ),
+        p(
+          "How local rules change a handyman website is shown on four city pages: ",
+          link("handyman website design in Boston", "/handyman-website-design-boston"),
+          " (Massachusetts HIC registration), ",
+          link("handyman website design in Houston", "/handyman-website-design-houston"),
+          " (Texas licensing, English and Spanish), ",
+          link("handyman website design in Miami", "/handyman-website-design-miami"),
+          " (Florida’s minor-work rules) and ",
+          link("handyman website design in Tulsa", "/handyman-website-design-tulsa"),
+          " (Oklahoma licenses and storm repairs).",
+        ),
 
         h2("A handyman website that ChatGPT and Google AI Overviews can read"),
         p("Some customers now ask ChatGPT, Perplexity or Google’s AI Overviews who can fix a door or hang a heavy mirror nearby. These assistants recommend businesses they can read about. A site that shows its jobs, prices, service area and insurance as images or inside a booking widget gives them nothing; the same facts written as text, with structured data describing the business and its services, can be read and quoted. When the answer appears in search itself, the same work is called answer engine optimization (AEO)."),

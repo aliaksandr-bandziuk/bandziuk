@@ -1,0 +1,326 @@
+[
+ {
+  "op": "insert",
+  "doc": "singlepage-band-website-design",
+  "where": "after",
+  "key": "p0005aw",
+  "blocks": [
+   [
+    "normal",
+    "Search work for a band itself — the band name, wedding and event pages, booking enquiries and AI answers — is described on the [SEO for musicians](/seo-for-musicians) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-handyman-website-design",
+  "where": "after",
+  "key": "p0001x5",
+  "blocks": [
+   [
+    "normal",
+    "The searches people use to find a handyman, town pages and reviews are covered on the [SEO for handyman services](/seo-for-handyman-services) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-life-coach-website-design",
+  "where": "after",
+  "key": "p00075p",
+  "blocks": [
+   [
+    "normal",
+    "How ongoing search work for a coaching practice runs — niche pages, the blog and AI answers — is described on the [SEO for coaches](/seo-for-coaches) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-tattoo-website-design",
+  "where": "after",
+  "key": "p0001ku",
+  "blocks": [
+   [
+    "normal",
+    "Search work specific to studios — artist and style pages, cover-ups, guest spots — is on the [SEO for tattoo artists](/seo-for-tattoo-artists) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-web-development-warsaw",
+  "where": "after",
+  "key": "eff1b416b3ef",
+  "blocks": [
+   [
+    "normal",
+    "For search work in Warsaw itself — map results by district and Polish and English pages — see [SEO in Warsaw](/services/seo-warsaw)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-band-website-design.pl",
+  "where": "after",
+  "key": "p0005fa",
+  "blocks": [
+   [
+    "normal",
+    "Pozycjonowanie samego zespołu — nazwę w Google, podstrony wesel i imprez, zapytania o terminy i odpowiedzi AI — opisuję osobno: [pozycjonowanie strony zespołu muzycznego](/pl/pozycjonowanie-strony-zespolu-muzycznego)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-handyman-website-design.pl",
+  "where": "after",
+  "key": "p000229",
+  "blocks": [
+   [
+    "normal",
+    "Frazy, którymi klienci szukają złotej rączki, podstrony dzielnic i opinie omawiam na stronie [pozycjonowanie strony złotej rączki](/pl/pozycjonowanie-strony-zlotej-raczki)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-life-coach-website-design.pl",
+  "where": "after",
+  "key": "p00079q",
+  "blocks": [
+   [
+    "normal",
+    "Jak wygląda stałe pozycjonowanie coacha — podstrony niszy, blog i odpowiedzi AI — opisuję na stronie [pozycjonowanie strony coacha](/pl/pozycjonowanie-strony-coacha)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-tattoo-website-design.pl",
+  "where": "after",
+  "key": "p0001pi",
+  "blocks": [
+   [
+    "normal",
+    "Pozycjonowanie samego studia — podstrony artystów i stylów, cover upy, guest spoty — opisuję na stronie [pozycjonowanie strony studia tatuażu](/pl/pozycjonowanie-strony-studia-tatuazu)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-web-development-warsaw.pl",
+  "where": "after",
+  "key": "ec2c4e7cf3e9",
+  "blocks": [
+   [
+    "normal",
+    "Pozycjonowanie firmy w Warszawie w ogóle — dzielnice, Mapy Google i ceny — opisuję na stronie [pozycjonowanie stron w Warszawie](/pl/oferty/pozycjonowanie-stron-warszawa)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-roofing-seo.pl",
+  "where": "after",
+  "key": "p000075",
+  "blocks": [
+   [
+    "normal",
+    "Jak taką stronę projektuję i ile kosztuje, opisuję na stronie [tworzenie strony internetowej dla firmy dekarskiej](/pl/strona-internetowa-dla-firmy-dekarskiej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-electricians.pl",
+  "where": "after",
+  "key": "p00006x",
+  "blocks": [
+   [
+    "normal",
+    "Projekt i wykonanie strony — awaria i prace planowe, cena za punkt, uprawnienia — opisuję na stronie [tworzenie strony internetowej dla elektryka](/pl/strona-internetowa-dla-elektryka)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-plumbers.pl",
+  "where": "after",
+  "key": "p00007r",
+  "blocks": [
+   [
+    "normal",
+    "Samą stronę — drogę dla awarii, cenę przyjazdu, formularz ze zdjęciem wycieku — opisuję na stronie [tworzenie strony internetowej dla hydraulika](/pl/strona-internetowa-dla-hydraulika)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-hvac-seo.pl",
+  "where": "after",
+  "key": "p00007i",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli firma nie ma jeszcze strony, z której da się zamówić montaż albo serwis, zaczynam od niej: [tworzenie strony internetowej dla firmy klimatyzacyjnej](/pl/strona-internetowa-dla-firmy-klimatyzacyjnej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-vacation-rental-seo.pl",
+  "where": "after",
+  "key": "p00005u",
+  "blocks": [
+   [
+    "normal",
+    "Jak projektuję taką stronę — strony obiektów, kalendarz z systemu rezerwacji, zaufanie do pierwszej rezerwacji — opisuję na stronie [tworzenie strony internetowej dla apartamentów na wynajem](/pl/strona-internetowa-dla-apartamentow-na-wynajem)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-pozycjonowanie-warszawa.pl",
+  "where": "after",
+  "key": "514f0115ea1f",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli najpierw potrzebna jest nowa strona, opisuję to na stronie [tworzenie stron internetowych w Warszawie](/pl/tworzenie-stron-internetowych-warszawa)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-band-website-design.ru",
+  "where": "after",
+  "key": "p0005jf",
+  "blocks": [
+   [
+    "normal",
+    "Продвижение самой группы — название в Google, страницы свадеб и корпоративов, запросы на даты и ответы ИИ — описано отдельно: [продвижение сайта музыкальной группы](/ru/prodvizhenie-saita-muzykalnoy-gruppy)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-handyman-website-design.ru",
+  "where": "after",
+  "key": "p00027c",
+  "blocks": [
+   [
+    "normal",
+    "Запросы, по которым ищут мастера на час, страницы районов и отзывы разобраны на странице [продвижение сайта мастера на час](/ru/prodvizhenie-saita-mastera-na-chas)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-life-coach-website-design.ru",
+  "where": "after",
+  "key": "p0007du",
+  "blocks": [
+   [
+    "normal",
+    "Как идёт постоянное продвижение коуча — страницы ниши, блог и ответы ИИ — описано на странице [продвижение сайта коуча](/ru/prodvizhenie-saita-koucha)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-tattoo-website-design.ru",
+  "where": "after",
+  "key": "p0001tu",
+  "blocks": [
+   [
+    "normal",
+    "Продвижение самой студии — страницы мастеров и стилей, перекрытия, гест-споты — описано на странице [продвижение сайта тату-салона](/ru/prodvizhenie-saita-tatu-salona)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-web-development-warsaw.ru",
+  "where": "after",
+  "key": "dd7f9b0ed388",
+  "blocks": [
+   [
+    "normal",
+    "Продвижение компании в Варшаве в целом — районы, карты и цены — описано на странице [продвижение сайтов в Варшаве](/ru/uslugi/prodvizhenie-saitov-varshava)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-roofing-seo.ru",
+  "where": "after",
+  "key": "p0000bj",
+  "blocks": [
+   [
+    "normal",
+    "Как я проектирую такой сайт и сколько он стоит — на странице [создание сайта для кровельной компании](/ru/sait-krovelnoy-kompanii)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-electricians.ru",
+  "where": "after",
+  "key": "p0000b1",
+  "blocks": [
+   [
+    "normal",
+    "Сам сайт — авария и плановые работы, цена за точку, допуски — описан на странице [создание сайта для электрика](/ru/sait-elektrika)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-plumbers.ru",
+  "where": "after",
+  "key": "p0000c3",
+  "blocks": [
+   [
+    "normal",
+    "Сам сайт — путь для аварии, цена выезда, заявка с фото протечки — описан на странице [создание сайта для сантехника](/ru/sait-santehnika)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-hvac-seo.ru",
+  "where": "after",
+  "key": "p0000bd",
+  "blocks": [
+   [
+    "normal",
+    "Если у компании ещё нет сайта, с которого можно заказать монтаж или сервис, начинаю с него: [создание сайта для климатической компании](/ru/sait-klimaticheskoy-kompanii)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-vacation-rental-seo.ru",
+  "where": "after",
+  "key": "p0000aa",
+  "blocks": [
+   [
+    "normal",
+    "Как я проектирую такой сайт — страницы объектов, календарь из системы бронирования, поиск по датам — на странице [создание сайта для посуточной аренды](/ru/sait-dlya-posutochnoy-arendy)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-pozycjonowanie-warszawa.ru",
+  "where": "after",
+  "key": "dce62936492a",
+  "blocks": [
+   [
+    "normal",
+    "Если сначала нужен новый сайт, об этом страница [разработка сайтов в Варшаве](/ru/razrabotka-saitov-varshava)."
+   ]
+  ]
+ }
+]

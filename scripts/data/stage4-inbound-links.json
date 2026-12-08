@@ -1,0 +1,338 @@
+[
+ {
+  "op": "insert",
+  "doc": "singlepage-photographer-seo.pl",
+  "where": "after",
+  "key": "p000529",
+  "blocks": [
+   [
+    "normal",
+    "Agencje ślubne i konsultantki, z którymi fotograf ślubny współpracuje, pozycjonuje się inaczej — opisuję to na stronie [pozycjonowanie strony agencji ślubnej](/pl/pozycjonowanie-strony-agencji-slubnej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-musician-seo.pl",
+  "where": "after",
+  "key": "i000044",
+  "blocks": [
+   [
+    "normal",
+    "Konsultantki ślubne, które polecają zespoły parom, mają osobną stronę: [pozycjonowanie strony agencji ślubnej](/pl/pozycjonowanie-strony-agencji-slubnej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-handyman-seo.pl",
+  "where": "after",
+  "key": "p00004n",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli malowanie jest Waszą główną usługą, a nie jedną z wielu, strukturę opisuję na stronie [pozycjonowanie strony firmy malarskiej](/pl/pozycjonowanie-strony-firmy-malarskiej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-construction-companies.pl",
+  "where": "after",
+  "key": "p00065z",
+  "blocks": [
+   [
+    "normal",
+    "Firmy malarskie, które wykańczają mieszkania i malują elewacje, mają osobną stronę: [pozycjonowanie strony firmy malarskiej](/pl/pozycjonowanie-strony-firmy-malarskiej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-chiropractors.pl",
+  "where": "after",
+  "key": "p0000z8",
+  "blocks": [
+   [
+    "normal",
+    "Gabinet masażu, który nie diagnozuje i nie prowadzi rehabilitacji, potrzebuje innej struktury — opisuję ją na stronie [pozycjonowanie strony gabinetu masażu](/pl/pozycjonowanie-strony-gabinetu-masazu)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "6d8ed7b1-9fac-49b9-b25f-632f52e94ae3",
+  "where": "after",
+  "key": "0906081e26f2",
+  "blocks": [
+   [
+    "normal",
+    "Gabinet masażu leczniczego i sportowego ma osobną stronę: [pozycjonowanie strony gabinetu masażu](/pl/pozycjonowanie-strony-gabinetu-masazu)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-daycare-website-design.pl",
+  "where": "after",
+  "key": "p0005q5",
+  "blocks": [
+   [
+    "normal",
+    "Pozycjonowanie samej placówki — wolne miejsca, dofinansowania, Mapy Google i odpowiedzi AI — opisuję na stronie [pozycjonowanie strony żłobka i przedszkola](/pl/pozycjonowanie-strony-zlobka-i-przedszkola)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-landscaping-seo.pl",
+  "where": "after",
+  "key": "p00007f",
+  "blocks": [
+   [
+    "normal",
+    "Samą stronę — sezonowy pierwszy ekran, galerię realizacji, zapytanie z planem działki — opisuję na stronie [tworzenie strony internetowej dla firmy ogrodniczej](/pl/strona-internetowa-dla-firmy-ogrodniczej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-medical-seo.pl",
+  "where": "after",
+  "key": "p0000cy",
+  "blocks": [
+   [
+    "normal",
+    "Apteki mają od grudnia 2026 własne, ostrzejsze zasady informowania — omawiam je na stronie [pozycjonowanie strony apteki](/pl/pozycjonowanie-strony-apteki)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "1c9c94f6-3eb3-4f2a-8e8e-7e7ce88ce196",
+  "where": "after",
+  "key": "p0006h5",
+  "blocks": [
+   [
+    "normal",
+    "Firmy windykacyjne, które przy sprawach sądowych współpracują z kancelariami, opisuję osobno: [pozycjonowanie strony firmy windykacyjnej](/pl/pozycjonowanie-strony-firmy-windykacyjnej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-b2b-seo.pl",
+  "where": "after",
+  "key": "p0000di",
+  "blocks": [
+   [
+    "normal",
+    "Usługi dla firm z własną specyfiką mają osobne strony: [pozycjonowanie strony firmy windykacyjnej](/pl/pozycjonowanie-strony-firmy-windykacyjnej) i [pozycjonowanie strony agencji ochrony](/pl/pozycjonowanie-strony-agencji-ochrony)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-locksmith-seo.pl",
+  "where": "after",
+  "key": "p0008vw",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli firma montuje też alarmy i monitoring albo prowadzi ochronę fizyczną, to już inny rynek: [pozycjonowanie strony agencji ochrony](/pl/pozycjonowanie-strony-agencji-ochrony)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-language-school.pl",
+  "where": "after",
+  "key": "eed2c5e963e3",
+  "blocks": [
+   [
+    "normal",
+    "Szkoły jazdy, które też sprzedają kursy z datami startu i zapisem online: [pozycjonowanie strony szkoły jazdy](/pl/pozycjonowanie-strony-szkoly-jazdy)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "c8cf5d0e-433d-4b3c-b080-2ceaef128848",
+  "where": "after",
+  "key": "280779ad3b22",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli strona agencji wymaga przebudowy, opisuję to na stronie [tworzenie stron internetowych na Cyprze](/pl/tworzenie-stron-internetowych-na-cyprze)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-musician-seo.ru",
+  "where": "after",
+  "key": "i00007s",
+  "blocks": [
+   [
+    "normal",
+    "Свадебным агентствам и организаторам, которые советуют группы парам, посвящена страница [продвижение сайта свадебного агентства](/ru/prodvizhenie-saita-svadebnogo-agentstva)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-catering-seo.ru",
+  "where": "after",
+  "key": "p00030p",
+  "blocks": [
+   [
+    "normal",
+    "Свадебные агентства, через которых приходит часть свадебных заказов, продвигаются иначе: [продвижение сайта свадебного агентства](/ru/prodvizhenie-saita-svadebnogo-agentstva)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-handyman-seo.ru",
+  "where": "after",
+  "key": "p00008c",
+  "blocks": [
+   [
+    "normal",
+    "Если покраска — ваша основная работа, а не одна из многих, структура описана на странице [продвижение сайта маляра](/ru/prodvizhenie-saita-malyara)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-construction-companies.ru",
+  "where": "after",
+  "key": "p0004dd",
+  "blocks": [
+   [
+    "normal",
+    "Малярным бригадам, которые берут отделку квартир и фасады, посвящена отдельная страница: [продвижение сайта маляра](/ru/prodvizhenie-saita-malyara)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-chiropractors.ru",
+  "where": "after",
+  "key": "p00013q",
+  "blocks": [
+   [
+    "normal",
+    "Массажисту, который не ставит диагноз и не ведёт реабилитацию, нужна другая структура — она описана на странице [продвижение сайта массажиста](/ru/prodvizhenie-saita-massazhista)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "79ec90f6-dd97-4c3d-8378-83a4512cc676",
+  "where": "after",
+  "key": "c53450046d23",
+  "blocks": [
+   [
+    "normal",
+    "Массажному кабинету посвящена отдельная страница: [продвижение сайта массажиста](/ru/prodvizhenie-saita-massazhista)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-daycare-website-design.ru",
+  "where": "after",
+  "key": "p0005uw",
+  "blocks": [
+   [
+    "normal",
+    "Продвижение самого детского сада — свободные места, карты и ответы ИИ — описано на странице [продвижение сайта детского сада](/ru/prodvizhenie-saita-detskogo-sada)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-landscaping-seo.ru",
+  "where": "after",
+  "key": "p0000b7",
+  "blocks": [
+   [
+    "normal",
+    "Сам сайт — сезонный первый экран, галерея объектов, заявка с планом участка — описан на странице [создание сайта для ландшафтной компании](/ru/sait-landshaftnoy-kompanii)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-medical-seo.ru",
+  "where": "after",
+  "key": "p0000u7",
+  "blocks": [
+   [
+    "normal",
+    "Свои правила и свои запросы у аптек и у врачей частной практики — об этом страницы [продвижение сайта аптеки](/ru/prodvizhenie-saita-apteki) и [продвижение сайта врача](/ru/prodvizhenie-saita-vracha)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-medical-website-design.ru",
+  "where": "after",
+  "key": "p00018z",
+  "blocks": [
+   [
+    "normal",
+    "Продвижение такого сайта — фамилия, специальность и язык приёма в поиске — описано на странице [продвижение сайта врача](/ru/prodvizhenie-saita-vracha)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "84798707-8328-4ca5-ad3f-6e4f17c95664",
+  "where": "after",
+  "key": "p0000q0",
+  "blocks": [
+   [
+    "normal",
+    "Коллекторским агентствам, которые работают рядом с юристами по долгам компаний, посвящена отдельная страница: [продвижение сайта коллекторского агентства](/ru/prodvizhenie-saita-kollektorskogo-agentstva)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-b2b-seo.ru",
+  "where": "after",
+  "key": "p000476",
+  "blocks": [
+   [
+    "normal",
+    "Услугам для бизнеса со своей спецификой посвящены отдельные страницы: [продвижение сайта коллекторского агентства](/ru/prodvizhenie-saita-kollektorskogo-agentstva) и [продвижение сайта охранной компании](/ru/prodvizhenie-saita-ohrannoy-kompanii)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-locksmith-seo.ru",
+  "where": "after",
+  "key": "p00090f",
+  "blocks": [
+   [
+    "normal",
+    "Если компания ставит ещё сигнализацию и видеонаблюдение или ведёт охрану объектов, это другой рынок: [продвижение сайта охранной компании](/ru/prodvizhenie-saita-ohrannoy-kompanii)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-language-school.ru",
+  "where": "after",
+  "key": "ba2ba9303d84",
+  "blocks": [
+   [
+    "normal",
+    "Автошколам, которые тоже продают курсы с датами старта и записью онлайн: [продвижение сайта автошколы](/ru/prodvizhenie-saita-avtoshkoly)."
+   ]
+  ]
+ }
+]

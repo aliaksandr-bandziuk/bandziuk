@@ -1,0 +1,350 @@
+[
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-dermatologists",
+  "where": "after",
+  "key": "p0004bu",
+  "blocks": [
+   [
+    "normal",
+    "That rebuild — separate medical and cosmetic paths, provider pages, fast image galleries — is described on the [dermatology website design](/dermatology-website-design) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-mortgage-broker-seo",
+  "where": "after",
+  "key": "p0001dp",
+  "blocks": [
+   [
+    "normal",
+    "The full scope of a broker site — program pages, licensing details and the handoff to your application portal — is on the [mortgage broker website design](/mortgage-broker-website-design) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-bank-seo",
+  "where": "after",
+  "key": "i0005mr",
+  "blocks": [
+   [
+    "normal",
+    "When the site needs rebuilding rather than tuning, that is a separate project: [bank website design](/bank-website-design)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-contractors",
+  "where": "after",
+  "key": "p000467",
+  "blocks": [
+   [
+    "normal",
+    "The design side — project galleries, quote forms and service-area pages — is on the [contractor website design](/contractor-website-design) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-appliance-repair-seo",
+  "where": "after",
+  "key": "p000043",
+  "blocks": [
+   [
+    "normal",
+    "If the site needs to be rebuilt first, [appliance repair website design](/appliance-repair-website-design) covers the booking form, the service area and the brand pages."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-land-surveyor-seo",
+  "where": "after",
+  "key": "p00003m",
+  "blocks": [
+   [
+    "normal",
+    "If the current site cannot carry this, the rebuild is described on the [website design for land surveyors](/website-design-for-land-surveyors) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-phone-repair-seo",
+  "where": "after",
+  "key": "p0000kr",
+  "blocks": [
+   [
+    "normal",
+    "If the current site cannot carry model pages and a form that asks for the model, the rebuild is described on the [phone repair website design](/phone-repair-website-design) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "5869ba72-348b-498e-b419-861e52ccb6ef",
+  "where": "after",
+  "key": "p00003y",
+  "blocks": [
+   [
+    "normal",
+    "A new site for a beauty salon — treatment pages, prices and online booking — is described on the [website development for beauty businesses](/website-development-for-beauty-professionals) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-carpentry-website-design",
+  "where": "after",
+  "key": "p0001yz",
+  "blocks": [
+   [
+    "normal",
+    "Ongoing search work for a carpentry business — project pages, the map and reviews — is on the [SEO for carpenters](/seo-for-carpenters) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-photographer",
+  "where": "after",
+  "key": "1e4a33c5a0f9",
+  "blocks": [
+   [
+    "normal",
+    "How a photographer gets found in search — genre and location pages, reviews and AI answers — is on the [SEO for photographers](/seo-for-photographers) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-artist-website-design",
+  "where": "after",
+  "key": "p00025u",
+  "blocks": [
+   [
+    "normal",
+    "Getting the site found — your name, series and commissions in search and AI answers — is covered on the [SEO for artists](/seo-for-artists) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-author-website-design",
+  "where": "after",
+  "key": "p0002mp",
+  "blocks": [
+   [
+    "normal",
+    "Search work for an author — your name, series titles and the questions readers ask — is on the [SEO for authors](/seo-for-authors) page."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-medical-website-design.pl",
+  "where": "after",
+  "key": "p00015s",
+  "blocks": [
+   [
+    "normal",
+    "Stałą pracę nad widocznością przychodni i gabinetu — frazy, Mapy Google, profile i odpowiedzi AI — opisuję na stronie [pozycjonowanie strony przychodni i gabinetu](/pl/pozycjonowanie-stron-medycznych)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-veterinary-clinic.pl",
+  "where": "after",
+  "key": "10e7986f356a",
+  "blocks": [
+   [
+    "normal",
+    "Pozycjonowanie lecznicy — dyżury, zabiegi z cenami, wizytówkę i odpowiedzi AI — opisuję na stronie [pozycjonowanie strony kliniki weterynaryjnej](/pl/pozycjonowanie-strony-kliniki-weterynaryjnej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-manufacturing-company.pl",
+  "where": "after",
+  "key": "6140bad9fbb1",
+  "blocks": [
+   [
+    "normal",
+    "Pozycjonowanie producenta — frazy techniczne, rynki eksportowe i zapytania ofertowe — opisuję na stronie [pozycjonowanie strony firmy produkcyjnej](/pl/pozycjonowanie-strony-firmy-produkcyjnej)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-dermatologists.pl",
+  "where": "after",
+  "key": "p00024t",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli najpierw potrzebna jest nowa strona gabinetu, opisuję ją na stronie [tworzenie strony internetowej dla gabinetu dermatologicznego](/pl/strona-internetowa-dla-gabinetu-dermatologicznego)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-mortgage-broker-seo.pl",
+  "where": "after",
+  "key": "p0007fr",
+  "blocks": [
+   [
+    "normal",
+    "Projekt i wykonanie takiej strony opisuję na stronie [tworzenie strony internetowej dla pośrednika kredytowego](/pl/strona-internetowa-dla-posrednika-kredytowego)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-bank-seo.pl",
+  "where": "after",
+  "key": "i0005pz",
+  "blocks": [
+   [
+    "normal",
+    "Gdy stronę trzeba przebudować, a nie dostroić, to osobny projekt: [tworzenie strony internetowej dla banku](/pl/strona-internetowa-dla-banku)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-appliance-repair-seo.pl",
+  "where": "after",
+  "key": "p0000af",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli strona wymaga najpierw przebudowy, opisuję ją na stronie [tworzenie strony dla serwisu AGD](/pl/strona-internetowa-dla-serwisu-agd)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-land-surveyor-seo.pl",
+  "where": "after",
+  "key": "p000088",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli obecna strona tego nie udźwignie, przebudowę opisuję na stronie [tworzenie strony internetowej dla geodety](/pl/strona-internetowa-dla-geodety)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-phone-repair-seo.pl",
+  "where": "after",
+  "key": "p0000pk",
+  "blocks": [
+   [
+    "normal",
+    "Jeśli obecna strona nie uniesie podstron modeli i formularza z modelem, przebudowę opisuję na stronie [tworzenie strony dla serwisu GSM](/pl/strona-internetowa-dla-serwisu-gsm)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "6d8ed7b1-9fac-49b9-b25f-632f52e94ae3",
+  "where": "after",
+  "key": "p00008u",
+  "blocks": [
+   [
+    "normal",
+    "Nową stronę salonu — podstrony zabiegów, cennik i rezerwację online — opisuję na stronie [tworzenie stron internetowych dla branży beauty](/pl/tworzenie-stron-internetowych-dla-branzy-beauty)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-seo-for-dermatologists.ru",
+  "where": "after",
+  "key": "p00029p",
+  "blocks": [
+   [
+    "normal",
+    "Если сначала нужен новый сайт клиники, он описан на странице [создание сайта для дерматолога](/ru/sait-dlya-dermatologa)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-mortgage-broker-seo.ru",
+  "where": "after",
+  "key": "p0007kz",
+  "blocks": [
+   [
+    "normal",
+    "Как я делаю такой сайт — на странице [создание сайта для ипотечного брокера](/ru/sait-dlya-ipotechnogo-brokera)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-bank-seo.ru",
+  "where": "after",
+  "key": "i0005t9",
+  "blocks": [
+   [
+    "normal",
+    "Когда сайт нужно не настраивать, а пересобрать, это отдельный проект: [создание сайта для банка](/ru/sait-dlya-banka)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-appliance-repair-seo.ru",
+  "where": "after",
+  "key": "p0000zf",
+  "blocks": [
+   [
+    "normal",
+    "Если сайт нужно сначала пересобрать, это описано на странице [создание сайта для сервиса по ремонту бытовой техники](/ru/sait-dlya-servisa-bytovoy-tehniki)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-land-surveyor-seo.ru",
+  "where": "after",
+  "key": "p0000cv",
+  "blocks": [
+   [
+    "normal",
+    "Если нынешний сайт этого не выдержит, пересборка описана на странице [создание сайта для геодезической компании](/ru/sait-dlya-geodezicheskoy-kompanii)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-phone-repair-seo.ru",
+  "where": "after",
+  "key": "p0000u7",
+  "blocks": [
+   [
+    "normal",
+    "Если текущий сайт не потянет страницы моделей и форму с моделью, пересборка описана на странице [создание сайта для сервиса ремонта телефонов](/ru/sait-dlya-servisa-remonta-telefonov)."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "79ec90f6-dd97-4c3d-8378-83a4512cc676",
+  "where": "after",
+  "key": "p0000dq",
+  "blocks": [
+   [
+    "normal",
+    "Новый сайт салона — страницы процедур, цены и онлайн-запись — описан на странице [создание сайтов для бьюти-услуг](/ru/sozdanie-saitov-dlya-byuti-uslug)."
+   ]
+  ]
+ }
+]

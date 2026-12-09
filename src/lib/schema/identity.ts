@@ -54,6 +54,8 @@ export const SAME_AS: string[] = [
   "https://useme.com/pl/roles/contractor/aliaksandr-bandziuk,303312/",
   "https://www.hotfrog.pl/company/e5aac5f7932dc9651166af72287fb277",
   "https://www.cylex-polska.pl/firmy/bandziuk-%e2%80%94-web-development---seo-14526654.html",
+  // TechBehemoths, published 2026-12-09.
+  "https://techbehemoths.com/company/aliaksandr-bandziuk",
 ];
 
 /** BCP-47 tags for the languages the work is actually delivered in. */

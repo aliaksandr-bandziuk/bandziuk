@@ -58,6 +58,12 @@ export const SAME_AS: string[] = [
   "https://techbehemoths.com/company/aliaksandr-bandziuk",
   // GitHub profile with README, 2026-12-10.
   "https://github.com/aliaksandr-bandziuk",
+  // Crunchbase company profile, 2026-12-10.
+  "https://www.crunchbase.com/organization/aliaksandr-bandziuk",
+  // Cyprus Procurement provider profile, 2026-12-10.
+  "https://www.cyprusprocurement.com/profile/aliaksandrbandziuk",
+  // Sanity Exchange community profile, 2026-12-10.
+  "https://www.sanity.io/exchange/community/aliaksandr-bandziuk",
 ];
 
 /** BCP-47 tags for the languages the work is actually delivered in. */

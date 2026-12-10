@@ -56,6 +56,8 @@ export const SAME_AS: string[] = [
   "https://www.cylex-polska.pl/firmy/bandziuk-%e2%80%94-web-development---seo-14526654.html",
   // TechBehemoths, published 2026-12-09.
   "https://techbehemoths.com/company/aliaksandr-bandziuk",
+  // GitHub profile with README, 2026-12-10.
+  "https://github.com/aliaksandr-bandziuk",
 ];
 
 /** BCP-47 tags for the languages the work is actually delivered in. */

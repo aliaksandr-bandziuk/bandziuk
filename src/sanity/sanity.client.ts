@@ -17,7 +17,9 @@ export const token = process.env.SANITY_API_TOKEN;
  * every other page re-render once a minute for any visitor or bot: over Vercel's
  * free ISR-write and CPU limits with almost no human traffic (2026-09-15).
  */
-export const SANITY_REVALIDATE_SECONDS = 86400;
+// 30 days. It was one day until 14.12.2026: with ~1000 pages and bots crawling
+// all of them, a one-day timer alone regenerated the whole site daily.
+export const SANITY_REVALIDATE_SECONDS = 2592000;
 export const SANITY_CACHE_TAG = "sanity";
 
 /**

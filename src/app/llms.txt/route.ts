@@ -1,5 +1,6 @@
 import groq from "groq";
 import { client } from "@/sanity/sanity.client";
+import { INDEX_FILES_TAG } from "@/sanity/cacheTags";
 import { PERSON_NAME, SITE_URL, personNode, organizationNode } from "@/lib/schema/identity";
 
 // /llms.txt (llmstxt.org): a Markdown map of the site for AI assistants and
@@ -23,7 +24,7 @@ async function singlePages(): Promise<Doc[]> {
       "parent": parentPage->slug.en.current,
       "title": coalesce(seo.metaTitle, title),
       "description": coalesce(seo.metaDescription, excerpt)
-    }`);
+    }`, {}, { next: { tags: [INDEX_FILES_TAG] } });
   // Same parent-chain walk as generateStaticParams: only pages whose chain
   // resolves are live, so nothing unreachable is listed.
   const paths: Record<string, string> = {};
@@ -53,6 +54,7 @@ async function collection(type: "blog" | "portfolio"): Promise<Doc[]> {
       "description": coalesce(seo.metaDescription, excerpt)
     }`,
     { type },
+    { next: { tags: [INDEX_FILES_TAG] } },
   );
   return items.map((i) => ({ path: `${base}/${i.slug}`, title: text(i.title), description: text(i.description) }));
 }

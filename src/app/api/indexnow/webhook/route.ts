@@ -2,6 +2,7 @@ import { timingSafeEqual } from "crypto";
 import { revalidateTag } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { SANITY_CACHE_TAG } from "@/sanity/sanity.client";
+import { tagsForPublish } from "@/lib/cache/publishTags";
 import {
   resolveDocumentUrls,
   type IndexNowWebhookPayload,
@@ -51,20 +52,45 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  // Refresh the site before anything else, for every document type: pages are
-  // cached for a day and this is how a publish reaches them immediately. It
-  // also runs first so the URL resolution below reads fresh data. A manual
-  // refresh is a POST with the secret and body {"_id":"manual","_type":"manual"}.
+  // Refresh before anything else: pages are cached for 30 days and this is
+  // how a publish reaches them immediately.
+  //
+  // Narrow first. A landing page, post, case or index document refreshes only
+  // the pages that show it — itself in every language, its parent, the pages
+  // that reference it or link to it, the lists it is in (see
+  // src/lib/cache/publishTags.ts). Until 14.12.2026 every publish refreshed
+  // all ~1000 pages, and bots then regenerated each of them: most of the
+  // 1.47M ISR write units of the Nov–Dec billing period. Layout documents
+  // (header, footer, form, site defaults, authors...) and anything the lookup
+  // cannot place still refresh the whole site. A manual full refresh is a
+  // POST with the secret and body {"_id":"manual","_type":"manual"}.
+  //
   // Next 16 requires a cache profile. It must be "max", NOT { expire: 0 }:
   // expire: 0 deletes the cached pages, and routes with dynamicParams = false
   // ([...slug], the AI checker) then answer 404 (NoFallbackError) until the
   // next deploy. "max" marks them stale: the first request after a publish gets
   // the old page and triggers regeneration with fresh Sanity data, every later
-  // request gets the new one. Verified on a local build, 2026-09-19.
-  revalidateTag(SANITY_CACHE_TAG, "max");
+  // request gets the new one. Verified on a local build, 2026-09-19. The same
+  // holds for revalidatePath, which has no profile at all — hence tags.
+  let narrowTags: string[] | null = null;
+  if (payload._id !== "manual") {
+    try {
+      narrowTags = await tagsForPublish(payload._id, payload._type);
+    } catch (error) {
+      console.error(`[revalidate] ${payload._id}: tag lookup failed, refreshing everything`, error);
+      narrowTags = null;
+    }
+  }
+  if (narrowTags === null) {
+    revalidateTag(SANITY_CACHE_TAG, "max");
+  } else {
+    for (const tag of narrowTags) revalidateTag(tag, "max");
+  }
+  const refreshed = narrowTags ?? [SANITY_CACHE_TAG];
+  console.log(`[revalidate] ${payload._id} (${payload._type}): ${refreshed.join(", ")}`);
 
   if (!TRACKED_TYPES.has(payload._type)) {
-    return NextResponse.json({ revalidated: true, skipped: true, reason: "type not tracked" });
+    return NextResponse.json({ revalidated: refreshed, skipped: true, reason: "type not tracked" });
   }
 
   const urls = await resolveDocumentUrls(payload);
@@ -72,9 +98,9 @@ export async function POST(request: NextRequest) {
     console.log(
       `[indexnow] ${payload._id}: no reachable URL resolved, nothing submitted`,
     );
-    return NextResponse.json({ revalidated: true, skipped: true, reason: "no resolvable URL" });
+    return NextResponse.json({ revalidated: refreshed, skipped: true, reason: "no resolvable URL" });
   }
 
   const results = await submitToIndexNow(urls);
-  return NextResponse.json({ revalidated: true, submittedUrls: urls, results });
+  return NextResponse.json({ revalidated: refreshed, submittedUrls: urls, results });
 }

@@ -69,7 +69,7 @@ const fontMono = JetBrains_Mono({
 // Default cache lifetime for every page under [lang]. Must be a literal; keep
 // equal to SANITY_REVALIDATE_SECONDS. Content changes arrive through the
 // publish webhook's revalidateTag, not through this timer.
-export const revalidate = 86400;
+export const revalidate = 2592000;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.bandziuk.com"),

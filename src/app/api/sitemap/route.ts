@@ -1,5 +1,6 @@
 import groq from "groq";
 import { client } from "@/sanity/sanity.client";
+import { INDEX_FILES_TAG } from "@/sanity/cacheTags";
 import {
   getAllPathsForLang,
   getBlogPostsByLang,
@@ -73,7 +74,7 @@ async function buildLastmodMap(): Promise<{ map: Map<string, string>; newest: st
       "redesigned": _type == "singlepage" && (pageType == "service" || heroLayout == "landing")
     }`,
     {},
-    { next: { revalidate: 60 } },
+    { next: { tags: [INDEX_FILES_TAG] } },
   );
 
   const map = new Map<string, string>();
@@ -154,7 +155,8 @@ async function buildAlternatesMap(): Promise<Map<string, AlternateLink[]>> {
     groq`*[_type == "blog" && language == "en"] {
       "slug_en": slug.en.current,
       "_translations": *[_type == "translation.metadata" && references(^._id)].translations[].value->{ slug }
-    }`,
+    }`,    {},
+    { next: { tags: [INDEX_FILES_TAG] } },
   );
 
   for (const blog of enBlogs) {
@@ -182,7 +184,8 @@ async function buildAlternatesMap(): Promise<Map<string, AlternateLink[]>> {
     groq`*[_type == "portfolio" && language == "en"] {
       "slug_en": slug.en.current,
       "_translations": *[_type == "translation.metadata" && references(^._id)].translations[].value->{ slug }
-    }`,
+    }`,    {},
+    { next: { tags: [INDEX_FILES_TAG] } },
   );
 
   for (const item of enPortfolio) {
@@ -211,7 +214,8 @@ async function buildAlternatesMap(): Promise<Map<string, AlternateLink[]>> {
     groq`*[_type == "singlepage" && language == "en"] {
       "slug_en": slug.en.current,
       "_translations": *[_type == "translation.metadata" && references(^._id)].translations[].value->{ slug }
-    }`,
+    }`,    {},
+    { next: { tags: [INDEX_FILES_TAG] } },
   );
 
   // Pre-fetch full path arrays for alternate locales (cached within the request)

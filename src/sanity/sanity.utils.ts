@@ -1,5 +1,17 @@
 import groq from "groq";
 import { client } from "./sanity.client";
+import {
+  pageTag,
+  blogTag,
+  caseTag,
+  homeTag,
+  blogPageTag,
+  portfolioPageTag,
+  BLOG_LIST_TAG,
+  PORTFOLIO_LIST_TAG,
+  FEATURED_PRICING_TAG,
+  pageTitlesTag,
+} from "./cacheTags";
 import { FeaturedPricing, Homepage } from "@/types/homepage";
 import { Header } from "@/types/header";
 import { FormStandardDocument } from "@/types/formStandardDocument";
@@ -62,7 +74,7 @@ export async function getHomePageByLang(lang: string): Promise<Homepage> {
     { lang },
     {
       next: {
-        revalidate: 60,
+        tags: [homeTag(lang)],
       },
     }
   );
@@ -85,7 +97,7 @@ export async function getFeaturedPricingByLang(lang: string): Promise<FeaturedPr
     "offers": offers[featured == true]{ _key, name, price, maxPrice, currency, unit }
   }`;
 
-  return client.fetch(query, { lang }, { next: { revalidate: 60 } });
+  return client.fetch(query, { lang }, { next: { tags: [FEATURED_PRICING_TAG] } });
 }
 
 /**
@@ -203,7 +215,7 @@ export async function getLastFourPortfolioByLang(
     lastFourPortfolioQuery,
     { lang },
     {
-      next: { revalidate: 60 },
+      next: { tags: [PORTFOLIO_LIST_TAG] },
     }
   );
 
@@ -238,7 +250,7 @@ export async function getAllPortfolioByLang(
     allPortfolioQuery,
     { lang },
     {
-      next: { revalidate: 60 },
+      next: { tags: [PORTFOLIO_LIST_TAG] },
     }
   );
 
@@ -596,7 +608,7 @@ export async function getSinglePageByLang(
     }
   `;
 
-  const page = await client.fetch(singlePageQuery, { lang, slug });
+  const page = await client.fetch(singlePageQuery, { lang, slug }, { next: { tags: [pageTag(lang, slug)] } });
   if (page) {
     await hydrateReviewsFullBlockFallback(page, lang);
   }
@@ -623,7 +635,9 @@ async function hydrateReviewsFullBlockFallback(page: any, lang: string) {
       "reviews": reviewsSection.reviews
     }`,
     { lang },
-    { next: { revalidate: 60 } }
+    // The homepage reviews fill empty review blocks on landing pages, so a
+    // homepage publish has to reach those pages too.
+    { next: { tags: [homeTag(lang)] } }
   );
   if (!homepageReviews?.reviews?.length) return;
 
@@ -720,7 +734,8 @@ export async function getPageTitlesByLang(
         title
       }
     `,
-    { lang }
+    { lang },
+    { next: { tags: [pageTitlesTag(lang)] } }
   );
 
   return items.reduce<Record<string, string>>((map, { slug, title }) => {
@@ -794,7 +809,7 @@ export async function getPortfolioByLang(
     }
   `;
 
-  return await client.fetch(query, { lang, slug }, { next: { revalidate: 60 } });
+  return await client.fetch(query, { lang, slug }, { next: { tags: [caseTag(lang, slug)] } });
 }
 // === Portfolio ===
 
@@ -1034,7 +1049,7 @@ export async function getBlogPostByLang(
   const blog = await client.fetch(
     blogQuery,
     { lang, slug },
-    { next: { revalidate: 60 } }
+    { next: { tags: [blogTag(lang, slug)] } }
   );
   return blog;
 }
@@ -1060,7 +1075,7 @@ export async function getBlogPageByLang(lang: string): Promise<BlogPage> {
     { lang },
     {
       next: {
-        revalidate: 60,
+        tags: [blogPageTag(lang)],
       },
     }
   );
@@ -1090,7 +1105,7 @@ export async function getPortfolioPageByLang(
     { lang },
     {
       next: {
-        revalidate: 60,
+        tags: [portfolioPageTag(lang)],
       },
     }
   );
@@ -1124,7 +1139,7 @@ export async function getPortfolioItemsByLang(
     { lang },
     {
       next: {
-        revalidate: 60,
+        tags: [PORTFOLIO_LIST_TAG],
       },
     }
   );
@@ -1157,7 +1172,7 @@ export async function getBlogPostsByLang(lang: string): Promise<Blog[]> {
     { lang },
     {
       next: {
-        revalidate: 60,
+        tags: [BLOG_LIST_TAG],
       },
     }
   );
@@ -1196,7 +1211,7 @@ export async function getBlogPostsByLangWithPagination(
     { lang, limit, offset },
     {
       next: {
-        revalidate: 60,
+        tags: [BLOG_LIST_TAG],
       },
     }
   );
@@ -1208,7 +1223,7 @@ export async function getBlogPostsByLangWithPagination(
 // === Blog Posts Count ===
 export async function getTotalBlogPostsByLang(lang: string): Promise<number> {
   const totalPostsQuery = groq`count(*[_type == "blog" && language == $lang])`;
-  const total = await client.fetch(totalPostsQuery, { lang });
+  const total = await client.fetch(totalPostsQuery, { lang }, { next: { tags: [BLOG_LIST_TAG] } });
   return total;
 }
 // === Blog Posts Count ===

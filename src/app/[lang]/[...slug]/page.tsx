@@ -4,6 +4,7 @@ import React from "react";
 import groq from "groq";
 import styles from "./page.module.scss";
 import { notFound, permanentRedirect } from "next/navigation";
+import { pageTag } from "@/sanity/cacheTags";
 import { client } from "@/sanity/sanity.client";
 import { i18n } from "@/i18n.config";
 import {
@@ -108,7 +109,7 @@ type Props = {
 export const dynamicParams = false;
 // Must be a literal (Next reads it statically). Keep equal to
 // SANITY_REVALIDATE_SECONDS; publishes refresh pages through revalidateTag.
-export const revalidate = 86400;
+export const revalidate = 2592000;
 
 /**
  * Собираем все combinations [lang, slug[]] для SSG
@@ -382,6 +383,9 @@ const SinglePage = async (props: Props) => {
       const docs: { title?: string; slug?: string; excerpt?: string }[] = await client.fetch(
         groq`*[_type == "singlepage" && language == $lang && slug[$lang].current in $slugs && !(_id in path("drafts.**"))]{ title, "slug": slug[$lang].current, excerpt }`,
         { lang, slugs },
+        // Tagged with every linked page, so editing one of them refreshes the
+        // cards here too (see src/sanity/cacheTags.ts).
+        { next: { tags: slugs.map((s) => pageTag(lang, s)) } },
       );
       // The card's line: the excerpt's first clause (up to a colon or a dash),
       // else its first sentence when short; never a cut-off with an ellipsis.

@@ -20,6 +20,8 @@ function isLocale(value: string): value is Locale {
 }
 
 type TranslationsResult = {
+  _type: string;
+  language: string | null;
   slug: string | null;
   _translations: Array<{
     slug?: Record<string, { current?: string | null } | null> | null;
@@ -45,23 +47,31 @@ type TranslationsResult = {
 export async function resolveDocumentUrls(
   payload: IndexNowWebhookPayload,
 ): Promise<string[]> {
-  const { _id, _type, language, slug } = payload;
-  const ownSlug = slug?.current;
-  if (!ownSlug || !isLocale(language)) return [];
+  const { _id, _type } = payload;
   if (_type !== "singlepage" && _type !== "blog" && _type !== "portfolio") {
     return [];
   }
 
+  // Language and slug come from the document itself, not from the webhook
+  // payload. The payload's `slug` is the localizedSlug object
+  // ({ en: { current } }), so `slug.current` was always undefined and every
+  // publish logged "no reachable URL resolved" — nothing reached IndexNow
+  // (found in the logs on 15.12.2026). A localizedSlug holds one key, the
+  // document's own language; GROQ cannot index it by a field value, hence
+  // the coalesce.
   const result = await client.fetch<TranslationsResult | null>(
     groq`*[_id == $id][0]{
-      "slug": slug[$language].current,
+      _type,
+      language,
+      "slug": coalesce(slug.en.current, slug.pl.current, slug.ru.current),
       "_translations": *[_type == "translation.metadata" && references(^._id)].translations[].value->{ slug }
     }`,
-    { id: _id, language },
+    { id: _id },
     // Runs inside the publish webhook: must see the document just published.
     { cache: "no-store" },
   );
-  if (!result?.slug) return [];
+  const language = result?.language ?? "";
+  if (!result?.slug || result._type !== _type || !isLocale(language)) return [];
 
   const translations = result._translations ?? [];
   const urls = new Set<string>();

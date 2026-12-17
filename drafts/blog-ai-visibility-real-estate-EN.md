@@ -147,20 +147,46 @@ The remaining issues pointed at the same gaps as the answers did. Pages had long
 - a short "In short" answer block at the top of the main buyer articles;
 - an author line under the headline and an author block with a link to a public profile;
 - structured data on the About, Contact and collection pages;
-- share images and internal links on the pages that lacked them.
+- share images and internal links on the pages that lacked them;
+- an llms.txt file that describes the site for AI crawlers.
 
 **AI readiness issues before and after the fixes**
 
 | Issue | Severity | 10 Dec | 11 Dec |
 |---|---|---|---|
 | Structured data incomplete | Warning | 13 | 2 |
-| JSON-LD structured data missing | Warning | 4 | 0 |
-| Poor answer format | Info | 47 | 43 |
+| JSON-LD structured data missing | Info | 4 | 0 |
+| Poor answer format | Warning | 47 | 43 |
 | Low citation authority | Info | 294 | 285 |
-| Open Graph tags missing | Warning | 2 | 1 |
+| Open Graph tags missing | Info | 2 | 1 |
 | All warnings | Warning | 63 | 47 |
 
+![Site audit issues on 10 and 11 December: structured data incomplete 13 to 2, JSON-LD missing 4 to 0, poor answer format 47 to 43, all warnings 63 to 47](article-figures/shot-aiv-audit-before-after.png)
+
 Only the changed pages were re-audited, because each audit costs credits. Title and description length issues, 220 in total, were left for later: they matter less for AI answers than for search snippets.
+
+## Follow-up after the fixes: 7,075 AI answers over seven days
+
+I kept the tracking running until 15 December and widened it to 47 questions in English, German, Polish and Russian. The extended sample holds 7,075 answers and 2,739 brands. The picture held: the agency was named in 18% of answers, second among all brands, and its site was cited in 24%, still the most cited domain. On the commission questions it was named in 65% of answers. German and Polish questions named it in 27% and 26% of answers against 16% for English ones, so the language gap from the first two days holds on a larger sample.
+
+**Share of answers citing each domain, same 33 questions, before and after the fixes**
+
+| Site | 9–10 Dec | 11–15 Dec | Change, pp |
+|---|---|---|---|
+| The agency in this study | 22.2% | 23.5% | +1.3 |
+| Local property portal A | 18.6% | 20.8% | +2.2 |
+| Local property portal B | 18.9% | 20.3% | +1.4 |
+| Listings portal for foreign buyers | 16.8% | 19.7% | +3.0 |
+| Developer directory | 18.3% | 19.3% | +1.1 |
+| International luxury listings portal | 10.4% | 14.2% | +3.9 |
+| Developer's own site | 13.4% | 14.0% | +0.6 |
+| Government portal | 10.1% | 11.6% | +1.5 |
+
+Changes are calculated from unrounded shares.
+
+![ChatFeatured export: share of AI answers citing each domain, same 33 questions on 9–10 and 11–15 December; the agency's domain is blurred, other sites are named by type](article-figures/shot-aiv-domains-before-after.png)
+
+The fixes went live on 11 December. On the same 33 questions, the agency's citation share rose from 22.2% to 23.5%. That is not proof the fixes worked: each of the other seven domains in the table gained between 0.6 and 3.9 points over the same days, so the assistants simply cited more sources per answer. Brand mentions moved more: Microsoft Copilot named the agency in 21.5% of answers, up from 17.0%, and Perplexity in 27.2%, up from 23.5%. Five days is an early signal, not a result. The full export is saved, so the same questions can be measured again against this baseline.
 
 ## AI assistant traffic in Google Analytics: 10% of sessions, converting more than twice as well as organic search
 
@@ -178,7 +204,7 @@ The AI numbers are small, seven conversions, so the rate will move. I treat it a
 
 ## Limits of this AI visibility study
 
-- **Two days of answers.** The 1,331 answers were collected on 9 and 10 December 2026. AI answers change from day to day, so these are a snapshot, not a trend.
+- **Two days of answers.** The 1,331 answers were collected on 9 and 10 December 2026. AI answers change from day to day, so these are a snapshot, not a trend. The seven-day follow-up above, with 7,075 answers, shows the same picture.
 - **One agency, one market.** The patterns may differ in markets with more or fewer agency sites.
 - **The prompts were chosen by me.** They reflect real buyer questions, but a different set would give different shares. Four commission questions lift the average.
 - **Small samples in German and Polish.** 59 and 40 answers are enough to see a direction, not a precise rate.

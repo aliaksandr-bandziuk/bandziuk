@@ -147,20 +147,46 @@ Pozostałe problemy wskazywały te same luki co odpowiedzi. Strony miały długi
 - krótki blok „W skrócie” na początku głównych artykułów dla kupujących;
 - linię z autorem pod tytułem i blok autora z linkiem do publicznego profilu;
 - dane strukturalne na stronach „O nas”, „Kontakt” i stronach kolekcji;
-- obrazy do udostępniania i linki wewnętrzne na stronach, którym ich brakowało.
+- obrazy do udostępniania i linki wewnętrzne na stronach, którym ich brakowało;
+- plik llms.txt, który opisuje serwis dla crawlerów AI.
 
 **Problemy z gotowością na AI przed poprawkami i po nich**
 
 | Problem | Waga | 10 gru | 11 gru |
 |---|---|---|---|
 | Niekompletne dane strukturalne | Ostrzeżenie | 13 | 2 |
-| Brak danych strukturalnych JSON-LD | Ostrzeżenie | 4 | 0 |
-| Słaby format odpowiedzi | Informacja | 47 | 43 |
+| Brak danych strukturalnych JSON-LD | Informacja | 4 | 0 |
+| Słaby format odpowiedzi | Ostrzeżenie | 47 | 43 |
 | Niski autorytet cytowań | Informacja | 294 | 285 |
-| Brak tagów Open Graph | Ostrzeżenie | 2 | 1 |
+| Brak tagów Open Graph | Informacja | 2 | 1 |
 | Wszystkie ostrzeżenia | Ostrzeżenie | 63 | 47 |
 
+![Problemy w audycie strony 10 i 11 grudnia: niekompletne dane strukturalne z 13 do 2, brak JSON-LD z 4 do 0, słaby format odpowiedzi z 47 do 43, wszystkie ostrzeżenia z 63 do 47](article-figures/shot-aiv-audit-before-after.png)
+
 Ponownie audytowano tylko zmienione strony, bo każdy audyt kosztuje kredyty. Problemy z długością tytułów i opisów, łącznie 220, zostały na później: dla odpowiedzi AI mają mniejsze znaczenie niż dla wyników wyszukiwania.
+
+## Pomiar po poprawkach: 7075 odpowiedzi AI z siedmiu dni
+
+Śledzenie trwało do 15 grudnia, a zestaw pytań rozszerzyłem do 47 — po angielsku, niemiecku, polsku i rosyjsku. Poszerzona próba to 7075 odpowiedzi i 2739 marek. Obraz się utrzymał: agencja padła z nazwy w 18% odpowiedzi, co dało jej drugie miejsce wśród wszystkich marek, a jej strona była cytowana w 24% odpowiedzi i nadal jest najczęściej cytowaną domeną. W pytaniach o prowizję agencja padła w 65% odpowiedzi. Pytania po niemiecku i po polsku wymieniały ją w 27% i 26% odpowiedzi, wobec 16% po angielsku, więc różnica językowa z pierwszych dwóch dni utrzymuje się na większej próbie.
+
+**Odsetek odpowiedzi cytujących każdą domenę, te same 33 pytania przed poprawkami i po nich**
+
+| Strona | 9–10 gru | 11–15 gru | Zmiana, pp |
+|---|---|---|---|
+| Agencja z tego badania | 22,2% | 23,5% | +1,3 |
+| Lokalny portal nieruchomości A | 18,6% | 20,8% | +2,2 |
+| Lokalny portal nieruchomości B | 18,9% | 20,3% | +1,4 |
+| Portal z ogłoszeniami dla zagranicznych kupujących | 16,8% | 19,7% | +3,0 |
+| Katalog deweloperów | 18,3% | 19,3% | +1,1 |
+| Międzynarodowy portal nieruchomości luksusowych | 10,4% | 14,2% | +3,9 |
+| Strona dewelopera | 13,4% | 14,0% | +0,6 |
+| Portal rządowy | 10,1% | 11,6% | +1,5 |
+
+Zmiany policzono na podstawie niezaokrąglonych udziałów.
+
+![Eksport ChatFeatured: odsetek odpowiedzi AI cytujących każdą domenę, te same 33 pytania 9–10 i 11–15 grudnia; domena agencji rozmyta, pozostałe strony opisane typem](article-figures/shot-aiv-domains-before-after.png)
+
+Poprawki weszły na stronę 11 grudnia. Na tych samych 33 pytaniach udział odpowiedzi cytujących stronę agencji wzrósł z 22,2% do 23,5%. To nie dowód, że poprawki zadziałały: każda z pozostałych siedmiu domen w tabeli zyskała w tych samych dniach od 0,6 do 3,9 punktu, więc asystenci po prostu cytowali więcej źródeł w jednej odpowiedzi. Bardziej zmieniły się wzmianki o marce: Microsoft Copilot wymienił agencję w 21,5% odpowiedzi wobec 17,0% wcześniej, a Perplexity w 27,2% wobec 23,5%. Pięć dni to wczesny sygnał, a nie wynik. Pełny eksport jest zapisany, więc te same pytania można zmierzyć ponownie i porównać z tym punktem odniesienia.
 
 ## Ruch z asystentów AI w Google Analytics: 10% sesji i konwersja ponad dwa razy wyższa niż z wyszukiwarki
 
@@ -178,7 +204,7 @@ Liczby z AI są małe, siedem konwersji, więc współczynnik będzie się zmien
 
 ## Ograniczenia tego badania widoczności w AI
 
-- **Dwa dni odpowiedzi.** 1331 odpowiedzi zebrano 9 i 10 grudnia 2026. Odpowiedzi AI zmieniają się z dnia na dzień, więc to zdjęcie stanu, a nie trend.
+- **Dwa dni odpowiedzi.** 1331 odpowiedzi zebrano 9 i 10 grudnia 2026. Odpowiedzi AI zmieniają się z dnia na dzień, więc to zdjęcie stanu, a nie trend. Pomiar z siedmiu dni powyżej, na 7075 odpowiedziach, pokazuje ten sam obraz.
 - **Jedna agencja, jeden rynek.** Na rynkach z większą lub mniejszą liczbą stron agencji wzorce mogą być inne.
 - **Pytania wybrałem sam.** Odpowiadają prawdziwym pytaniom kupujących, ale inny zestaw dałby inne udziały. Cztery pytania o prowizję podnoszą średnią.
 - **Małe próby po niemiecku i po polsku.** 59 i 40 odpowiedzi wystarczy, żeby zobaczyć kierunek, ale nie dokładną wartość.

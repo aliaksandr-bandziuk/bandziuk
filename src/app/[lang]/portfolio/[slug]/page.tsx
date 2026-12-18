@@ -6,6 +6,8 @@ import { BASE_URL, localePrefix, findAltSlug, buildLanguageAlternates } from "@/
 import {
   getFormStandardDocumentByLang,
   getPortfolioByLang,
+  getPortfolioPageByLang,
+  getPortfolioRelatedByLang,
   getStaticSlugParams,
 } from "@/sanity/sanity.utils";
 import { i18n } from "@/i18n.config";
@@ -15,16 +17,33 @@ import { FormStandardDocument } from "@/types/formStandardDocument";
 import Header from "@/app/components/layout/Header/Header";
 import Footer from "@/app/components/layout/Footer/Footer";
 import ModalFull from "@/app/components/modals/ModalFull/ModalFull";
-import PortfolioIntro from "@/app/components/sections/PortfolioIntro/PortfolioIntro";
 import BreadcrumbsPortfolio from "@/app/components/layout/BreadcrumbsPortfolio/BreadcrumbsPortfolio";
-import PortfolioChallenges from "@/app/components/sections/PortfolioChallenges/PortfolioChallenges";
-import PortfolioScreenshots from "@/app/components/sections/PortfolioScreenshots/PortfolioScreenshots";
-import ContentDescription from "@/app/components/layout/ContentDescription/ContentDescription";
 import PortfolioTechnologies from "@/app/components/sections/PortfolioTechnologies/PortfolioTechnologies";
+import {
+  CaseHero,
+  CaseBrief,
+  CaseProblemGoal,
+  CaseOutcome,
+  CaseRead,
+  CaseNext,
+  CaseServices,
+  CaseSimilar,
+} from "@/app/components/portfolio/CaseSections";
+import CaseGallery from "@/app/components/portfolio/CaseGallery";
+import CaseShowcase from "@/app/components/portfolio/CaseShowcase";
+import { caseLabels, fill } from "@/app/components/portfolio/labels";
+import pfStyles from "@/app/components/portfolio/portfolio.module.scss";
 import { getPortfolioJsonLd } from "@/app/components/seo/SchemaPortfolio/SchemaPortfolio";
 
 type Props = {
   params: Promise<{ lang: string; slug: string }>;
+};
+
+// Screen-reader and counter strings of the screenshot slider.
+const SLIDER_LABELS: Record<string, { counterLabel: string; prevLabel: string; nextLabel: string }> = {
+  en: { counterLabel: "{n} of {total}", prevLabel: "Previous screenshot", nextLabel: "Next screenshot" },
+  pl: { counterLabel: "{n} z {total}", prevLabel: "Poprzedni zrzut ekranu", nextLabel: "Następny zrzut ekranu" },
+  ru: { counterLabel: "{n} из {total}", prevLabel: "Предыдущий скриншот", nextLabel: "Следующий скриншот" },
 };
 
 // Without this the route renders on every request and is never cached (see
@@ -145,10 +164,26 @@ const PortfolioPage = async (props: Props) => {
     previewImageUrl,
   });
 
-  // console.log("faq", portfolio.faq);
+  const [formDocument, portfolioPage, related] = await Promise.all([
+    getFormStandardDocumentByLang(params.lang) as Promise<FormStandardDocument>,
+    getPortfolioPageByLang(lang),
+    getPortfolioRelatedByLang(lang, portfolio._id, portfolio.series, portfolio.categories),
+  ]);
+  const labels = caseLabels(lang, portfolioPage);
+  const openLabel = portfolioPage?.openCaseLabel || ({ en: "Read the case", pl: "Zobacz case study", ru: "Открыть кейс" } as Record<string, string>)[lang] || "Read the case";
 
-  const formDocument: FormStandardDocument =
-    await getFormStandardDocumentByLang(params.lang);
+  // Projects for the same client, oldest first: stage label and the link to
+  // the next one (or, on the last stage, to the previous one).
+  const series = related?.series ?? [];
+  const pos = series.findIndex((x) => x._id === portfolio._id);
+  const year = portfolio.publishedAt ? new Date(portfolio.publishedAt).getFullYear() : undefined;
+  const stageLabel =
+    series.length > 1 && pos >= 0
+      ? `${fill(labels.stage, { n: pos + 1, total: series.length })}${year ? ` · ${year}` : ""}`
+      : undefined;
+  const nextItem = pos >= 0 ? series[pos + 1] : undefined;
+  const prevItem = pos > 0 ? series[pos - 1] : undefined;
+  const titles = portfolio.sectionTitles ?? {};
 
   const propertyPageTranslationSlugs: {
     [key: string]: { current: string };
@@ -196,29 +231,40 @@ const PortfolioPage = async (props: Props) => {
         segments={[slug]}
         currentTitle={portfolio.title}
       />
-      <main>
-        <PortfolioIntro
-          title={portfolio.fullTitle}
-          excerpt={portfolio.excerpt}
-          previewImage={portfolio.previewImage}
-          keyFeatures={portfolio.keyFeatures}
-          lang={params.lang}
-        />
-        <PortfolioChallenges
-          lang={params.lang}
-          challenges={portfolio.challenges}
-        />
-        <PortfolioScreenshots
-          lang={params.lang}
+      <main className={`${pfStyles.pf} ${pfStyles.caseFlow}`}>
+        <CaseHero doc={portfolio} labels={labels} stageLabel={stageLabel} />
+        {previewImageUrl && (
+          <CaseShowcase
+            src={urlFor(portfolio.previewImage).width(1600).url()}
+            alt={portfolio.previewImage?.alt || portfolio.fullTitle || portfolio.title}
+          />
+        )}
+        <CaseBrief text={portfolio.brief} label={labels.brief} />
+        <CaseProblemGoal doc={portfolio} labels={labels} />
+        <CaseGallery
+          title={titles.screens || labels.fallbackTitles.screens}
           screenshots={portfolio.screenshots}
+          {...SLIDER_LABELS[lang]}
         />
-        <ContentDescription
-          lang={params.lang}
-          content={portfolio.mainContent}
-        />
+        <CaseOutcome doc={portfolio} labels={labels} />
+        <CaseRead doc={portfolio} labels={labels} />
+        {nextItem ? (
+          <CaseNext item={nextItem} label={labels.nextStage} lang={lang} openLabel={openLabel} />
+        ) : (
+          <CaseNext item={prevItem} label={labels.prevStage} lang={lang} openLabel={openLabel} />
+        )}
         <PortfolioTechnologies
           lang={params.lang}
           technologies={portfolio.technologiesUsed}
+          title={titles.tech || labels.fallbackTitles.tech}
+          titleClassName={pfStyles.caseHeadGap}
+        />
+        <CaseServices doc={portfolio} lang={lang} label={labels.relatedServices} />
+        <CaseSimilar
+          items={related?.similar ?? []}
+          title={labels.similarTitle}
+          lang={lang}
+          openLabel={openLabel}
         />
       </main>
 

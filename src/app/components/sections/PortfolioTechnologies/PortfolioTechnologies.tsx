@@ -26,6 +26,10 @@ import type { IconType } from "react-icons";
 type Props = {
   lang: string;
   technologies: Technology[];
+  /** The case's own heading; the generic label is used when it is empty. */
+  title?: string;
+  /** Replaces the heading's own bottom margin (the case page uses its rhythm). */
+  titleClassName?: string;
 };
 
 // Curated, static — matched against the technology document's own `title`
@@ -68,21 +72,23 @@ const CONCEPT_ICONS: Record<string, string> = {
   "Web Доступность": "accessibility",
 };
 
-const PortfolioTechnologies: React.FC<Props> = ({ lang, technologies }) => {
+const PortfolioTechnologies: React.FC<Props> = ({ lang, technologies, title, titleClassName }) => {
+  if (!technologies?.length) return null;
   return (
     <section className={styles.technologies}>
       <div className="container">
         <SectionHeading
           align="center"
-          className={styles.title}
+          className={titleClassName ?? styles.title}
           title={
-            lang === "en"
+            title ||
+            (lang === "en"
               ? "Technologies Used"
               : lang === "ru"
                 ? "Используемые технологии"
                 : lang === "pl"
                   ? "Użyte technologie"
-                  : "Technologies Used"
+                  : "Technologies Used")
           }
         />
         <div className={styles.chips}>

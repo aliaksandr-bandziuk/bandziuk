@@ -139,6 +139,8 @@ const nextConfig = {
     // optimizer: its monthly transformation quota is not spent. See the loader.
     loader: 'custom',
     loaderFile: './src/lib/images/sanityLoader.ts',
+    // 85 is for case screenshots: small interface text stays sharp.
+    qualities: [75, 85],
     minimumCacheTTL: 86400,
     remotePatterns: [
       {

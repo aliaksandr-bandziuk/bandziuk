@@ -19,7 +19,7 @@ const ScreenshotSlide: FC<Props> = ({ screenshot, variant = "portfolio" }) => {
       <div className={styles.slideWrapper}>
         <div className={styles.slideText}>
           {screenshot.title && (
-            <h3 className={styles.slideTitle}>{screenshot.title}</h3>
+            <p className={styles.slideTitle}>{screenshot.title}</p>
           )}
           <PortableText value={screenshot.caption} components={RichText} />
         </div>

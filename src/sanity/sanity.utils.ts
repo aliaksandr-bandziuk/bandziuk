@@ -19,7 +19,7 @@ import { Singlepage } from "@/types/singlepage";
 import { SanityFile } from "@/types/sanityFile";
 import { Blog } from "@/types/blog";
 import { BlogPage } from "@/types/blogPage";
-import { Portfolio } from "@/types/portfolio";
+import { Portfolio, PortfolioCard } from "@/types/portfolio";
 import { PortfolioPage } from "@/types/portfolioPage";
 
 export async function getHeaderByLang(lang: string): Promise<Header> {
@@ -771,6 +771,20 @@ export async function getPortfolioByLang(
         },
         website
       },
+      cardTags,
+      brief,
+      sectionTitles,
+      categories,
+      featured,
+      series,
+      "relatedPages": relatedPages[]->{
+        _id,
+        title,
+        "slug": slug[$lang].current,
+        "parentSlug": parentPage->slug[$lang].current,
+        "grandparentSlug": parentPage->parentPage->slug[$lang].current,
+        "greatGrandparentSlug": parentPage->parentPage->parentPage->slug[$lang].current
+      },
       challenges,
       screenshots[]{
         _key,
@@ -810,6 +824,47 @@ export async function getPortfolioByLang(
   `;
 
   return await client.fetch(query, { lang, slug }, { next: { tags: [caseTag(lang, slug)] } });
+}
+
+const PORTFOLIO_CARD_FIELDS = `
+  _id,
+  title,
+  slug,
+  language,
+  previewImage,
+  cardTags,
+  categories,
+  series,
+  publishedAt,
+  keyFeatures{ industry }
+`;
+
+/**
+ * Cases shown on a case page besides the case itself: the other projects for
+ * the same client (series, oldest first) and up to three cases sharing a
+ * category from other clients. Carries the list tag, so a publish of any case
+ * refreshes them.
+ */
+export async function getPortfolioRelatedByLang(
+  lang: string,
+  id: string,
+  series: string | undefined,
+  categories: string[] | undefined,
+): Promise<{ series: PortfolioCard[]; similar: PortfolioCard[] }> {
+  const query = groq`{
+    "series": *[_type == "portfolio" && language == $lang && $series != "" && series == $series]
+      | order(publishedAt asc) { ${PORTFOLIO_CARD_FIELDS} },
+    "similar": *[
+      _type == "portfolio" && language == $lang && _id != $id &&
+      ($series == "" || !defined(series) || series != $series) &&
+      count((categories[])[@ in $cats]) > 0
+    ] | order(count((categories[])[@ in $cats]) desc, publishedAt desc)[0...3] { ${PORTFOLIO_CARD_FIELDS} }
+  }`;
+  return await client.fetch(
+    query,
+    { lang, id, series: series ?? "", cats: categories ?? [] },
+    { next: { tags: [PORTFOLIO_LIST_TAG] } },
+  );
 }
 // === Portfolio ===
 
@@ -1093,7 +1148,20 @@ export async function getPortfolioPageByLang(
     title,
     metaTitle,
     metaDescription,
-    content,
+    eyebrow,
+    h1,
+    lead,
+    facts,
+    gridTitle,
+    filterLabels,
+    seriesLabel,
+    openCaseLabel,
+    measureTitle,
+    measureLead,
+    measureItems,
+    faqTitle,
+    faq,
+    caseLabels,
     language,
     "_translations": *[_type == "translation.metadata" && references(^._id)].translations[].value->{
       slug,
@@ -1122,8 +1190,13 @@ export async function getPortfolioItemsByLang(
     _id,
     title,
     slug,
+    language,
     previewImage,
     cardTags,
+    categories,
+    featured,
+    series,
+    publishedAt,
     keyFeatures{
       industry,
       services[]->{

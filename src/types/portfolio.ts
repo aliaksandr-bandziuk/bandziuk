@@ -96,6 +96,40 @@ export type Screenshot = {
   caption?: ContentBlock;
 };
 
+export type PortfolioSectionTitles = {
+  problem?: string;
+  goal?: string;
+  results?: string;
+  work?: string;
+  screens?: string;
+  tech?: string;
+};
+
+/** A service page linked under a case; the path is built from the slug chain. */
+export type PortfolioRelatedPage = {
+  _id: string;
+  title: string;
+  slug?: string;
+  parentSlug?: string;
+  grandparentSlug?: string;
+  greatGrandparentSlug?: string;
+};
+
+/** The fields a case card needs (list page, series link, similar cases). */
+export type PortfolioCard = {
+  _id: string;
+  title: string;
+  slug: { [lang: string]: { current: string } };
+  language: string;
+  previewImage: ImageAlt;
+  cardTags?: string[];
+  categories?: string[];
+  featured?: boolean;
+  series?: string;
+  publishedAt?: string;
+  keyFeatures?: { industry?: string; services?: Service[] };
+};
+
 export type Portfolio = {
   _id: string;
   _type: "portfolio";
@@ -106,6 +140,12 @@ export type Portfolio = {
   keyFeatures: KeyFeature;
   /** Up to 3 short card tags; the first is highlighted (a number from the case). */
   cardTags?: string[];
+  brief?: string;
+  sectionTitles?: PortfolioSectionTitles;
+  categories?: string[];
+  featured?: boolean;
+  series?: string;
+  relatedPages?: PortfolioRelatedPage[];
   previewImage: ImageAlt;
   challenges: Challenges;
   screenshots: Screenshot[];

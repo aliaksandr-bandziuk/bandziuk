@@ -25,12 +25,10 @@
 
 /* Case page: one gap between all blocks, whatever their own padding. Every
    block's own vertical padding/margin is reset here; blocks with a panel keep
-   their inner padding. Overflow is clipped for the screenshot track that runs
-   to the screen edge (clip, not hidden: the sticky aside keeps working). */
+   their inner padding. */
 main.caseFlow {
   --case-gap: clamp(56px, 6vw, 96px);
   --head-gap: 28px;
-  overflow-x: clip;
   padding-bottom: var(--case-gap);
   > * { margin-block: 0; padding-block: 0; }
   > * + * { margin-top: var(--case-gap); }
@@ -449,14 +447,10 @@ main.caseFlow {
   &:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 }
 
-// The track runs past the container to the right edge of the screen, so the
-// next frame peeks in from the edge. main.caseFlow clips the overflow.
 .track {
   display: flex;
   align-items: flex-start;
   gap: var(--gap);
-  margin-right: calc((100% - 100vw) / 2);
-  padding-right: calc((100vw - 100%) / 2);
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
@@ -469,7 +463,7 @@ main.caseFlow {
 .slide {
   // Width from the case's frame height and this screenshot's proportions.
   flex: 0 0 auto;
-  width: min(calc(min(var(--frame-h, 640px), 68vh) * var(--ar, 1.7778)), 1400px, calc(100vw - 40px));
+  width: min(calc(var(--frame-h, 506px) * var(--ar, 1.7778)), 78%);
   scroll-snap-align: start;
   margin: 0;
 

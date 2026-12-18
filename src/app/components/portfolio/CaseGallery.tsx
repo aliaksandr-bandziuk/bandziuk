@@ -27,21 +27,20 @@ function captionText(caption: unknown): string {
 
 /**
  * Screenshots of a case: one large frame at a time with the next one peeking
- * from the right edge of the screen, native scroll with snap (swipe, trackpad,
+ * (about one and a half frames on screen), native scroll with snap (swipe, trackpad,
  * arrows), a caption under each frame, and the existing lightbox on click.
  *
  * Every frame keeps its screenshot's own proportions (nothing is cropped) and
- * all frames of a case share one height. That height is capped by the typical
- * source height of the case, so low-resolution screenshots are not blown up
- * into a blur. The title of a screenshot is its caption, not a heading.
+ * all frames of a case share one height: the height at which a typical
+ * screenshot of the case is 900px wide, capped by the typical source height,
+ * so low-resolution screenshots are not blown up into a blur. The title of a screenshot is its caption, not a heading.
  */
-const MAX_FRAME_H = 720; // px, desktop
-const MAX_FRAME_W = 1400; // px, the container's content width
+const FRAME_W = 900; // px, desktop width of a typical frame
 const UPSCALE = 1.1; // how far a source may be enlarged before it looks soft
 
 function median(values: number[]): number {
   const v = [...values].sort((a, b) => a - b);
-  return v.length ? v[Math.floor(v.length / 2)] : MAX_FRAME_H;
+  return v.length ? v[Math.floor(v.length / 2)] : 0;
 }
 
 export default function CaseGallery({
@@ -110,9 +109,12 @@ export default function CaseGallery({
 
   if (!shots.length) return null;
   const dims = (s: Screenshot) => s.image.asset.metadata?.dimensions;
-  const frameH = Math.round(
-    Math.min(MAX_FRAME_H, median(shots.map((s) => dims(s)?.height ?? MAX_FRAME_H)) * UPSCALE),
-  );
+  const ratio = (s: Screenshot) => {
+    const d = dims(s);
+    return d?.width && d?.height ? d.width / d.height : 16 / 9;
+  };
+  const typicalH = median(shots.map((s) => dims(s)?.height ?? 0).filter(Boolean)) || Infinity;
+  const frameH = Math.round(Math.min(FRAME_W / median(shots.map(ratio)), typicalH * UPSCALE));
   const atEnd = active >= shots.length - 1;
 
   return (
@@ -152,9 +154,8 @@ export default function CaseGallery({
       >
         {shots.map((s, i) => {
           const text = captionText(s.caption);
-          const d = dims(s);
-          const ar = d?.width && d?.height ? d.width / d.height : 16 / 9;
-          const slotW = Math.min(MAX_FRAME_W, Math.round(frameH * ar));
+          const ar = ratio(s);
+          const slotW = Math.min(FRAME_W, Math.round(frameH * ar));
           return (
             <figure key={s._key ?? i} className={styles.slide} style={{ "--ar": ar.toFixed(4) } as CSSProperties}>
               <button type="button" className={styles.frame} onClick={() => setOpen(i)} aria-label={s.title || s.image.alt || title}>

@@ -154,11 +154,14 @@ main.caseFlow {
 .cardBody { display: flex; flex-direction: column; gap: 10px; padding: 22px 24px 26px; flex: 1; }
 
 .metric {
+  // The highlighted figure of the card: a label above the title, always a
+  // step smaller than the title itself.
   font-family: var(--font-heading);
   color: var(--accent);
-  font-size: 22px;
-  letter-spacing: -0.01em;
-  .cardFeature & { font-size: clamp(26px, 2.4vw, 34px); }
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+  .cardFeature & { font-size: 17px; }
 }
 
 .cardTitle {
@@ -507,36 +510,36 @@ main.caseFlow {
 .capTitle { font-family: var(--font-heading); font-size: 18px; line-height: 1.35; color: var(--text-primary); }
 .capText { font-size: 15px; line-height: 1.55; color: var(--text-secondary); }
 
+/* Progress dots under the track (tablets and phones). */
+.dots { display: none; }
+
 @media (max-width: 1024px) {
-  .slide { width: 82vw; }
-  .frame { max-height: 75vh; }
+  // The track runs to the screen edge so the next frame visibly peeks in.
+  .track { margin-right: -20px; padding-right: 20px; scroll-padding-left: 0; }
+  .slide { width: 78vw; }
+  // One frame shape for every screenshot, so tall ones do not stretch the
+  // slider to the full screen; the whole image opens in the lightbox.
+  .frame { aspect-ratio: 16 / 10; }
   .frame img { object-position: top center; }
+  .dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 18px;
+    span { width: 6px; height: 6px; border-radius: 50%; background: var(--bg-elevated); transition: width 0.25s, background 0.25s; }
+    .dotOn { width: 18px; border-radius: 3px; background: var(--accent); }
+  }
 }
 
 @media (max-width: 640px) {
-  .slide { width: 86vw; }
-  .shotsHead { flex-direction: column; align-items: flex-start; }
+  .slide { width: 84vw; }
+  .shotsHead { flex-direction: column; align-items: flex-start; gap: 14px; }
   .navBtn { width: 40px; height: 40px; }
-}
-
-/* ---------- gallery (unused grid, kept for reference) ---------- */
-.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap); margin-top: 32px; }
-
-.fig {
-  margin: 0;
-  button {
-    all: unset;
-    display: block;
-    width: 100%;
-    cursor: zoom-in;
-    border-radius: var(--radius-md);
-    overflow: hidden;
-    background: var(--bg-surface);
-    &:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-  }
-  img { display: block; width: 100%; height: auto; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
-  &:hover img { transform: scale(1.02); }
-  figcaption { margin-top: 10px; font-size: 14px; color: var(--text-tertiary); line-height: 1.45; }
+  .slide figcaption { margin-top: 12px; }
+  .capTitle { font-size: 16px; }
+  // Captions are clamped so one long caption does not make the whole slider
+  // tall; the full text stays in the page and in the lightbox.
+  .capText { font-size: 14px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 }
 
 /* ---------- long read ---------- */
@@ -633,9 +636,17 @@ main.caseFlow {
 }
 
 @media (max-width: 640px) {
-  .grid, .grid3, .mgrid, .two, .gallery { grid-template-columns: 1fr; }
+  .grid, .grid3, .mgrid, .two { grid-template-columns: 1fr; }
   .cols ul { columns: 1; }
-  .keyfacts { grid-template-columns: 1fr; }
+  // Key facts stay two in a row on a phone and read as small labels.
+  .keyfacts {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-top: 24px;
+    div { padding: 10px 12px; border-radius: var(--radius-sm); }
+    dt { font-size: 10px; margin-bottom: 3px; }
+    dd { font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  }
   .nextCard { grid-template-columns: 1fr; }
   .nextCard .shot { order: -1; aspect-ratio: 16 / 9; min-height: 0; }
   .facts { gap: 20px; }

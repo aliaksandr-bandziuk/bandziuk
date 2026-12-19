@@ -182,6 +182,14 @@ export default function CaseGallery({
         })}
       </div>
 
+      {shots.length > 1 && (
+        <div className={styles.dots} aria-hidden="true">
+          {shots.map((s, i) => (
+            <span key={s._key ?? i} className={i === active ? styles.dotOn : undefined} />
+          ))}
+        </div>
+      )}
+
       <ScreenshotLightbox
         screenshots={shots}
         initialSlide={open ?? 0}

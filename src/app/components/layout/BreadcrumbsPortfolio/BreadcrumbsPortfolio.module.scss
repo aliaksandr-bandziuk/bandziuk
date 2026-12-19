@@ -2,14 +2,17 @@
 
 .breadcrumbs {
   @include breadcrumbs.breadcrumb-nav;
-  justify-content: center;
-  // Header is position:fixed with a solid background and this page has no
-  // full-height hero to clear it — keep the existing top offset and the
-  // existing gap before PortfolioIntro's own title.
-  margin-top: 150px;
-  margin-bottom: clamp(3.75rem, 2.5rem + 5vw, 6.25rem);
-  margin-inline: auto;
-  max-width: 700px;
+  // Aligned with the case title below it. The header is position:fixed, so
+  // the top offset only clears it; the case hero adds its own small gap.
+  justify-content: flex-start;
+  margin-top: 130px;
+  margin-bottom: 8px;
+
+  @media (max-width: 768px) {
+    margin-top: 92px;
+    margin-bottom: 0;
+    font-size: 13px;
+  }
   position: relative;
   z-index: 10;
 }

@@ -1,0 +1,374 @@
+{
+ "cases": {
+  "residency-by-investment-guide-with-sourced-figures": {
+   "mode": "full",
+   "langs": {
+    "en": {
+     "title": "Relocation and residency guide on Next.js: 12 countries, 450+ primary sources and leads from AI search",
+     "fullTitle": "Relocation and residency by investment guide built on Next.js and Sanity: 12 countries, three languages and traffic from Google and AI assistants",
+     "metaTitle": "Residency by Investment Guide: Next.js and SEO Case",
+     "metaDescription": "A trilingual relocation guide on Next.js and Sanity, built in four months: 12 countries, 450+ primary sources, traffic and leads from Google and AI search.",
+     "excerpt": "I designed, built and write a guide to relocation and residency by investment, a niche where readers trust nothing they cannot check. In four months it grew to 12 countries and 330+ pages in English, Polish and Russian, with every figure traced to the law, and it brings traffic and enquiries from Google, Bing, ChatGPT, Perplexity and Copilot.",
+     "industry": "Relocation and residency by investment",
+     "cardTags": [
+      "12 countries",
+      "450+ primary sources",
+      "Leads from AI search"
+     ],
+     "brief": "A guide to moving abroad and residency by investment that I designed, built and write. In this niche people decide about moving their family and their money, and most pages repeat figures from advertising, so trust decides who gets the enquiry. The guide is built on one rule: every figure is traced to the act that sets it. In four months, from August to December 2026, it grew to 12 countries and 330+ pages in three languages, with a sources page of 450+ primary sources, calculators for the real cost of a move, a route quiz and enquiry forms that pass the reader's answers on, and a structure that lets a new country go live in every list at once. It brings traffic and enquiries from Google, Bing, Yahoo, ChatGPT, Perplexity and Copilot.",
+     "sectionTitles": {
+      "problem": "Problem: in residency by investment, search results repeat advertising instead of the law",
+      "goal": "Goal: a residency guide that readers, Google and AI assistants can trust and that turns visits into enquiries",
+      "results": "Results of the residency guide: 12 countries, 330+ pages in three languages and enquiries from Google and AI search",
+      "work": "Work done on the residency guide: Next.js and Sanity development, content research, calculators and SEO for Google and AI search",
+      "screens": "Screens of the relocation and residency by investment guide",
+      "tech": "Technologies behind the relocation and residency by investment guide"
+     },
+     "problem": [
+      "People choosing a residency route compare sites for weeks, and five sites in a row give five different answers without one link to a provision.",
+      "- Outdated thresholds and closed routes are still published with prices.",
+      "- The cost of entry is shown as the threshold alone, without the taxes and fees paid on top of it.",
+      "- A new domain with no links and no age cannot win in this niche by repeating what is already in the results."
+     ],
+     "goal": [
+      "- Cover the main residency and citizenship by investment routes in English, Polish and Russian",
+      "- Trace every figure to a primary source, so the content can be checked and quoted",
+      "- Answer the questions competitors leave open, with research and calculators",
+      "- Research demand before every page and write each language for its own readers",
+      "- Be readable for Google, ChatGPT, Perplexity, Gemini and Google AI Overviews",
+      "- Turn visits from search and AI assistants into enquiries"
+     ],
+     "results": [
+      "- Traffic and enquiries from Google, Bing, Yahoo, ChatGPT, Perplexity and Copilot",
+      "- The first substantive visit came from ChatGPT, to a page Google had not yet crawled",
+      "- 12 countries and 330+ pages in English, Polish and Russian in four months",
+      "- A sources page with 450+ primary sources, a page none of the twenty audited competitors have",
+      "- About 1,500 links from articles to sources, all checked automatically at every build",
+      "- Calculators that show the real cost of a move, not only the advertised threshold"
+     ],
+     "work": [
+      "- Design and development on Next.js, React, TypeScript and Sanity, deployed on Vercel",
+      "- Native URLs in every language, not a prefix on the English address",
+      "- One list of countries in Sanity that feeds every menu, table, calculator and counter on the site",
+      "- A sources page with an anchor for every provision the articles rely on",
+      "- Calculators and tools: the real cost of entry, a budget chart, time to citizenship, property transfer tax, Polish sole trader taxes and a pension income check",
+      "- A route quiz on the home page and an interactive map of countries by citizenship and situation",
+      "- An enquiry form that adapts to the reader's situation, a one-minute request and a case review form under every tool and guide",
+      "- A blog of about 120 guides with search and a FAQ of about 60 answers from the law",
+      "- Demand research and analysis of the top 10 and People Also Ask before every article",
+      "- Structured data on every page type and IndexNow for fast indexing",
+      "- Build checks for source links, duplicate targeting, canonical URLs and hreflang",
+      "- A full redesign in December 2026 and an enquiry form on the site",
+      "- Polish and Russian versions written for the demand of each language"
+     ],
+     "main": [
+      {
+       "h": "Content that ranks in a crowded niche: every figure traced to the law and research competitors lack",
+       "p": [
+        "A new domain cannot outrank established sites by repeating them, so the guide offers what they do not: figures checked against the law. No figure goes on the site until the act that sets it has been read; where the source cannot be reached, the page says the figure is being confirmed rather than copying it from advertising. Reading the law instead of other sites also produces content nobody else has. Part of the market still sells a citizenship route that a court closed in 2025, and most pages show an investment threshold as the whole cost of a move. Each of these gaps became a page that answers a question the rest of the niche answers wrongly or not at all, and those pages are what Google and AI assistants find worth showing."
+       ]
+      },
+      {
+       "h": "Sources page of the residency guide: trust signals for readers, Google and AI assistants",
+       "p": [
+        "Every article links its figures to a sources page, where each provision has its own anchor, a short verdict and the date it was read, and each source is marked as an official publication or a reproduction. When the guide finds its own mistake, the correction is published there too. For a reader deciding where to move a family, this turns the site from one that sounds sure into one that can be checked. For Google it is a visible sign of expertise in a niche where money and legal status are at stake, and for AI assistants it gives a source to cite."
+       ]
+      },
+      {
+       "h": "Calculators in the residency guide that answer the reader's real question: the full cost, not the threshold",
+       "p": [
+        "Every site publishes the investment threshold. What is paid on top of it, such as transfer taxes, legal and registration fees, government contributions and the first renewal, is published by almost nobody, although everyone pays it. The cost calculator counts that part line by line, and a chart on the home page shows the full cost of entry in each country against the reader's budget. Other tools answer the next questions: how long until citizenship, how much tax on buying a home in Portugal, Greece, Malta or Dubai, which tax form suits a sole trader in Poland and whether a pension meets the income threshold in each of 12 countries. A reader who has his own numbers in front of him is ready to ask for help."
+       ]
+      },
+      {
+       "h": "Route quiz, interactive map and enquiry forms that turn readers of the residency guide into leads",
+       "p": [
+        "The home page has a quiz in four short steps: the situation, who is moving, what matters and when. It shows the best matching countries and a button that sends the enquiry with the reader's answers already filled in, so nobody has to repeat them. An interactive map shows where a reader can go with his citizenship and situation. The enquiry page adapts to the situation and offers a full form or a single sentence, a one-minute request sits on the home page, and every calculator and guide ends with a short case review form. Every path asks only for what is needed to answer, and the reader always sees what happens to the enquiry next."
+       ]
+      },
+      {
+       "h": "Next.js and Sanity architecture for a growing guide: one source of truth, native URLs and automatic checks",
+       "p": [
+        "The countries, their status and their order live in Sanity, and every list on the site is rendered from there: the menu, the home page, the comparison, the calculators and the counters. A new country is filled in once and appears everywhere at the same time, which is how the guide went from five countries to twelve without rebuilding pages. Every language has its own native addresses rather than a prefix on the English one. At every build, scripts check about 1,500 links to sources, stop two pages from targeting the same query and verify canonical URLs and hreflang, so the site can grow fast without quietly breaking."
+       ]
+      },
+      {
+       "h": "Localisation by demand for the residency guide: English, Polish and Russian versions are written, not translated",
+       "p": [
+        "The Polish and Russian versions are not translated from English. The Russian version is built around the word for relocation, because that is how Russian-speaking readers search. The Polish version is written for an EU citizen, who needs no visa and to whom the thresholds for non-EU buyers do not apply. Every article starts with an analysis of the top 10 results and the People Also Ask questions in its own language, so each version targets the queries its readers actually type."
+       ]
+      },
+      {
+       "h": "Residency guide redesign in December 2026: a departure board that leads to the right route",
+       "p": [
+        "In December 2026 the guide was redesigned around the idea of an airport departure board: an ultramarine and dark navy palette with a signal orange, free typefaces with Cyrillic, and a home page that works like a board of destinations and life situations, so a reader finds his route in one or two clicks. Country hubs hold routes, a programme table, costs, a map with regions, taxes, timelines and FAQ on one page. Covers and share cards are drawn from code, with no stock photography and no AI images."
+       ]
+      },
+      {
+       "h": "SEO, GEO and AEO results of the residency guide: traffic and enquiries from Google, Bing, ChatGPT, Perplexity and Copilot",
+       "p": [
+        "Every page type carries structured data, tools are marked up as web applications, and new pages are submitted through IndexNow. For GEO and AEO the guide gives ChatGPT, Perplexity, Gemini and Google AI Overviews what they can quote: a clear figure, the law behind it and a source to link to. The first substantive visit came from ChatGPT, to a page Google had not yet crawled. Today the guide gets traffic and enquiries from Google, Bing and Yahoo and from ChatGPT, Perplexity and Copilot."
+       ]
+      },
+      {
+       "h": "The same approach for other trust-sensitive niches: law, finance, healthcare and real estate",
+       "p": [
+        "Residency by investment is one of the niches where a wrong figure costs the reader money and the site its credibility. Law firms, financial advisers, clinics and real estate agencies work under the same pressure. The method carries over directly: figures traced to sources, a page that shows those sources, calculators that answer the real question, and a structure that keeps it all correct as the site grows. That is what Google rewards in such niches and what AI assistants prefer to quote."
+       ]
+      }
+     ],
+     "links": []
+    },
+    "pl": {
+     "title": "Serwis o relokacji i rezydencji na Next.js: 12 krajów, ponad 450 źródeł i zapytania z wyszukiwarek AI",
+     "fullTitle": "Tworzenie i pozycjonowanie serwisu o relokacji i rezydencji za inwestycje na Next.js i Sanity: 12 krajów, trzy języki i ruch z Google i asystentów AI",
+     "metaTitle": "Serwis o rezydencji za inwestycje: case study Next.js",
+     "metaDescription": "Trójjęzyczny serwis o relokacji na Next.js i Sanity zbudowany w cztery miesiące: 12 krajów, ponad 450 źródeł, ruch i zapytania z Google i wyszukiwarek AI.",
+     "excerpt": "Zaprojektowałem, zbudowałem i piszę serwis o relokacji i rezydencji za inwestycje, czyli o niszy, w której czytelnik nie ufa niczemu, czego nie może sprawdzić. W cztery miesiące urósł do 12 krajów i ponad 330 podstron po angielsku, polsku i rosyjsku, każda liczba ma podstawę w przepisie, a serwis przynosi ruch i zapytania z Google, Bing, ChatGPT, Perplexity i Copilot.",
+     "industry": "Relokacja i rezydencja za inwestycje",
+     "cardTags": [
+      "12 krajów",
+      "Ponad 450 źródeł",
+      "Zapytania z wyszukiwarek AI"
+     ],
+     "brief": "Serwis o przeprowadzce za granicę i rezydencji za inwestycje, który zaprojektowałem, zbudowałem i piszę. W tej niszy ludzie decydują o przeprowadzce rodziny i o swoich pieniądzach, a większość stron powtarza liczby z reklam, więc to zaufanie decyduje, kto dostanie zapytanie. Serwis opiera się na jednej zasadzie: każda liczba ma podstawę w akcie prawnym, który ją ustala. W cztery miesiące, od sierpnia do grudnia 2026 roku, urósł do 12 krajów i ponad 330 podstron w trzech językach, ze stroną źródeł obejmującą ponad 450 źródeł pierwotnych, kalkulatorami prawdziwego kosztu przeprowadzki, quizem doboru ścieżki i formularzami, które przekazują odpowiedzi czytelnika dalej, oraz strukturą, dzięki której nowy kraj pojawia się od razu na wszystkich listach. Przynosi ruch i zapytania z Google, Bing, Yahoo, ChatGPT, Perplexity i Copilot.",
+     "sectionTitles": {
+      "problem": "Problem: w niszy rezydencji za inwestycje wyniki wyszukiwania powtarzają reklamy zamiast przepisów",
+      "goal": "Cel: serwis o rezydencji, któremu ufają czytelnicy, Google i asystenci AI i który zamienia wizyty w zapytania",
+      "results": "Wyniki serwisu o rezydencji: 12 krajów, ponad 330 podstron w trzech językach i zapytania z Google i wyszukiwarek AI",
+      "work": "Wykonane prace w serwisie o rezydencji: Next.js i Sanity, badanie treści, kalkulatory i pozycjonowanie w Google i wyszukiwarkach AI",
+      "screens": "Zrzuty ekranu serwisu o relokacji i rezydencji za inwestycje",
+      "tech": "Technologie użyte w serwisie o relokacji i rezydencji za inwestycje"
+     },
+     "problem": [
+      "Osoby wybierające ścieżkę rezydencji porównują strony tygodniami, a pięć stron z rzędu daje pięć różnych odpowiedzi bez jednego linku do przepisu.",
+      "- Nieaktualne progi i zamknięte ścieżki wciąż są publikowane z cenami.",
+      "- Koszt wejścia jest pokazywany jako sam próg, bez podatków i opłat płaconych ponad niego.",
+      "- Nowa domena bez linków i bez historii nie wygra w tej niszy, powtarzając to, co już jest w wynikach."
+     ],
+     "goal": [
+      "- Opisać główne ścieżki rezydencji i obywatelstwa za inwestycje po angielsku, polsku i rosyjsku",
+      "- Oprzeć każdą liczbę na źródle pierwotnym, żeby treść dało się sprawdzić i zacytować",
+      "- Odpowiedzieć na pytania, które konkurencja zostawia bez odpowiedzi, badaniem źródeł i kalkulatorami",
+      "- Zbadać popyt przed każdą podstroną i pisać każdą wersję językową dla jej czytelników",
+      "- Być czytelnym dla Google, ChatGPT, Perplexity, Gemini i Google AI Overviews",
+      "- Zamieniać wizyty z wyszukiwarek i asystentów AI w zapytania"
+     ],
+     "results": [
+      "- Ruch i zapytania z Google, Bing, Yahoo, ChatGPT, Perplexity i Copilot",
+      "- Pierwsza wartościowa wizyta przyszła z ChatGPT, na podstronę, której Google jeszcze nie zaindeksował",
+      "- 12 krajów i ponad 330 podstron po angielsku, polsku i rosyjsku w cztery miesiące",
+      "- Strona źródeł z ponad 450 źródłami pierwotnymi, której nie ma żadna z dwudziestu przeanalizowanych konkurencyjnych domen",
+      "- Około 1500 linków z artykułów do źródeł, wszystkie sprawdzane automatycznie przy każdym buildzie",
+      "- Kalkulatory pokazujące prawdziwy koszt przeprowadzki, a nie tylko reklamowany próg"
+     ],
+     "work": [
+      "- Projekt i programowanie na Next.js, React, TypeScript i Sanity, wdrożenie na Vercel",
+      "- Natywne adresy URL w każdym języku zamiast prefiksu przy adresie angielskim",
+      "- Jedna lista krajów w Sanity, z której powstaje każde menu, tabela, kalkulator i licznik w serwisie",
+      "- Strona źródeł z kotwicą dla każdego przepisu, na którym opierają się artykuły",
+      "- Kalkulatory i narzędzia: prawdziwy koszt wejścia, wykres budżetu, czas do obywatelstwa, podatek od zakupu nieruchomości, podatki JDG w Polsce i sprawdzenie emerytury",
+      "- Quiz doboru ścieżki na stronie głównej i interaktywna mapa krajów według obywatelstwa i sytuacji",
+      "- Formularz zapytania dopasowany do sytuacji czytelnika, zapytanie w minutę i formularz analizy sprawy pod każdym narzędziem i poradnikiem",
+      "- Blog z około 120 poradnikami i wyszukiwarką oraz FAQ z około 60 odpowiedziami opartymi na przepisach",
+      "- Badanie popytu oraz analiza top 10 i pytań People Also Ask przed każdym artykułem",
+      "- Dane strukturalne na każdym typie podstrony i IndexNow dla szybkiej indeksacji",
+      "- Automatyczne kontrole linków do źródeł, duplikatów fraz, adresów kanonicznych i hreflang",
+      "- Pełny redesign w grudniu 2026 roku i formularz zapytania w serwisie",
+      "- Wersje polska i rosyjska napisane pod popyt w każdym języku"
+     ],
+     "main": [
+      {
+       "h": "Treści, które wygrywają w zatłoczonej niszy: każda liczba oparta na przepisie i badania, których nie ma konkurencja",
+       "p": [
+        "Nowa domena nie wyprzedzi starych stron, powtarzając je, więc serwis daje to, czego one nie mają: liczby sprawdzone w przepisach. Żadna liczba nie trafia na stronę, dopóki akt, który ją ustala, nie zostanie przeczytany; jeśli źródło jest niedostępne, podstrona pisze, że liczba jest weryfikowana, zamiast przepisywać ją z reklamy. Czytanie przepisów zamiast innych stron daje też treści, których nikt inny nie ma. Część rynku wciąż sprzedaje ścieżkę obywatelstwa zamkniętą przez sąd w 2025 roku, a większość stron pokazuje próg inwestycyjny jako cały koszt przeprowadzki. Każda taka luka stała się podstroną, która odpowiada na pytanie, na które reszta niszy odpowiada źle albo wcale, i to właśnie takie podstrony Google i asystenci AI chętnie pokazują."
+       ]
+      },
+      {
+       "h": "Strona źródeł w serwisie o rezydencji: sygnały zaufania dla czytelników, Google i asystentów AI",
+       "p": [
+        "Każdy artykuł łączy swoje liczby ze stroną źródeł, gdzie każdy przepis ma własną kotwicę, krótki werdykt i datę przeczytania, a każde źródło jest oznaczone jako publikacja oficjalna albo przedruk. Gdy serwis znajdzie własny błąd, poprawka też jest tam publikowana. Dla czytelnika, który decyduje, dokąd przenieść rodzinę, to różnica między stroną, która brzmi pewnie, a stroną, którą można sprawdzić. Dla Google to widoczny znak eksperckości w niszy, w której chodzi o pieniądze i status prawny, a asystentom AI daje źródło do zacytowania."
+       ]
+      },
+      {
+       "h": "Kalkulatory w serwisie o rezydencji, które odpowiadają na prawdziwe pytanie czytelnika: pełny koszt, a nie próg",
+       "p": [
+        "Każda strona publikuje próg inwestycyjny. To, co płaci się ponad niego, czyli podatki od przeniesienia własności, opłaty prawne i rejestracyjne, składki państwowe i pierwsze przedłużenie, publikuje prawie nikt, choć płaci to każdy. Kalkulator kosztów liczy tę część pozycja po pozycji, a wykres na stronie głównej pokazuje pełny koszt wejścia w każdym kraju na tle budżetu czytelnika. Inne narzędzia odpowiadają na kolejne pytania: ile czasu do obywatelstwa, ile podatku przy zakupie mieszkania w Portugalii, Grecji, na Malcie czy w Dubaju, która forma opodatkowania JDG się opłaca i czy emerytura spełnia próg dochodowy w każdym z 12 krajów. Czytelnik, który widzi swoje liczby, jest gotowy poprosić o pomoc."
+       ]
+      },
+      {
+       "h": "Quiz doboru ścieżki, interaktywna mapa i formularze, które zamieniają czytelników serwisu o rezydencji w zapytania",
+       "p": [
+        "Na stronie głównej jest quiz w czterech krótkich krokach: sytuacja, kto się przeprowadza, co jest ważne i kiedy. Pokazuje najlepiej dopasowane kraje i przycisk, który wysyła zapytanie z już wypełnionymi odpowiedziami, więc nikt nie musi ich powtarzać. Interaktywna mapa pokazuje, dokąd czytelnik może wyjechać ze swoim obywatelstwem i w swojej sytuacji. Strona zapytania dopasowuje się do sytuacji i daje do wyboru pełny formularz albo jedno zdanie, zapytanie w minutę jest na stronie głównej, a każdy kalkulator i poradnik kończy się krótkim formularzem analizy sprawy. Każda ścieżka prosi tylko o to, co potrzebne do odpowiedzi, a czytelnik zawsze widzi, co dalej stanie się z jego zapytaniem."
+       ]
+      },
+      {
+       "h": "Architektura Next.js i Sanity dla rosnącego serwisu: jedno źródło danych, natywne adresy i automatyczne kontrole",
+       "p": [
+        "Kraje, ich status i kolejność są w Sanity, a każda lista w serwisie powstaje z tych danych: menu, strona główna, porównanie, kalkulatory i liczniki. Nowy kraj wypełnia się raz i pojawia się wszędzie jednocześnie; tak serwis urósł z pięciu krajów do dwunastu bez przebudowy podstron. Każdy język ma własne natywne adresy, a nie prefiks przy adresie angielskim. Przy każdym buildzie skrypty sprawdzają około 1500 linków do źródeł, blokują dwie podstrony pod tę samą frazę i weryfikują adresy kanoniczne i hreflang, więc serwis może szybko rosnąć, nie psując się po cichu."
+       ]
+      },
+      {
+       "h": "Lokalizacja według popytu: wersje angielska, polska i rosyjska serwisu są pisane, a nie tłumaczone",
+       "p": [
+        "Wersje polska i rosyjska nie są tłumaczeniem z angielskiego. Wersja rosyjska jest zbudowana wokół słowa „przeprowadzka”, bo tak szukają czytelnicy rosyjskojęzyczni. Wersja polska jest pisana dla obywatela UE, który nie potrzebuje wizy i którego nie dotyczą progi dla obywateli spoza Unii. Każdy artykuł zaczyna się od analizy top 10 wyników i pytań People Also Ask w swoim języku, więc każda wersja trafia w zapytania, które wpisują jej czytelnicy."
+       ]
+      },
+      {
+       "h": "Redesign serwisu o rezydencji w grudniu 2026 roku: tablica odlotów, która prowadzi do właściwej ścieżki",
+       "p": [
+        "W grudniu 2026 roku serwis przeszedł redesign wokół idei lotniskowej tablicy odlotów: paleta ultramaryny i ciemnego granatu z sygnałowym pomarańczowym, darmowe kroje pisma z cyrylicą i strona główna działająca jak tablica kierunków i sytuacji życiowych, na której czytelnik znajduje swoją ścieżkę w jednym lub dwóch kliknięciach. Huby krajów mieszczą na jednej podstronie ścieżki, tabelę programów, koszty, mapę z regionami, podatki, terminy i FAQ. Okładki i karty do udostępniania są rysowane z kodu, bez zdjęć stockowych i bez obrazów AI."
+       ]
+      },
+      {
+       "h": "Wyniki SEO, GEO i AEO serwisu o rezydencji: ruch i zapytania z Google, Bing, ChatGPT, Perplexity i Copilot",
+       "p": [
+        "Każdy typ podstrony ma dane strukturalne, narzędzia są oznaczone jako aplikacje internetowe, a nowe podstrony trafiają do wyszukiwarek przez IndexNow. Na potrzeby GEO i AEO serwis daje ChatGPT, Perplexity, Gemini i Google AI Overviews to, co mogą zacytować: jasną liczbę, przepis, na którym się opiera, i źródło do podlinkowania. Pierwsza wartościowa wizyta przyszła z ChatGPT, na podstronę, której Google jeszcze nie zaindeksował. Dziś serwis dostaje ruch i zapytania z Google, Bing i Yahoo oraz z ChatGPT, Perplexity i Copilot."
+       ]
+      },
+      {
+       "h": "To samo podejście w innych niszach, w których liczy się zaufanie: prawo, finanse, medycyna i nieruchomości",
+       "p": [
+        "Rezydencja za inwestycje to jedna z nisz, w których błędna liczba kosztuje czytelnika pieniądze, a stronę wiarygodność. Kancelarie, doradcy finansowi, kliniki i agencje nieruchomości działają pod tą samą presją. Metoda przenosi się wprost: liczby oparte na źródłach, strona, która te źródła pokazuje, kalkulatory odpowiadające na prawdziwe pytanie i struktura, która utrzymuje to wszystko w porządku, gdy serwis rośnie. To właśnie Google nagradza w takich niszach i to asystenci AI chętniej cytują."
+       ]
+      }
+     ],
+     "links": []
+    },
+    "ru": {
+     "title": "Справочник по переезду и ВНЖ на Next.js: 12 стран, больше 450 первоисточников и заявки из ИИ-поиска",
+     "fullTitle": "Создание и продвижение справочника по переезду и ВНЖ за инвестиции на Next.js и Sanity: 12 стран, три языка и трафик из Google и ИИ-ассистентов",
+     "metaTitle": "Создание справочника по ВНЖ за инвестиции на Next.js",
+     "metaDescription": "Трёхъязычный справочник по переезду на Next.js и Sanity за четыре месяца: 12 стран, больше 450 первоисточников, трафик и заявки из Google и ИИ-поиска.",
+     "excerpt": "Я спроектировал, сделал и пишу справочник по переезду и ВНЖ за инвестиции, то есть по нише, где читатель не доверяет ничему, что не может проверить. За четыре месяца он вырос до 12 стран и больше 330 страниц на английском, польском и русском, у каждой цифры есть основание в законе, а справочник приносит трафик и заявки из Google, Bing, ChatGPT, Perplexity и Copilot.",
+     "industry": "Переезд и ВНЖ за инвестиции",
+     "cardTags": [
+      "12 стран",
+      "Больше 450 первоисточников",
+      "Заявки из ИИ-поиска"
+     ],
+     "brief": "Справочник по переезду за границу и ВНЖ за инвестиции, который я спроектировал, сделал и пишу. В этой нише люди решают, куда перевезти семью и деньги, а большинство страниц повторяет цифры из рекламы, поэтому заявку получает тот, кому доверяют. Справочник построен на одном правиле: у каждой цифры есть акт, который её устанавливает. За четыре месяца, с августа по декабрь 2026 года, он вырос до 12 стран и больше 330 страниц на трёх языках, со страницей источников на больше чем 450 первоисточников, калькуляторами реальной стоимости переезда, квизом подбора маршрута и формами, которые передают ответы читателя дальше, и структурой, в которой новая страна сразу появляется во всех списках. Он приносит трафик и заявки из Google, Bing, Yahoo, ChatGPT, Perplexity и Copilot.",
+     "sectionTitles": {
+      "problem": "Проблема: в нише ВНЖ за инвестиции поисковая выдача повторяет рекламу, а не закон",
+      "goal": "Задача: справочник по ВНЖ, которому доверяют читатели, Google и ИИ-ассистенты и который превращает визиты в заявки",
+      "results": "Результаты справочника по ВНЖ: 12 стран, больше 330 страниц на трёх языках и заявки из Google и ИИ-поиска",
+      "work": "Работы по созданию и продвижению справочника: Next.js и Sanity, исследование контента, калькуляторы и SEO под Google и ИИ-поиск",
+      "screens": "Скриншоты справочника по переезду и ВНЖ за инвестиции",
+      "tech": "Технологии справочника по переезду и ВНЖ за инвестиции"
+     },
+     "problem": [
+      "Люди, которые выбирают маршрут на ВНЖ, неделями сравнивают сайты, и пять сайтов подряд дают пять разных ответов без единой ссылки на норму.",
+      "- Устаревшие пороги и закрытые маршруты всё ещё публикуются с ценами.",
+      "- Стоимость входа показывают как один порог, без налогов и сборов, которые платятся сверху.",
+      "- Новый домен без ссылок и без истории не выиграет в этой нише, повторяя то, что уже есть в выдаче."
+     ],
+     "goal": [
+      "- Описать основные маршруты ВНЖ и гражданства за инвестиции на английском, польском и русском",
+      "- Опереть каждую цифру на первоисточник, чтобы текст можно было проверить и процитировать",
+      "- Ответить на вопросы, которые конкуренты оставляют открытыми, исследованием источников и калькуляторами",
+      "- Изучать спрос перед каждой страницей и писать каждую языковую версию для её читателей",
+      "- Быть понятным для Google, ChatGPT, Perplexity, Gemini и ИИ-обзоров Google",
+      "- Превращать визиты из поиска и ИИ-ассистентов в заявки"
+     ],
+     "results": [
+      "- Трафик и заявки из Google, Bing, Yahoo, ChatGPT, Perplexity и Copilot",
+      "- Первый содержательный визит пришёл из ChatGPT, на страницу, которую Google ещё не проиндексировал",
+      "- 12 стран и больше 330 страниц на английском, польском и русском за четыре месяца",
+      "- Страница источников на больше чем 450 первоисточников, которой нет ни у одного из двадцати проверенных конкурентов",
+      "- Около 1500 ссылок из статей на источники, все проверяются автоматически при каждой сборке",
+      "- Калькуляторы, которые показывают реальную стоимость переезда, а не только рекламный порог"
+     ],
+     "work": [
+      "- Дизайн и разработка на Next.js, React, TypeScript и Sanity, деплой на Vercel",
+      "- Собственные адреса страниц на каждом языке, а не префикс к английскому адресу",
+      "- Один список стран в Sanity, из которого строятся все меню, таблицы, калькуляторы и счётчики сайта",
+      "- Страница источников с якорем для каждой нормы, на которую опираются статьи",
+      "- Калькуляторы и инструменты: реальная стоимость входа, график бюджета, срок до гражданства, налог на покупку недвижимости, налоги ИП в Польше и проверка пенсии",
+      "- Квиз подбора маршрута на главной и интерактивная карта стран по гражданству и ситуации",
+      "- Форма заявки, которая подстраивается под ситуацию читателя, заявка за минуту и форма разбора ситуации под каждым инструментом и гайдом",
+      "- Блог примерно из 120 гайдов с поиском и FAQ примерно из 60 ответов с опорой на закон",
+      "- Изучение спроса и разбор топ-10 и вопросов People Also Ask перед каждой статьёй",
+      "- Микроразметка на всех типах страниц и IndexNow для быстрой индексации",
+      "- Автоматические проверки ссылок на источники, дублей запросов, канонических адресов и hreflang",
+      "- Полный редизайн в декабре 2026 года и форма заявки на сайте",
+      "- Польская и русская версии, написанные под спрос на каждом языке"
+     ],
+     "main": [
+      {
+       "h": "Контент, который выигрывает в конкурентной нише: каждая цифра опирается на закон, плюс исследования, которых нет у конкурентов",
+       "p": [
+        "Новый домен не обгонит старые сайты, повторяя их, поэтому справочник даёт то, чего у них нет: цифры, проверенные по закону. Ни одна цифра не попадает на сайт, пока не прочитан акт, который её устанавливает; если источник недоступен, на странице написано, что цифра уточняется, а не переписано из рекламы. Чтение законов вместо чужих сайтов даёт ещё и контент, которого нет ни у кого. Часть рынка до сих пор продаёт маршрут к гражданству, закрытый судом в 2025 году, а большинство страниц выдаёт инвестиционный порог за всю стоимость переезда. Каждая такая дыра стала страницей, которая отвечает на вопрос, на который остальная ниша отвечает неверно или не отвечает вовсе, и именно такие страницы Google и ИИ-ассистенты охотно показывают."
+       ]
+      },
+      {
+       "h": "Страница источников в справочнике по ВНЖ: сигналы доверия для читателей, Google и ИИ-ассистентов",
+       "p": [
+        "Каждая статья связывает свои цифры со страницей источников, где у каждой нормы свой якорь, короткий вердикт и дата прочтения, а каждый источник помечен как официальная публикация или воспроизведение. Если справочник находит собственную ошибку, исправление публикуется там же. Для читателя, который решает, куда перевезти семью, это разница между сайтом, который звучит уверенно, и сайтом, который можно проверить. Для Google это видимый признак экспертности в нише, где на кону деньги и правовой статус, а ИИ-ассистентам это даёт источник для цитаты."
+       ]
+      },
+      {
+       "h": "Калькуляторы в справочнике по ВНЖ, которые отвечают на настоящий вопрос читателя: полная стоимость, а не порог",
+       "p": [
+        "Инвестиционный порог публикует каждый сайт. То, что платится сверху: налоги на передачу собственности, юридические и регистрационные сборы, государственные взносы и первое продление, — почти никто не публикует, хотя платит каждый. Калькулятор стоимости считает эту часть построчно, а график на главной показывает полную стоимость входа в каждой стране на фоне бюджета читателя. Другие инструменты отвечают на следующие вопросы: сколько ждать гражданства, какой налог при покупке жилья в Португалии, Греции, на Мальте или в Дубае, какая форма налогообложения выгоднее для ИП в Польше и проходит ли пенсия по порогу дохода в каждой из 12 стран. Читатель, который видит свои цифры, готов попросить помощи."
+       ]
+      },
+      {
+       "h": "Квиз подбора маршрута, интерактивная карта и формы заявки, которые превращают читателей справочника по ВНЖ в лиды",
+       "p": [
+        "На главной есть квиз из четырёх коротких шагов: ситуация, кто переезжает, что важно и когда. Он показывает самые подходящие страны и кнопку, которая отправляет заявку с уже заполненными ответами, так что ничего не нужно повторять. Интерактивная карта показывает, куда читатель может переехать со своим гражданством и в своей ситуации. Страница заявки подстраивается под ситуацию и предлагает полную форму или одно предложение, заявка за минуту стоит на главной, а каждый калькулятор и гайд заканчивается короткой формой разбора ситуации. Каждый путь спрашивает только то, что нужно для ответа, и читатель всегда видит, что дальше будет с его заявкой."
+       ]
+      },
+      {
+       "h": "Архитектура справочника на Next.js и Sanity: один источник данных, свои адреса на каждом языке и автоматические проверки",
+       "p": [
+        "Страны, их статус и порядок хранятся в Sanity, и каждый список на сайте строится оттуда: меню, главная, сравнение, калькуляторы и счётчики. Новая страна заполняется один раз и сразу появляется везде; так справочник вырос с пяти стран до двенадцати без переделки страниц. У каждого языка свои адреса, а не префикс к английскому. При каждой сборке скрипты проверяют около 1500 ссылок на источники, не дают двум страницам целиться в один запрос и сверяют канонические адреса и hreflang, поэтому сайт может быстро расти и не ломаться незаметно."
+       ]
+      },
+      {
+       "h": "Локализация справочника по спросу: английская, польская и русская версии написаны, а не переведены",
+       "p": [
+        "Польская и русская версии не переведены с английского. Русская версия построена вокруг слова «переезд», потому что так ищут русскоязычные читатели. Польская версия написана для гражданина ЕС, которому не нужна виза и которого не касаются пороги для граждан из-за пределов Евросоюза. Каждая статья начинается с разбора топ-10 выдачи и вопросов People Also Ask на своём языке, поэтому каждая версия попадает в запросы, которые вводят её читатели."
+       ]
+      },
+      {
+       "h": "Редизайн справочника по ВНЖ в декабре 2026 года: табло вылетов, которое ведёт к нужному маршруту",
+       "p": [
+        "В декабре 2026 года справочник получил редизайн вокруг идеи табло вылетов в аэропорту: ультрамарин и тёмно-синий с сигнальным оранжевым, бесплатные шрифты с кириллицей и главная, которая работает как табло направлений и жизненных ситуаций, чтобы читатель находил свой маршрут за один-два клика. Хабы стран собирают на одной странице маршруты, таблицу программ, стоимость, карту с регионами, налоги, сроки и FAQ. Обложки и карточки для соцсетей рисуются из кода, без стоковых фото и без картинок от ИИ."
+       ]
+      },
+      {
+       "h": "Результаты SEO, GEO и AEO справочника: трафик и заявки из Google, Bing, ChatGPT, Perplexity и Copilot",
+       "p": [
+        "У каждого типа страниц есть микроразметка, инструменты размечены как веб-приложения, а новые страницы отправляются в поисковики через IndexNow. Для GEO и AEO справочник даёт ChatGPT, Perplexity, Gemini и ИИ-обзорам Google то, что они могут процитировать: понятную цифру, норму закона за ней и источник для ссылки. Первый содержательный визит пришёл из ChatGPT, на страницу, которую Google ещё не проиндексировал. Сейчас справочник получает трафик и заявки из Google, Bing и Yahoo и из ChatGPT, Perplexity и Copilot."
+       ]
+      },
+      {
+       "h": "Тот же подход для других ниш, где решает доверие: право, финансы, медицина и недвижимость",
+       "p": [
+        "ВНЖ за инвестиции — одна из ниш, где неверная цифра стоит читателю денег, а сайту доверия. Юридические фирмы, финансовые консультанты, клиники и агентства недвижимости работают под тем же давлением. Метод переносится напрямую: цифры с опорой на источники, страница, которая эти источники показывает, калькуляторы, отвечающие на настоящий вопрос, и структура, которая держит всё это в порядке, пока сайт растёт. Именно это Google вознаграждает в таких нишах и именно это охотнее цитируют ИИ-ассистенты."
+       ]
+      }
+     ],
+     "links": []
+    }
+   }
+  }
+ },
+ "meta": {
+  "residency-by-investment-guide-with-sourced-figures": {
+   "categories": [
+    "web",
+    "seo",
+    "ai"
+   ],
+   "featured": false,
+   "series": null,
+   "related": [
+    "services/nextjs-development-services",
+    "services/ai-ready-seo-and-geo-optimization",
+    "services/multilingual-website-development",
+    "services/international-seo"
+   ]
+  }
+ }
+}

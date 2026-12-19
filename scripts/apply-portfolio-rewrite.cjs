@@ -25,6 +25,9 @@
 //   node scripts/apply-portfolio-rewrite.cjs          → dry run: summary + checks,
 //                                                       full preview in "Claude outputs/"
 //   node scripts/apply-portfolio-rewrite.cjs --apply  → writes
+//   --data <file in scripts/data>                      → another data file (default:
+//                                                       portfolio-rewrite-2026-12.json); a file
+//                                                       without "page" leaves /portfolio as is
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
@@ -39,7 +42,11 @@ const client = createClient({
   useCdn: false,
 });
 const APPLY = process.argv.includes("--apply");
-const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, "data/portfolio-rewrite-2026-12.json"), "utf8"));
+const dataArg = process.argv.indexOf("--data");
+const DATA_FILE = dataArg > 0 ? process.argv[dataArg + 1] : "portfolio-rewrite-2026-12.json";
+const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, "data", DATA_FILE), "utf8"));
+DATA.cases = DATA.cases || {};
+DATA.meta = DATA.meta || {};
 const OUT = path.resolve(__dirname, "../Claude outputs");
 const LANGS = ["en", "pl", "ru"];
 
@@ -290,9 +297,9 @@ async function main() {
   }
 
   // ---------- portfolio list page ----------
-  const pages = await client.fetch(`*[_type == "portfolioPage" && !(_id in path("drafts.**"))]{ _id, _rev, language, metaTitle, h1 }`);
-  console.log("\n━━ portfolioPage");
-  for (const lang of LANGS) {
+  const pages = !DATA.page ? [] : await client.fetch(`*[_type == "portfolioPage" && !(_id in path("drafts.**"))]{ _id, _rev, language, metaTitle, h1 }`);
+  if (DATA.page) console.log("\n━━ portfolioPage");
+  for (const lang of DATA.page ? LANGS : []) {
     const doc = pages.find((d) => d.language === lang);
     const f = DATA.page[lang];
     if (!doc) { warnings.push(`portfolioPage ${lang}: not found`); continue; }

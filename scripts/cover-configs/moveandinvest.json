@@ -1,0 +1,13 @@
+{
+  "background_color": "#EEF2FC",
+  "output_size": [2000, 1126],
+  "jpeg_quality": 88,
+  "output_dir": "output",
+  "output_name": "moveandinvest",
+  "slots": {
+    "desktop": { "source": "moveandinvest/shots/cover-desktop.png", "crop_anchor": "top" },
+    "laptop":  { "source": "moveandinvest/shots/cover-laptop.png", "crop_anchor": "top" },
+    "tablet":  { "source": "moveandinvest/shots/cover-tablet.png", "crop_anchor": "top" },
+    "mobile":  { "source": "moveandinvest/shots/cover-mobile.png", "crop_anchor": "top" }
+  }
+}

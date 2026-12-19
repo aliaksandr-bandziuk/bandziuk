@@ -7,8 +7,8 @@
 //
 // Sources:
 //   drafts/moveandinvest-screens-2026-12/01-…18-….jpg gallery, in this order
-//   scripts/cover-configs/output/moveandinvest.jpg         cover (device mockup),
-//                                                          built by build-portfolio-cover.py
+//   drafts/moveandinvest-screens-2026-12/cover-moveandinvest.png   cover (transparent device mockup),
+//                                                          built by build-cover-from-psd.py
 //
 //   node scripts/apply-moveandinvest-screens.cjs          → dry run: files and captions
 //   node scripts/apply-moveandinvest-screens.cjs --apply  → uploads the images and writes
@@ -27,7 +27,7 @@ const client = createClient({
 });
 const APPLY = process.argv.includes("--apply");
 const DIR = path.resolve(__dirname, "../drafts/moveandinvest-screens-2026-12");
-const COVER = path.resolve(__dirname, "cover-configs/output/moveandinvest.jpg");
+const COVER = path.resolve(__dirname, "../drafts/moveandinvest-screens-2026-12/cover-moveandinvest.png");
 const EN_SLUG = "residency-by-investment-guide-with-sourced-figures";
 const key = () => crypto.randomBytes(6).toString("hex");
 

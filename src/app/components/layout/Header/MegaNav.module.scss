@@ -34,6 +34,25 @@ $desktop: 1024px;
   transition: transform 0.22s ease, color 0.2s ease;
 }
 
+// The arrow next to a parent link: a button of its own.
+.caretBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
 .list {
   list-style: none;
   margin: 0;
@@ -269,6 +288,19 @@ $desktop: 1024px;
   // Static, so a panel positions against the fixed header and spans its width.
   .topItem {
     position: static;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .caretBtn {
+    position: relative;
+    height: 40px;
+    width: 18px;
+
+    &:hover {
+      color: #fff;
+    }
   }
 
   .topLink {
@@ -299,16 +331,28 @@ $desktop: 1024px;
       width: 100%;
     }
 
-    // An invisible bridge from the item down over the header padding to the
-    // panel: the pointer never leaves the item on its way to the links.
-    &::before {
-      content: "";
-      position: absolute;
-      left: -14px;
-      right: -14px;
-      top: 100%;
-      height: 30px;
-    }
+  }
+
+  // An invisible bridge from the item down over the header padding to the
+  // panel, so the pointer never leaves the item on its way to the links. It
+  // takes the pointer only once the item itself is hovered or open: a pointer
+  // passing under the menu must not open a panel.
+  .topLink::before,
+  .caretBtn::before {
+    content: "";
+    position: absolute;
+    left: -14px;
+    right: -14px;
+    top: 100%;
+    height: 30px;
+    pointer-events: none;
+  }
+
+  .topItem:hover > .topLink::before,
+  .topItem:hover > .caretBtn::before,
+  .topItem[data-open] > .topLink::before,
+  .topItem[data-open] > .caretBtn::before {
+    pointer-events: auto;
   }
 
   .panel {
@@ -344,14 +388,17 @@ $desktop: 1024px;
   }
 
   @media (hover: hover) {
+    // A short hover intent: a pointer crossing the menu on its way somewhere
+    // else does not flash a panel open.
     .topItem:hover > .panel {
       opacity: 1;
       visibility: visible;
       transform: none;
-      transition-delay: 0s;
+      transition-delay: 0.12s;
     }
 
-    .topItem:hover > .topLink .caret {
+    .topItem:hover > .topLink .caret,
+    .topItem:hover > .caretBtn .caret {
       transform: rotate(180deg);
     }
   }
@@ -370,6 +417,14 @@ $desktop: 1024px;
     &::after {
       width: 100%;
     }
+
+    .caret {
+      transform: rotate(180deg);
+    }
+  }
+
+  .topItem[data-open] > .caretBtn {
+    color: #fff;
 
     .caret {
       transform: rotate(180deg);
@@ -568,11 +623,38 @@ $desktop: 1024px;
     }
   }
 
+  // A parent with a page: the link fills the row, the arrow is a separate
+  // button at the right edge, and the children fold out under both.
   .topItem {
     border-bottom: 1px solid var(--border-subtle);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+
+    > .panel {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .caretBtn {
+    width: 52px;
+    min-height: 56px;
+    margin-right: -8px;
+    border-left: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+
+    .caret {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .topItem[data-open] > .caretBtn .caret {
+    transform: rotate(180deg);
+    color: var(--accent);
   }
 
   .topLink {
+    grid-column: 1;
     width: 100%;
     display: flex;
     align-items: center;

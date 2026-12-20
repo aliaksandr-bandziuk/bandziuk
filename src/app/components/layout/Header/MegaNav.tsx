@@ -9,7 +9,8 @@
 //
 // One DOM for both layouts: above 1024px the panels are full-width mega menus
 // under the header; below it the same items become a slide-in panel with
-// accordions, so no link is rendered twice.
+// accordions, so no link is rendered twice. A parent item with a page of its
+// own renders as a link plus a separate arrow button that opens its children.
 
 import type React from "react";
 import Link from "next/link";
@@ -29,6 +30,8 @@ type Props = {
 };
 
 const MENU_LABEL: Record<string, string> = { en: "Main navigation", pl: "Nawigacja główna", ru: "Основная навигация" };
+// Accessible name of the arrow next to a parent link: "<label>: show the submenu".
+const SUBMENU_LABEL: Record<string, string> = { en: "show the submenu", pl: "pokaż podmenu", ru: "показать подменю" };
 
 function Icon({ name }: { name?: string }) {
   const p = { width: 16, height: 16, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
@@ -145,10 +148,30 @@ export default function MegaNav({ items, localeSlot, buttonLabel, phone, whatsap
               const panelId = `nav-${item._key}`;
               return (
                 <li key={item._key} className={`${styles.topItem} ${styles[`kind_${item.kind}`] ?? ""}`} data-nav-item>
-                  <button type="button" className={styles.topLink} data-nav-trigger aria-expanded="false" aria-controls={panelId}>
-                    {item.label}
-                    <Caret />
-                  </button>
+                  {item.link ? (
+                    // A parent with its own page: the label is a link, the arrow
+                    // next to it is a separate button that opens the children.
+                    <>
+                      <Link href={item.link} className={styles.topLink} data-nav-close>
+                        {item.label}
+                      </Link>
+                      <button
+                        type="button"
+                        className={styles.caretBtn}
+                        data-nav-trigger
+                        aria-expanded="false"
+                        aria-controls={panelId}
+                        aria-label={`${item.label}: ${SUBMENU_LABEL[lang] ?? SUBMENU_LABEL.en}`}
+                      >
+                        <Caret />
+                      </button>
+                    </>
+                  ) : (
+                    <button type="button" className={styles.topLink} data-nav-trigger aria-expanded="false" aria-controls={panelId}>
+                      {item.label}
+                      <Caret />
+                    </button>
+                  )}
                   <div className={styles.panel} id={panelId}>
                     {item.kind === "mega" && (
                       <div className={styles.panelInner}>

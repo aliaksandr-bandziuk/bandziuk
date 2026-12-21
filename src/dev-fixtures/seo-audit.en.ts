@@ -221,7 +221,7 @@ export const seoAuditEn = {
         _type: "accordionBlock",
         items: [
           ["Can I order only an audit without ongoing SEO?", "Yes. The audit is a standalone service with its own price. You can carry out the list yourself, give it to your developer or another specialist, or continue with me — the audit does not oblige you to anything."],
-          ["What format will I receive the audit in?", "A written report with the findings, their causes, the pages they affect and the order of work, plus a call to go through it. The structure follows your site: a small service site and a large shop need different depth."],
+          ["In what format will I receive the SEO audit?", "A written report with the findings, their causes, the pages they affect and the order of work, plus a call to go through it. The structure follows your site: a small service site and a large shop need different depth."],
           ["Does an audit guarantee ranking improvements?", "No. An audit identifies what should be done and in what order. Results depend on carrying out the list and on what competitors do, and nobody can promise positions in advance."],
           ["How much does a website SEO audit cost?", "From 250 €, one-off. The final price depends on the size of the site and the number of languages and is fixed before the work starts. The first 15–30 minute call is free."],
           ["Do you need access to Google Search Console?", "It helps a lot: it shows which pages are indexed and which queries bring impressions. Without access I work from public data and mark what that data cannot show."],

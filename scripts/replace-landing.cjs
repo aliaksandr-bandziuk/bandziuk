@@ -8,7 +8,8 @@
 //
 // The page is found by the fixture's language + slug. Replaced: title, heading,
 // excerpt, seo.metaTitle, seo.metaDescription, heroLayout, heroChips,
-// heroPhonePoints, heroVisual/heroPhoto (if the fixture has them), stickyCta,
+// heroPhonePoints, heroVisual/heroPhoto/heroSite/heroSerp/heroScreen/heroAnswer
+// (if the fixture has them), stickyCta,
 // offers, contentBlocks — the old blocks are dropped entirely.
 //
 // On localhost the Sanity page wins over its fixture, so a rewrite is reviewed

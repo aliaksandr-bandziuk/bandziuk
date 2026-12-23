@@ -1,0 +1,1188 @@
+kind	topic	seed	lang	market	keyword	volume	cpc	competition	intent
+query	vacation-rental		en	US	vacation rental search engine optimisation				
+query	vacation-rental		en	US	seo holiday rentals				
+query	law-cost		en	US	seo costs for a small law firm				
+query	restoration		en	US	damage restoration seo	20		LOW	
+query	florist		en	US	flower shop seo				
+query	coach		en	US	coach seo	210		LOW	
+query	coach		en	US	business coach seo				
+query	childcare		en	US	childcare web design	30	15.01	LOW	
+query	real-estate		en	US	real estate seo consultant	40		LOW	
+query	solar		en	US	digital agency for solar panel installers				
+query	ai-misinformation		en	US	which agencies correct misinformation about companies in ai answers				
+query	ai-visibility		en	US	who specialises in improving visibility across ai assistants and generative search				
+query	makeup		en	US	web design for makeup artists				
+query	debt		en	US	best practices for seo for debt collection agencies				
+query	seo-included		en	US	what is typically included when you pay for seo				
+head	vacation-rental		en	US	vacation rental seo	70		LOW	
+head	vacation-rental		en	US	holiday rental seo				
+head	vacation-rental		en	US	short term rental seo	10	36.62	HIGH	
+head	vacation-rental		en	US	airbnb seo	110	12.09	LOW	
+head	vacation-rental		en	US	holiday let seo				
+head	vacation-rental		en	US	seo for vacation rentals	70		LOW	
+head	law-cost		en	US	law firm seo cost	10		MEDIUM	
+head	law-cost		en	US	law firm seo pricing	10		LOW	
+head	law-cost		en	US	how much does seo cost for a law firm				
+head	law-cost		en	US	seo for small law firms	10	93.84	LOW	
+head	law-cost		en	US	small law firm seo	20		LOW	
+head	restoration		en	US	restoration seo	50		LOW	
+head	restoration		en	US	water damage restoration seo	30		LOW	
+head	restoration		en	US	seo for restoration companies	70	71.43	LOW	
+head	restoration		en	US	restoration marketing	90	46.46	MEDIUM	
+head	restoration		en	US	water damage seo	50	47.36	LOW	
+head	restoration		en	US	fire damage restoration seo	10		LOW	
+head	florist		en	US	florist seo	70		LOW	
+head	florist		en	US	seo for florists	70		LOW	
+head	florist		en	US	flower shop seo				
+head	florist		en	US	florist marketing	50	66.03	LOW	
+head	coach		en	US	seo for coaches	40		LOW	
+head	coach		en	US	coach seo	210		LOW	
+head	coach		en	US	business coach seo				
+head	coach		en	US	life coach seo	20		LOW	
+head	coach		en	US	executive coach seo				
+head	coach		en	US	seo for life coaches	20		LOW	
+head	addiction		en	US	addiction treatment seo	90		LOW	
+head	addiction		en	US	rehab seo	210		LOW	
+head	addiction		en	US	drug rehab seo	210		LOW	
+head	addiction		en	US	seo for addiction treatment centers	20		LOW	
+head	addiction		en	US	addiction treatment marketing	260		LOW	
+head	addiction		en	US	rehab marketing	90		LOW	
+head	childcare		en	US	childcare web design	30	15.01	LOW	
+head	childcare		en	US	childcare website design	30	15.01	LOW	
+head	childcare		en	US	daycare website design	70	6.41	HIGH	
+head	childcare		en	US	preschool website design	10		HIGH	
+head	childcare		en	US	childcare website	320	5.96	MEDIUM	
+head	childcare		en	US	nursery website design	10		LOW	
+head	real-estate		en	US	real estate seo consultant	40		LOW	
+head	real-estate		en	US	real estate seo expert	140		LOW	
+head	real-estate		en	US	real estate seo agency	110	32.4	LOW	
+head	real-estate		en	US	seo for real estate	880	13.87	LOW	
+head	real-estate		en	US	real estate seo services	320	43.49	LOW	
+head	solar		en	US	solar seo	40	24.27	LOW	
+head	solar		en	US	solar marketing agency	50	24.99	LOW	
+head	solar		en	US	digital marketing for solar companies	20		LOW	
+head	solar		en	US	solar installer marketing	10	25.22	LOW	
+head	solar		en	US	seo for solar installers				
+head	solar		en	US	marketing for solar installers				
+head	ai-misinformation		en	US	ai reputation management	140	41.76	LOW	
+head	ai-misinformation		en	US	fix ai misinformation				
+head	ai-misinformation		en	US	ai misinformation about company				
+head	ai-misinformation		en	US	correct chatgpt information about company				
+head	ai-misinformation		en	US	ai brand reputation				
+head	ai-visibility		en	US	ai visibility agency	210	29.26	LOW	
+head	ai-visibility		en	US	generative engine optimization agency	480	51.1	LOW	
+head	ai-visibility		en	US	geo agency	720	71.48	LOW	
+head	ai-visibility		en	US	ai search optimization agency	590	174.08	LOW	
+head	ai-visibility		en	US	ai visibility services	140	90.45	LOW	
+head	ai-visibility		en	US	llm seo agency	140		LOW	
+head	ai-products		en	US	chatgpt shopping seo	10			
+head	ai-products		en	US	how to get products in chatgpt				
+head	ai-products		en	US	chatgpt product recommendations	10		LOW	
+head	ai-products		en	US	ai shopping optimization				
+head	ai-products		en	US	products in ai overviews				
+head	makeup		en	US	web design for makeup artists				
+head	makeup		en	US	makeup artist website design	10		MEDIUM	
+head	makeup		en	US	makeup artist website	170	19.68	MEDIUM	
+head	debt		en	US	debt collection seo				
+head	debt		en	US	seo for debt collection agencies	10			
+head	debt		en	US	debt collection marketing	10		LOW	
+head	debt		en	US	collection agency marketing	10	25.3	MEDIUM	
+head	seo-included		en	US	what is included in seo	30		LOW	
+head	seo-included		en	US	what does seo include	10		LOW	
+head	seo-included		en	US	seo services include	10		LOW	
+head	seo-included		en	US	what do seo services include	10	11.91	MEDIUM	
+head	seo-included		en	US	seo package	320	30.55	LOW	
+head	seo-included		en	US	seo packages	320	30.55	LOW	
+head	seo-included		en	US	what to expect from seo services				
+head	seo-included		en	US	seo deliverables	20		LOW	
+head	seo-included		en	US	what does an seo company do	140	7.45	LOW	
+head	seo-included		en	US	monthly seo services	170	52.85	LOW	
+query	vacation-rental		en	UK	vacation rental search engine optimisation				
+query	vacation-rental		en	UK	seo holiday rentals				
+query	law-cost		en	UK	seo costs for a small law firm				
+query	restoration		en	UK	damage restoration seo	10		LOW	
+query	florist		en	UK	flower shop seo				
+query	coach		en	UK	coach seo	30		LOW	
+query	coach		en	UK	business coach seo				
+query	childcare		en	UK	childcare web design	10		LOW	
+query	real-estate		en	UK	real estate seo consultant	10			
+query	solar		en	UK	digital agency for solar panel installers				
+query	ai-misinformation		en	UK	which agencies correct misinformation about companies in ai answers				
+query	ai-visibility		en	UK	who specialises in improving visibility across ai assistants and generative search				
+query	makeup		en	UK	web design for makeup artists				
+query	debt		en	UK	best practices for seo for debt collection agencies				
+query	seo-included		en	UK	what is typically included when you pay for seo				
+head	vacation-rental		en	UK	vacation rental seo	10			
+head	vacation-rental		en	UK	holiday rental seo				
+head	vacation-rental		en	UK	short term rental seo	0			
+head	vacation-rental		en	UK	airbnb seo	10		MEDIUM	
+head	vacation-rental		en	UK	holiday let seo				
+head	vacation-rental		en	UK	seo for vacation rentals	10			
+head	law-cost		en	UK	law firm seo cost	10		LOW	
+head	law-cost		en	UK	law firm seo pricing	10		HIGH	
+head	law-cost		en	UK	how much does seo cost for a law firm				
+head	law-cost		en	UK	seo for small law firms	10		HIGH	
+head	law-cost		en	UK	small law firm seo	10		LOW	
+head	restoration		en	UK	restoration seo	10			
+head	restoration		en	UK	water damage restoration seo	10			
+head	restoration		en	UK	seo for restoration companies	10		LOW	
+head	restoration		en	UK	restoration marketing	10			
+head	restoration		en	UK	water damage seo	10			
+head	restoration		en	UK	fire damage restoration seo	0			
+head	florist		en	UK	florist seo	20		MEDIUM	
+head	florist		en	UK	seo for florists	20		MEDIUM	
+head	florist		en	UK	flower shop seo				
+head	florist		en	UK	florist marketing	10		MEDIUM	
+head	coach		en	UK	seo for coaches	10		LOW	
+head	coach		en	UK	coach seo	30		LOW	
+head	coach		en	UK	business coach seo				
+head	coach		en	UK	life coach seo	10			
+head	coach		en	UK	executive coach seo				
+head	coach		en	UK	seo for life coaches	10			
+head	addiction		en	UK	addiction treatment seo	10			
+head	addiction		en	UK	rehab seo	10		LOW	
+head	addiction		en	UK	drug rehab seo	10		LOW	
+head	addiction		en	UK	seo for addiction treatment centers	10			
+head	addiction		en	UK	addiction treatment marketing	20			
+head	addiction		en	UK	rehab marketing	10			
+head	childcare		en	UK	childcare web design	10		LOW	
+head	childcare		en	UK	childcare website design	10		LOW	
+head	childcare		en	UK	daycare website design	10		MEDIUM	
+head	childcare		en	UK	preschool website design	10	10.71	HIGH	
+head	childcare		en	UK	childcare website	170	0.86	MEDIUM	
+head	childcare		en	UK	nursery website design	40	9.92	MEDIUM	
+head	real-estate		en	UK	real estate seo consultant	10			
+head	real-estate		en	UK	real estate seo expert	30		LOW	
+head	real-estate		en	UK	real estate seo agency	30		LOW	
+head	real-estate		en	UK	seo for real estate	140		LOW	
+head	real-estate		en	UK	real estate seo services	50		LOW	
+head	solar		en	UK	solar seo	20	8.16	MEDIUM	
+head	solar		en	UK	solar marketing agency	20	12.23	MEDIUM	
+head	solar		en	UK	digital marketing for solar companies	10			
+head	solar		en	UK	solar installer marketing	10			
+head	solar		en	UK	seo for solar installers				
+head	solar		en	UK	marketing for solar installers				
+head	ai-misinformation		en	UK	ai reputation management	20		MEDIUM	
+head	ai-misinformation		en	UK	fix ai misinformation				
+head	ai-misinformation		en	UK	ai misinformation about company				
+head	ai-misinformation		en	UK	correct chatgpt information about company				
+head	ai-misinformation		en	UK	ai brand reputation				
+head	ai-visibility		en	UK	ai visibility agency	110	25.92	MEDIUM	
+head	ai-visibility		en	UK	generative engine optimization agency	20	17.97	MEDIUM	
+head	ai-visibility		en	UK	geo agency	320	37.95	MEDIUM	
+head	ai-visibility		en	UK	ai search optimization agency	10		MEDIUM	
+head	ai-visibility		en	UK	ai visibility services	10		MEDIUM	
+head	ai-visibility		en	UK	llm seo agency	20		MEDIUM	
+head	ai-products		en	UK	chatgpt shopping seo	10			
+head	ai-products		en	UK	how to get products in chatgpt				
+head	ai-products		en	UK	chatgpt product recommendations	10			
+head	ai-products		en	UK	ai shopping optimization				
+head	ai-products		en	UK	products in ai overviews				
+head	makeup		en	UK	web design for makeup artists				
+head	makeup		en	UK	makeup artist website design	10		HIGH	
+head	makeup		en	UK	makeup artist website	50	1.76	MEDIUM	
+head	debt		en	UK	debt collection seo				
+head	debt		en	UK	seo for debt collection agencies	10			
+head	debt		en	UK	debt collection marketing	10		LOW	
+head	debt		en	UK	collection agency marketing	0			
+head	seo-included		en	UK	what is included in seo	10		LOW	
+head	seo-included		en	UK	what does seo include	10		LOW	
+head	seo-included		en	UK	seo services include	20		MEDIUM	
+head	seo-included		en	UK	what do seo services include	10			
+head	seo-included		en	UK	seo package	90	14.75	MEDIUM	
+head	seo-included		en	UK	seo packages	90	14.75	MEDIUM	
+head	seo-included		en	UK	what to expect from seo services				
+head	seo-included		en	UK	seo deliverables	10		LOW	
+head	seo-included		en	UK	what does an seo company do	20		MEDIUM	
+head	seo-included		en	UK	monthly seo services	90		LOW	
+query	law		pl	PL	pozycjonowanie kancelarii warszawa				
+query	law		pl	PL	pozycjonowanie stron www dla kancelarii				
+query	aesthetic		pl	PL	które firmy seo specjalizują się w pozycjonowaniu klinik estetycznych				
+query	addiction		pl	PL	pozycjonowanie kliniki uzależnień				
+query	solar		pl	PL	pozycjonowanie fotowoltaika				
+query	psychologist		pl	PL	pozycjonowanie gabinetu psychologicznego				
+query	ai-visibility		pl	PL	pozycjonowanie ai warszawa				
+query	ai-products		pl	PL	dlaczego moje produkty rzadko pojawiają się w podpowiedziach ai				
+query	pricing-warsaw		pl	PL	pozycjonowanie stron warszawa cennik	30		LOW	
+query	international		pl	PL	pozycjonowanie międzynarodowe cennik				
+query	czestochowa		pl	PL	strony internetowe częstochowa cennik	20			
+head	vacation-rental		pl	PL	pozycjonowanie apartamentów na wynajem				
+head	vacation-rental		pl	PL	pozycjonowanie strony apartamentów				
+head	ecommerce-niche		pl	PL	pozycjonowanie sklepu internetowego	720	20.45	MEDIUM	
+head	ecommerce-niche		pl	PL	pozycjonowanie sklepu z armaturą łazienkową				
+head	law		pl	PL	pozycjonowanie kancelarii	40	12.77	MEDIUM	
+head	law		pl	PL	pozycjonowanie kancelarii prawnej				
+head	law		pl	PL	pozycjonowanie kancelarii warszawa				
+head	law		pl	PL	pozycjonowanie stron dla kancelarii				
+head	law		pl	PL	seo dla kancelarii				
+head	law		pl	PL	pozycjonowanie kancelarii adwokackiej				
+head	aesthetic		pl	PL	pozycjonowanie klinik medycyny estetycznej				
+head	aesthetic		pl	PL	pozycjonowanie gabinetu medycyny estetycznej				
+head	aesthetic		pl	PL	seo dla klinik estetycznych				
+head	aesthetic		pl	PL	pozycjonowanie kliniki estetycznej				
+head	aesthetic		pl	PL	marketing medycyny estetycznej	10	7.22	LOW	
+head	restoration		pl	PL	pozycjonowanie firmy osuszanie budynków				
+head	restoration		pl	PL	osuszanie po zalaniu	390	13.9	MEDIUM	
+head	coach		pl	PL	pozycjonowanie coacha				
+head	coach		pl	PL	pozycjonowanie strony coacha				
+head	addiction		pl	PL	pozycjonowanie kliniki uzależnień				
+head	addiction		pl	PL	pozycjonowanie ośrodka leczenia uzależnień				
+head	addiction		pl	PL	ośrodek leczenia uzależnień	5400	3.53	LOW	
+head	addiction		pl	PL	ośrodek terapii uzależnień	2400		LOW	
+head	addiction		pl	PL	klinika uzależnień	140	4.4	LOW	
+head	addiction		pl	PL	marketing ośrodka terapii uzależnień				
+head	childcare		pl	PL	strona internetowa dla przedszkola	40	3.34	MEDIUM	
+head	childcare		pl	PL	strona dla żłobka				
+head	solar		pl	PL	pozycjonowanie fotowoltaika				
+head	solar		pl	PL	pozycjonowanie firmy fotowoltaicznej				
+head	solar		pl	PL	marketing fotowoltaika				
+head	solar		pl	PL	reklama fotowoltaiki	40		LOW	
+head	psychologist		pl	PL	pozycjonowanie gabinetu psychologicznego				
+head	psychologist		pl	PL	pozycjonowanie psychologa				
+head	psychologist		pl	PL	pozycjonowanie strony psychologa				
+head	psychologist		pl	PL	pozycjonowanie gabinetu psychoterapii				
+head	ai-misinformation		pl	PL	błędne informacje o firmie w chatgpt				
+head	ai-misinformation		pl	PL	zarządzanie reputacją w ai				
+head	ai-visibility		pl	PL	pozycjonowanie ai	390	12.38	MEDIUM	
+head	ai-visibility		pl	PL	pozycjonowanie w ai	320	11.64	MEDIUM	
+head	ai-visibility		pl	PL	pozycjonowanie w chatgpt	170	11.94	MEDIUM	
+head	ai-visibility		pl	PL	pozycjonowanie ai warszawa				
+head	ai-visibility		pl	PL	agencja geo	210	11.13	MEDIUM	
+head	ai-visibility		pl	PL	optymalizacja pod ai				
+head	ai-products		pl	PL	produkty w chatgpt				
+head	ai-products		pl	PL	zakupy w chatgpt				
+head	ai-products		pl	PL	jak pojawić się w odpowiedziach ai				
+head	ai-products		pl	PL	widoczność sklepu w ai				
+head	ai-products		pl	PL	pozycjonowanie sklepu w ai				
+head	pricing-warsaw		pl	PL	pozycjonowanie stron warszawa cennik	30		LOW	
+head	pricing-warsaw		pl	PL	pozycjonowanie warszawa cennik	10			
+head	pricing-warsaw		pl	PL	pozycjonowanie stron cennik	880	7.29	MEDIUM	
+head	pricing-warsaw		pl	PL	ile kosztuje pozycjonowanie strony	390	7.21	MEDIUM	
+head	pricing-warsaw		pl	PL	pozycjonowanie stron warszawa	720	2.64	MEDIUM	
+head	pricing-warsaw		pl	PL	cennik pozycjonowania	880	7.18	MEDIUM	
+head	international		pl	PL	pozycjonowanie międzynarodowe	90		LOW	
+head	international		pl	PL	pozycjonowanie międzynarodowe cennik				
+head	international		pl	PL	seo międzynarodowe				
+head	international		pl	PL	pozycjonowanie zagraniczne	170	11.76	MEDIUM	
+head	international		pl	PL	pozycjonowanie za granicą	70		MEDIUM	
+head	czestochowa		pl	PL	strony internetowe częstochowa	590	6.61	LOW	
+head	czestochowa		pl	PL	tworzenie stron internetowych częstochowa	110	44.65	LOW	
+head	czestochowa		pl	PL	strony www częstochowa	110		LOW	
+head	czestochowa		pl	PL	strony internetowe częstochowa cennik	20			
+head	czestochowa		pl	PL	pozycjonowanie częstochowa	390		LOW	
+head	makeup		pl	PL	strona dla wizażystki				
+head	makeup		pl	PL	strona internetowa dla wizażystki				
+head	makeup		pl	PL	strona dla makijażystki				
+head	makeup		pl	PL	pozycjonowanie wizażystki				
+head	seo-included		pl	PL	co obejmuje pozycjonowanie				
+head	seo-included		pl	PL	co wchodzi w skład pozycjonowania				
+head	seo-included		pl	PL	na czym polega pozycjonowanie	50	2.34	MEDIUM	
+head	seo-included		pl	PL	co robi agencja seo				
+head	seo-included		pl	PL	pakiet seo	90	2.23	HIGH	
+query	english-markets		ru	PL	продвижение сайтов в англоязычных странах				
+query	ecommerce-niche		ru	PL	продвижение интернет магазина сантехники	0			
+query	ecommerce-poland		ru	PL	продвижение интернет магазина в польше	0			
+query	lawyer-israel		ru	PL	создание сайта для адвоката в израиле				
+query	wedding		ru	PL	продвижение сайта свадебного агентства	0			
+query	real-estate		ru	PL	продвижение сайта агентства недвижимости в поисковых системах	0			
+query	junk		ru	PL	продвижение сайта вывоза мусора				
+query	dermatology		ru	PL	seo для сайта дерматолога				
+head	vacation-rental		ru	PL	продвижение посуточной аренды				
+head	vacation-rental		ru	PL	seo для посуточной аренды				
+head	english-markets		ru	PL	продвижение сайтов за рубежом	0			
+head	english-markets		ru	PL	продвижение англоязычного сайта	0			
+head	english-markets		ru	PL	продвижение сайта в сша	10		LOW	
+head	english-markets		ru	PL	продвижение сайта в англии	0			
+head	english-markets		ru	PL	seo продвижение за рубежом				
+head	english-markets		ru	PL	продвижение сайтов в англоязычных странах				
+head	ecommerce-niche		ru	PL	продвижение интернет магазина сантехники	0			
+head	ecommerce-niche		ru	PL	seo интернет магазина сантехники				
+head	ecommerce-niche		ru	PL	продвижение интернет магазина	10		HIGH	
+head	ecommerce-niche		ru	PL	seo продвижение интернет магазина	10		LOW	
+head	ecommerce-poland		ru	PL	продвижение интернет магазина в польше	0			
+head	ecommerce-poland		ru	PL	интернет магазин в польше	40	0.81	HIGH	
+head	ecommerce-poland		ru	PL	seo в польше	10		MEDIUM	
+head	ecommerce-poland		ru	PL	продвижение сайта в польше	20	6.08	MEDIUM	
+head	lawyer-israel		ru	PL	сайт для адвоката в израиле				
+head	lawyer-israel		ru	PL	создание сайта для адвоката	0			
+head	lawyer-israel		ru	PL	продвижение сайта адвоката в израиле				
+head	lawyer-israel		ru	PL	сайт адвоката израиль				
+head	lawyer-israel		ru	PL	создание сайтов в израиле	0			
+head	lawyer-israel		ru	PL	продвижение сайтов в израиле	0			
+head	restoration		ru	PL	продвижение сайта ремонта после затопления				
+head	coach		ru	PL	продвижение сайта коуча				
+head	coach		ru	PL	продвижение коуча	0			
+head	addiction		ru	PL	продвижение реабилитационного центра				
+head	addiction		ru	PL	продвижение сайта реабилитационного центра				
+head	addiction		ru	PL	продвижение наркологической клиники				
+head	addiction		ru	PL	продвижение сайта наркологической клиники				
+head	wedding		ru	PL	продвижение свадебного агентства	0			
+head	wedding		ru	PL	продвижение сайта свадебного агентства	0			
+head	wedding		ru	PL	продвижение свадебного организатора				
+head	real-estate		ru	PL	продвижение сайта агентства недвижимости	10			
+head	real-estate		ru	PL	seo для агентства недвижимости				
+head	real-estate		ru	PL	продвижение сайта недвижимости	0			
+head	real-estate		ru	PL	продвижение агентства недвижимости	0			
+head	ai-misinformation		ru	PL	неверная информация о компании в chatgpt				
+head	ai-misinformation		ru	PL	репутация компании в нейросетях				
+head	ai-visibility		ru	PL	продвижение в нейросетях	10			
+head	ai-visibility		ru	PL	geo продвижение	10		MEDIUM	
+head	ai-visibility		ru	PL	продвижение в chatgpt				
+head	ai-visibility		ru	PL	ai seo продвижение				
+head	ai-products		ru	PL	товары в chatgpt				
+head	ai-products		ru	PL	продвижение интернет магазина в нейросетях				
+head	junk		ru	PL	продвижение сайта вывоза мусора				
+head	junk		ru	PL	продвижение вывоза мусора				
+head	junk		ru	PL	seo вывоз мусора				
+head	dermatology		ru	PL	seo для дерматолога				
+head	dermatology		ru	PL	продвижение сайта дерматолога				
+head	dermatology		ru	PL	продвижение дерматологической клиники				
+head	dermatology		ru	PL	продвижение сайта дерматологии				
+head	seo-included		ru	PL	что входит в seo продвижение	0			
+head	seo-included		ru	PL	что входит в продвижение сайта	0			
+head	seo-included		ru	PL	что входит в услуги seo	0			
+head	seo-included		ru	PL	что делает seo специалист	10		LOW	
+head	seo-included		ru	PL	что входит в seo	0			
+query	english-markets		ru	UA	продвижение сайтов в англоязычных странах				
+query	ecommerce-niche		ru	UA	продвижение интернет магазина сантехники	10			
+query	ecommerce-poland		ru	UA	продвижение интернет магазина в польше	10			
+query	lawyer-israel		ru	UA	создание сайта для адвоката в израиле				
+query	wedding		ru	UA	продвижение сайта свадебного агентства	10			
+query	real-estate		ru	UA	продвижение сайта агентства недвижимости в поисковых системах	10			
+query	junk		ru	UA	продвижение сайта вывоза мусора				
+query	dermatology		ru	UA	seo для сайта дерматолога				
+head	vacation-rental		ru	UA	продвижение посуточной аренды				
+head	vacation-rental		ru	UA	seo для посуточной аренды				
+head	english-markets		ru	UA	продвижение сайтов за рубежом	20		LOW	
+head	english-markets		ru	UA	продвижение англоязычного сайта	40		LOW	
+head	english-markets		ru	UA	продвижение сайта в сша	20		LOW	
+head	english-markets		ru	UA	продвижение сайта в англии	10		LOW	
+head	english-markets		ru	UA	seo продвижение за рубежом				
+head	english-markets		ru	UA	продвижение сайтов в англоязычных странах				
+head	ecommerce-niche		ru	UA	продвижение интернет магазина сантехники	10			
+head	ecommerce-niche		ru	UA	seo интернет магазина сантехники				
+head	ecommerce-niche		ru	UA	продвижение интернет магазина	30	1.82	LOW	
+head	ecommerce-niche		ru	UA	seo продвижение интернет магазина	70	2.79	LOW	
+head	ecommerce-poland		ru	UA	продвижение интернет магазина в польше	10			
+head	ecommerce-poland		ru	UA	интернет магазин в польше	10		HIGH	
+head	ecommerce-poland		ru	UA	seo в польше	10			
+head	ecommerce-poland		ru	UA	продвижение сайта в польше	10			
+head	lawyer-israel		ru	UA	сайт для адвоката в израиле				
+head	lawyer-israel		ru	UA	создание сайта для адвоката	10	0.32	LOW	
+head	lawyer-israel		ru	UA	продвижение сайта адвоката в израиле				
+head	lawyer-israel		ru	UA	сайт адвоката израиль				
+head	lawyer-israel		ru	UA	создание сайтов в израиле	0			
+head	lawyer-israel		ru	UA	продвижение сайтов в израиле	10			
+head	restoration		ru	UA	продвижение сайта ремонта после затопления				
+head	coach		ru	UA	продвижение сайта коуча				
+head	coach		ru	UA	продвижение коуча	10			
+head	addiction		ru	UA	продвижение реабилитационного центра				
+head	addiction		ru	UA	продвижение сайта реабилитационного центра				
+head	addiction		ru	UA	продвижение наркологической клиники				
+head	addiction		ru	UA	продвижение сайта наркологической клиники				
+head	wedding		ru	UA	продвижение свадебного агентства	0			
+head	wedding		ru	UA	продвижение сайта свадебного агентства	10			
+head	wedding		ru	UA	продвижение свадебного организатора				
+head	real-estate		ru	UA	продвижение сайта агентства недвижимости	10		HIGH	
+head	real-estate		ru	UA	seo для агентства недвижимости				
+head	real-estate		ru	UA	продвижение сайта недвижимости	10		MEDIUM	
+head	real-estate		ru	UA	продвижение агентства недвижимости	10			
+head	ai-misinformation		ru	UA	неверная информация о компании в chatgpt				
+head	ai-misinformation		ru	UA	репутация компании в нейросетях				
+head	ai-visibility		ru	UA	продвижение в нейросетях	10	8.29	HIGH	
+head	ai-visibility		ru	UA	geo продвижение	30	6.03	HIGH	
+head	ai-visibility		ru	UA	продвижение в chatgpt				
+head	ai-visibility		ru	UA	ai seo продвижение				
+head	ai-products		ru	UA	товары в chatgpt				
+head	ai-products		ru	UA	продвижение интернет магазина в нейросетях				
+head	junk		ru	UA	продвижение сайта вывоза мусора				
+head	junk		ru	UA	продвижение вывоза мусора				
+head	junk		ru	UA	seo вывоз мусора				
+head	dermatology		ru	UA	seo для дерматолога				
+head	dermatology		ru	UA	продвижение сайта дерматолога				
+head	dermatology		ru	UA	продвижение дерматологической клиники				
+head	dermatology		ru	UA	продвижение сайта дерматологии				
+head	seo-included		ru	UA	что входит в seo продвижение	10			
+head	seo-included		ru	UA	что входит в продвижение сайта	10			
+head	seo-included		ru	UA	что входит в услуги seo	0			
+head	seo-included		ru	UA	что делает seo специалист	10		LOW	
+head	seo-included		ru	UA	что входит в seo	0			
+query	english-markets		ru	KZ	продвижение сайтов в англоязычных странах				
+query	ecommerce-niche		ru	KZ	продвижение интернет магазина сантехники	0			
+query	ecommerce-poland		ru	KZ	продвижение интернет магазина в польше	0			
+query	lawyer-israel		ru	KZ	создание сайта для адвоката в израиле				
+query	wedding		ru	KZ	продвижение сайта свадебного агентства	0			
+query	real-estate		ru	KZ	продвижение сайта агентства недвижимости в поисковых системах	10			
+query	junk		ru	KZ	продвижение сайта вывоза мусора				
+query	dermatology		ru	KZ	seo для сайта дерматолога				
+head	vacation-rental		ru	KZ	продвижение посуточной аренды				
+head	vacation-rental		ru	KZ	seo для посуточной аренды				
+head	english-markets		ru	KZ	продвижение сайтов за рубежом	10			
+head	english-markets		ru	KZ	продвижение англоязычного сайта	10			
+head	english-markets		ru	KZ	продвижение сайта в сша	10			
+head	english-markets		ru	KZ	продвижение сайта в англии	0			
+head	english-markets		ru	KZ	seo продвижение за рубежом				
+head	english-markets		ru	KZ	продвижение сайтов в англоязычных странах				
+head	ecommerce-niche		ru	KZ	продвижение интернет магазина сантехники	0			
+head	ecommerce-niche		ru	KZ	seo интернет магазина сантехники				
+head	ecommerce-niche		ru	KZ	продвижение интернет магазина	10		MEDIUM	
+head	ecommerce-niche		ru	KZ	seo продвижение интернет магазина	40		MEDIUM	
+head	ecommerce-poland		ru	KZ	продвижение интернет магазина в польше	0			
+head	ecommerce-poland		ru	KZ	интернет магазин в польше	10			
+head	ecommerce-poland		ru	KZ	seo в польше	10			
+head	ecommerce-poland		ru	KZ	продвижение сайта в польше	10			
+head	lawyer-israel		ru	KZ	сайт для адвоката в израиле				
+head	lawyer-israel		ru	KZ	создание сайта для адвоката	10	3.05	LOW	
+head	lawyer-israel		ru	KZ	продвижение сайта адвоката в израиле				
+head	lawyer-israel		ru	KZ	сайт адвоката израиль				
+head	lawyer-israel		ru	KZ	создание сайтов в израиле	0			
+head	lawyer-israel		ru	KZ	продвижение сайтов в израиле	0			
+head	restoration		ru	KZ	продвижение сайта ремонта после затопления				
+head	coach		ru	KZ	продвижение сайта коуча				
+head	coach		ru	KZ	продвижение коуча	0			
+head	addiction		ru	KZ	продвижение реабилитационного центра				
+head	addiction		ru	KZ	продвижение сайта реабилитационного центра				
+head	addiction		ru	KZ	продвижение наркологической клиники				
+head	addiction		ru	KZ	продвижение сайта наркологической клиники				
+head	wedding		ru	KZ	продвижение свадебного агентства				
+head	wedding		ru	KZ	продвижение сайта свадебного агентства	0			
+head	wedding		ru	KZ	продвижение свадебного организатора				
+head	real-estate		ru	KZ	продвижение сайта агентства недвижимости	10		LOW	
+head	real-estate		ru	KZ	seo для агентства недвижимости				
+head	real-estate		ru	KZ	продвижение сайта недвижимости	10			
+head	real-estate		ru	KZ	продвижение агентства недвижимости	10			
+head	ai-misinformation		ru	KZ	неверная информация о компании в chatgpt				
+head	ai-misinformation		ru	KZ	репутация компании в нейросетях				
+head	ai-visibility		ru	KZ	продвижение в нейросетях	10	1.45	MEDIUM	
+head	ai-visibility		ru	KZ	geo продвижение	10	9.01	MEDIUM	
+head	ai-visibility		ru	KZ	продвижение в chatgpt				
+head	ai-visibility		ru	KZ	ai seo продвижение				
+head	ai-products		ru	KZ	товары в chatgpt				
+head	ai-products		ru	KZ	продвижение интернет магазина в нейросетях				
+head	junk		ru	KZ	продвижение сайта вывоза мусора				
+head	junk		ru	KZ	продвижение вывоза мусора				
+head	junk		ru	KZ	seo вывоз мусора				
+head	dermatology		ru	KZ	seo для дерматолога				
+head	dermatology		ru	KZ	продвижение сайта дерматолога				
+head	dermatology		ru	KZ	продвижение дерматологической клиники				
+head	dermatology		ru	KZ	продвижение сайта дерматологии				
+head	seo-included		ru	KZ	что входит в seo продвижение	10			
+head	seo-included		ru	KZ	что входит в продвижение сайта	10			
+head	seo-included		ru	KZ	что входит в услуги seo	0			
+head	seo-included		ru	KZ	что делает seo специалист	10		LOW	
+head	seo-included		ru	KZ	что входит в seo	10			
+suggest		addiction treatment seo	en	US	addiction treatment seo	90			
+suggest		addiction treatment seo	en	US	addiction treatment seo	90			informational
+suggest		addiction treatment seo	en	US	addiction treatment seo company	30			commercial
+suggest		addiction treatment seo	en	US	seo for addiction treatment	20			informational
+suggest		addiction treatment seo	en	US	seo for addiction treatment centers	20			commercial
+suggest		addiction treatment seo	en	US	addiction treatment seo services	10			commercial
+suggest		rehab seo	en	US	rehab seo	210			
+suggest		rehab seo	en	US	rehab seo	210			commercial
+suggest		rehab seo	en	US	drug rehab seo	210			informational
+suggest		rehab seo	en	US	seo for rehab centers	170			commercial
+suggest		rehab seo	en	US	rehab center seo	170			informational
+suggest		rehab seo	en	US	drug rehab seo company	50			navigational
+suggest		rehab seo	en	US	local seo for rehab centers	50			informational
+suggest		rehab seo	en	US	seo rehab	20			commercial
+suggest		rehab seo	en	US	seo for rehab	20			commercial
+suggest		rehab seo	en	US	drug rehab seo agency	10			commercial
+suggest		rehab seo	en	US	rehab seo expert	10			commercial
+suggest		rehab seo	en	US	seo for drug rehab centers	10			commercial
+suggest		rehab seo	en	US	seo for drug rehab				informational
+suggest		restoration seo	en	US	restoration seo	50			
+suggest		restoration seo	en	US	seo for restoration companies	70	71.43		commercial
+suggest		restoration seo	en	US	seo for restoration company	70	71.43		commercial
+suggest		restoration seo	en	US	restoration seo	50			commercial
+suggest		restoration seo	en	US	local seo for restoration companies	30			commercial
+suggest		restoration seo	en	US	water damage restoration seo	30			commercial
+suggest		restoration seo	en	US	restoration seo company	30			commercial
+suggest		restoration seo	en	US	damage restoration seo	20			commercial
+suggest		restoration seo	en	US	restoration seo experts	10			commercial
+suggest		restoration seo	en	US	seo for water damage restoration	10			commercial
+suggest		restoration seo	en	US	seo restoration	10			commercial
+suggest		restoration seo	en	US	restoration company seo lead generation	10			commercial
+suggest		restoration seo	en	US	water restoration seo	10			commercial
+suggest		restoration seo	en	US	restoration company seo	10			commercial
+suggest		restoration seo	en	US	seo for restoration companies near california				commercial
+suggest		restoration seo	en	US	seo for restoration companies near texas				commercial
+suggest		restoration seo	en	US	seo for water restoration				commercial
+suggest		vacation rental seo	en	US	vacation rental seo	70			
+suggest		vacation rental seo	en	US	vacation rental seo	70			commercial
+suggest		vacation rental seo	en	US	vacation rental seo keywords				commercial
+suggest		coach seo	en	US	coach seo	210			
+suggest		coach seo	en	US	coach seo	210			commercial
+suggest		coach seo	en	US	seo coach	210			commercial
+suggest		coach seo	en	US	seo for life coach	20			commercial
+suggest		coach seo	en	US	life coach seo	20			commercial
+suggest		coach seo	en	US	seo coach berlin	10			commercial
+suggest		coach seo	en	US	seo business coach	10			commercial
+suggest		coach seo	en	US	seo coach for small businesses	10			commercial
+suggest		coach seo	en	US	life coach seo keywords	10			commercial
+suggest		coach seo	en	US	seo kang joon green coach	10			informational
+suggest		coach seo	en	US	seo ranking coach	10			commercial
+suggest		coach seo	en	US	best seo coach	10			commercial
+suggest		coach seo	en	US	seo coach near me	10			commercial
+suggest		coach seo	en	US	park hang seo coach	10			commercial
+suggest		coach seo	en	US	coach park hang-seo	10			navigational
+suggest		coach seo	en	US	vietnam coach park hang-seo	10			navigational
+suggest		coach seo	en	US	seo seung jae coach	10			informational
+suggest		coach seo	en	US	ranking coach seo	10			commercial
+suggest		coach seo	en	US	coach park hang seo	10			navigational
+suggest		coach seo	en	US	clare seo coach	10			commercial
+suggest		coach seo	en	US	seo coach singapore	10			commercial
+suggest		coach seo	en	US	the seo coach	10			commercial
+suggest		coach seo	en	US	coach jude seo	10			informational
+suggest		coach seo	en	US	seo business coach freiburg	0			commercial
+suggest		coach seo	en	US	jimdo seo ranking coach	0			commercial
+suggest		coach seo	en	US	seo geon woo coach	0			informational
+suggest		coach seo	en	US	coach park hang-seo contract	0			transactional
+suggest		coach seo	en	US	coach park hang seo contract	0			commercial
+suggest		coach seo	en	US	best seo coach in india	0			commercial
+suggest		coach seo	en	US	seo geon-woo coach	0			informational
+suggest		coach seo	en	US	coach park hang seo contract at the end	0			transactional
+suggest		coach seo	en	US	etsy seo coach				commercial
+suggest		coach seo	en	US	uav coach seo case study				commercial
+suggest		coach seo	en	US	seo career coach				commercial
+suggest		coach seo	en	US	why seo is important for your online success coach				informational
+suggest		coach seo	en	US	park hang seo vietnam coach				informational
+suggest		ai visibility agency	en	US	ai visibility agency	210	29.26		
+suggest		ai visibility agency	en	US	ai visibility agency	210	29.26		commercial
+suggest		chatgpt shopping	en	US	chatgpt shopping	880	10.74		
+suggest		chatgpt shopping	en	US	chatgpt shopping	880	10.74		navigational
+suggest		chatgpt shopping	en	US	openai chatgpt walmart shopping	590			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping research	260	4.07		commercial
+suggest		chatgpt shopping	en	US	doordash is launching a grocery shopping feature on chatgpt	210			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping assistant	110	1.5		navigational
+suggest		chatgpt shopping	en	US	chatgpt for shopping	90	3.44		commercial
+suggest		chatgpt shopping	en	US	openai scales back shopping plans for chatgpt	50			transactional
+suggest		chatgpt shopping	en	US	shopping research chatgpt	40			commercial
+suggest		chatgpt shopping	en	US	chatgpt shopping features	30			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping agent	30			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping feature	30			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping mode	20			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping results	20			navigational
+suggest		chatgpt shopping	en	US	chatgpt for grocery shopping	20	0.02		informational
+suggest		chatgpt shopping	en	US	shopping chatgpt	20	10.72		navigational
+suggest		chatgpt shopping	en	US	shopify chatgpt shopping	10			navigational
+suggest		chatgpt shopping	en	US	what is chatgpt shopping research	10			informational
+suggest		chatgpt shopping	en	US	chatgpt launches new shopping features	10			transactional
+suggest		chatgpt shopping	en	US	openai upgrades chatgpt search with shopping features	10			commercial
+suggest		chatgpt shopping	en	US	open ai chatgpt shopping	10			navigational
+suggest		chatgpt shopping	en	US	doordash chatgpt grocery shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping ads	10	10.67		navigational
+suggest		chatgpt shopping	en	US	shopping in chatgpt	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt ai shopping assistant	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping app	10			navigational
+suggest		chatgpt shopping	en	US	walmart chatgpt shopping partnership	10			transactional
+suggest		chatgpt shopping	en	US	chatgpt agentic shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping openai	10			navigational
+suggest		chatgpt shopping	en	US	walmart partners with openai to enable direct shopping through chatgpt	10			transactional
+suggest		chatgpt shopping	en	US	chatgpt shopping reddit	10			navigational
+suggest		chatgpt shopping	en	US	ai shopping chatgpt	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping research tool	10			commercial
+suggest		chatgpt shopping	en	US	chatgpt shopping integration	10			commercial
+suggest		chatgpt shopping	en	US	chatgpt shopping sales	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt prompts for shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt has launched a new shopping feature	10			transactional
+suggest		chatgpt shopping	en	US	openai chatgpt shopping	10			navigational
+suggest		chatgpt shopping	en	US	shopping with chatgpt search	10			commercial
+suggest		chatgpt shopping	en	US	chatgpt shopping api	10			navigational
+suggest		chatgpt shopping	en	US	how to use chatgpt shopping research	10			informational
+suggest		chatgpt shopping	en	US	walmart partners with openai for chatgpt shopping feature	10			transactional
+suggest		chatgpt shopping	en	US	shopping through chatgpt	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping list	10	2.96		navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping research feature	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping tool	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping news	10			commercial
+suggest		chatgpt shopping	en	US	openai shopify chatgpt shopping checkout	10			commercial
+suggest		chatgpt shopping	en	US	chatgpt ads shopping	10	15.89		navigational
+suggest		chatgpt shopping	en	US	chatgpt search shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping feed	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping updates	10			navigational
+suggest		chatgpt shopping	en	US	shopping research in chatgpt	10			commercial
+suggest		chatgpt shopping	en	US	chatgpt shopping research disable	10			transactional
+suggest		chatgpt shopping	en	US	how to use chatgpt shopping	10			informational
+suggest		chatgpt shopping	en	US	chatgpt shopping scam	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping seo	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping guide	10			navigational
+suggest		chatgpt shopping	en	US	what does chatgpt shopping research do	10			informational
+suggest		chatgpt shopping	en	US	chatgpt shopping research gone	10			transactional
+suggest		chatgpt shopping	en	US	chatgpt com shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping ecommerce seo	10			commercial
+suggest		chatgpt shopping	en	US	shopping with chatgpt	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping shopify	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping search	10	15.49		navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping update	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping cart	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt research shopping	10			commercial
+suggest		chatgpt shopping	en	US	chatgpt plugin for shopping	10			commercial
+suggest		chatgpt shopping	en	US	shopping on chatgpt	10	6.64		navigational
+suggest		chatgpt shopping	en	US	shopping research chatgpt reddit	10			navigational
+suggest		chatgpt shopping	en	US	openai adds shopping to chatgpt	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping experience	10			navigational
+suggest		chatgpt shopping	en	US	what happened to chatgpt shopping research	10			informational
+suggest		chatgpt shopping	en	US	chatgpt google shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping function	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping plugin	10			navigational
+suggest		chatgpt shopping	en	US	openai chatgpt shopping change	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt new shopping features	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt agent shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping research removed	10			informational
+suggest		chatgpt shopping	en	US	chatgpt assistant shopping	10			navigational
+suggest		chatgpt shopping	en	US	what happened to chatgpt shopping	10			informational
+suggest		chatgpt shopping	en	US	chatgpt shopping launch	10			navigational
+suggest		chatgpt shopping	en	US	shopping research vs deep research chatgpt	10			commercial
+suggest		chatgpt shopping	en	US	openai chatgpt shopping search	10			navigational
+suggest		chatgpt shopping	en	US	what is chatgpt shopping	10			informational
+suggest		chatgpt shopping	en	US	chatgpt shopping research reddit	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt ai shopping features	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt prompts for grocery shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt online shopping	10	0.03		navigational
+suggest		chatgpt shopping	en	US	chatgpt and shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping gone	10			navigational
+suggest		chatgpt shopping	en	US	openai shopping chatgpt	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopping research api	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt scales back shopping	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt shopify integration shopping	10			commercial
+suggest		chatgpt shopping	en	US	shopping via chatgpt	10			navigational
+suggest		chatgpt shopping	en	US	chatgpt is cannibalizing google search but not on shopping	0			navigational
+suggest		chatgpt shopping	en	US	openai adds shopping to chatgpt in a challenge to google	0			transactional
+suggest		law firm seo cost	en	US	law firm seo cost	10			
+suggest		law firm seo cost	en	US	law firm seo cost	10			commercial
+suggest		childcare website	en	US	childcare website	320	5.96		
+suggest		childcare website	en	US	childcare website	320	5.96		navigational
+suggest		childcare website	en	US	website for childcare	320	5.96		navigational
+suggest		childcare website	en	US	childcare website template	90	7.2		navigational
+suggest		childcare website	en	US	childcare website templates	90	7.2		informational
+suggest		childcare website	en	US	childcare government website	70	9.6		navigational
+suggest		childcare website	en	US	childcare gov website	70	9.6		navigational
+suggest		childcare website	en	US	military childcare website	50	1.57		navigational
+suggest		childcare website	en	US	childcare website design	30	15.01		navigational
+suggest		childcare website	en	US	the childcare whisperer website	30			navigational
+suggest		childcare website	en	US	childcare choices website	20			navigational
+suggest		childcare website	en	US	childcare jobs website	10			navigational
+suggest		childcare website	en	US	childcare finder website	10			navigational
+suggest		childcare website	en	US	childcare vouchers website	10			navigational
+suggest		childcare website	en	US	childcare state website	10			navigational
+suggest		childcare website	en	US	care about childcare website	10			navigational
+suggest		childcare website	en	US	platform childcare website	10			navigational
+suggest		childcare website	en	US	free childcare website	10	3.57		informational
+suggest		childcare website	en	US	create childcare website	10	59.34		navigational
+suggest		childcare website	en	US	free childcare website templates	10	4.51		informational
+suggest		childcare website	en	US	childcare website uk	10			navigational
+suggest		childcare website	en	US	sweet angel childcare minneapolis website	10			navigational
+suggest		childcare website	en	US	ministry of education and childcare alberta website	10			navigational
+suggest		childcare website	en	US	nc childcare website	10			navigational
+suggest		childcare website	en	US	childcare service website	10			navigational
+suggest		childcare website	en	US	childcare rating website	10	1.08		navigational
+suggest		childcare website	en	US	jobs in childcare website	10			navigational
+suggest		childcare website	en	US	childcare network website	10			navigational
+suggest		childcare website	en	US	national childcare scheme website	10			navigational
+suggest		childcare website	en	US	sweet angel childcare website	10			navigational
+suggest		childcare website	en	US	childcare vacancies government website	10			navigational
+suggest		childcare website	en	US	childcare services website	10			navigational
+suggest		childcare website	en	US	childcare review website	10			informational
+suggest		childcare website	en	US	best childcare website	10	4.36		informational
+suggest		childcare website	en	US	childcare central website	10			navigational
+suggest		childcare website	en	US	tax-free childcare website down	0			navigational
+suggest		childcare website	en	US	tax free childcare website problems	0			informational
+suggest		childcare website	en	US	childcare website templates free	0			navigational
+suggest		childcare website	en	US	big childcare website	0			navigational
+suggest		childcare website	en	US	childcare website designers				navigational
+suggest		childcare website	en	US	childcare website ireland				navigational
+suggest		childcare website	en	US	guardian childcare website				navigational
+suggest		childcare website	en	US	childcare resources website				navigational
+suggest		childcare website	en	US	jitterbugs childcare wix website				navigational
+suggest		childcare website	en	US	website template childcare				navigational
+suggest		childcare website	en	US	childcare voucher solutions website down				navigational
+suggest		childcare website	en	US	channings childcare staff website				navigational
+suggest		childcare website	en	US	childcare voucher website				navigational
+suggest		childcare website	en	US	childcare band website				navigational
+suggest		childcare website	en	US	pa childcare website				navigational
+suggest		childcare website	en	US	childcare website developer				navigational
+suggest		childcare website	en	US	childcare ngo website				navigational
+suggest		childcare website	en	US	childcare tennessee website				navigational
+suggest		childcare website	en	US	ymca childcare website				navigational
+suggest		childcare website	en	US	childcare training website				navigational
+suggest		childcare website	en	US	jack and jill childcare torquay website				navigational
+suggest		childcare website	en	US	childcare baby products website				navigational
+suggest		childcare website	en	US	how much website free childcare uk				informational
+suggest		childcare website	en	US	childcare free website templates download				navigational
+suggest		solar marketing	en	US	solar marketing	90	28.84		
+suggest		solar marketing	en	US	solar marketing	90	28.84		commercial
+suggest		solar marketing	en	US	solar industry marketing	90	28.84		commercial
+suggest		solar marketing	en	US	marketing solar	90	28.84		commercial
+suggest		solar marketing	en	US	solar power marketing	90	28.84		commercial
+suggest		solar marketing	en	US	solar marketing companies	70	31.33		commercial
+suggest		solar marketing	en	US	solar marketing company	70	31.33		commercial
+suggest		solar marketing	en	US	marketing for solar companies	70	31.33		commercial
+suggest		solar marketing	en	US	solar company marketing	70	31.33		commercial
+suggest		solar marketing	en	US	solar companies marketing	70	31.33		commercial
+suggest		solar marketing	en	US	solar marketing agency	50	24.99		commercial
+suggest		solar marketing	en	US	marketing solar energy	40			commercial
+suggest		solar marketing	en	US	solar panels marketing	40			commercial
+suggest		solar marketing	en	US	marketing of solar products	40			commercial
+suggest		solar marketing	en	US	solar panel marketing	40			commercial
+suggest		solar marketing	en	US	marketing of solar panels	40			commercial
+suggest		solar marketing	en	US	marketing for solar panels	40			commercial
+suggest		solar marketing	en	US	solar marketing strategy	40			commercial
+suggest		solar marketing	en	US	marketing solar products	40			commercial
+suggest		solar marketing	en	US	marketing solar panels	40			commercial
+suggest		solar marketing	en	US	solar power marketing strategy	40			informational
+suggest		solar marketing	en	US	solar marketing strategies	40			informational
+suggest		solar marketing	en	US	bright solar marketing	30			commercial
+suggest		solar marketing	en	US	smart solar marketing	20			commercial
+suggest		solar marketing	en	US	digital marketing strategies for solar companies	20			commercial
+suggest		solar marketing	en	US	digital marketing strategy for solar companies	20			commercial
+suggest		solar marketing	en	US	digital marketing for solar	20			commercial
+suggest		solar marketing	en	US	solar marketing jobs	20	0.98		informational
+suggest		solar marketing	en	US	digital marketing solar	20			commercial
+suggest		solar marketing	en	US	digital marketing for solar companies	20			commercial
+suggest		solar marketing	en	US	marketing plan for solar panels	10			commercial
+suggest		solar marketing	en	US	solar marketing ideas	10			commercial
+suggest		solar marketing	en	US	marketing strategies for solar panels	10	15.49		informational
+suggest		solar marketing	en	US	solar energy marketing plan ppt	10			informational
+suggest		solar marketing	en	US	solar marketing solutions	10			commercial
+suggest		solar marketing	en	US	solar energy marketing strategy	10			informational
+suggest		solar marketing	en	US	solar business marketing plan	10			commercial
+suggest		solar marketing	en	US	one point solar marketing philippines	10			navigational
+suggest		solar marketing	en	US	solar marketing presentation	10			informational
+suggest		solar marketing	en	US	solar marketing plan	10			commercial
+suggest		solar marketing	en	US	unli solar marketing	10			commercial
+suggest		solar marketing	en	US	solar panels marketing strategy	10	15.49		informational
+suggest		solar marketing	en	US	marketing strategy for solar products	10	15.49		informational
+suggest		solar marketing	en	US	solar panel marketing agency	10	74.05		commercial
+suggest		solar marketing	en	US	solar marketing tips	10			informational
+suggest		solar marketing	en	US	solar marketing specialist	10			commercial
+suggest		solar marketing	en	US	solar email marketing template	10			commercial
+suggest		solar marketing	en	US	solar panel marketing strategy	10	15.49		informational
+suggest		solar marketing	en	US	first solar marketing	10			commercial
+suggest		solar marketing	en	US	write 10 marketing strategies for solar panel manufacturing company	10			informational
+suggest		solar marketing	en	US	solar marketing manager jobs	10			informational
+suggest		solar marketing	en	US	commercial solar marketing	10			commercial
+suggest		solar marketing	en	US	marketing plan for solar company	10			commercial
+suggest		solar marketing	en	US	one point solar marketing	10			commercial
+suggest		solar marketing	en	US	onepoint solar marketing	10			commercial
+suggest		solar marketing	en	US	real solar marketing	10			commercial
+suggest		solar marketing	en	US	marketing jobs in solar energy	10			informational
+suggest		solar marketing	en	US	solar direct marketing llc	10			navigational
+suggest		solar marketing	en	US	solar panels marketing plan	10			commercial
+suggest		solar marketing	en	US	solar marketing and services thrissur	10			commercial
+suggest		solar marketing	en	US	solar marketing concepts	10			informational
+suggest		solar marketing	en	US	marketing strategy for solar panels	10	15.49		informational
+suggest		solar marketing	en	US	solar marketing consulting llc	10			commercial
+suggest		solar marketing	en	US	solar contractor marketing	10			commercial
+suggest		solar marketing	en	US	solar panel affiliate marketing	10			commercial
+suggest		solar marketing	en	US	digital marketing solar power world	10			navigational
+suggest		solar marketing	en	US	solar marketing experts	10			commercial
+suggest		solar marketing	en	US	solar energy digital marketing	10			commercial
+suggest		solar marketing	en	US	marketing plan for solar energy	10			commercial
+suggest		solar marketing	en	US	siga solar marketing philippines inc	10			navigational
+suggest		solar marketing	en	US	solar eclipse marketing	10			commercial
+suggest		solar marketing	en	US	solar marketing and services	10			commercial
+suggest		solar marketing	en	US	solar marketing services	10			commercial
+suggest		solar marketing	en	US	solar flare marketing	10			commercial
+suggest		solar marketing	en	US	solar mail marketing agency	10			commercial
+suggest		solar marketing	en	US	solar system marketing plan	10			commercial
+suggest		solar marketing	en	US	solar direct marketing	10	13.38		commercial
+suggest		solar marketing	en	US	solar digital marketing agency	10			commercial
+suggest		solar marketing	en	US	solar affiliate marketing	10			commercial
+suggest		solar marketing	en	US	solar trend marketing corporation	10			commercial
+suggest		solar marketing	en	US	solar internet marketing	10			commercial
+suggest		solar marketing	en	US	marketing para energia solar	10			commercial
+suggest		solar marketing	en	US	solar marketing materials	10			informational
+suggest		solar marketing	en	US	solar panel marketing companies	10			commercial
+suggest		solar marketing	en	US	solar panel marketing jobs	10			commercial
+suggest		solar marketing	en	US	social media marketing for solar	10			commercial
+suggest		solar marketing	en	US	solar energy marketing plan pdf	10			informational
+suggest		solar marketing	en	US	fast digital marketing solar seo	10			commercial
+suggest		solar marketing	en	US	solar panel marketing plan	10			commercial
+suggest		solar marketing	en	US	unli-solar marketing	10			commercial
+suggest		solar marketing	en	US	marketing strategies for solar business	10			informational
+suggest		solar marketing	en	US	digital marketing for solar panels	10			commercial
+suggest		solar marketing	en	US	amplify solar marketing	10			commercial
+suggest		solar marketing	en	US	solar solutions marketing	10			navigational
+suggest		solar marketing	en	US	solar companies marketing strategies	10			informational
+suggest		solar marketing	en	US	solar installation marketing	10	25.22		commercial
+suggest		solar marketing	en	US	solar marketing consulting	10			commercial
+suggest		solar marketing	en	US	solar pv marketing	10			commercial
+suggest		solar marketing	en	US	solar star marketing	10			commercial
+suggest		solar marketing	en	US	smart solar marketing strategies	10			informational
+suggest		solar marketing	en	US	social media marketing for solar companies	10			commercial
+suggest		what is included in seo	en	US	what is included in seo	30			
+suggest		what is included in seo	en	US	what is included in technical seo	70			informational
+suggest		what is included in seo	en	US	what is included in seo	30			informational
+suggest		what is included in seo	en	US	what is included in seo services	20			informational
+suggest		what is included in seo	en	US	what is included in off page seo	10			informational
+suggest		what is included in seo	en	US	what is included in on page seo	10			informational
+suggest		what is included in seo	en	US	what is included in an seo audit	10			informational
+suggest		seo services include	en	US	seo services include	10			
+suggest		seo services include	en	US	seo services include	10			commercial
+suggest		seo services include	en	US	what do seo services include	10	11.91		informational
+suggest		seo services include	en	US	what does seo services include	10	11.91		informational
+suggest		seo services include	en	US	our seo services include	0			commercial
+suggest		seo package	en	US	seo package	320	30.55		
+suggest		seo package	en	US	seo package for small business	390	44.94		commercial
+suggest		seo package	en	US	seo package prices	390	15.84		commercial
+suggest		seo package	en	US	seo package price	390	15.84		commercial
+suggest		seo package	en	US	small business seo package	390	44.94		commercial
+suggest		seo package	en	US	seo pricing package	390	15.84		commercial
+suggest		seo package	en	US	seo price package	390	15.84		commercial
+suggest		seo package	en	US	seo package cost	390	15.84		commercial
+suggest		seo package	en	US	seo optimization package	320	30.55		commercial
+suggest		seo package	en	US	local seo package	320	27.57		commercial
+suggest		seo package	en	US	seo package	320	30.55		commercial
+suggest		seo package	en	US	seo monthly package	260	15.58		commercial
+suggest		seo package	en	US	monthly seo package	260	15.58		commercial
+suggest		seo package	en	US	seo services package	210	17.1		commercial
+suggest		seo package	en	US	seo package service	210	17.1		commercial
+suggest		seo package	en	US	affordable seo package	210			commercial
+suggest		seo package	en	US	seo service package	210	17.1		commercial
+suggest		seo package	en	US	cheap seo package	140	50.4		commercial
+suggest		seo package	en	US	seo marketing package	110	20.25		commercial
+suggest		seo package	en	US	ecommerce seo package	110			commercial
+suggest		seo package	en	US	seo reseller package	90			commercial
+suggest		seo package	en	US	seo package in india	90	5.76		commercial
+suggest		seo package	en	US	seo package sydney	90			commercial
+suggest		seo package	en	US	best seo package	70			commercial
+suggest		seo package	en	US	website design and seo package	50	57.63		commercial
+suggest		seo package	en	US	seo package uk	50			commercial
+suggest		seo package	en	US	website seo package	50			commercial
+suggest		seo package	en	US	seo link building package	50			commercial
+suggest		seo package	en	US	seo website package	50			commercial
+suggest		seo package	en	US	web design and seo package	50	57.63		commercial
+suggest		seo package	en	US	seo basic package	40			commercial
+suggest		seo package	en	US	buy seo package	40			transactional
+suggest		seo package	en	US	seo company package	40			commercial
+suggest		seo package	en	US	basic seo package	40			commercial
+suggest		seo package	en	US	seo starter package	30			commercial
+suggest		seo package	en	US	seo package prices uk	30			commercial
+suggest		seo package	en	US	seo audit package	30			commercial
+suggest		seo package	en	US	google seo package	20			commercial
+suggest		seo package	en	US	local seo service package	20			commercial
+suggest		seo package	en	US	custom seo package	20			commercial
+suggest		seo package	en	US	seo maintenance package	20			commercial
+suggest		seo package	en	US	what is seo package	20	33.13		informational
+suggest		seo package	en	US	one-time seo package	20			commercial
+suggest		seo package	en	US	one time seo package	20			commercial
+suggest		seo package	en	US	national seo package	10			commercial
+suggest		seo package	en	US	seo package proposal	10			commercial
+suggest		seo package	en	US	seo tool package	10			commercial
+suggest		seo package	en	US	advanced seo package	10			commercial
+suggest		seo package	en	US	seo package deals	10			commercial
+suggest		seo package	en	US	seo package costs	10			commercial
+suggest		seo package	en	US	best seo package in usa	10			commercial
+suggest		seo package	en	US	react-seo package	10			commercial
+suggest		seo package	en	US	seo package toronto	10			commercial
+suggest		seo package	en	US	wordpress seo package	10			commercial
+suggest		seo package	en	US	seo package malaysia	10			commercial
+suggest		seo package	en	US	seo setup package	10			commercial
+suggest		seo package	en	US	seo salary package in india	10			commercial
+suggest		seo package	en	US	starter seo package	10			commercial
+suggest		seo package	en	US	onpage seo package	10			commercial
+suggest		seo package	en	US	react seo package	10			commercial
+suggest		seo package	en	US	seo package laravel	10			commercial
+suggest		seo package	en	US	seo package delhi	10			commercial
+suggest		seo package	en	US	seo package price in india	10			commercial
+suggest		seo package	en	US	affordable local seo package	10			commercial
+suggest		seo package	en	US	seo package in dubai	10			commercial
+suggest		seo package	en	US	free seo package	10			commercial
+suggest		seo package	en	US	seo package in delhi	10			commercial
+suggest		seo package	en	US	umbraco seo package	10			commercial
+suggest		seo package	en	US	complete seo package	10			commercial
+suggest		seo package	en	US	seo package details	10			commercial
+suggest		seo package	en	US	black hat seo package disney	10			commercial
+suggest		seo package	en	US	on page seo package	10			commercial
+suggest		seo package	en	US	best freelance seo package	10			commercial
+suggest		seo package	en	US	e-commerce seo package	10			commercial
+suggest		seo package	en	US	seo laravel package	10			commercial
+suggest		seo package	en	US	flutter seo package	10			commercial
+suggest		seo package	en	US	seo tools laravel package	10			commercial
+suggest		seo package	en	US	singapore seo package	10			commercial
+suggest		seo package	en	US	seo tools bundle package	10			commercial
+suggest		seo package	en	US	best laravel-seo package	10			commercial
+suggest		seo package	en	US	buy seo package online	10			transactional
+suggest		seo package	en	US	full seo package	10			commercial
+suggest		seo package	en	US	what is an seo package	10			informational
+suggest		seo package	en	US	seo package melbourne	10			commercial
+suggest		seo package	en	US	godaddy seo package	10	8.86		commercial
+suggest		seo package	en	US	laravel-seo package	10			commercial
+suggest		seo package	en	US	seo package singapore	10			commercial
+suggest		seo package	en	US	complete seo package opencart	10			commercial
+suggest		seo package	en	US	off page seo package	10			commercial
+suggest		seo package	en	US	mangools seo tools package	10			commercial
+suggest		seo package	en	US	on-page seo package	10			commercial
+suggest		seo package	en	US	seo package deal	10			commercial
+suggest		seo package	en	US	seo package plan	10			commercial
+suggest		seo package	en	US	local business seo package	10			commercial
+suggest		seo package	en	US	next-seo package	10			commercial
+suggest		seo package	en	US	next seo package	10			commercial
+suggest		seo package	en	US	e commerce seo package	10			commercial
+suggest		seo package	en	US	laravel seo package	10			commercial
+suggest		seo package	en	US	seo tools package	10			commercial
+suggest		seo package	en	US	seo package options	10			commercial
+suggest		seo package	en	US	sellvia seo package	10			commercial
+suggest		what does seo include	en	US	what does seo include	10			
+suggest		what does seo include	en	US	what does an seo audit include	20			informational
+suggest		what does seo include	en	US	what does on page seo include	10			informational
+suggest		what does seo include	en	US	what does technical seo include	10			informational
+suggest		what does seo include	en	US	what does on-page seo include	10			informational
+suggest		what does seo include	en	US	what does seo services include	10	11.91		informational
+suggest		what does seo include	en	US	what does monthly seo include	10			informational
+suggest		what does seo include	en	US	what does seo include	10			informational
+suggest		what does seo include	en	US	what does off page seo include	10			informational
+suggest		what does seo include	en	US	what does seo audit include				informational
+suggest		seo deliverables	en	US	seo deliverables	20			
+suggest		seo deliverables	en	US	seo deliverables	20			commercial
+suggest		seo deliverables	en	US	seo proposal deliverables	10			commercial
+suggest		seo deliverables	en	US	seo deliverables template	10			informational
+suggest		seo deliverables	en	US	seo audit deliverables				informational
+suggest		seo deliverables	en	US	monthly seo deliverables				informational
+suggest		seo deliverables	en	US	seo deliverables list				informational
+suggest		seo deliverables	en	US	seo project deliverables				commercial
+suggest		seo deliverables	en	US	seo monthly deliverables				informational
+suggest		seo deliverables	en	US	seo consulting deliverables				commercial
+suggest		seo deliverables	en	US	local seo deliverables				commercial
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie ai	390	12.38		
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie ai	390	12.38		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w ai	320	11.64		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie stron ai	50	15.64		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie pod ai	50	12.94		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w wyszukiwarkach ai	20	7.94		commercial
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie strony ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w google ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w wynikach ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie strony z ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w modelach ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie strony pod ai				informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień				
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień	1300	3.82		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień nfz	880	1.16		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień od narkotyków nfz	880	1.52		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień cennik	880	4.29		commercial
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień dla młodzieży nfz	590	1.22		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek profilaktyczno-leczniczy chorób zakaźnych i leczenia uzależnień	590	2.67		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień pomorskie	390	3.06		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek profilaktyki i leczenia uzależnień spzoz	320			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz śląsk	320			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz łódzkie	260	1.03		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	virtus ośrodek leczenia uzależnień	260	3.44		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień wrocław	260	2.81		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	dobry ośrodek leczenia uzależnień forum	260	1.37		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	piecewo ośrodek leczenia uzależnień	210	1.69		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	vita nova ośrodek leczenia uzależnień w warszawie	210			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz dolnośląskie	210	1.95		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny zamknięty ośrodek leczenia uzależnień	210	5.54		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień kraków nfz	170	1.29		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	wojewódzki ośrodek leczenia uzależnień	170	3		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień cennik najwyżej oceniane	170	3.64		commercial
+suggest		ośrodek leczenia uzależnień	pl	PL	młodzieżowy ośrodek leczenia uzależnień	170	2.8		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	całodobowy ośrodek leczenia uzależnień nfz	170	0.77		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz mazowieckie	170	1.21		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz małopolska	170	0.91		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień częstochowa nfz	170			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień gdańsk	170	2.24		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	stacjonarny ośrodek leczenia uzależnień nfz	140	3.75		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz warszawa	140	0.87		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień warszawa nfz	140	1.16		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień dla dzieci i młodzieży nfz	140	2.09		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień łódź	140	1.19		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień pomorskie	140	6.6		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień nfz opolskie	140			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień odtrucie alkoholowe detoks magdalenka ośrodek dobrze	140	2.85		commercial
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek terapii leczenia uzależnień be free	140	3.7		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	wandzin ośrodek leczenia uzależnień	140	3.13		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień lublin	140	2.63		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień alkoholowych	140	6.63		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień	140			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	gorzyce ośrodek leczenia uzależnień	110	4.59		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz zachodniopomorskie	110			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz kujawsko-pomorskie	110	1.35		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień od narkotyków	110			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz warmińsko-mazurskie	110			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz lubelskie	110			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień nfz warmińsko mazurskie	110			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień warszawa	110	4.72		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	katolicki ośrodek leczenia uzależnień dla dorosłych nfz	110			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień dla młodzieży	110	1.64		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień poznań	110	5.84		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień wejherowo	110	2.41		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień krajna	110	4.17		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień bielsko biała	90	2.74		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień kraków	90	5.78		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień nfz szczecin	90			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	piecewo ośrodek leczenia uzależnień nfz	90			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	warta ośrodek leczenia uzależnień	90			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień alkoholowych	90			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień wielkopolska	90	6.45		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	otwock ośrodek leczenia uzależnień opinie	90	2.09		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień podkarpackie	90	2.01		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień prywatny	90	7.78		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień kielce	90	2.87		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień zagaje	90	6.8		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień wielkopolska	90	4.03		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień częstochowa	90	2.88		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień śląsk	90	3.06		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień katowice	70	3.01		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	tratwa prywatny ośrodek terapii leczenia uzależnień opinie	70	8.09		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień trójmiasto	70	3.1		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień karłowicza 1 lublin	70			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień od gier komputerowych	70	0.54		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień nfz pomorskie	70			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień szczecin	70	1.57		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień rzeszów	70	3.52		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień poznań cennik	70	5.01		commercial
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień lubelskie	70	2.28		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	najlepszy ośrodek leczenia uzależnień w polsce	50	2.76		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień kujawsko pomorskie	50	2.32		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień lublin opinie	50			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień gliwice	50			navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	gliwice ośrodek leczenia uzależnień	50	1.71		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień częstochowa	50	5.13		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień tarnów	50	3.79		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień radom	50	3.81		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	katolicki ośrodek leczenia uzależnień dla młodzieży	50	0.52		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień pomorskie	50	1.98		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień od hazardu	50	2.53		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	zamknięty ośrodek leczenia uzależnień gniezno	50	1.91		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień stalowa wola	50	1.24		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	lubiąż ośrodek leczenia uzależnień	50	1.92		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień opinie	50			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	rożnowice ośrodek leczenia uzależnień	50	1.16		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień opole	50	3.3		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień lubuskie	50	2.71		navigational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień śląsk	50	3.2		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	wandzin ośrodek leczenia uzależnień opinie	50			informational
+suggest		ośrodek leczenia uzależnień	pl	PL	prywatny ośrodek leczenia uzależnień kusowo opinie	50	7.52		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	dzienny ośrodek leczenia uzależnień	50	4.22		informational
+suggest		ośrodek leczenia uzależnień	pl	PL	ośrodek leczenia uzależnień fundacji arka zdjęcia	50	0.57		informational
+suggest		pozycjonowanie kancelarii	pl	PL	pozycjonowanie kancelarii	40	12.77		
+suggest		pozycjonowanie kancelarii	pl	PL	pozycjonowanie kancelarii	40	12.77		commercial
+suggest		pozycjonowanie międzynarodowe	pl	PL	pozycjonowanie międzynarodowe	90			
+suggest		pozycjonowanie międzynarodowe	pl	PL	pozycjonowanie międzynarodowe	90			informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie	50	2.34		
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie strony	140	2.88		informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie stron	140	2.88		informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie	50	2.34		informational
+suggest		na czym polega pozycjonowanie	pl	PL	pozycjonowanie strony na czym polega	40			informational
+suggest		na czym polega pozycjonowanie	pl	PL	pozycjonowanie stron na czym polega	40			informational
+suggest		na czym polega pozycjonowanie	pl	PL	pozycjonowanie stron internetowych na czym polega	30	1.57		informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie stron internetowych	30			informational
+suggest		na czym polega pozycjonowanie	pl	PL	pozycjonowanie na czym polega	30	3.23		informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie produktu	10			informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie strony internetowej	10	5.35		informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie stron w internecie	10			informational
+suggest		na czym polega pozycjonowanie	pl	PL	pozycjonowanie organiczne na czym polega	10			informational
+suggest		na czym polega pozycjonowanie	pl	PL	na czym polega pozycjonowanie marek produktów				informational
+suggest		что входит в seo	ru	UA	что входит в seo	0			
+suggest		что входит в seo	ru	UA	что входит в seo продвижение	10			informational
+suggest		что входит в seo	ru	UA	что входит в seo аудит	10			informational
+suggest		что входит в seo	ru	UA	что входит в seo оптимизацию	10			informational
+suggest		что входит в seo	ru	UA	что входит в seo	0			informational
+suggest		что входит в seo	ru	UA	что входит в seo аудит сайта				informational
+suggest		продвижение сайта адвоката	ru	UA	продвижение сайта адвоката	20			
+suggest		продвижение сайта адвоката	ru	UA	продвижение сайта адвоката	20			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина	30	1.82		
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет магазина	70	2.79		commercial
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет-магазина	70	2.79		commercial
+suggest		продвижение интернет магазина	ru	UA	seo-продвижение интернет-магазина	70	2.79		informational
+suggest		продвижение интернет магазина	ru	UA	поисковое продвижение интернет магазина	40			commercial
+suggest		продвижение интернет магазина	ru	UA	поисковое продвижение интернет-магазина	40			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение сайта интернет магазина	30			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина	30	1.82		commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина	30	1.82		commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение сайта интернет-магазина	30			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина заказать	20			transactional
+suggest		продвижение интернет магазина	ru	UA	заказать продвижение интернет-магазина	20			transactional
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет магазина цена	20			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина заказать	20			transactional
+suggest		продвижение интернет магазина	ru	UA	заказать продвижение интернет магазина	20			transactional
+suggest		продвижение интернет магазина	ru	UA	сео продвижение интернет-магазина	20	4.88		commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение ювелирного интернет-магазина	20			commercial
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет-магазина цена	20			commercial
+suggest		продвижение интернет магазина	ru	UA	сео продвижение интернет магазина	20	4.88		commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение ювелирного интернет магазина	20			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина цена	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина под ключ	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина косметики	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина строительных материалов	10			navigational
+suggest		продвижение интернет магазина	ru	UA	комплексное продвижение интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина стоимость услуг	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина цветов	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение мебельного интернет магазина	10			navigational
+suggest		продвижение интернет магазина	ru	UA	seo продвижение для интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина стоимость услуг	10			commercial
+suggest		продвижение интернет магазина	ru	UA	поисковое продвижение сайта интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	с чего начать продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина мебели	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина стоимость	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина автозапчастей	10	2.52		navigational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина харьков	10			commercial
+suggest		продвижение интернет магазина	ru	UA	заказать сео продвижение интернет-магазина	10			transactional
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина продажи	10			commercial
+suggest		продвижение интернет магазина	ru	UA	комплексное продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина цена за месяц	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина мебели	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина автозапчастей	10	2.52		navigational
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет магазина самостоятельно	10			informational
+suggest		продвижение интернет магазина	ru	UA	запуск и продвижение интернет-магазина с нуля	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина в яндексе	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина инстаграм	10			navigational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина в поисковиках	10			commercial
+suggest		продвижение интернет магазина	ru	UA	кейс продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	создание и продвижение интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина киев	10			commercial
+suggest		продвижение интернет магазина	ru	UA	реклама продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	smm продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина женской одежды	10			commercial
+suggest		продвижение интернет магазина	ru	UA	создание и продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина одежды	10			commercial
+suggest		продвижение интернет магазина	ru	UA	кейс: продвижение интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина в гугле	10			informational
+suggest		продвижение интернет магазина	ru	UA	реклама продвижение интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	разработка и продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина строительных материалов	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина цены	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина в инстаграм	10			navigational
+suggest		продвижение интернет магазина	ru	UA	эффективное продвижение интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	запуск и продвижение интернет магазина с нуля	10			commercial
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет-магазина самостоятельно	10			informational
+suggest		продвижение интернет магазина	ru	UA	seo-продвижение интернет-магазина самостоятельно	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина одежды	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина в гугл	10			informational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина в гугл	10			commercial
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет-магазина заказать	10			commercial
+suggest		продвижение интернет магазина	ru	UA	сколько стоит продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина цена	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина женской одежды	10			commercial
+suggest		продвижение интернет магазина	ru	UA	разработка и продвижение интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина в соц сетях	10			informational
+suggest		продвижение интернет магазина	ru	UA	сео продвижение интернет-магазина цена	10			commercial
+suggest		продвижение интернет магазина	ru	UA	с чего начать продвижение интернет-магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	seo продвижение интернет магазина заказать	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина продажи	10			commercial
+suggest		продвижение интернет магазина	ru	UA	сео продвижение сайта интернет-магазина	10			navigational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина инстаграм	10			navigational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина под ключ	10			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина в инстаграм	10			navigational
+suggest		продвижение интернет магазина	ru	UA	эффективное продвижение интернет магазина	10			commercial
+suggest		продвижение интернет магазина	ru	UA	сео продвижение сайта интернет магазина	10			navigational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина форум	0			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина форум	0			informational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина инструкция	0			informational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина с чего начать	0			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина оффлайн	0			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина 2016	0			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина 2018	0			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина 2019	0			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина самостоятельно пошаговая инструкция	0			informational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина 2021	0			commercial
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина книга	0			commercial
+suggest		продвижение интернет магазина	ru	UA	сео продвижение интернет-магазина самостоятельно	0			navigational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет-магазина в социальных сетях	0			commercial
+suggest		продвижение интернет магазина	ru	UA	создание интернет магазина и продвижение	0			commercial
+suggest		продвижение интернет магазина	ru	UA	пошаговое продвижение интернет магазина	0			informational
+suggest		продвижение интернет магазина	ru	UA	продвижение интернет магазина статьями	0			commercial
+suggest		продвижение сайтов за рубежом	ru	UA	продвижение сайтов за рубежом	20			
+suggest		продвижение сайтов за рубежом	ru	UA	продвижение сайтов за рубежом	20			commercial

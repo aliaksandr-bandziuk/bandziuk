@@ -1,0 +1,20 @@
+[
+  {"op": "insert", "doc": "blog-what-is-included-in-seo", "where": "before", "key": "6a84bef857dd", "blocks": [
+    ["normal", "How this work is sold as priced packages, and which package lines to avoid, is covered in [SEO packages for small business](/blog/seo-packages-for-small-business)."]
+  ]},
+  {"op": "insert", "doc": "blog-what-is-included-in-seo.pl", "where": "before", "key": "2f0025d7a1c3", "blocks": [
+    ["normal", "Jak ta praca jest sprzedawana w pakietach i których pozycji w pakiecie unikać, opisuję w tekście [pakiety SEO dla małej firmy](/pl/blog/pakiety-seo-dla-malej-firmy)."]
+  ]},
+  {"op": "insert", "doc": "blog-what-is-included-in-seo.ru", "where": "before", "key": "2c182555f5b0", "blocks": [
+    ["normal", "Как эту работу продают в виде пакетов и каких пунктов в пакете избегать, описано в статье [SEO-пакеты для малого бизнеса](/ru/blog/seo-pakety-dlya-malogo-biznesa)."]
+  ]},
+  {"op": "insert", "doc": "service-local-seo", "where": "after", "key": "c8bf717a4487", "blocks": [
+    ["normal", "What a local SEO package should include, and which package lines break Google's rules, is described in [SEO packages for small business](/blog/seo-packages-for-small-business)."]
+  ]},
+  {"op": "insert", "doc": "service-local-seo.pl", "where": "after", "key": "5af7b623b18c", "blocks": [
+    ["normal", "Co powinien zawierać pakiet pozycjonowania lokalnego i które pozycje w pakiecie łamią zasady Google, opisuję w tekście [pakiety SEO dla małej firmy](/pl/blog/pakiety-seo-dla-malej-firmy)."]
+  ]},
+  {"op": "insert", "doc": "service-local-seo.ru", "where": "after", "key": "65ef705e4f83", "blocks": [
+    ["normal", "Что должно входить в пакет локального SEO и какие пункты пакета нарушают правила Google, описано в статье [SEO-пакеты для малого бизнеса](/ru/blog/seo-pakety-dlya-malogo-biznesa)."]
+  ]}
+]

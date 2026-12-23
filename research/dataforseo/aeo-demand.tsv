@@ -1,0 +1,105 @@
+kind	topic	seed	lang	market	keyword	volume	cpc	competition	intent
+head	aeo		en	US	aeo services	480	38.46	LOW	
+head	aeo		en	US	aeo agency				
+head	aeo		en	US	aeo company	260	90.37	LOW	
+head	aeo		en	US	aeo consultant	170	23.92	LOW	
+head	aeo		en	US	aeo expert				
+head	aeo		en	US	aeo seo	720	10.89	MEDIUM	
+head	aeo		en	US	aeo optimization	720	34.83	MEDIUM	
+head	aeo		en	US	answer engine optimization services				
+head	aeo		en	US	answer engine optimization agency				
+head	aeo		en	US	answer engine optimization company				
+head	aeo		en	US	ai overviews optimization				
+head	aeo		en	US	ai overview seo				
+head	aeo		en	US	ai overview optimization services				
+head	aeo		en	US	google ai overviews seo				
+head	aeo		en	US	featured snippet optimization	40		LOW	
+head	aeo		en	US	how to rank in ai overviews				
+head	aeo		en	US	get cited in ai overviews				
+head	aeo		en	UK	aeo services	70	34.51	HIGH	
+head	aeo		en	UK	aeo agency				
+head	aeo		en	UK	aeo company	20	2.52	MEDIUM	
+head	aeo		en	UK	aeo consultant	30	56.6	LOW	
+head	aeo		en	UK	aeo expert				
+head	aeo		en	UK	aeo seo	210	17.95	MEDIUM	
+head	aeo		en	UK	aeo optimization	70	15.83	HIGH	
+head	aeo		en	UK	answer engine optimization services				
+head	aeo		en	UK	answer engine optimization agency				
+head	aeo		en	UK	answer engine optimization company				
+head	aeo		en	UK	ai overviews optimization				
+head	aeo		en	UK	ai overview seo				
+head	aeo		en	UK	ai overview optimization services				
+head	aeo		en	UK	google ai overviews seo				
+head	aeo		en	UK	featured snippet optimization	10			
+head	aeo		en	UK	how to rank in ai overviews				
+head	aeo		en	UK	get cited in ai overviews				
+head	aeo		pl	PL	pozycjonowanie ai	390	12.38	MEDIUM	
+head	aeo		pl	PL	pozycjonowanie w ai	320	11.64	MEDIUM	
+head	aeo		pl	PL	pozycjonowanie pod ai	50	12.94	LOW	
+head	aeo		pl	PL	pozycjonowanie stron ai	50	15.64	MEDIUM	
+head	aeo		pl	PL	pozycjonowanie ai warszawa				
+head	aeo		pl	PL	optymalizacja aeo				
+head	aeo		pl	PL	aeo seo	90	2.22	HIGH	
+head	aeo		pl	PL	agencja aeo				
+head	aeo		pl	PL	pozycjonowanie w ai overviews				
+head	aeo		pl	PL	optymalizacja pod ai overviews				
+head	aeo		pl	PL	pozycjonowanie w google ai				
+head	aeo		ru	PL	aeo оптимизация	10			
+head	aeo		ru	PL	aeo продвижение	10		HIGH	
+head	aeo		ru	PL	оптимизация под ответы ии				
+head	aeo		ru	PL	продвижение в ответах нейросетей				
+head	aeo		ru	PL	продвижение в нейросетях	10			
+head	aeo		ru	PL	seo под нейросети				
+head	aeo		ru	PL	оптимизация под ai overviews				
+head	aeo		ru	PL	продвижение в ai overviews				
+head	aeo		ru	PL	продвижение в обзорах от ии				
+head	aeo		ru	PL	как попасть в ответы нейросетей	0			
+head	aeo		ru	UA	aeo оптимизация	10			
+head	aeo		ru	UA	aeo продвижение	10	1.68	HIGH	
+head	aeo		ru	UA	оптимизация под ответы ии				
+head	aeo		ru	UA	продвижение в ответах нейросетей				
+head	aeo		ru	UA	продвижение в нейросетях	10	8.29	HIGH	
+head	aeo		ru	UA	seo под нейросети				
+head	aeo		ru	UA	оптимизация под ai overviews				
+head	aeo		ru	UA	продвижение в ai overviews				
+head	aeo		ru	UA	продвижение в обзорах от ии				
+head	aeo		ru	UA	как попасть в ответы нейросетей				
+head	aeo		ru	KZ	aeo оптимизация	10		MEDIUM	
+head	aeo		ru	KZ	aeo продвижение	10		HIGH	
+head	aeo		ru	KZ	оптимизация под ответы ии				
+head	aeo		ru	KZ	продвижение в ответах нейросетей				
+head	aeo		ru	KZ	продвижение в нейросетях	10	1.45	MEDIUM	
+head	aeo		ru	KZ	seo под нейросети				
+head	aeo		ru	KZ	оптимизация под ai overviews				
+head	aeo		ru	KZ	продвижение в ai overviews				
+head	aeo		ru	KZ	продвижение в обзорах от ии				
+head	aeo		ru	KZ	как попасть в ответы нейросетей	10		LOW	
+suggest		aeo services	en	US	aeo services	480	38.46		
+suggest		aeo services	en	US	aeo services	480	38.46		navigational
+suggest		aeo services	en	US	answer engine optimization aeo services	320	19.07		commercial
+suggest		aeo services	en	US	aeo seo services	30			commercial
+suggest		aeo services	en	US	aeo card services	20	0.29		navigational
+suggest		aeo services	en	US	aeo financial services limited	10			commercial
+suggest		aeo services	en	US	aeo services inc reviews	10			commercial
+suggest		aeo services	en	US	what is aeo services	10	6.19		informational
+suggest		aeo services	en	US	aeo services in india	10			commercial
+suggest		aeo services	en	US	aeo and geo services	10	247.84		commercial
+suggest		aeo services	en	US	aeo credit card services	10			navigational
+suggest		answer engine optimization services	en	US	answer engine optimization services	720	34.56		
+suggest		answer engine optimization services	en	US	answer engine optimization services	720	34.56		informational
+suggest		answer engine optimization services	en	US	answer engine optimization aeo services	320	19.07		commercial
+suggest		answer engine optimization services	en	US	best answer engine optimization services	170			commercial
+suggest		answer engine optimization services	en	US	top answer engine optimization services for ai industry	90			commercial
+suggest		answer engine optimization services	en	US	best answer engine optimization services for ai visibility	30			commercial
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie ai	390	12.38		
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie ai	390	12.38		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w ai	320	11.64		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie stron ai	50	15.64		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie pod ai	50	12.94		informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w wyszukiwarkach ai	20	7.94		commercial
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie strony ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w google ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w wynikach ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie strony z ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie w modelach ai				informational
+suggest		pozycjonowanie ai	pl	PL	pozycjonowanie strony pod ai				informational

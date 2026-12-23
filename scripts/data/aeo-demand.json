@@ -1,0 +1,76 @@
+{
+ "note": "AEO service page group 23.12.2026",
+ "queries": [],
+ "heads": {
+  "aeo": {
+   "en": [
+    "aeo services",
+    "aeo agency",
+    "aeo company",
+    "aeo consultant",
+    "aeo expert",
+    "aeo seo",
+    "aeo optimization",
+    "answer engine optimization services",
+    "answer engine optimization agency",
+    "answer engine optimization company",
+    "ai overviews optimization",
+    "ai overview seo",
+    "ai overview optimization services",
+    "google ai overviews seo",
+    "featured snippet optimization",
+    "how to rank in ai overviews",
+    "get cited in ai overviews"
+   ],
+   "pl": [
+    "pozycjonowanie ai",
+    "pozycjonowanie w ai",
+    "pozycjonowanie pod ai",
+    "pozycjonowanie stron ai",
+    "pozycjonowanie ai warszawa",
+    "optymalizacja aeo",
+    "aeo seo",
+    "agencja aeo",
+    "pozycjonowanie w ai overviews",
+    "optymalizacja pod ai overviews",
+    "pozycjonowanie w google ai"
+   ],
+   "ru": [
+    "aeo оптимизация",
+    "aeo продвижение",
+    "оптимизация под ответы ии",
+    "продвижение в ответах нейросетей",
+    "продвижение в нейросетях",
+    "seo под нейросети",
+    "оптимизация под ai overviews",
+    "продвижение в ai overviews",
+    "продвижение в обзорах от ии",
+    "как попасть в ответы нейросетей"
+   ]
+  }
+ },
+ "suggest": {
+  "en": [
+   "aeo services",
+   "answer engine optimization services"
+  ],
+  "pl": [
+   "pozycjonowanie ai"
+  ],
+  "ru": [
+   "продвижение в нейросетях"
+  ]
+ },
+ "serp": {
+  "en": [
+   "aeo services",
+   "answer engine optimization services"
+  ],
+  "pl": [
+   "pozycjonowanie ai"
+  ],
+  "ru": [
+   "продвижение в нейросетях"
+  ]
+ }
+}

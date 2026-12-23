@@ -1,0 +1,1154 @@
+{
+ "volume": [
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo services",
+   "volume": 480,
+   "cpc": 38.46,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo agency",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo company",
+   "volume": 260,
+   "cpc": 90.37,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo consultant",
+   "volume": 170,
+   "cpc": 23.92,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo expert",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo seo",
+   "volume": 720,
+   "cpc": 10.89,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo optimization",
+   "volume": 720,
+   "cpc": 34.83,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization services",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization agency",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization company",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai overviews optimization",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai overview seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai overview optimization services",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "google ai overviews seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "featured snippet optimization",
+   "volume": 40,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to rank in ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "get cited in ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "aeo services",
+   "volume": 70,
+   "cpc": 34.51,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "aeo agency",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "aeo company",
+   "volume": 20,
+   "cpc": 2.52,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "aeo consultant",
+   "volume": 30,
+   "cpc": 56.6,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "aeo expert",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "aeo seo",
+   "volume": 210,
+   "cpc": 17.95,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "aeo optimization",
+   "volume": 70,
+   "cpc": 15.83,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "answer engine optimization services",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "answer engine optimization agency",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "answer engine optimization company",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "ai overviews optimization",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "ai overview seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "ai overview optimization services",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "google ai overviews seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "featured snippet optimization",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "how to rank in ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "get cited in ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie ai",
+   "volume": 390,
+   "cpc": 12.38,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w ai",
+   "volume": 320,
+   "cpc": 11.64,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie pod ai",
+   "volume": 50,
+   "cpc": 12.94,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie stron ai",
+   "volume": 50,
+   "cpc": 15.64,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie ai warszawa",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "optymalizacja aeo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "aeo seo",
+   "volume": 90,
+   "cpc": 2.22,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "agencja aeo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "optymalizacja pod ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w google ai",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "aeo оптимизация",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "aeo продвижение",
+   "volume": 10,
+   "cpc": null,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "оптимизация под ответы ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "продвижение в ответах нейросетей",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "продвижение в нейросетях",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "seo под нейросети",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "оптимизация под ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "продвижение в ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "продвижение в обзорах от ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "как попасть в ответы нейросетей",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "aeo оптимизация",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "aeo продвижение",
+   "volume": 10,
+   "cpc": 1.68,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "оптимизация под ответы ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение в ответах нейросетей",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение в нейросетях",
+   "volume": 10,
+   "cpc": 8.29,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo под нейросети",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "оптимизация под ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение в ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "продвижение в обзорах от ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "как попасть в ответы нейросетей",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "aeo оптимизация",
+   "volume": 10,
+   "cpc": null,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "aeo продвижение",
+   "volume": 10,
+   "cpc": null,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "оптимизация под ответы ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "продвижение в ответах нейросетей",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "продвижение в нейросетях",
+   "volume": 10,
+   "cpc": 1.45,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "seo под нейросети",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "оптимизация под ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "продвижение в ai overviews",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "продвижение в обзорах от ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "aeo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "как попасть в ответы нейросетей",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  }
+ ],
+ "suggest": [
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo services",
+   "volume": 480,
+   "cpc": 38.46,
+   "intent": null
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo services",
+   "volume": 480,
+   "cpc": 38.46,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization aeo services",
+   "volume": 320,
+   "cpc": 19.07,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo seo services",
+   "volume": 30,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo card services",
+   "volume": 20,
+   "cpc": 0.29,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo financial services limited",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo services inc reviews",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is aeo services",
+   "volume": 10,
+   "cpc": 6.19,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo services in india",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo and geo services",
+   "volume": 10,
+   "cpc": 247.84,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "aeo services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo credit card services",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "answer engine optimization services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization services",
+   "volume": 720,
+   "cpc": 34.56,
+   "intent": null
+  },
+  {
+   "kind": "suggest",
+   "seed": "answer engine optimization services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization services",
+   "volume": 720,
+   "cpc": 34.56,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "answer engine optimization services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization aeo services",
+   "volume": 320,
+   "cpc": 19.07,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "answer engine optimization services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best answer engine optimization services",
+   "volume": 170,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "answer engine optimization services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "top answer engine optimization services for ai industry",
+   "volume": 90,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "answer engine optimization services",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best answer engine optimization services for ai visibility",
+   "volume": 30,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie ai",
+   "volume": 390,
+   "cpc": 12.38,
+   "intent": null
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie ai",
+   "volume": 390,
+   "cpc": 12.38,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w ai",
+   "volume": 320,
+   "cpc": 11.64,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie stron ai",
+   "volume": 50,
+   "cpc": 15.64,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie pod ai",
+   "volume": 50,
+   "cpc": 12.94,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w wyszukiwarkach ai",
+   "volume": 20,
+   "cpc": 7.94,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie strony ai",
+   "volume": null,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w google ai",
+   "volume": null,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w wynikach ai",
+   "volume": null,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie strony z ai",
+   "volume": null,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie w modelach ai",
+   "volume": null,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "pozycjonowanie ai",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie strony pod ai",
+   "volume": null,
+   "cpc": null,
+   "intent": "informational"
+  }
+ ],
+ "questions": [
+  {
+   "kind": "serp",
+   "lang": "en",
+   "market": "US",
+   "keyword": "aeo services",
+   "paa": [
+    "What are AEO services?",
+    "Is AEO legit?",
+    "What is AEO vs SEO?",
+    "What are examples of AEO?",
+    "What does AEO stand for legal?",
+    "What are the four types of SEO?"
+   ],
+   "organic": [
+    "1. google.com — Answer Engine Optimization (AEO) Services",
+    "2. google.com — Answer Engine Optimization (AEO) Services - Orange Marketing",
+    "3. google.com — AEO Services: What We Do, Who It Is For and What It Costs",
+    "4. google.com — AEO Agency - Answer Engine Optimization Services",
+    "5. google.com — What Are AEO Services?",
+    "6. google.com — 10 Best Answer Engine Optimization (AEO) Agencies in ...",
+    "7. google.com — AEO Services: Complete Guide to Answer Engine ...",
+    "8. google.com — Answer Engine Optimization (AEO) Services | AI Search ...",
+    "9. google.com — 10 AEO Agencies for Growing AI Visibility & Revenue (2026)",
+    "10. google.com — AEO Explained: How Local Businesses Get ..."
+   ],
+   "own": [],
+   "aiOverview": true
+  },
+  {
+   "kind": "serp",
+   "lang": "en",
+   "market": "US",
+   "keyword": "answer engine optimization services",
+   "paa": [
+    "Is AEO replacing SEO?",
+    "How much does an SEO service cost?",
+    "What are the top AEO companies?",
+    "Should you pay for SEO services?",
+    "Can ChatGPT do my SEO?",
+    "How much does SEO typically cost?"
+   ],
+   "organic": [
+    "1. google.com — Answer Engine Optimization (AEO) Services",
+    "2. google.com — AEO Agency - Answer Engine Optimization Services",
+    "3. google.com — Introduction to Answer Engine Optimization (AEO)",
+    "4. google.com — Answer Engine Optimization (AEO) Services",
+    "5. google.com — Answer Engine Optimization (AEO) Services - Orange Marketing",
+    "6. google.com — The Top Answer Engine Optimization (AEO) Companies of ...",
+    "7. google.com — Best Answer Engine Optimization Agency: Top Picks 2026",
+    "8. google.com — 10 Best Answer Engine Optimization Agencies for AI Search",
+    "9. google.com — Answer Engine Optimization (AEO) Services",
+    "10. google.com — Answer Engine Optimisation (AEO) Explained in 6 Minutes"
+   ],
+   "own": [],
+   "aiOverview": true
+  },
+  {
+   "kind": "serp",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie ai",
+   "paa": [
+    "Na czym polega pozycjonowanie?",
+    "Jak nazywa się pozycjonowanie w AI?",
+    "Czy AI zużywa dużo energii?",
+    "Ile kosztuje SEO pozycjonowanie?",
+    "Ile trwa nauka SEO?",
+    "Ile się płaci za pozycjonowanie w Google?"
+   ],
+   "organic": [
+    "1. google.com — Pozycjonowanie AI: Twoja firma w ChatGPT i AI Overviews",
+    "2. google.com — Pozycjonowanie w AI - SEO AI (GEO) Oferta + Porady",
+    "3. google.com — Pozycjonowanie w AI / SEO AI / GEO / AIO / AISO",
+    "4. google.com — Pozycjonowanie AI SEO w LLM",
+    "5. google.com — Pozycjonowanie AI",
+    "6. google.com — Pozycjonowanie w AI Overviews | Strategie AEO i GEO",
+    "7. google.com — Pozycjonowanie AI, GEO - widoczność w wyszukwiarkach AI",
+    "8. google.com — Pozycjonowanie AI (AI SEO)",
+    "9. google.com — GEO – Pozycjonowanie w modelach AI",
+    "10. google.com — Jak pozycjonować się w AI? Budowanie widoczności w ..."
+   ],
+   "own": [],
+   "aiOverview": true
+  },
+  {
+   "kind": "serp",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "продвижение в нейросетях",
+   "paa": [],
+   "organic": [
+    "1. google.com — GEO — эпоха продвижения в нейросетях уже наступила. ...",
+    "2. google.com — GEO-продвижение в нейросетях: AI оптимизация под ...",
+    "3. google.com — GEO-продвижение в нейросетях | AI SEO и ... - Qmedia",
+    "4. google.com — SEO-продвижение в нейросетях: что такое GEO и AEO, как ...",
+    "5. google.com — Генеративная оптимизация (GEO): как бизнесу ...",
+    "6. google.com — Продвижение в нейросетях и AI SEO",
+    "7. google.com — GEO-продвижение: ваш сайт и бренд в нейросетях",
+    "8. google.com — Этапы продвижения сайта в нейросетях: полный ...",
+    "9. google.com — Как продвигаться в нейросетях: AEO/GEO и аналитика",
+    "10. google.com — GEO-продвижение в нейросетях: как брендам попадать ..."
+   ],
+   "own": [],
+   "aiOverview": true
+  }
+ ],
+ "updated": "2026-12-23T13:46:16.229Z"
+}

@@ -54,7 +54,7 @@ const t = (en, pl, ru) => ({ en, pl, ru });
 // [labels, candidates]
 const AI = [
   [t("Generative engine optimization (GEO)", "Optymalizacja GEO i AI SEO", "AI SEO и GEO-оптимизация"), ["ai-ready-seo-and-geo-optimization"]],
-  [t("Answer engine optimization (AEO)", "Pozycjonowanie w AI i ChatGPT", ""), ["answer-engine-optimization-services"]],
+  [t("Answer engine optimization (AEO)", "Pozycjonowanie w AI (AEO)", "AEO-оптимизация"), ["answer-engine-optimization-services"]],
   [t("AI SEO services", "Usługi AI SEO", "AI SEO-продвижение"), ["ai-seo-services"]],
   [t("ChatGPT SEO", "Pozycjonowanie w ChatGPT", "Продвижение в ChatGPT"), ["chatgpt-seo-services"]],
   [t("LLM SEO", "LLM SEO", "LLM SEO"), ["llm-seo-services"]],
@@ -580,7 +580,7 @@ function build(lang, r) {
     ]),
     fcol(L(TXT.fAi), fromRows([
       [t("GEO services", "Optymalizacja GEO", "GEO-оптимизация"), ["ai-ready-seo-and-geo-optimization"]],
-      [t("AEO services", "Pozycjonowanie w AI i ChatGPT", ""), ["answer-engine-optimization-services"]],
+      [t("AEO services", "Pozycjonowanie w AI (AEO)", "AEO-оптимизация"), ["answer-engine-optimization-services"]],
       [t("ChatGPT SEO", "Pozycjonowanie w ChatGPT", "Продвижение в ChatGPT"), ["chatgpt-seo-services"]],
       [t("AI visibility audit", "Audyt widoczności w AI", "Аудит видимости в ИИ"), ["ai-visibility-audit"]],
       [t("AI brand monitoring", "Monitoring marki w AI", "Мониторинг бренда в ИИ"), ["ai-brand-monitoring"]],

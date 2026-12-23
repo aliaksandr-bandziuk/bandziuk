@@ -1,0 +1,38 @@
+[
+  {"op": "insert", "doc": "blog-geo-vs-seo", "where": "after", "key": "bef31788b248", "blocks": [
+    ["normal", "The 2026 click data, OpenAI's own job posting for SEO and AEO, and a way to calculate whether SEO pays off for a small business are collected in [is SEO still worth it in 2027](/blog/is-seo-worth-it-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-geo-vs-seo.pl", "where": "after", "key": "fe3c53a7cc2b", "blocks": [
+    ["normal", "Dane o kliknięciach z 2026 roku, ofertę pracy OpenAI do SEO i AEO oraz sposób, by policzyć, czy pozycjonowanie zwróci się małej firmie, zebrałem w tekście [czy pozycjonowanie ma sens w 2027 roku](/pl/blog/czy-pozycjonowanie-ma-sens-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-geo-vs-seo.ru", "where": "after", "key": "2525f16b51f0", "blocks": [
+    ["normal", "Данные о кликах за 2026 год, вакансию OpenAI по SEO и AEO и способ посчитать, окупится ли SEO для малого бизнеса, я собрал в статье [стоит ли платить за SEO в 2027 году](/ru/blog/stoit-li-platit-za-seo-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-what-is-included-in-seo", "where": "after", "key": "d706bdd21ce4", "blocks": [
+    ["normal", "GEO and AEO rest on the first four parts of the work. The reasons, with Google's own guidance and 2026 data, are in [is SEO still worth it in 2027](/blog/is-seo-worth-it-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-what-is-included-in-seo.pl", "where": "after", "key": "278d550205a7", "blocks": [
+    ["normal", "GEO i AEO stoją na pierwszych czterech częściach pracy. Dlaczego, na podstawie wytycznych Google i danych z 2026 roku, piszę w tekście [czy pozycjonowanie ma sens w 2027 roku](/pl/blog/czy-pozycjonowanie-ma-sens-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-what-is-included-in-seo.ru", "where": "after", "key": "873743fee6c7", "blocks": [
+    ["normal", "GEO и AEO стоят на первых четырёх частях работы. Почему — с опорой на руководство Google и данные 2026 года — в статье [стоит ли платить за SEO в 2027 году](/ru/blog/stoit-li-platit-za-seo-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-cost", "where": "after", "key": "d667b3c386c2", "blocks": [
+    ["normal", "Whether this monthly cost will pay off for your business, with a simple break-even calculation, is covered in [is SEO still worth it in 2027](/blog/is-seo-worth-it-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-cost.pl", "where": "after", "key": "b0ea5ab53a87", "blocks": [
+    ["normal", "Czy ten miesięczny koszt zwróci się w Twojej firmie, z prostym wyliczeniem progu opłacalności, opisuję w tekście [czy pozycjonowanie ma sens w 2027 roku](/pl/blog/czy-pozycjonowanie-ma-sens-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-cost.ru", "where": "after", "key": "883783338259", "blocks": [
+    ["normal", "Окупится ли эта ежемесячная стоимость для вашего бизнеса, с простым расчётом точки окупаемости, — в статье [стоит ли платить за SEO в 2027 году](/ru/blog/stoit-li-platit-za-seo-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-timeline", "where": "after", "key": "1870ddb18f7e", "blocks": [
+    ["normal", "How to decide before you start whether SEO is worth paying for at all, and which searches still bring customers next to AI answers, is in [is SEO still worth it in 2027](/blog/is-seo-worth-it-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-timeline.pl", "where": "after", "key": "7dee5b0b10bd", "blocks": [
+    ["normal", "Jak jeszcze przed startem ocenić, czy pozycjonowanie w ogóle ma sens, i które zapytania wciąż dają klientów obok odpowiedzi AI, opisuję w tekście [czy pozycjonowanie ma sens w 2027 roku](/pl/blog/czy-pozycjonowanie-ma-sens-2027)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-timeline.ru", "where": "after", "key": "f41a1b2b663a", "blocks": [
+    ["normal", "Как ещё до старта оценить, стоит ли вообще платить за SEO, и какие запросы по-прежнему приводят клиентов рядом с ответами ИИ, — в статье [стоит ли платить за SEO в 2027 году](/ru/blog/stoit-li-platit-za-seo-2027)."]
+  ]}
+]

@@ -1,0 +1,20 @@
+[
+  {"op": "insert", "doc": "cb90f4d1-2c77-4561-9449-50bb32737505", "where": "before", "key": "2da58d915bf4", "blocks": [
+    ["normal", "For online stores the question is often narrower: why the shop's products rarely appear in AI answers. That case, with ChatGPT Shopping, Google Merchant Center and seven reasons to check, is covered in [products in ChatGPT Shopping and AI answers](/blog/products-in-chatgpt-shopping-and-ai-answers)."]
+  ]},
+  {"op": "insert", "doc": "600594dc-8578-41ba-81d8-49af59922ac0", "where": "before", "key": "a6dd2fafd532", "blocks": [
+    ["normal", "W sklepach internetowych pytanie bywa węższe: dlaczego produkty sklepu rzadko pojawiają się w podpowiedziach AI. Ten przypadek, z ChatGPT Shopping, Google Merchant Center i siedmioma powodami do sprawdzenia, opisuję w tekście [produkty sklepu w ChatGPT i odpowiedziach AI](/pl/blog/produkty-sklepu-w-chatgpt-i-odpowiedziach-ai)."]
+  ]},
+  {"op": "insert", "doc": "5df13421-2160-4793-8efe-4b3d283dcf31", "where": "before", "key": "506fc81961c1", "blocks": [
+    ["normal", "У интернет-магазинов вопрос часто уже: почему товары магазина редко появляются в ответах ИИ. Этот случай, с ChatGPT Shopping, Google Merchant Center и семью причинами для проверки, разобран в статье [товары интернет-магазина в ChatGPT и ответах ИИ](/ru/blog/tovary-magazina-v-chatgpt-i-otvetah-ii)."]
+  ]},
+  {"op": "insert", "doc": "singlepage-ecommerce-seo", "where": "after", "key": "4218b365cd01", "blocks": [
+    ["normal", "Where ChatGPT, Google AI Mode and Perplexity get product data, and seven reasons a store's products stay out of AI answers, are described in the article on [products in ChatGPT Shopping and AI answers](/blog/products-in-chatgpt-shopping-and-ai-answers)."]
+  ]},
+  {"op": "insert", "doc": "singlepage-ecommerce-seo.pl", "where": "after", "key": "67438eec9296", "blocks": [
+    ["normal", "Skąd ChatGPT, Google AI Mode i Perplexity biorą dane o produktach i siedem powodów, przez które produktów sklepu nie ma w odpowiedziach AI, opisuję w tekście [produkty sklepu w ChatGPT i odpowiedziach AI](/pl/blog/produkty-sklepu-w-chatgpt-i-odpowiedziach-ai)."]
+  ]},
+  {"op": "insert", "doc": "singlepage-ecommerce-seo.ru", "where": "after", "key": "8cf806d637f0", "blocks": [
+    ["normal", "Откуда ChatGPT, Google AI Mode и Perplexity берут данные о товарах и семь причин, по которым товаров магазина нет в ответах ИИ, разобраны в статье [товары интернет-магазина в ChatGPT и ответах ИИ](/ru/blog/tovary-magazina-v-chatgpt-i-otvetah-ii)."]
+  ]}
+]

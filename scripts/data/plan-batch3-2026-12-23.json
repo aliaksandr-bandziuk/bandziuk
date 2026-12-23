@@ -1,0 +1,13 @@
+[
+  {"op": "insert", "doc": "blog-seo-cost", "where": "before", "key": "837ac8139c81", "blocks": [
+    ["normal", "What exactly happens during those months, and what you should receive each month, is described in [what is included in SEO services](/blog/what-is-included-in-seo-services)."]
+  ]},
+  {"op": "rename", "doc": "blog-seo-cost", "key": "13c91ddfda5b", "frm": "What determines the price of SEO", "to": "SEO price factors: competition, the state of the site, scope, who does the work"},
+  {"op": "rename", "doc": "blog-seo-cost", "key": "f9a6108a10fe", "frm": "What SEO costs in total", "to": "Total cost of SEO: audit, monthly support and full project management"},
+  {"op": "insert", "doc": "blog-seo-cost.pl", "where": "before", "key": "1c5335958337", "blocks": [
+    ["normal", "Co dokładnie dzieje się w tych miesiącach i co powinieneś dostawać co miesiąc, opisuję w tekście [na czym polega pozycjonowanie strony](/pl/blog/na-czym-polega-pozycjonowanie-strony)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-cost.ru", "where": "before", "key": "9f471a942ea6", "blocks": [
+    ["normal", "Что именно происходит в эти месяцы и что вы должны получать каждый месяц, описано в статье [что входит в SEO-продвижение](/ru/blog/chto-vhodit-v-seo-prodvizhenie)."]
+  ]}
+]

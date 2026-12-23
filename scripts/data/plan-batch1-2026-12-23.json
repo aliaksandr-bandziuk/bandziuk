@@ -1,0 +1,20 @@
+[
+  {"op": "insert", "doc": "service-international-seo.ru", "where": "after", "key": "3e33ea5010cf", "blocks": [
+    ["h3", "Продвижение англоязычного сайта: одна английская версия или отдельные версии по странам"],
+    ["normal", "Продвижение англоязычного сайта начинается с вопроса, в скольких странах у вас на самом деле есть покупатели. Если в одной, достаточно одной английской версии, написанной под запросы, валюту и условия доставки этой страны. Если в нескольких, каждой нужна своя версия, иначе Google сам выбирает, какую страницу показать, и часто выбирает не ту. Аудит от 250 € показывает, какой вариант нужен вам и с каких стран начинать."]
+  ]},
+  {"op": "insert", "doc": "singlepage-seo-uk.ru", "where": "after", "key": "b-78", "blocks": [
+    ["normal", "Если вы продаёте не только в Великобританию, а сразу в несколько англоязычных стран, общая структура такого сайта описана на странице [продвижение сайтов в англоязычных странах](/ru/uslugi/mezhdunarodnoe-seo)."]
+  ]},
+  {"op": "rename", "doc": "singlepage-seo-uk.ru", "key": "80f4c7673597", "frm": "Чего не покрывает «написано по-английски»", "to": "Продвижение английского сайта в Великобритании: что не решает текст на английском"},
+  {"op": "rename", "doc": "singlepage-seo-uk.ru", "key": "a2a2080639b0", "frm": "Чего это не требует", "to": "Продвижение сайта в Великобритании без британской компании и адреса"},
+  {"op": "insert", "doc": "singlepage-seo-usa.ru", "where": "after", "key": "b-85", "blocks": [
+    ["normal", "Если кроме США вы работаете в Великобритании, Ирландии или Австралии, как развести версии сайта по странам, описано на странице [продвижение сайтов в англоязычных странах](/ru/uslugi/mezhdunarodnoe-seo)."]
+  ]},
+  {"op": "rename", "doc": "singlepage-seo-kancelaria-warszawa.pl", "key": "38629469a2ca", "frm": "Dobry prawnik i znajdowalny prawnik to dwie różne rzeczy", "to": "Pozycjonowanie kancelarii w Warszawie: dobry prawnik i prawnik, którego da się znaleźć, to dwie różne rzeczy"},
+  {"op": "faqRename", "doc": "singlepage-seo-kancelaria-warszawa.pl", "key": "e13eeefe5774", "frm": "Ile kosztuje pozycjonowanie kancelarii?", "to": "Ile kosztuje pozycjonowanie kancelarii w Warszawie?"},
+  {"op": "insert", "doc": "service-international-seo.pl", "where": "after", "key": "f503cddd3df1", "blocks": [
+    ["h2", "Pozycjonowanie międzynarodowe i zagraniczne: cennik audytu i stałej pracy"],
+    ["normal", "Pozycjonowanie zagraniczne zaczyna się od audytu od 1000 zł: ustala, które rynki są osiągalne przy Waszym budżecie i w jakiej kolejności je brać. Stała praca kosztuje od 3500 zł miesięcznie na każdy rynek, a w kategoriach konkurencyjnych od 5500 zł. Struktura techniczna, czyli wersje językowe, hreflang i osobne raportowanie rynków, to koszt jednorazowy, z którego korzysta każdy kolejny kraj. Pozostałe ceny są w [cenniku](/pl/cennik)."]
+  ]}
+]

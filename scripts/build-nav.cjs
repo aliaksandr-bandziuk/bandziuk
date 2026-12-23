@@ -281,6 +281,7 @@ const MORE_SEO = [
   // have a website page of their own sit in the header SECTORS list instead.
   [t("Physiotherapists", "", ""), ["seo-for-physiotherapists"]],
   [t("Pharmacies", "Apteki", "Аптеки"), ["seo-for-pharmacies"]],
+  [t("Addiction treatment centers", "Ośrodki leczenia uzależnień", "Реабилитационные центры"), ["rehab-seo"]],
   [t("Massage therapists", "Gabinety masażu", "Массажисты"), ["seo-for-massage-therapists"]],
   [t("Nail salons", "", ""), ["seo-for-nail-salons"]],
   [t("Daycares and nurseries", "Żłobki i przedszkola", "Детские сады"), ["seo-for-daycares"]],

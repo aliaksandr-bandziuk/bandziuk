@@ -32,6 +32,10 @@
   line-height: 1.1;
   letter-spacing: -0.01em;
   color: var(--text-primary);
+  // long Russian and Polish words («реабилитационного») are wider than the
+  // column at 390 px; let the browser hyphenate them instead of overflowing
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .answer {

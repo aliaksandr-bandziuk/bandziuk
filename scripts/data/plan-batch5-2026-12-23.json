@@ -1,0 +1,20 @@
+[
+  {"op": "insert", "doc": "blog-what-is-included-in-seo", "where": "after", "key": "87d67db85b82", "blocks": [
+    ["normal", "What happens in each month and what you should see at each stage is described in [monthly SEO services: what happens in month 1, 3, 6 and 12](/blog/monthly-seo-services-timeline)."]
+  ]},
+  {"op": "insert", "doc": "blog-what-is-included-in-seo.pl", "where": "after", "key": "661001c76a53", "blocks": [
+    ["normal", "Co dzieje się w każdym miesiącu i co powinieneś widzieć na każdym etapie, opisuję w tekście [jak długo trwa pozycjonowanie strony](/pl/blog/jak-dlugo-trwa-pozycjonowanie-strony)."]
+  ]},
+  {"op": "insert", "doc": "blog-what-is-included-in-seo.ru", "where": "after", "key": "96c88d310210", "blocks": [
+    ["normal", "Что происходит в каждый месяц и что вы должны видеть на каждом этапе, описано в статье [сколько длится SEO-продвижение](/ru/blog/skolko-dlitsya-seo-prodvizhenie)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-packages", "where": "after", "key": "4085d952207c", "blocks": [
+    ["normal", "The month-by-month timeline, with the signals to expect at each stage, is in [monthly SEO services: what happens in month 1, 3, 6 and 12](/blog/monthly-seo-services-timeline)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-packages.pl", "where": "after", "key": "55a1d62c604e", "blocks": [
+    ["normal", "Harmonogram miesiąc po miesiącu, z sygnałami, których można się spodziewać na każdym etapie, opisuję w tekście [jak długo trwa pozycjonowanie strony](/pl/blog/jak-dlugo-trwa-pozycjonowanie-strony)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-packages.ru", "where": "after", "key": "a4b5a96cd2cc", "blocks": [
+    ["normal", "План по месяцам с сигналами, которых стоит ждать на каждом этапе, — в статье [сколько длится SEO-продвижение](/ru/blog/skolko-dlitsya-seo-prodvizhenie)."]
+  ]}
+]

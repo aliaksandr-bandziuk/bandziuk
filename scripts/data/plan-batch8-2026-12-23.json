@@ -1,0 +1,355 @@
+[
+ {
+  "op": "insert",
+  "doc": "singlepage-vacation-rental-seo",
+  "where": "before",
+  "key": "h00002k",
+  "blocks": [
+   [
+    "h2",
+    "Holiday rental and short-term rental SEO: the same work under British and American names"
+   ],
+   [
+    "normal",
+    "In the UK and Ireland the same properties are holiday rentals, holiday lets or holiday cottages, and the work itself is spelled search engine optimisation. In the US, cities and platforms more often say short-term rental. Guests search in the words of their own market: “holiday cottage in Cornwall with a hot tub” in London, “vacation rental on Lake Michigan” in Chicago. If you sell to both, put the main term of the market you sell to most in the page title and headings, and the other one in the text and the FAQ, where it reads naturally."
+   ],
+   [
+    "normal",
+    "Short-term rental SEO also has to work with local rules. Where a city or region requires a registration number in listings, show it on your own property pages as well: guests check it, and assistants such as ChatGPT, Perplexity and Gemini repeat what they find on the page."
+   ]
+  ]
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-restoration-seo",
+  "key": "h00019w",
+  "frm": "Water damage restoration SEO: pages for burst pipes, flooded basements and sewage backups",
+  "to": "Water damage SEO for restoration companies: pages for burst pipes, flooded basements and sewage backups"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-restoration-seo",
+  "key": "h0001be",
+  "frm": "Restoration leads: lead sellers, insurance programs, referrals and your own search traffic",
+  "to": "Restoration marketing and restoration leads: lead sellers, insurance programs, referrals and your own search traffic"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-coaching-seo",
+  "key": "h0003rq",
+  "frm": "Most coaching websites are invisible in search",
+  "to": "Coach SEO: most coaching websites are invisible in search"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-coaching-seo",
+  "path": "seo.metaTitle",
+  "frm": "SEO for coaches — audit from €250",
+  "to": "Coach SEO: SEO for coaches — audit from €250"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-coaching-seo",
+  "where": "before",
+  "key": "h0003se",
+  "blocks": [
+   [
+    "h2",
+    "Business coach SEO: pages for founders, managers and the companies that pay"
+   ],
+   [
+    "normal",
+    "A business coach has two buyers. A founder or a manager searches for help with their own situation: the first hires, a team that stopped growing, a conflict between partners, a promotion over former colleagues. A company searches for coaching for its managers and compares programmes, formats and contracts. One site can serve both, but not with one page:"
+   ],
+   [
+    "bullet",
+    "situation pages for individual clients, written in their words, with the length of the engagement and a starting price;"
+   ],
+   [
+    "bullet",
+    "a page for companies: who the programme is for, how sessions run, what the company receives as reporting while the sessions stay confidential, and how contracts and invoices work;"
+   ],
+   [
+    "bullet",
+    "proof that a search engine and an assistant can read: credentials, the industries you have worked in, and client results described with their permission;"
+   ],
+   [
+    "bullet",
+    "“business coach” and “executive coach” in the headings of the pages where each fits, because clients use both."
+   ]
+  ]
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-coaching-seo",
+  "q": "Does SEO work for a business coach who sells to companies?",
+  "a": "Yes, if the site has a separate page for company buyers. Managers looking for coaching for a team compare programmes, formats and contract terms before they write, and a page that answers those questions is the one they find and forward to colleagues. A coaching site with only a personal story rarely appears in those searches."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-coaching-seo",
+  "path": "contentBlocks[_key==\"b0003rp\"].content[_key==\"p0003s2\"].children[_key==\"s0003s3\"].text",
+  "frm": "So the structure is one page per situation you genuinely work with: the situation named in the heading, the questions it brings, how the engagement runs, and what it costs. It is also an honest filter. A coach who cannot name three situations they are better at than average has a positioning problem rather than a search problem, and publishing more pages will not fix it — it will spread the same sentence over more addresses.",
+  "to": "So the structure is one page per situation you genuinely work with: the situation named in the heading, the questions it brings, how the engagement runs, and what it costs. It is also a useful filter. A coach who cannot name three situations they are better at than average has a positioning problem rather than a search problem, and publishing more pages will not fix it — it will spread the same sentence over more addresses."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-coaching-seo",
+  "path": "contentBlocks[_key==\"b0003rp\"].content[_key==\"p0003si\"].children[_key==\"s0003sj\"].text",
+  "frm": "There are two exceptions worth being honest about. Coaching genuinely delivered in person — team workshops, on-site executive work — is local, and then the Google Business Profile and a city page do matter. And coaching sold to companies rather than to individuals is bought the way consulting is bought: through procurement and reputation, where a case study somebody can forward does more than a ranking.",
+  "to": "There are two exceptions worth stating plainly. Coaching genuinely delivered in person — team workshops, on-site executive work — is local, and then the Google Business Profile and a city page do matter. And coaching sold to companies rather than to individuals is bought the way consulting is bought: through procurement and reputation, where a case study somebody can forward does more than a ranking."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-coaching-seo",
+  "path": "contentBlocks[_key==\"b0003tl\"].faq.items[_key==\"q0003ty\"].answer[_key==\"p0003tz\"].children[_key==\"s0003u0\"].text",
+  "frm": "Sometimes the honest answer is no — if referrals fill your calendar and you are not trying to change who you work with, SEO is a solution to a problem you do not have. It becomes worth it when you want a different kind of client than the one your network keeps sending, because search is where that person looks and your network is not.",
+  "to": "Sometimes the answer is no — if referrals fill your calendar and you are not trying to change who you work with, SEO is a solution to a problem you do not have. It becomes worth it when you want a different kind of client than the one your network keeps sending, because search is where that person looks and your network is not."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-coaching-seo",
+  "path": "contentBlocks[_key==\"b0003tl\"].faq.items[_key==\"q0003u4\"].answer[_key==\"p0003u5\"].children[_key==\"s0003u6\"].text",
+  "frm": "No, and nobody honest can — the ranking is decided by a system neither of us controls. What I can state is what will be changed, in what order, and what we measure at one month and at three.",
+  "to": "No, and nobody can — the ranking is decided by a system neither of us controls. What I can state is what will be changed, in what order, and what we measure at one month and at three."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-coaching-seo",
+  "path": "contentBlocks[_key==\"b0003ud\"].content[_key==\"p0003ug\"].children[_key==\"s0003uh\"].text",
+  "frm": "Send the website, name the two or three client situations you are genuinely better at than average, and say whether you can edit the site yourself. I reply within one working day with what is holding it back and what I would do first — and if the honest answer is that the positioning has to be settled before any page is worth writing, I will say that rather than sell a year of content on top of it.",
+  "to": "Send the website, name the two or three client situations you are genuinely better at than average, and say whether you can edit the site yourself. I reply within one working day with what is holding it back and what I would do first — and if the answer is that the positioning has to be settled before any page is worth writing, I will say that rather than sell a year of content on top of it."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-solar-seo",
+  "key": "h0000fl",
+  "frm": "How to advertise for solar: marketing companies, shared leads and owned search",
+  "to": "How to advertise for solar: a solar marketing agency, shared leads or an SEO specialist for solar installers"
+ },
+ {
+  "op": "rename",
+  "doc": "service-ai-misinformation-correction",
+  "key": "9a9b96b1815c",
+  "frm": "Agency to fix what ChatGPT says about your company: who does this work and how to choose",
+  "to": "AI reputation management: which agencies fix what ChatGPT says about your company and how to choose"
+ },
+ {
+  "op": "faq",
+  "doc": "service-ai-misinformation-correction",
+  "q": "Which agencies correct misinformation about companies in AI answers?",
+  "a": "Three kinds of firms take this work: reputation management agencies that come from reviews and search results, PR agencies that work with media coverage, and SEO and GEO specialists who work with the sources assistants read. What matters more than the label is whether they trace each wrong claim to the page it comes from, correct it at that source, record the answers in ChatGPT, Perplexity, Gemini and Google AI Overviews before and after, and refuse to promise removal. I do this work myself, without an agency, and start with an audit of what the assistants say."
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-debt-collection-seo",
+  "where": "before",
+  "key": "h0005z7",
+  "blocks": [
+   [
+    "h2",
+    "Debt collection SEO best practices: seven rules for an agency website"
+   ],
+   [
+    "normal",
+    "The short version of this page, in the order I check a collection agency's site:"
+   ],
+   [
+    "bullet",
+    "write for the business owner with unpaid invoices, not for other collectors: their words are «client won't pay invoice», not «receivables management»;"
+   ],
+   [
+    "bullet",
+    "show how you treat the debtor, because the client's fear is losing a customer or a reputation, not only the money;"
+   ],
+   [
+    "bullet",
+    "publish commission bands or at least the range, since that is the comparison every client makes;"
+   ],
+   [
+    "bullet",
+    "keep business and consumer debt on separate pages, each with its own rules;"
+   ],
+   [
+    "bullet",
+    "add sector pages where late payment is chronic, such as construction, transport, staffing and professional firms;"
+   ],
+   [
+    "bullet",
+    "keep legal content general and dated, and send specific cases to a lawyer or to your own consultation;"
+   ],
+   [
+    "bullet",
+    "measure enquiries from search by page, not positions, and give every page a clear way to send an invoice for review."
+   ]
+  ]
+ },
+ {
+  "op": "faq",
+  "doc": "singlepage-debt-collection-seo",
+  "q": "Which SEO best practices matter most for a debt collection agency?",
+  "a": "Three matter most: pages written in the words of a business owner with an unpaid invoice, a clear description of how you treat the debtor, and commission bands on the site. Separate pages for business and consumer debt and pages for the sectors where late payment is chronic come next. The full list is in the section on debt collection SEO best practices above."
+ },
+ {
+  "op": "faqRename",
+  "doc": "singlepage-debt-collection-seo",
+  "key": "q0005zq",
+  "frm": "Why write content about problems rather than about our service?",
+  "to": "How does content about client problems bring more clients than content about our service?"
+ },
+ {
+  "op": "faqRename",
+  "doc": "singlepage-debt-collection-seo",
+  "key": "q000602",
+  "frm": "What would you write first?",
+  "to": "Which pages would you write first?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-debt-collection-seo",
+  "path": "contentBlocks[_key==\"b0005x4\"].content[_key==\"i0005xw\"].children[_key==\"s0005xx\"].text",
+  "frm": "what the first contact with the debtor looks like, described honestly;",
+  "to": "what the first contact with the debtor looks like, described plainly;"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-debt-collection-seo",
+  "path": "contentBlocks[_key==\"b0005x4\"].content[_key==\"p0005ya\"].children[_key==\"s0005yb\"].text",
+  "frm": "That makes process and explanatory content unusually effective here, more so than in most business-to-business work, because the searcher does not yet know what kind of help exists. The agency that answers the question clearly — including the parts where the answer is «send one more letter yourself first» — is the one they contact when the reminders fail, and that honesty is also what distinguishes the page from a competitor's sales copy.",
+  "to": "That makes process and explanatory content unusually effective here, more so than in most business-to-business work, because the searcher does not yet know what kind of help exists. The agency that answers the question clearly — including the parts where the answer is «send one more letter yourself first» — is the one they contact when the reminders fail, and that clarity is also what distinguishes the page from a competitor's sales copy."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-seo-for-dermatologists.ru",
+  "key": "h00026h",
+  "frm": "Продвижение дерматологической клиники: что входит в работу",
+  "to": "SEO для сайта дерматолога и продвижение дерматологической клиники: что входит в работу"
+ },
+ {
+  "op": "faqRename",
+  "doc": "singlepage-seo-for-dermatologists.ru",
+  "key": "q0002aa",
+  "frm": "Что нельзя писать на сайте дерматологической клиники?",
+  "to": "Какие формулировки нельзя использовать на сайте дерматологической клиники?"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-ecommerce-seo.ru",
+  "where": "after",
+  "key": "f8ac191be062",
+  "blocks": [
+   [
+    "normal",
+    "Подход одинаков для любой ниши: продвижение интернет-магазина сантехники, плитки, автозапчастей или детских товаров начинается с категорий под реальные запросы покупателей. В нишах с похожими словами, как «сантехника» и «сантехник», это особенно важно: страница категории должна ясно говорить, что здесь продают товары, а не услуги, иначе Google покажет её тем, кто ищет мастера."
+   ]
+  ]
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-ecommerce-seo.ru",
+  "where": "before",
+  "key": "b633c818ac07",
+  "blocks": [
+   [
+    "h2",
+    "Продвижение интернет-магазина в Польше: польская выдача, язык и цены в злотых"
+   ],
+   [
+    "normal",
+    "Я работаю из Варшавы, поэтому польский рынок знаю изнутри. Покупатель в Польше ищет по-польски, сравнивает цены на Allegro и Ceneo, выбирает доставку в пункт выдачи и оплату через BLIK. Сайт, переведённый с русского или английского без польских формулировок категорий, этих запросов не получает."
+   ],
+   [
+    "normal",
+    "Для польской выдачи категории и фильтры называются так, как их ищут поляки, цены указаны в злотых, а условия доставки и возврата написаны по-польски и на видном месте. Подробнее о работе на польском рынке — на странице [продвижение на польском рынке](/ru/uslugi/lokacii/prodvizhenie-na-polskiy-rynok)."
+   ]
+  ]
+ },
+ {
+  "op": "faqRename",
+  "doc": "singlepage-ecommerce-seo.ru",
+  "key": "09f4d8577bb5",
+  "frm": "Что входит в продвижение интернет-магазина?",
+  "to": "Из чего состоит продвижение интернет-магазина?"
+ },
+ {
+  "op": "faqRename",
+  "doc": "singlepage-ecommerce-seo.ru",
+  "key": "22efe6385e53",
+  "frm": "Что делать с товарами, которых нет в наличии?",
+  "to": "Как поступать с товарами, которых нет в наличии?"
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-ecommerce-seo.ru",
+  "path": "contentBlocks[_key==\"3b1c271cea10\"].content[_key==\"188b4d1b6543\"].children[_key==\"e5227fa15525\"].text",
+  "frm": "Сроки честно: технические правки видны через недели после повторного обхода. Позиции категорий двигаются три-шесть месяцев. Сезонные категории двигаются в свой сезон, когда бы работа ни была сделана. Обещание конкретной позиции к конкретной дате — это продажа числа, а не плана.",
+  "to": "Про сроки: технические правки видны через недели после повторного обхода. Позиции категорий двигаются три-шесть месяцев. Сезонные категории двигаются в свой сезон, когда бы работа ни была сделана. Обещание конкретной позиции к конкретной дате — это продажа числа, а не плана."
+ },
+ {
+  "op": "field",
+  "doc": "singlepage-ecommerce-seo.ru",
+  "path": "contentBlocks[_key==\"49dc02dff14f\"].faq.items[_key==\"22efe6385e53\"].answer[_key==\"dc9e505cf257\"].children[_key==\"d09b8f83fc3c\"].text",
+  "frm": "Зависит от того, вернётся ли товар. Временно нет: оставить страницу, честно показать наличие и предложить замену. Снят, но со ссылками и трафиком: перенаправить в категорию выше, чтобы не потерять заработанное. Снят и без того, и без другого: отдать 410. Чего быть не должно — чтобы это решалось само собой.",
+  "to": "Зависит от того, вернётся ли товар. Временно нет: оставить страницу, ясно показать наличие и предложить замену. Снят, но со ссылками и трафиком: перенаправить в категорию выше, чтобы не потерять заработанное. Снят и без того, и без другого: отдать 410. Чего быть не должно — чтобы это решалось само собой."
+ },
+ {
+  "op": "field",
+  "doc": "f5016d51-2a60-4075-92e0-664a174c2643",
+  "path": "contentBlocks[_key==\"6da9366931c1\"].title",
+  "frm": "Pozycjonowanie – cennik i ceny stron: krótkie odpowiedzi",
+  "to": "Pozycjonowanie stron Warszawa: cennik i ceny stron w krótkich odpowiedziach"
+ },
+ {
+  "op": "rename",
+  "doc": "1c9c94f6-3eb3-4f2a-8e8e-7e7ce88ce196",
+  "key": "h0006fj",
+  "frm": "Pozycjonowanie kancelarii prawnej: co obejmuje usługa",
+  "to": "Pozycjonowanie stron www dla kancelarii prawnych: co obejmuje usługa"
+ },
+ {
+  "op": "faq",
+  "doc": "1c9c94f6-3eb3-4f2a-8e8e-7e7ce88ce196",
+  "q": "Czym pozycjonowanie stron www dla kancelarii różni się od SEO innych firm?",
+  "a": "Trzema rzeczami. Zasady informowania o działalności adwokatów i radców prawnych ograniczają reklamę i obietnice wyników. Przy treściach prawnych Google szczególnie zwraca uwagę na autora i aktualność tekstu. A klient szuka konkretnej sprawy, a nie kancelarii w ogóle, więc każda specjalizacja potrzebuje osobnej podstrony."
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-florist-seo",
+  "key": "h0008kq",
+  "frm": "Florist SEO keywords: how people search for flowers and same-day delivery",
+  "to": "Flower shop SEO keywords: how people search for flowers and same-day delivery"
+ },
+ {
+  "op": "insert",
+  "doc": "singlepage-daycare-website-design",
+  "where": "before",
+  "key": "h0005jd",
+  "blocks": [
+   [
+    "normal",
+    "Childcare web design is the same work under the name many centers use: a site where parents see the ages you take, the hours, tuition and openings, and can book a tour without calling first."
+   ]
+  ]
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-solar-seo.pl",
+  "key": "h0000in",
+  "frm": "Pozycjonowanie strony firmy fotowoltaicznej: frazy od opłacalności po wybór instalatora",
+  "to": "Pozycjonowanie fotowoltaiki: frazy klientów od opłacalności po wybór instalatora"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-tworzenie-stron-internetowych-czestochowa.pl",
+  "key": "h0002nx",
+  "frm": "Strony internetowe Częstochowa: cennik",
+  "to": "Strony internetowe i strony www Częstochowa: cennik"
+ },
+ {
+  "op": "rename",
+  "doc": "singlepage-makeup-artist-website-design",
+  "key": "h00095x",
+  "frm": "Makeup artist website templates, Pixpa or a custom design",
+  "to": "Web design for makeup artists: templates, Pixpa or a custom design"
+ }
+]

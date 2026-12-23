@@ -1,0 +1,5011 @@
+{
+ "volume": [
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can chatgpt do seo",
+   "volume": 50,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can ai do seo",
+   "volume": 30,
+   "cpc": 6.79,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for seo",
+   "volume": 390,
+   "cpc": 31.8,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo tool",
+   "volume": 90,
+   "cpc": 62.36,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo",
+   "volume": 880,
+   "cpc": 13.16,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code seo",
+   "volume": 90,
+   "cpc": 4.62,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude for seo",
+   "volume": 90,
+   "cpc": 39.17,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo tools",
+   "volume": 1600,
+   "cpc": 51.4,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai for seo",
+   "volume": 6600,
+   "cpc": 39.75,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "will ai replace seo",
+   "volume": 90,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can ai replace seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo with ai",
+   "volume": 110,
+   "cpc": 64.62,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "use chatgpt for seo",
+   "volume": 40,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "can chatgpt do seo",
+   "volume": 10,
+   "cpc": 19.01,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "can ai do seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "chatgpt for seo",
+   "volume": 20,
+   "cpc": 5.47,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "chatgpt seo tool",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "claude seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "claude code seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "claude for seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "ai seo tools",
+   "volume": 170,
+   "cpc": 26.46,
+   "competition": "MEDIUM"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "ai for seo",
+   "volume": 1600,
+   "cpc": 35.61,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "will ai replace seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "can ai replace seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "seo with ai",
+   "volume": 30,
+   "cpc": 11.35,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "en",
+   "market": "UK",
+   "keyword": "use chatgpt for seo",
+   "volume": 20,
+   "cpc": null,
+   "competition": "HIGH"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt do seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt seo",
+   "volume": 30,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "claude seo",
+   "volume": 140,
+   "cpc": 5.15,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai w seo",
+   "volume": 50,
+   "cpc": 3.55,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai do seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "narzędzia ai do seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo z ai",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "czy ai zastąpi seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "pozycjonowanie z chatgpt",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "chatgpt для seo",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "seo с помощью chatgpt",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "нейросеть для seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "ии для seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "claude seo",
+   "volume": 140,
+   "cpc": 5.15,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "нейросети для seo продвижения",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "заменит ли ии seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "seo через нейросеть",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "seo с помощью ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "chatgpt для seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo с помощью chatgpt",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "нейросеть для seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "ии для seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "claude seo",
+   "volume": 50,
+   "cpc": 1.09,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "нейросети для seo продвижения",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "заменит ли ии seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo через нейросеть",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo с помощью ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "chatgpt для seo",
+   "volume": 0,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "seo с помощью chatgpt",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "нейросеть для seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "ии для seo",
+   "volume": 10,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "claude seo",
+   "volume": 10,
+   "cpc": 0.56,
+   "competition": "LOW"
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "нейросети для seo продвижения",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "заменит ли ии seo",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "seo через нейросеть",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  },
+  {
+   "kind": "head",
+   "topic": "ai-does-seo",
+   "lang": "ru",
+   "market": "KZ",
+   "keyword": "seo с помощью ии",
+   "volume": null,
+   "cpc": null,
+   "competition": null
+  }
+ ],
+ "suggest": [
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo",
+   "volume": 390,
+   "cpc": 50.37,
+   "intent": null
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo",
+   "volume": 390,
+   "cpc": 50.37,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for seo",
+   "volume": 390,
+   "cpc": 31.8,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for chatgpt",
+   "volume": 320,
+   "cpc": 36.63,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo services",
+   "volume": 260,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo tools",
+   "volume": 90,
+   "cpc": 62.36,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo tool",
+   "volume": 90,
+   "cpc": 62.36,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can chatgpt do seo optimization",
+   "volume": 70,
+   "cpc": 30.21,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo optimization",
+   "volume": 70,
+   "cpc": 37.4,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can chatgpt do seo",
+   "volume": 50,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to use chatgpt for seo",
+   "volume": 50,
+   "cpc": 17.11,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo chatgpt",
+   "volume": 50,
+   "cpc": 16.54,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompts for seo",
+   "volume": 50,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompt for seo",
+   "volume": 50,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo agency",
+   "volume": 40,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can chatgpt help with seo",
+   "volume": 40,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "using chatgpt for seo",
+   "volume": 40,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "use chatgpt for seo",
+   "volume": 40,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for seo optimization",
+   "volume": 30,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo prompts",
+   "volume": 30,
+   "cpc": 34.58,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo prompt",
+   "volume": 30,
+   "cpc": 34.58,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "is chatgpt good for seo",
+   "volume": 30,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo tools for chatgpt",
+   "volume": 30,
+   "cpc": 205.76,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to do seo for chatgpt",
+   "volume": 30,
+   "cpc": 27.17,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo strategy",
+   "volume": 20,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to use chatgpt for seo optimization",
+   "volume": 20,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt and seo",
+   "volume": 20,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo with chatgpt",
+   "volume": 20,
+   "cpc": 14.07,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "is chatgpt bad for seo",
+   "volume": 20,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can i use chatgpt for seo",
+   "volume": 20,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to use chatgpt to improve seo",
+   "volume": 20,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can chatgpt write seo content",
+   "volume": 20,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo prompts for chatgpt",
+   "volume": 20,
+   "cpc": 51.6,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to use chatgpt for seo keyword research",
+   "volume": 20,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to use chatgpt for seo content",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo on chatgpt",
+   "volume": 10,
+   "cpc": 30.26,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "is chatgpt good at seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo blog writer chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo vs chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for seo content",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompts for seo content writing",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo audit",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompt for youtube seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "prompt chatgpt seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to seo for chatgpt",
+   "volume": 10,
+   "cpc": 22.83,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "is seo dead with chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo chatgpt prompts",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo text",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for content and seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "write seo optimized article chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude vs chatgpt for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for chatgpt search",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo using chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt für seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompt for seo article",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is seo for chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo blog",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "keyword planner seo chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo wordpress",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt article seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo plugin for chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt plugins seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo voor chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "prompt chatgpt para seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt surfer seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo keyword research",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt with seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "custom chatgpt agent seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompts seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo by chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best chatgpt seo plugins",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "is chatgpt content good for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for seo reddit",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "youtube seo chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo google",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo content chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt vs seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo extension for chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt para seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt seo beginner's course",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo plugins for chatgpt",
+   "volume": 10,
+   "cpc": 22.23,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "improve seo with chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "5 ways to use chatgpt for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt and google seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo prompt chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt atlas seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt etsy seo expert",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompt for seo blog",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo but for chatgpt",
+   "volume": 10,
+   "cpc": 2.39,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo optimization for chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo optimization with chatgpt",
+   "volume": 10,
+   "cpc": 9,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo prompts chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo plugin for chatgpt",
+   "volume": 10,
+   "cpc": 16.63,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompt seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how will chatgpt change seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for etsy seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo article prompt chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo core ai chatgpt plugin",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to write seo optimized content with chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt for seo keyword research",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "chatgpt prompts for seo keywords",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo",
+   "volume": 880,
+   "cpc": 13.16,
+   "intent": null
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo",
+   "volume": 880,
+   "cpc": 13.16,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo skill",
+   "volume": 590,
+   "cpc": 16.7,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo skills",
+   "volume": 590,
+   "cpc": 16.7,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo github",
+   "volume": 170,
+   "cpc": 22.68,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude-seo github",
+   "volume": 170,
+   "cpc": 22.68,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo skills claude",
+   "volume": 140,
+   "cpc": 11.78,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code for seo",
+   "volume": 110,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code seo skill",
+   "volume": 110,
+   "cpc": 12.82,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "agricidaniel claude-seo",
+   "volume": 110,
+   "cpc": 19.09,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "geo-seo-claude",
+   "volume": 90,
+   "cpc": 42.42,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code seo",
+   "volume": 90,
+   "cpc": 4.62,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo skill github",
+   "volume": 90,
+   "cpc": 10.96,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude for seo",
+   "volume": 90,
+   "cpc": 39.17,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude-seo skill github",
+   "volume": 90,
+   "cpc": 10.96,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "geo seo claude",
+   "volume": 90,
+   "cpc": 42.42,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo skills for claude",
+   "volume": 50,
+   "cpc": 11.16,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo plugin",
+   "volume": 40,
+   "cpc": 12.62,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo agent",
+   "volume": 40,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "using claude for seo",
+   "volume": 40,
+   "cpc": 5.5,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo tool",
+   "volume": 30,
+   "cpc": 18.51,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best claude seo skills",
+   "volume": 30,
+   "cpc": 28.54,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best claude seo skill",
+   "volume": 30,
+   "cpc": 28.54,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to use claude for seo",
+   "volume": 30,
+   "cpc": 4.87,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude ai seo",
+   "volume": 30,
+   "cpc": 40.6,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude cowork seo",
+   "volume": 20,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for claude",
+   "volume": 20,
+   "cpc": 18.99,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo skills for claude",
+   "volume": 20,
+   "cpc": 15.3,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo with claude",
+   "volume": 20,
+   "cpc": 13.37,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can claude do seo",
+   "volume": 20,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo audit",
+   "volume": 20,
+   "cpc": 6.26,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo mcp",
+   "volume": 20,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo md",
+   "volume": 20,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo audit skill",
+   "volume": 20,
+   "cpc": 9.63,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "geo seo claude github",
+   "volume": 20,
+   "cpc": 39.56,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo plugin claude",
+   "volume": 10,
+   "cpc": 6.08,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo lead",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo seo skill for claude code",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo geo skill",
+   "volume": 10,
+   "cpc": 9.9,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo auto fix",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude local seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo geo claude skill",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude vs chatgpt for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude ai seo agent",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo skills claude code",
+   "volume": 10,
+   "cpc": 6.12,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude sonnet ai seo benchmark report",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo mcp for claude",
+   "volume": 10,
+   "cpc": 16.54,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo expert claude skill",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo audit skill claude",
+   "volume": 10,
+   "cpc": 14.11,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude para seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code seo prompt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo geo skill claude",
+   "volume": 10,
+   "cpc": 20.05,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "plugin marketplace add agricidaniel/claude seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo plugins for claude",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo agricidaniel",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude artifacts for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "bash claude seo install sh",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can claude help with seo",
+   "volume": 10,
+   "cpc": 12.69,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo optimizer claude skill",
+   "volume": 10,
+   "cpc": 16.1,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to turn claude code into your seo command center",
+   "volume": 10,
+   "cpc": 15.57,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo blog skill",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo agent claude code",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "youtube seo skill claude",
+   "volume": 10,
+   "cpc": 6.26,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "is claude good for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude ai seo skill",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo github skill",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "data for seo claude",
+   "volume": 10,
+   "cpc": 0.23,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude cowork seo plugin",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude skill seo audit",
+   "volume": 10,
+   "cpc": 11.18,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo reddit",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude prompts for seo",
+   "volume": 10,
+   "cpc": 9.67,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo with claude code",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo expert",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo agent github",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo prompts for claude",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo automation",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo analysis",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude skills seo github",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo tools claude",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "geo seo claude code",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo github repo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo content skill claude",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best claude model for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code seo skill github",
+   "volume": 10,
+   "cpc": 19.7,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code skills seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo geo aeo skill",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo assistant",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo writing skill claude",
+   "volume": 10,
+   "cpc": 6.54,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code seo agent",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo machine claude code",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo claude code",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "reddit claude seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo geo claude code",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "automate seo with claude",
+   "volume": 10,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude plugins seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo prompt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo audit prompt for claude",
+   "volume": 10,
+   "cpc": 11.92,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo audit github claude",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude code seo github",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude skill seo optimization",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "claude seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "claude seo optimization",
+   "volume": 10,
+   "cpc": 16.89,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo",
+   "volume": 6600,
+   "cpc": 39.75,
+   "intent": null
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai for seo",
+   "volume": 6600,
+   "cpc": 39.75,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai and seo",
+   "volume": 6600,
+   "cpc": 39.75,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai-seo",
+   "volume": 6600,
+   "cpc": 39.75,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo",
+   "volume": 6600,
+   "cpc": 39.75,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai",
+   "volume": 6600,
+   "cpc": 39.75,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai in seo",
+   "volume": 6600,
+   "cpc": 39.75,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo courses",
+   "volume": 1900,
+   "cpc": 13.19,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo course",
+   "volume": 1900,
+   "cpc": 13.19,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo tool",
+   "volume": 1600,
+   "cpc": 51.4,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo tools",
+   "volume": 1600,
+   "cpc": 51.4,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo agencies",
+   "volume": 1600,
+   "cpc": 33.29,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo agency",
+   "volume": 1600,
+   "cpc": 33.29,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo service",
+   "volume": 1300,
+   "cpc": 54.86,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo services",
+   "volume": 1300,
+   "cpc": 54.86,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for ai",
+   "volume": 1000,
+   "cpc": 25.13,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai seo tool",
+   "volume": 1000,
+   "cpc": 29.15,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai seo tools",
+   "volume": 1000,
+   "cpc": 29.15,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo near me",
+   "volume": 720,
+   "cpc": null,
+   "intent": "transactional"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo optimization",
+   "volume": 720,
+   "cpc": 50.62,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai powered seo tool",
+   "volume": 720,
+   "cpc": 40.45,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai powered seo tools",
+   "volume": 720,
+   "cpc": 40.45,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai driven seo strategies",
+   "volume": 720,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai-driven seo strategies",
+   "volume": 720,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai-powered seo tools",
+   "volume": 720,
+   "cpc": 40.45,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo company",
+   "volume": 590,
+   "cpc": 66.79,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai tools for seo",
+   "volume": 590,
+   "cpc": 49.35,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai tool for seo",
+   "volume": 590,
+   "cpc": 49.35,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo companies",
+   "volume": 590,
+   "cpc": 66.79,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai-tools-for-seo",
+   "volume": 590,
+   "cpc": 49.35,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is ai seo",
+   "volume": 590,
+   "cpc": 30.88,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "semrush ai seo tool",
+   "volume": 590,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai powered seo platform",
+   "volume": 390,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai seo agencies",
+   "volume": 390,
+   "cpc": 28.29,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai tool",
+   "volume": 390,
+   "cpc": 44.07,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai tools",
+   "volume": 390,
+   "cpc": 44.07,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai seo agency",
+   "volume": 390,
+   "cpc": 28.29,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo software",
+   "volume": 320,
+   "cpc": 31.9,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "free ai seo tools",
+   "volume": 320,
+   "cpc": 18.36,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "free ai seo tool",
+   "volume": 320,
+   "cpc": 18.36,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is seo for ai called",
+   "volume": 320,
+   "cpc": 7.74,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is ai seo called",
+   "volume": 320,
+   "cpc": 8.3,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "surfer seo ai humanizer",
+   "volume": 320,
+   "cpc": 6.26,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai-based seo tools",
+   "volume": 260,
+   "cpc": 43.33,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai based seo tools",
+   "volume": 260,
+   "cpc": 43.33,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "semrush ai seo",
+   "volume": 260,
+   "cpc": 3.47,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo platform",
+   "volume": 260,
+   "cpc": 37.02,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo platforms",
+   "volume": 260,
+   "cpc": 37.02,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo writer ai",
+   "volume": 260,
+   "cpc": 4.97,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai based seo tool",
+   "volume": 260,
+   "cpc": 43.33,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo writing ai",
+   "volume": 260,
+   "cpc": 4.97,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai agents",
+   "volume": 210,
+   "cpc": 27.36,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "google ai overviews seo",
+   "volume": 210,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai agent",
+   "volume": 210,
+   "cpc": 27.36,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "google ai overview seo",
+   "volume": 210,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo for ai search",
+   "volume": 210,
+   "cpc": 79.15,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo agents",
+   "volume": 210,
+   "cpc": 36.68,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo agent",
+   "volume": 210,
+   "cpc": 36.68,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai agency",
+   "volume": 210,
+   "cpc": 27.36,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo expert",
+   "volume": 210,
+   "cpc": 29.17,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "free seo ai tools",
+   "volume": 210,
+   "cpc": 42.23,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "free seo ai tool",
+   "volume": 210,
+   "cpc": 42.23,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo consultant",
+   "volume": 210,
+   "cpc": 28.92,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai for seo",
+   "volume": 210,
+   "cpc": 35.88,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo experts",
+   "volume": 210,
+   "cpc": 29.17,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo optimization tool",
+   "volume": 170,
+   "cpc": 74.4,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo ai tool",
+   "volume": 170,
+   "cpc": 33.63,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "semrush ai seo toolkit",
+   "volume": 170,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo ai tools",
+   "volume": 170,
+   "cpc": 33.63,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo and ai",
+   "volume": 170,
+   "cpc": 52.55,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai visibility platforms with seo capabilities",
+   "volume": 170,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo analyzer",
+   "volume": 170,
+   "cpc": 20.69,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo strategy",
+   "volume": 170,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "auto seo ai",
+   "volume": 170,
+   "cpc": 30.89,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai ai content detector",
+   "volume": 170,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "automated seo ai",
+   "volume": 170,
+   "cpc": 30.89,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo optimization tools",
+   "volume": 170,
+   "cpc": 74.4,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai search seo",
+   "volume": 170,
+   "cpc": 38.48,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo vs traditional seo",
+   "volume": 170,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo strategies",
+   "volume": 170,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai-powered seo",
+   "volume": 140,
+   "cpc": 21.37,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai powered seo",
+   "volume": 140,
+   "cpc": 21.37,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai-driven seo",
+   "volume": 140,
+   "cpc": 11.46,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "leading ai visibility products with strong seo",
+   "volume": 140,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai tool for seo",
+   "volume": 140,
+   "cpc": 62.58,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "how to use ai for seo",
+   "volume": 140,
+   "cpc": 22.65,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai tools for seo",
+   "volume": 140,
+   "cpc": 62.58,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "otto seo ai",
+   "volume": 140,
+   "cpc": 24.39,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo ai ai detector",
+   "volume": 140,
+   "cpc": 1.78,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai driven seo",
+   "volume": 140,
+   "cpc": 11.46,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "free ai tools for seo optimization",
+   "volume": 140,
+   "cpc": 25.3,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best seo for ai visibility products",
+   "volume": 140,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo content generator",
+   "volume": 140,
+   "cpc": 7.48,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo audit",
+   "volume": 110,
+   "cpc": 34.64,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best free ai tools for seo",
+   "volume": 110,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "seo with ai",
+   "volume": 110,
+   "cpc": 64.62,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "what is the ai version of seo",
+   "volume": 110,
+   "cpc": 18.77,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo free",
+   "volume": 110,
+   "cpc": 15.38,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "generative ai seo",
+   "volume": 110,
+   "cpc": 4.16,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "best ai tools for seo optimization",
+   "volume": 110,
+   "cpc": 42.27,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "en",
+   "market": "US",
+   "keyword": "ai seo geo",
+   "volume": 110,
+   "cpc": 27.26,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo chatgpt",
+   "volume": 20,
+   "cpc": 6.47,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt seo articles",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt seo text",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "llm seo chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo chatgpt plugin",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt wordpress seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo chatgpt extension",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo plugin chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt seo tools",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "etsy seo chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo chatgpt google",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo prompts chatgpt",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt and google seo",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt seo writing",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt seo chrome extension",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "chatgpt seo plugins",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo",
+   "volume": 590,
+   "cpc": 12.15,
+   "intent": null
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai",
+   "volume": 590,
+   "cpc": 12.15,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo",
+   "volume": 590,
+   "cpc": 12.15,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "agencja seo ai",
+   "volume": 170,
+   "cpc": 21.17,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo writer ai",
+   "volume": 40,
+   "cpc": 7.07,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo writing ai",
+   "volume": 40,
+   "cpc": 7.07,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo tools",
+   "volume": 20,
+   "cpc": 13.13,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai checker",
+   "volume": 20,
+   "cpc": 3.75,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo tool",
+   "volume": 20,
+   "cpc": 13.13,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai detector",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo expert",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo best practices",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo in ai era",
+   "volume": 10,
+   "cpc": 1.35,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai google",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo i ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai generated content seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai ranking",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "geo ai seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo studio ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo audit ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo copywriting ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo assistant",
+   "volume": 10,
+   "cpc": 5.61,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai website",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai agent",
+   "volume": 10,
+   "cpc": 4.56,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "how does ai seo work",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "blog seo ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ranking ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai assistant",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai reddit",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "wordpress seo ai",
+   "volume": 10,
+   "cpc": 50.83,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo free",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "generative ai seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai tool",
+   "volume": 10,
+   "cpc": 7,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai first seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai tools",
+   "volume": 10,
+   "cpc": 7,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "best ai tools for seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo term",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai writing",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo writing ai review",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "wordpress ai seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai content",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai oy",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "google ai overviews seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo audit",
+   "volume": 10,
+   "cpc": 4.71,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai writer",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai youtube",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai ai detector",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo checker",
+   "volume": 10,
+   "cpc": 3.11,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo checker ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai generator",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai overview",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "aeo seo ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "yoast seo ai",
+   "volume": 10,
+   "cpc": 0.96,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai overview seo",
+   "volume": 10,
+   "cpc": 3.4,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "surfer seo ai",
+   "volume": 10,
+   "cpc": 2.61,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "instagram seo ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo generator ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai tool free",
+   "volume": 10,
+   "cpc": 3.18,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai content detector",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo blog writer",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "local seo ai tool",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo vs ai optimization",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo tools free",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "rank seo ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo optimization",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai agents",
+   "volume": 10,
+   "cpc": 4.56,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo writing ai free",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai humanizer",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai generated content",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo writer",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo youtube",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai meaning",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo agent",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo content writing",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo certification",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo wordpress",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai tools free",
+   "volume": 10,
+   "cpc": 3.18,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo keywords generator ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "google ai overview seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo tools ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai free",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo optimization tools",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "wp seo ai",
+   "volume": 10,
+   "cpc": 50.83,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo copywriting",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "youtube seo ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "free seo tools ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo services",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo optimization free",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo for ai search",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo title generator",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai for seo course",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "seo ai optimization",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "how to use ai in seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "future of seo with ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo course",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "content seo ai",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo blogs",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo writing",
+   "volume": 10,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai content generator seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "surfer seo ai detector",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "ai seo",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "ai seo company coalition",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "prompt chatgpt seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo prompt for chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "chatgpt для seo",
+   "volume": 10,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo prompts for chatgpt",
+   "volume": 10,
+   "cpc": null,
+   "intent": "navigational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "chatgpt seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "chatgpt for seo keywords",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  },
+  {
+   "kind": "suggest",
+   "seed": "нейросеть seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo текст нейросеть",
+   "volume": 0,
+   "cpc": null,
+   "intent": "informational"
+  },
+  {
+   "kind": "suggest",
+   "seed": "нейросеть seo",
+   "lang": "ru",
+   "market": "UA",
+   "keyword": "seo-текст нейросеть",
+   "volume": 0,
+   "cpc": null,
+   "intent": "commercial"
+  }
+ ],
+ "questions": [
+  {
+   "kind": "serp",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can chatgpt do seo",
+   "paa": [
+    "Which AI tool is best for SEO?",
+    "Is SEO going away with AI?",
+    "Can Google SEO detect ChatGPT?",
+    "What is ChatGPT SEO called?",
+    "Can ChatGPT do SEO for me?",
+    "Is SEO still a thing in 2026?"
+   ],
+   "organic": [
+    "1. google.com — Has Anyone Successfully Used ChatGPT for SEO? ...",
+    "2. google.com — How I'd Use ChatGPT for SEO in 2026",
+    "3. google.com — ChatGPT SEO: How to Show Up in ChatGPT Responses",
+    "4. google.com — How To Optimize for ChatGPT in 2026 | DOM",
+    "5. google.com — Do you use ChatGPT for your SEO work? If so, how",
+    "6. google.com — How to Use ChatGPT for SEO the RIGHT Way (11 Practical ...",
+    "7. google.com — Use ChatGPT to Catapult Your SEO Strategy",
+    "8. google.com — Can ChatGPT Do SEO? | What It Can and Can't Do",
+    "9. google.com — ChatGPT for SEO: Everything We Know So Far",
+    "10. google.com — ChatGPT for SEO: Boost Rankings & Automate Workflows"
+   ],
+   "own": [],
+   "aiOverview": true
+  },
+  {
+   "kind": "serp",
+   "lang": "en",
+   "market": "US",
+   "keyword": "can claude do seo",
+   "paa": [
+    "Is ChatGPT or Claude better at SEO?",
+    "How to do SEO using Claude?",
+    "Which Claude model is best for SEO?",
+    "Can Claude do a SEO audit?",
+    "Can Claude do my SEO for me?",
+    "Is SEO going away with AI?"
+   ],
+   "organic": [
+    "1. google.com — Claude is my SEO strategist, content engine, and CTO. ...",
+    "2. google.com — Claude SEO - Free AI SEO Audit Tool for Claude Code",
+    "3. google.com — How I Use Claude Code for SEO to Rank #1 (in 10 minutes)",
+    "4. google.com — SearchFit SEO | Claude by Anthropic",
+    "5. google.com — Claude Can Now Do SEO Like a $10K/Month Agency (For ...",
+    "6. google.com — AgriciDaniel/claude-seo: Universal ...",
+    "7. google.com — How I Use Claude Skills For SEO To Rank #1 On Google ...",
+    "8. google.com — Claude SEO Skill — AI-Powered SEO, GEO & AEO Audits",
+    "9. google.com — I Got Claude Code to Build My Entire SEO Strategy",
+    "10. google.com — I tested Claude SEO Agents So You Don't Have to! Do they ..."
+   ],
+   "own": [],
+   "aiOverview": true
+  },
+  {
+   "kind": "serp",
+   "lang": "pl",
+   "market": "PL",
+   "keyword": "czy chatgpt zrobi seo",
+   "paa": [
+    "Czy AI zastąpi SEO?",
+    "Czego nie zrobi ChatGPT?",
+    "Ile kosztuje SEO miesięcznie?",
+    "Czy ChatGPT może kłamać?",
+    "Czego nie wolno wpisywać w ChatGPT?",
+    "Czy ktoś widzi, o co pytam ChatGPT?"
+   ],
+   "organic": [
+    "1. google.com — How to Get AI to Recommend Your Business | Artur Jabłoński",
+    "2. google.com — ChatGPT w SEO – jak wykorzystać AI do pozycjonowania ...",
+    "3. google.com — SEO dla LLM - przewodnik po optymalizacji dla AI",
+    "4. google.com — Jak pisać treści pod SEO w ChatGPT? Praktyczne wskazówki",
+    "5. google.com — Pozycjonowanie w AI (AI SEO / GEO) - widoczność w ... - dais",
+    "6. google.com — SEO AI – jak być polecanym przez ChatGPT i Google AI",
+    "7. google.com — ChatGPT zabiera ruch z Google? Co się dzieje z SEO w ...",
+    "8. google.com — Jak wykorzystać ChatGPT w SEO?",
+    "9. google.com — Agencja SEO i pozycjonowanie w ChatGPT - Digitalk",
+    "10. google.com — Pozycjonowanie w ChatGPT i Google AI (2027) [GEO vs ..."
+   ],
+   "own": [],
+   "aiOverview": true
+  },
+  {
+   "kind": "serp",
+   "lang": "ru",
+   "market": "PL",
+   "keyword": "может ли chatgpt делать seo",
+   "paa": [
+    "Что нельзя спрашивать у ChatGPT?",
+    "Как называется SEO в ИИ?",
+    "Кто лучше в программировании Gemini или ChatGPT?",
+    "С чего начать SEO-продвижение сайта?",
+    "Где можно бесплатно обучиться SEO с нуля?",
+    "Сколько стоит SEO в месяц?"
+   ],
+   "organic": [
+    "1. google.com — Кому-нибудь удалось успешно использовать ChatGPT ...",
+    "2. google.com — идеи и инструкции, от генерации ТЗ до PBN-сайтов",
+    "3. google.com — SEO для ChatGPT - Uplab",
+    "4. google.com — ChatGPT SEO",
+    "5. google.com — Как попасть в результаты ChatGPT с помощью ...",
+    "6. google.com — ChatGPT для SEO в 2026 году: 8 готовых промптов, ...",
+    "7. google.com — Нейросети для SEO: сможет ли Chat GPT выполнять ...",
+    "8. google.com — ChatGPT для SEO",
+    "9. google.com — SEO-оптимизация под ИИ-поиск: Perplexity и ChatGPT",
+    "10. google.com — ChatGPT для SEO — Как использовать Chat GPT в ..."
+   ],
+   "own": [],
+   "aiOverview": true
+  }
+ ],
+ "updated": "2026-12-23T12:44:08.906Z"
+}

@@ -1,0 +1,72 @@
+{
+ "note": "Article 5: can ChatGPT / Claude do SEO. Owner rejected «ChatGPT as a tool for SEO specialists» in Oct 2026; this checks the owner-side intent (can I use AI instead of paying for SEO).",
+ "queries": [],
+ "heads": {
+  "ai-does-seo": {
+   "en": [
+    "can chatgpt do seo",
+    "can ai do seo",
+    "chatgpt for seo",
+    "chatgpt seo tool",
+    "claude seo",
+    "claude code seo",
+    "claude for seo",
+    "ai seo tools",
+    "ai for seo",
+    "will ai replace seo",
+    "can ai replace seo",
+    "seo with ai",
+    "use chatgpt for seo"
+   ],
+   "pl": [
+    "chatgpt do seo",
+    "chatgpt seo",
+    "claude seo",
+    "ai w seo",
+    "ai do seo",
+    "narzędzia ai do seo",
+    "seo z ai",
+    "czy ai zastąpi seo",
+    "pozycjonowanie z chatgpt"
+   ],
+   "ru": [
+    "chatgpt для seo",
+    "seo с помощью chatgpt",
+    "нейросеть для seo",
+    "ии для seo",
+    "claude seo",
+    "нейросети для seo продвижения",
+    "заменит ли ии seo",
+    "seo через нейросеть",
+    "seo с помощью ии"
+   ]
+  }
+ },
+ "suggest": {
+  "en": [
+   "chatgpt seo",
+   "claude seo",
+   "ai seo"
+  ],
+  "pl": [
+   "chatgpt seo",
+   "ai seo"
+  ],
+  "ru": [
+   "chatgpt seo",
+   "нейросеть seo"
+  ]
+ },
+ "serp": {
+  "en": [
+   "can chatgpt do seo",
+   "can claude do seo"
+  ],
+  "pl": [
+   "czy chatgpt zrobi seo"
+  ],
+  "ru": [
+   "может ли chatgpt делать seo"
+  ]
+ }
+}

@@ -1,0 +1,490 @@
+kind	topic	seed	lang	market	keyword	volume	cpc	competition	intent
+head	ai-does-seo		en	US	can chatgpt do seo	50		LOW	
+head	ai-does-seo		en	US	can ai do seo	30	6.79	LOW	
+head	ai-does-seo		en	US	chatgpt for seo	390	31.8	LOW	
+head	ai-does-seo		en	US	chatgpt seo tool	90	62.36	LOW	
+head	ai-does-seo		en	US	claude seo	880	13.16	LOW	
+head	ai-does-seo		en	US	claude code seo	90	4.62	LOW	
+head	ai-does-seo		en	US	claude for seo	90	39.17	LOW	
+head	ai-does-seo		en	US	ai seo tools	1600	51.4	LOW	
+head	ai-does-seo		en	US	ai for seo	6600	39.75	MEDIUM	
+head	ai-does-seo		en	US	will ai replace seo	90		LOW	
+head	ai-does-seo		en	US	can ai replace seo	10		MEDIUM	
+head	ai-does-seo		en	US	seo with ai	110	64.62	MEDIUM	
+head	ai-does-seo		en	US	use chatgpt for seo	40		LOW	
+head	ai-does-seo		en	UK	can chatgpt do seo	10	19.01	MEDIUM	
+head	ai-does-seo		en	UK	can ai do seo	10		MEDIUM	
+head	ai-does-seo		en	UK	chatgpt for seo	20	5.47	LOW	
+head	ai-does-seo		en	UK	chatgpt seo tool	10		LOW	
+head	ai-does-seo		en	UK	claude seo				
+head	ai-does-seo		en	UK	claude code seo				
+head	ai-does-seo		en	UK	claude for seo				
+head	ai-does-seo		en	UK	ai seo tools	170	26.46	MEDIUM	
+head	ai-does-seo		en	UK	ai for seo	1600	35.61	HIGH	
+head	ai-does-seo		en	UK	will ai replace seo	10		LOW	
+head	ai-does-seo		en	UK	can ai replace seo	10			
+head	ai-does-seo		en	UK	seo with ai	30	11.35	HIGH	
+head	ai-does-seo		en	UK	use chatgpt for seo	20		HIGH	
+head	ai-does-seo		pl	PL	chatgpt do seo				
+head	ai-does-seo		pl	PL	chatgpt seo	30		LOW	
+head	ai-does-seo		pl	PL	claude seo	140	5.15	LOW	
+head	ai-does-seo		pl	PL	ai w seo	50	3.55	LOW	
+head	ai-does-seo		pl	PL	ai do seo				
+head	ai-does-seo		pl	PL	narzędzia ai do seo				
+head	ai-does-seo		pl	PL	seo z ai				
+head	ai-does-seo		pl	PL	czy ai zastąpi seo				
+head	ai-does-seo		pl	PL	pozycjonowanie z chatgpt				
+head	ai-does-seo		ru	PL	chatgpt для seo	0			
+head	ai-does-seo		ru	PL	seo с помощью chatgpt				
+head	ai-does-seo		ru	PL	нейросеть для seo	10			
+head	ai-does-seo		ru	PL	ии для seo	10			
+head	ai-does-seo		ru	PL	claude seo	140	5.15	LOW	
+head	ai-does-seo		ru	PL	нейросети для seo продвижения				
+head	ai-does-seo		ru	PL	заменит ли ии seo				
+head	ai-does-seo		ru	PL	seo через нейросеть				
+head	ai-does-seo		ru	PL	seo с помощью ии				
+head	ai-does-seo		ru	UA	chatgpt для seo	10			
+head	ai-does-seo		ru	UA	seo с помощью chatgpt				
+head	ai-does-seo		ru	UA	нейросеть для seo	10			
+head	ai-does-seo		ru	UA	ии для seo	10		LOW	
+head	ai-does-seo		ru	UA	claude seo	50	1.09	LOW	
+head	ai-does-seo		ru	UA	нейросети для seo продвижения				
+head	ai-does-seo		ru	UA	заменит ли ии seo				
+head	ai-does-seo		ru	UA	seo через нейросеть				
+head	ai-does-seo		ru	UA	seo с помощью ии				
+head	ai-does-seo		ru	KZ	chatgpt для seo	0			
+head	ai-does-seo		ru	KZ	seo с помощью chatgpt				
+head	ai-does-seo		ru	KZ	нейросеть для seo	10			
+head	ai-does-seo		ru	KZ	ии для seo	10			
+head	ai-does-seo		ru	KZ	claude seo	10	0.56	LOW	
+head	ai-does-seo		ru	KZ	нейросети для seo продвижения				
+head	ai-does-seo		ru	KZ	заменит ли ии seo				
+head	ai-does-seo		ru	KZ	seo через нейросеть				
+head	ai-does-seo		ru	KZ	seo с помощью ии				
+suggest		chatgpt seo	en	US	chatgpt seo	390	50.37		
+suggest		chatgpt seo	en	US	chatgpt seo	390	50.37		commercial
+suggest		chatgpt seo	en	US	chatgpt for seo	390	31.8		commercial
+suggest		chatgpt seo	en	US	seo for chatgpt	320	36.63		commercial
+suggest		chatgpt seo	en	US	chatgpt seo services	260			commercial
+suggest		chatgpt seo	en	US	chatgpt seo tools	90	62.36		commercial
+suggest		chatgpt seo	en	US	chatgpt seo tool	90	62.36		commercial
+suggest		chatgpt seo	en	US	can chatgpt do seo optimization	70	30.21		informational
+suggest		chatgpt seo	en	US	chatgpt seo optimization	70	37.4		commercial
+suggest		chatgpt seo	en	US	can chatgpt do seo	50			informational
+suggest		chatgpt seo	en	US	how to use chatgpt for seo	50	17.11		informational
+suggest		chatgpt seo	en	US	seo chatgpt	50	16.54		commercial
+suggest		chatgpt seo	en	US	chatgpt prompts for seo	50			commercial
+suggest		chatgpt seo	en	US	chatgpt prompt for seo	50			commercial
+suggest		chatgpt seo	en	US	chatgpt seo agency	40			commercial
+suggest		chatgpt seo	en	US	can chatgpt help with seo	40			informational
+suggest		chatgpt seo	en	US	using chatgpt for seo	40			informational
+suggest		chatgpt seo	en	US	use chatgpt for seo	40			informational
+suggest		chatgpt seo	en	US	chatgpt for seo optimization	30			commercial
+suggest		chatgpt seo	en	US	chatgpt seo prompts	30	34.58		commercial
+suggest		chatgpt seo	en	US	chatgpt seo prompt	30	34.58		commercial
+suggest		chatgpt seo	en	US	is chatgpt good for seo	30			informational
+suggest		chatgpt seo	en	US	seo tools for chatgpt	30	205.76		commercial
+suggest		chatgpt seo	en	US	how to do seo for chatgpt	30	27.17		informational
+suggest		chatgpt seo	en	US	chatgpt seo strategy	20			commercial
+suggest		chatgpt seo	en	US	how to use chatgpt for seo optimization	20			informational
+suggest		chatgpt seo	en	US	chatgpt and seo	20			commercial
+suggest		chatgpt seo	en	US	seo with chatgpt	20	14.07		commercial
+suggest		chatgpt seo	en	US	is chatgpt bad for seo	20			informational
+suggest		chatgpt seo	en	US	can i use chatgpt for seo	20			informational
+suggest		chatgpt seo	en	US	how to use chatgpt to improve seo	20			informational
+suggest		chatgpt seo	en	US	can chatgpt write seo content	20			commercial
+suggest		chatgpt seo	en	US	seo prompts for chatgpt	20	51.6		commercial
+suggest		chatgpt seo	en	US	how to use chatgpt for seo keyword research	20			informational
+suggest		chatgpt seo	en	US	how to use chatgpt for seo content	10			informational
+suggest		chatgpt seo	en	US	seo on chatgpt	10	30.26		commercial
+suggest		chatgpt seo	en	US	is chatgpt good at seo	10			commercial
+suggest		chatgpt seo	en	US	seo blog writer chatgpt	10			commercial
+suggest		chatgpt seo	en	US	seo vs chatgpt	10			commercial
+suggest		chatgpt seo	en	US	chatgpt for seo content	10			commercial
+suggest		chatgpt seo	en	US	chatgpt prompts for seo content writing	10			commercial
+suggest		chatgpt seo	en	US	chatgpt seo audit	10			navigational
+suggest		chatgpt seo	en	US	chatgpt prompt for youtube seo	10			commercial
+suggest		chatgpt seo	en	US	prompt chatgpt seo	10			commercial
+suggest		chatgpt seo	en	US	how to seo for chatgpt	10	22.83		informational
+suggest		chatgpt seo	en	US	is seo dead with chatgpt	10			informational
+suggest		chatgpt seo	en	US	best seo chatgpt prompts	10			commercial
+suggest		chatgpt seo	en	US	chatgpt seo text	10			commercial
+suggest		chatgpt seo	en	US	chatgpt for content and seo	10			commercial
+suggest		chatgpt seo	en	US	write seo optimized article chatgpt	10			transactional
+suggest		chatgpt seo	en	US	claude vs chatgpt for seo	10			commercial
+suggest		chatgpt seo	en	US	seo for chatgpt search	10			commercial
+suggest		chatgpt seo	en	US	seo using chatgpt	10			navigational
+suggest		chatgpt seo	en	US	chatgpt für seo	10			commercial
+suggest		chatgpt seo	en	US	chatgpt prompt for seo article	10			transactional
+suggest		chatgpt seo	en	US	what is seo for chatgpt	10			informational
+suggest		chatgpt seo	en	US	chatgpt seo blog	10			informational
+suggest		chatgpt seo	en	US	keyword planner seo chatgpt	10			commercial
+suggest		chatgpt seo	en	US	chatgpt seo wordpress	10			commercial
+suggest		chatgpt seo	en	US	chatgpt article seo	10			informational
+suggest		chatgpt seo	en	US	seo plugin for chatgpt	10			commercial
+suggest		chatgpt seo	en	US	chatgpt plugins seo	10			commercial
+suggest		chatgpt seo	en	US	seo voor chatgpt	10			navigational
+suggest		chatgpt seo	en	US	prompt chatgpt para seo	10			transactional
+suggest		chatgpt seo	en	US	chatgpt surfer seo	10			navigational
+suggest		chatgpt seo	en	US	chatgpt seo keyword research	10			commercial
+suggest		chatgpt seo	en	US	chatgpt with seo	10			commercial
+suggest		chatgpt seo	en	US	custom chatgpt agent seo	10			navigational
+suggest		chatgpt seo	en	US	chatgpt prompts seo	10			commercial
+suggest		chatgpt seo	en	US	seo by chatgpt	10			navigational
+suggest		chatgpt seo	en	US	best chatgpt seo plugins	10			commercial
+suggest		chatgpt seo	en	US	is chatgpt content good for seo	10			informational
+suggest		chatgpt seo	en	US	chatgpt for seo reddit	10			commercial
+suggest		chatgpt seo	en	US	youtube seo chatgpt	10			informational
+suggest		chatgpt seo	en	US	chatgpt seo google	10			navigational
+suggest		chatgpt seo	en	US	seo content chatgpt	10			commercial
+suggest		chatgpt seo	en	US	chatgpt vs seo	10			commercial
+suggest		chatgpt seo	en	US	seo extension for chatgpt	10			commercial
+suggest		chatgpt seo	en	US	chatgpt para seo	10			commercial
+suggest		chatgpt seo	en	US	chatgpt seo beginner's course	10			navigational
+suggest		chatgpt seo	en	US	seo plugins for chatgpt	10	22.23		commercial
+suggest		chatgpt seo	en	US	improve seo with chatgpt	10			commercial
+suggest		chatgpt seo	en	US	5 ways to use chatgpt for seo	10			informational
+suggest		chatgpt seo	en	US	chatgpt and google seo	10			commercial
+suggest		chatgpt seo	en	US	seo prompt chatgpt	10			commercial
+suggest		chatgpt seo	en	US	chatgpt atlas seo	10			navigational
+suggest		chatgpt seo	en	US	chatgpt etsy seo expert	10			commercial
+suggest		chatgpt seo	en	US	chatgpt prompt for seo blog	10			navigational
+suggest		chatgpt seo	en	US	seo but for chatgpt	10	2.39		navigational
+suggest		chatgpt seo	en	US	seo optimization for chatgpt	10			commercial
+suggest		chatgpt seo	en	US	seo optimization with chatgpt	10	9		commercial
+suggest		chatgpt seo	en	US	seo prompts chatgpt	10			commercial
+suggest		chatgpt seo	en	US	best seo plugin for chatgpt	10	16.63		commercial
+suggest		chatgpt seo	en	US	chatgpt prompt seo	10			commercial
+suggest		chatgpt seo	en	US	how will chatgpt change seo	10			informational
+suggest		chatgpt seo	en	US	chatgpt for etsy seo	10			commercial
+suggest		chatgpt seo	en	US	seo article prompt chatgpt	10			informational
+suggest		chatgpt seo	en	US	seo core ai chatgpt plugin	10			commercial
+suggest		chatgpt seo	en	US	how to write seo optimized content with chatgpt	10			informational
+suggest		chatgpt seo	en	US	chatgpt for seo keyword research	10			commercial
+suggest		chatgpt seo	en	US	chatgpt prompts for seo keywords	10			commercial
+suggest		claude seo	en	US	claude seo	880	13.16		
+suggest		claude seo	en	US	claude seo	880	13.16		informational
+suggest		claude seo	en	US	claude seo skill	590	16.7		navigational
+suggest		claude seo	en	US	claude seo skills	590	16.7		commercial
+suggest		claude seo	en	US	claude seo github	170	22.68		navigational
+suggest		claude seo	en	US	claude-seo github	170	22.68		navigational
+suggest		claude seo	en	US	seo skills claude	140	11.78		commercial
+suggest		claude seo	en	US	claude code for seo	110			navigational
+suggest		claude seo	en	US	claude code seo skill	110	12.82		navigational
+suggest		claude seo	en	US	agricidaniel claude-seo	110	19.09		informational
+suggest		claude seo	en	US	geo-seo-claude	90	42.42		informational
+suggest		claude seo	en	US	claude code seo	90	4.62		navigational
+suggest		claude seo	en	US	claude seo skill github	90	10.96		navigational
+suggest		claude seo	en	US	claude for seo	90	39.17		commercial
+suggest		claude seo	en	US	claude-seo skill github	90	10.96		navigational
+suggest		claude seo	en	US	geo seo claude	90	42.42		navigational
+suggest		claude seo	en	US	seo skills for claude	50	11.16		commercial
+suggest		claude seo	en	US	claude seo plugin	40	12.62		navigational
+suggest		claude seo	en	US	claude seo agent	40			navigational
+suggest		claude seo	en	US	using claude for seo	40	5.5		commercial
+suggest		claude seo	en	US	claude seo tool	30	18.51		commercial
+suggest		claude seo	en	US	best claude seo skills	30	28.54		commercial
+suggest		claude seo	en	US	best claude seo skill	30	28.54		commercial
+suggest		claude seo	en	US	how to use claude for seo	30	4.87		informational
+suggest		claude seo	en	US	claude ai seo	30	40.6		informational
+suggest		claude seo	en	US	claude cowork seo	20			navigational
+suggest		claude seo	en	US	seo for claude	20	18.99		navigational
+suggest		claude seo	en	US	best seo skills for claude	20	15.3		commercial
+suggest		claude seo	en	US	seo with claude	20	13.37		commercial
+suggest		claude seo	en	US	can claude do seo	20			transactional
+suggest		claude seo	en	US	claude seo audit	20	6.26		informational
+suggest		claude seo	en	US	claude seo mcp	20			navigational
+suggest		claude seo	en	US	claude seo md	20			informational
+suggest		claude seo	en	US	claude seo audit skill	20	9.63		informational
+suggest		claude seo	en	US	geo seo claude github	20	39.56		navigational
+suggest		claude seo	en	US	seo plugin claude	10	6.08		navigational
+suggest		claude seo	en	US	claude seo lead	10			navigational
+suggest		claude seo	en	US	claude seo seo skill for claude code	10			transactional
+suggest		claude seo	en	US	claude seo geo skill	10	9.9		informational
+suggest		claude seo	en	US	claude seo auto fix	10			informational
+suggest		claude seo	en	US	claude local seo	10			navigational
+suggest		claude seo	en	US	seo geo claude skill	10			informational
+suggest		claude seo	en	US	claude vs chatgpt for seo	10			commercial
+suggest		claude seo	en	US	claude ai seo agent	10			navigational
+suggest		claude seo	en	US	seo skills claude code	10	6.12		commercial
+suggest		claude seo	en	US	claude sonnet ai seo benchmark report	10			commercial
+suggest		claude seo	en	US	seo mcp for claude	10	16.54		navigational
+suggest		claude seo	en	US	seo expert claude skill	10			commercial
+suggest		claude seo	en	US	seo audit skill claude	10	14.11		commercial
+suggest		claude seo	en	US	claude para seo	10			navigational
+suggest		claude seo	en	US	claude code seo prompt	10			navigational
+suggest		claude seo	en	US	seo geo skill claude	10	20.05		informational
+suggest		claude seo	en	US	plugin marketplace add agricidaniel/claude seo	10			commercial
+suggest		claude seo	en	US	seo plugins for claude	10			commercial
+suggest		claude seo	en	US	claude seo agricidaniel	10			informational
+suggest		claude seo	en	US	claude artifacts for seo	10			commercial
+suggest		claude seo	en	US	bash claude seo install sh	10			transactional
+suggest		claude seo	en	US	can claude help with seo	10	12.69		commercial
+suggest		claude seo	en	US	seo optimizer claude skill	10	16.1		commercial
+suggest		claude seo	en	US	how to turn claude code into your seo command center	10	15.57		transactional
+suggest		claude seo	en	US	claude seo blog skill	10			informational
+suggest		claude seo	en	US	seo agent claude code	10			navigational
+suggest		claude seo	en	US	youtube seo skill claude	10	6.26		navigational
+suggest		claude seo	en	US	is claude good for seo	10			informational
+suggest		claude seo	en	US	claude ai seo skill	10			transactional
+suggest		claude seo	en	US	claude seo github skill	10			navigational
+suggest		claude seo	en	US	data for seo claude	10	0.23		navigational
+suggest		claude seo	en	US	claude cowork seo plugin	10			navigational
+suggest		claude seo	en	US	claude skill seo audit	10	11.18		commercial
+suggest		claude seo	en	US	claude seo reddit	10			navigational
+suggest		claude seo	en	US	claude prompts for seo	10	9.67		transactional
+suggest		claude seo	en	US	seo with claude code	10			navigational
+suggest		claude seo	en	US	claude seo expert	10			commercial
+suggest		claude seo	en	US	claude seo agent github	10			navigational
+suggest		claude seo	en	US	best seo prompts for claude	10			commercial
+suggest		claude seo	en	US	claude seo automation	10			navigational
+suggest		claude seo	en	US	claude seo analysis	10			informational
+suggest		claude seo	en	US	claude skills seo github	10			commercial
+suggest		claude seo	en	US	seo tools claude	10			commercial
+suggest		claude seo	en	US	geo seo claude code	10			informational
+suggest		claude seo	en	US	claude seo github repo	10			navigational
+suggest		claude seo	en	US	seo content skill claude	10			commercial
+suggest		claude seo	en	US	best claude model for seo	10			commercial
+suggest		claude seo	en	US	claude code seo skill github	10	19.7		navigational
+suggest		claude seo	en	US	claude code skills seo	10			commercial
+suggest		claude seo	en	US	claude seo geo aeo skill	10			transactional
+suggest		claude seo	en	US	claude seo assistant	10			navigational
+suggest		claude seo	en	US	seo writing skill claude	10	6.54		commercial
+suggest		claude seo	en	US	claude code seo agent	10			navigational
+suggest		claude seo	en	US	seo machine claude code	10			navigational
+suggest		claude seo	en	US	seo claude code	10			navigational
+suggest		claude seo	en	US	reddit claude seo	10			navigational
+suggest		claude seo	en	US	seo geo claude code	10			navigational
+suggest		claude seo	en	US	automate seo with claude	10			transactional
+suggest		claude seo	en	US	claude plugins seo	10			commercial
+suggest		claude seo	en	US	claude seo prompt	10			navigational
+suggest		claude seo	en	US	seo audit prompt for claude	10	11.92		commercial
+suggest		claude seo	en	US	seo audit github claude	10			commercial
+suggest		claude seo	en	US	claude code seo github	10			informational
+suggest		claude seo	en	US	claude skill seo optimization	10			commercial
+suggest		claude seo	en	US	claude seo optimization	10	16.89		commercial
+suggest		ai seo	en	US	ai seo	6600	39.75		
+suggest		ai seo	en	US	ai for seo	6600	39.75		commercial
+suggest		ai seo	en	US	ai and seo	6600	39.75		commercial
+suggest		ai seo	en	US	ai-seo	6600	39.75		informational
+suggest		ai seo	en	US	ai seo	6600	39.75		informational
+suggest		ai seo	en	US	seo ai	6600	39.75		informational
+suggest		ai seo	en	US	ai in seo	6600	39.75		informational
+suggest		ai seo	en	US	ai seo courses	1900	13.19		commercial
+suggest		ai seo	en	US	ai seo course	1900	13.19		commercial
+suggest		ai seo	en	US	ai seo tool	1600	51.4		commercial
+suggest		ai seo	en	US	ai seo tools	1600	51.4		commercial
+suggest		ai seo	en	US	ai seo agencies	1600	33.29		commercial
+suggest		ai seo	en	US	ai seo agency	1600	33.29		commercial
+suggest		ai seo	en	US	ai seo service	1300	54.86		commercial
+suggest		ai seo	en	US	ai seo services	1300	54.86		commercial
+suggest		ai seo	en	US	seo for ai	1000	25.13		commercial
+suggest		ai seo	en	US	best ai seo tool	1000	29.15		commercial
+suggest		ai seo	en	US	best ai seo tools	1000	29.15		commercial
+suggest		ai seo	en	US	ai seo near me	720			transactional
+suggest		ai seo	en	US	ai seo optimization	720	50.62		commercial
+suggest		ai seo	en	US	ai powered seo tool	720	40.45		commercial
+suggest		ai seo	en	US	ai powered seo tools	720	40.45		commercial
+suggest		ai seo	en	US	ai driven seo strategies	720			commercial
+suggest		ai seo	en	US	ai-driven seo strategies	720			commercial
+suggest		ai seo	en	US	ai-powered seo tools	720	40.45		commercial
+suggest		ai seo	en	US	ai seo company	590	66.79		commercial
+suggest		ai seo	en	US	ai tools for seo	590	49.35		commercial
+suggest		ai seo	en	US	ai tool for seo	590	49.35		commercial
+suggest		ai seo	en	US	ai seo companies	590	66.79		commercial
+suggest		ai seo	en	US	ai-tools-for-seo	590	49.35		commercial
+suggest		ai seo	en	US	what is ai seo	590	30.88		informational
+suggest		ai seo	en	US	semrush ai seo tool	590			informational
+suggest		ai seo	en	US	ai powered seo platform	390			commercial
+suggest		ai seo	en	US	best ai seo agencies	390	28.29		commercial
+suggest		ai seo	en	US	seo ai tool	390	44.07		commercial
+suggest		ai seo	en	US	seo ai tools	390	44.07		commercial
+suggest		ai seo	en	US	best ai seo agency	390	28.29		commercial
+suggest		ai seo	en	US	ai seo software	320	31.9		commercial
+suggest		ai seo	en	US	free ai seo tools	320	18.36		commercial
+suggest		ai seo	en	US	free ai seo tool	320	18.36		commercial
+suggest		ai seo	en	US	what is seo for ai called	320	7.74		informational
+suggest		ai seo	en	US	what is ai seo called	320	8.3		informational
+suggest		ai seo	en	US	surfer seo ai humanizer	320	6.26		commercial
+suggest		ai seo	en	US	ai-based seo tools	260	43.33		commercial
+suggest		ai seo	en	US	ai based seo tools	260	43.33		commercial
+suggest		ai seo	en	US	semrush ai seo	260	3.47		informational
+suggest		ai seo	en	US	ai seo platform	260	37.02		commercial
+suggest		ai seo	en	US	ai seo platforms	260	37.02		commercial
+suggest		ai seo	en	US	seo writer ai	260	4.97		commercial
+suggest		ai seo	en	US	ai based seo tool	260	43.33		commercial
+suggest		ai seo	en	US	seo writing ai	260	4.97		commercial
+suggest		ai seo	en	US	seo ai agents	210	27.36		commercial
+suggest		ai seo	en	US	google ai overviews seo	210			commercial
+suggest		ai seo	en	US	seo ai agent	210	27.36		commercial
+suggest		ai seo	en	US	google ai overview seo	210			commercial
+suggest		ai seo	en	US	seo for ai search	210	79.15		commercial
+suggest		ai seo	en	US	ai seo agents	210	36.68		commercial
+suggest		ai seo	en	US	ai seo agent	210	36.68		commercial
+suggest		ai seo	en	US	seo ai agency	210	27.36		commercial
+suggest		ai seo	en	US	ai seo expert	210	29.17		commercial
+suggest		ai seo	en	US	free seo ai tools	210	42.23		commercial
+suggest		ai seo	en	US	free seo ai tool	210	42.23		commercial
+suggest		ai seo	en	US	ai seo consultant	210	28.92		commercial
+suggest		ai seo	en	US	best ai for seo	210	35.88		commercial
+suggest		ai seo	en	US	ai seo experts	210	29.17		commercial
+suggest		ai seo	en	US	ai seo optimization tool	170	74.4		commercial
+suggest		ai seo	en	US	best seo ai tool	170	33.63		commercial
+suggest		ai seo	en	US	semrush ai seo toolkit	170			commercial
+suggest		ai seo	en	US	best seo ai tools	170	33.63		commercial
+suggest		ai seo	en	US	seo and ai	170	52.55		commercial
+suggest		ai seo	en	US	best ai visibility platforms with seo capabilities	170			commercial
+suggest		ai seo	en	US	ai seo analyzer	170	20.69		commercial
+suggest		ai seo	en	US	ai seo strategy	170			commercial
+suggest		ai seo	en	US	auto seo ai	170	30.89		informational
+suggest		ai seo	en	US	seo ai ai content detector	170			navigational
+suggest		ai seo	en	US	automated seo ai	170	30.89		commercial
+suggest		ai seo	en	US	ai seo optimization tools	170	74.4		commercial
+suggest		ai seo	en	US	ai search seo	170	38.48		commercial
+suggest		ai seo	en	US	ai seo vs traditional seo	170			commercial
+suggest		ai seo	en	US	ai seo strategies	170			commercial
+suggest		ai seo	en	US	ai-powered seo	140	21.37		commercial
+suggest		ai seo	en	US	ai powered seo	140	21.37		commercial
+suggest		ai seo	en	US	ai-driven seo	140	11.46		commercial
+suggest		ai seo	en	US	leading ai visibility products with strong seo	140			commercial
+suggest		ai seo	en	US	best ai tool for seo	140	62.58		commercial
+suggest		ai seo	en	US	how to use ai for seo	140	22.65		informational
+suggest		ai seo	en	US	best ai tools for seo	140	62.58		commercial
+suggest		ai seo	en	US	otto seo ai	140	24.39		informational
+suggest		ai seo	en	US	seo ai ai detector	140	1.78		informational
+suggest		ai seo	en	US	ai driven seo	140	11.46		informational
+suggest		ai seo	en	US	free ai tools for seo optimization	140	25.3		commercial
+suggest		ai seo	en	US	best seo for ai visibility products	140			commercial
+suggest		ai seo	en	US	ai seo content generator	140	7.48		commercial
+suggest		ai seo	en	US	ai seo audit	110	34.64		commercial
+suggest		ai seo	en	US	best free ai tools for seo	110			commercial
+suggest		ai seo	en	US	seo with ai	110	64.62		commercial
+suggest		ai seo	en	US	what is the ai version of seo	110	18.77		informational
+suggest		ai seo	en	US	ai seo free	110	15.38		commercial
+suggest		ai seo	en	US	generative ai seo	110	4.16		commercial
+suggest		ai seo	en	US	best ai tools for seo optimization	110	42.27		commercial
+suggest		ai seo	en	US	ai seo geo	110	27.26		informational
+suggest		chatgpt seo	pl	PL	seo chatgpt	20	6.47		commercial
+suggest		chatgpt seo	pl	PL	chatgpt seo articles	10			informational
+suggest		chatgpt seo	pl	PL	chatgpt seo text	10			commercial
+suggest		chatgpt seo	pl	PL	llm seo chatgpt	10			navigational
+suggest		chatgpt seo	pl	PL	seo chatgpt plugin	10			navigational
+suggest		chatgpt seo	pl	PL	chatgpt wordpress seo	10			commercial
+suggest		chatgpt seo	pl	PL	seo chatgpt extension	10			navigational
+suggest		chatgpt seo	pl	PL	seo plugin chatgpt	10			commercial
+suggest		chatgpt seo	pl	PL	chatgpt seo tools	10			commercial
+suggest		chatgpt seo	pl	PL	etsy seo chatgpt	10			navigational
+suggest		chatgpt seo	pl	PL	seo chatgpt google	0			commercial
+suggest		chatgpt seo	pl	PL	seo prompts chatgpt	0			commercial
+suggest		chatgpt seo	pl	PL	chatgpt and google seo	0			commercial
+suggest		chatgpt seo	pl	PL	chatgpt seo writing	0			commercial
+suggest		chatgpt seo	pl	PL	chatgpt seo chrome extension	0			commercial
+suggest		chatgpt seo	pl	PL	chatgpt seo plugins	0			commercial
+suggest		ai seo	pl	PL	ai seo	590	12.15		
+suggest		ai seo	pl	PL	seo ai	590	12.15		informational
+suggest		ai seo	pl	PL	ai seo	590	12.15		informational
+suggest		ai seo	pl	PL	agencja seo ai	170	21.17		commercial
+suggest		ai seo	pl	PL	seo writer ai	40	7.07		commercial
+suggest		ai seo	pl	PL	seo writing ai	40	7.07		commercial
+suggest		ai seo	pl	PL	ai seo tools	20	13.13		commercial
+suggest		ai seo	pl	PL	seo ai checker	20	3.75		commercial
+suggest		ai seo	pl	PL	ai seo tool	20	13.13		commercial
+suggest		ai seo	pl	PL	seo ai detector	10			commercial
+suggest		ai seo	pl	PL	ai seo expert	10			commercial
+suggest		ai seo	pl	PL	ai seo best practices	10			navigational
+suggest		ai seo	pl	PL	seo in ai era	10	1.35		commercial
+suggest		ai seo	pl	PL	seo ai google	10			navigational
+suggest		ai seo	pl	PL	seo i ai	10			informational
+suggest		ai seo	pl	PL	ai generated content seo	10			commercial
+suggest		ai seo	pl	PL	seo ai ranking	10			commercial
+suggest		ai seo	pl	PL	geo ai seo	10			informational
+suggest		ai seo	pl	PL	seo studio ai	10			commercial
+suggest		ai seo	pl	PL	seo audit ai	10			commercial
+suggest		ai seo	pl	PL	seo copywriting ai	10			commercial
+suggest		ai seo	pl	PL	ai seo assistant	10	5.61		informational
+suggest		ai seo	pl	PL	seo ai website	10			navigational
+suggest		ai seo	pl	PL	seo ai agent	10	4.56		commercial
+suggest		ai seo	pl	PL	how does ai seo work	10			informational
+suggest		ai seo	pl	PL	blog seo ai	10			informational
+suggest		ai seo	pl	PL	seo ranking ai	10			commercial
+suggest		ai seo	pl	PL	seo ai assistant	10			commercial
+suggest		ai seo	pl	PL	seo ai reddit	10			informational
+suggest		ai seo	pl	PL	wordpress seo ai	10	50.83		commercial
+suggest		ai seo	pl	PL	ai seo free	10			commercial
+suggest		ai seo	pl	PL	generative ai seo	10			navigational
+suggest		ai seo	pl	PL	seo ai tool	10	7		commercial
+suggest		ai seo	pl	PL	ai first seo	10			navigational
+suggest		ai seo	pl	PL	seo ai tools	10	7		commercial
+suggest		ai seo	pl	PL	best ai tools for seo	10			commercial
+suggest		ai seo	pl	PL	ai seo term	10			commercial
+suggest		ai seo	pl	PL	seo ai writing	10			commercial
+suggest		ai seo	pl	PL	seo writing ai review	10			commercial
+suggest		ai seo	pl	PL	wordpress ai seo	10			commercial
+suggest		ai seo	pl	PL	seo ai content	10			commercial
+suggest		ai seo	pl	PL	seo ai oy	10			informational
+suggest		ai seo	pl	PL	google ai overviews seo	10			informational
+suggest		ai seo	pl	PL	ai seo audit	10	4.71		commercial
+suggest		ai seo	pl	PL	seo ai writer	10			commercial
+suggest		ai seo	pl	PL	seo ai youtube	10			navigational
+suggest		ai seo	pl	PL	seo ai ai detector	10			informational
+suggest		ai seo	pl	PL	ai seo checker	10	3.11		commercial
+suggest		ai seo	pl	PL	seo checker ai	10			informational
+suggest		ai seo	pl	PL	seo ai generator	10			commercial
+suggest		ai seo	pl	PL	seo ai overview	10			commercial
+suggest		ai seo	pl	PL	aeo seo ai	10			informational
+suggest		ai seo	pl	PL	yoast seo ai	10	0.96		informational
+suggest		ai seo	pl	PL	ai overview seo	10	3.4		commercial
+suggest		ai seo	pl	PL	surfer seo ai	10	2.61		commercial
+suggest		ai seo	pl	PL	instagram seo ai	10			commercial
+suggest		ai seo	pl	PL	seo generator ai	10			commercial
+suggest		ai seo	pl	PL	seo ai tool free	10	3.18		commercial
+suggest		ai seo	pl	PL	seo ai content detector	10			informational
+suggest		ai seo	pl	PL	ai seo blog writer	10			commercial
+suggest		ai seo	pl	PL	local seo ai tool	10			commercial
+suggest		ai seo	pl	PL	seo vs ai optimization	10			commercial
+suggest		ai seo	pl	PL	ai seo tools free	10			commercial
+suggest		ai seo	pl	PL	rank seo ai	10			informational
+suggest		ai seo	pl	PL	ai seo optimization	10			commercial
+suggest		ai seo	pl	PL	seo ai agents	10	4.56		commercial
+suggest		ai seo	pl	PL	seo writing ai free	10			commercial
+suggest		ai seo	pl	PL	seo ai humanizer	10			informational
+suggest		ai seo	pl	PL	seo ai generated content	10			commercial
+suggest		ai seo	pl	PL	ai seo writer	10			commercial
+suggest		ai seo	pl	PL	ai seo youtube	10			navigational
+suggest		ai seo	pl	PL	seo ai meaning	10			informational
+suggest		ai seo	pl	PL	ai seo agent	10			commercial
+suggest		ai seo	pl	PL	ai seo content writing	10			commercial
+suggest		ai seo	pl	PL	ai seo certification	10			navigational
+suggest		ai seo	pl	PL	ai seo wordpress	10			commercial
+suggest		ai seo	pl	PL	seo ai tools free	10	3.18		commercial
+suggest		ai seo	pl	PL	seo keywords generator ai	10			commercial
+suggest		ai seo	pl	PL	google ai overview seo	10			commercial
+suggest		ai seo	pl	PL	seo tools ai	10			commercial
+suggest		ai seo	pl	PL	seo ai free	10			commercial
+suggest		ai seo	pl	PL	ai seo optimization tools	10			commercial
+suggest		ai seo	pl	PL	wp seo ai	10	50.83		commercial
+suggest		ai seo	pl	PL	ai seo copywriting	10			commercial
+suggest		ai seo	pl	PL	youtube seo ai	10			commercial
+suggest		ai seo	pl	PL	free seo tools ai	10			commercial
+suggest		ai seo	pl	PL	ai seo services	10			commercial
+suggest		ai seo	pl	PL	ai seo optimization free	10			commercial
+suggest		ai seo	pl	PL	seo for ai search	10			navigational
+suggest		ai seo	pl	PL	ai seo title generator	10			commercial
+suggest		ai seo	pl	PL	ai for seo course	10			commercial
+suggest		ai seo	pl	PL	seo ai optimization	10			commercial
+suggest		ai seo	pl	PL	how to use ai in seo	10			informational
+suggest		ai seo	pl	PL	future of seo with ai	10			commercial
+suggest		ai seo	pl	PL	ai seo course	10			informational
+suggest		ai seo	pl	PL	content seo ai	10			informational
+suggest		ai seo	pl	PL	ai seo blogs	10			informational
+suggest		ai seo	pl	PL	ai seo writing	10			informational
+suggest		ai seo	pl	PL	ai content generator seo	10			commercial
+suggest		ai seo	pl	PL	surfer seo ai detector	10			commercial
+suggest		ai seo	pl	PL	ai seo company coalition	10			commercial
+suggest		chatgpt seo	ru	UA	prompt chatgpt seo	10			commercial
+suggest		chatgpt seo	ru	UA	seo prompt for chatgpt	10			commercial
+suggest		chatgpt seo	ru	UA	chatgpt для seo	10			commercial
+suggest		chatgpt seo	ru	UA	seo prompts for chatgpt	10			navigational
+suggest		chatgpt seo	ru	UA	chatgpt for seo keywords	0			commercial
+suggest		нейросеть seo	ru	UA	seo текст нейросеть	0			informational
+suggest		нейросеть seo	ru	UA	seo-текст нейросеть	0			commercial

@@ -1,0 +1,29 @@
+[
+  {"op": "insert", "doc": "blog-chatgpt-seo", "where": "after", "key": "55986300eb4e", "blocks": [
+    ["normal", "The second meaning, ChatGPT and Claude as SEO tools with their plugins, skills and connectors, and the decisions that still need a person, is covered in [can ChatGPT do SEO](/blog/can-chatgpt-do-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-chatgpt-seo.pl", "where": "after", "key": "14282ab5bbe4", "blocks": [
+    ["normal", "Drugie znaczenie, czyli ChatGPT i Claude jako narzędzia SEO z wtyczkami, skillami i konektorami oraz decyzje, które nadal wymagają człowieka, opisuję w tekście [czy ChatGPT zrobi SEO](/pl/blog/czy-chatgpt-zrobi-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-chatgpt-seo.ru", "where": "after", "key": "6dd29b5019e3", "blocks": [
+    ["normal", "Второе значение — ChatGPT и Claude как инструменты для SEO с плагинами, скиллами и коннекторами и решения, для которых всё равно нужен человек, — разобрано в статье [может ли ChatGPT делать SEO](/ru/blog/mozhet-li-chatgpt-delat-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-ai-coding-agent", "where": "after", "key": "ae64066269f9", "blocks": [
+    ["normal", "The same split applies to SEO work itself: what ChatGPT and Claude do with plugins and skills, and which decisions stay with a person, is in [can ChatGPT do SEO](/blog/can-chatgpt-do-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-ai-coding-agent.pl", "where": "after", "key": "35fb3187d244", "blocks": [
+    ["normal", "Ten sam podział dotyczy samej pracy nad SEO: co ChatGPT i Claude robią z wtyczkami i skillami i które decyzje zostają przy człowieku, opisuję w tekście [czy ChatGPT zrobi SEO](/pl/blog/czy-chatgpt-zrobi-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-ai-coding-agent.ru", "where": "after", "key": "5ade2ed27c43", "blocks": [
+    ["normal", "То же разделение действует и в самой SEO-работе: что ChatGPT и Claude делают с плагинами и скиллами и какие решения остаются за человеком — в статье [может ли ChatGPT делать SEO](/ru/blog/mozhet-li-chatgpt-delat-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-worth-it", "where": "after", "key": "284f709b52a9", "blocks": [
+    ["normal", "If you are thinking of doing SEO yourself with AI instead of paying for it, what ChatGPT and Claude can handle and where a specialist is still needed is in [can ChatGPT do SEO](/blog/can-chatgpt-do-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-worth-it.pl", "where": "after", "key": "aabfea469ba7", "blocks": [
+    ["normal", "Jeśli zamiast płacić za pozycjonowanie myślisz o samodzielnej pracy z AI, to co zrobią ChatGPT i Claude, a gdzie nadal potrzebny jest specjalista, opisuję w tekście [czy ChatGPT zrobi SEO](/pl/blog/czy-chatgpt-zrobi-seo)."]
+  ]},
+  {"op": "insert", "doc": "blog-seo-worth-it.ru", "where": "after", "key": "c4de5a488da3", "blocks": [
+    ["normal", "Если вместо оплаты SEO вы думаете продвигать сайт сами с помощью нейросетей, то что сделают ChatGPT и Claude и где всё равно нужен специалист — в статье [может ли ChatGPT делать SEO](/ru/blog/mozhet-li-chatgpt-delat-seo)."]
+  ]}
+]

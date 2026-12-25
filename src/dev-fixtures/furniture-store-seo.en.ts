@@ -35,9 +35,9 @@ export const furnitureStoreSeoEn = {
   group: "furniture-store-seo",
   slug: "seo-for-furniture-stores",
   title: "SEO for Furniture Stores and Showrooms",
-  heading: "SEO for a furniture store: how a buyer who has measured the room finds the piece that fits it",
+  heading: "SEO for furniture stores: buyers searching by size, style and stock",
   excerpt:
-    "Furniture is the one category bought against a physical space. The searches are widths, doorways and «in stock», not product names — and most furniture sites keep every one of those facts inside an image. Audit from €250.",
+    "I do SEO for furniture stores. Furniture is bought for a physical space: people search by width, doorway and «in stock», and most furniture sites keep those facts inside images. I put them on the page as text. Audit from €250.",
   seo: {
     metaTitle: "Furniture Store SEO — audit from €250",
     metaDescription:
@@ -87,7 +87,7 @@ export const furnitureStoreSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Furniture searches are dimensions and doorways rather than product names"),
+        h2("Furniture searches by dimensions, doorways and stock"),
         p("I do SEO for furniture stores myself: audit, the fixes in the code and the text, and a monthly report on enquiries."),
         p("Furniture is the one retail category bought against a physical space. The customer has already measured the alcove, counted the stairs and worried about the front door, and that is what they type: a console under eighty centimetres, a two-and-a-half-seat sofa, a corner unit facing left, a wardrobe for a sloped ceiling, a table that seats eight in a room four metres long. Nobody searches the name of a sofa they have never heard of."),
         p("Almost every furniture site makes those facts unsearchable. The dimensions live in a diagram image, the configuration lives in a dropdown, and the page text is three sentences about Scandinavian warmth. A search engine cannot read a drawing, so a shop with four hundred products that would each solve somebody's measuring problem is invisible to all of them."),
@@ -97,7 +97,7 @@ export const furnitureStoreSeoEn = {
         li("the room constraint named, because that is the search: narrow, low-ceilinged, awkward stairs, rented flat;"),
         li("and a page for each constraint you can genuinely solve, not a filter nobody links to."),
 
-        h3("Pages built around the problem, which no competitor is targeting"),
+        h3("Pages built around the client's problem"),
         p("The strongest pages a furniture retailer can publish are not categories. They are constraints: sofas that fit through a seventy-centimetre door, wardrobes for rooms with sloping ceilings, dining tables for narrow rooms, beds with storage for flats without a loft, furniture that can be carried up a tight staircase. These are real searches made by frustrated people with money ready, and the competition for them is almost nil, because every other shop is competing on the word sofa."),
         p("Each page is a short piece of advice plus the products from your own range that satisfy the constraint. It ranks because nothing else answers it, and it converts because the visitor has spent two weekends failing to find exactly this."),
 
@@ -173,8 +173,8 @@ export const furnitureStoreSeoEn = {
         _type: "accordionBlock",
         items: [
           ["How much does SEO for a furniture store cost?", "An audit is €250, one-off work €250–800 depending on scope, ongoing work €800 a month. What moves the number is the size of the catalogue, whether the platform lets dimensions and text be edited per product, and whether you sell from a showroom, online, or both."],
-          ["Why do dimensions matter so much?", "Because they are the search. A customer who has measured an alcove types the measurement, and if your width lives inside a diagram image there is nothing for a search engine to match. Putting every dimension into the page text is usually the single highest-return change on a furniture site."],
-          ["What is the first page you would add?", "One built around a constraint rather than a category — sofas that fit through a narrow door, wardrobes for sloping ceilings, dining tables for narrow rooms. These are real searches with almost no competition, and the visitor has usually been looking for weeks."],
+          ["How do product dimensions help furniture store SEO?", "Because they are the search. A customer who has measured an alcove types the measurement, and if your width lives inside a diagram image there is nothing for a search engine to match. Putting every dimension into the page text is usually the single highest-return change on a furniture site."],
+          ["Which page would you add first to a furniture store website?", "One built around a constraint rather than a category — sofas that fit through a narrow door, wardrobes for sloping ceilings, dining tables for narrow rooms. These are real searches with almost no competition, and the visitor has usually been looking for weeks."],
           ["Should I publish lead times even when they are long?", "Yes. A real figure beats a vague promise, because a large share of furniture buyers are working to a date and will choose a shop that lets them plan. Twelve weeks stated loses fewer orders than «fast delivery» followed by twelve weeks."],
           ["We stock well-known brands. Does that help?", "It does, and most shops waste it. A brand name plus a city is a high-intent search by somebody who has already chosen the product and wants to try it nearby. A strip of unlinked logos answers none of it; a page per brand saying what is on the floor does."],
           ["Is the Google profile important if we also sell online?", "Very, because people want to sit on furniture before buying it. The profile earns the showroom visit, and current photographs of the actual floor do more than catalogue renders."],

@@ -134,7 +134,7 @@ export const conversionRateOptimizationServicesEn = {
         p("A CRO audit is the usual start. I need read access to Google Analytics 4 and Search Console, and your definition of a good lead or a good order. Then I go through the site the way visitors do: from the pages they actually land on, on a phone, filling in and sending every form."),
         p("You receive a written list of problems, each with a screenshot or a short recording, why it costs you inquiries or sales, and the effort to fix it. The list is sorted by expected effect against effort, so the first items are cheap fixes on the pages with the most traffic. If tracking is missing or wrong, fixing it comes first: without it, nothing that follows can be measured. You can carry out the fixes with your own developer or have me do them."),
 
-        h2("A/B testing in CRO: when your traffic is enough and when it is not"),
+        h2("A/B testing in CRO: how much traffic you need"),
         p("An A/B test shows two versions of a page to two groups of visitors and compares the results. It is the cleanest way to measure a change, but it needs volume: each version has to collect enough conversions to tell a real difference from chance. A busy store can get a usable answer about a product page within weeks. A service site with a few dozen inquiries a month would wait many months for one test."),
         h3("When A/B tests are worth running"),
         li("pages with high traffic and frequent conversions: product pages, checkout steps, landing pages behind a large ad budget"),
@@ -174,7 +174,7 @@ export const conversionRateOptimizationServicesEn = {
           ".",
         ),
 
-        h2("CRO and SEO together: traffic that does not convert vs conversions without traffic"),
+        h2("CRO and SEO together: traffic that converts"),
         p("A website can fail in two opposite ways. It can rank and get visits that leave without contacting you — a conversion problem that more traffic will not solve. Or it can turn its few visitors into customers well while almost nobody finds it — a visibility problem that CRO will not solve. Most sites have some of both, so I look at both numbers before deciding where your budget goes first."),
         p(
           "Conversion changes must not cost rankings: the headings, text and internal links a page ranks with are kept or moved on purpose, not deleted for a cleaner layout. The search side of the work is on the ",

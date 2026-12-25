@@ -142,7 +142,7 @@ export const manufacturingSeoEn = {
         li("a link to the RFQ with the process already selected"),
         h3("Material pages for the alloys and plastics you run most"),
         p("When a material is hard to work — titanium, Inconel, PEEK, copper alloys — buyers search for it directly, because many shops refuse it. A page per difficult material, with what you machine or mold in it and for which industries, often brings better RFQs than the process page itself."),
-        h3("Equipment list as text, not a photo gallery"),
+        h3("Equipment list as text on a manufacturing website"),
         p("Engineers check whether your machines can hold their part. A list with make, model, number of axes, work envelope and spindle or press size, written as text, answers that and gives search engines the terms to match. A gallery of machine photos without captions does neither."),
 
         h2("Industries-served pages and certifications in SEO for the manufacturing industry"),
@@ -190,7 +190,7 @@ export const manufacturingSeoEn = {
         ),
 
         p("The AI search part on its own, without the rest of SEO, is what I do as an ", link("AI SEO consultant", "/services/ai-seo-consultant"), "."),
-        h2("Measuring SEO for manufacturing companies in RFQs, not traffic"),
+        h2("Measuring SEO for manufacturing companies in RFQs"),
         p("Manufacturing lead generation is judged by requests that can be quoted. I set up tracking for:"),
         li("RFQ submissions, with the page where the visit began and whether a drawing was attached"),
         li("calls and email clicks from capability and industry pages"),

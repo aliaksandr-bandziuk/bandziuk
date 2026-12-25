@@ -25,7 +25,7 @@ export const phoneRepairSeoEn = {
   slug: "seo-for-phone-repair-shops",
   title: "SEO for Phone and Electronics Repair Shops",
   heading:
-    "SEO for phone repair shops: being the shop someone walks into with a cracked screen instead of the one next door",
+    "SEO for phone repair shops: walk-in customers searching by phone model",
   excerpt:
     "I do SEO for phone and electronics repair shops. Your customer is standing in the street with a broken phone, choosing between three shops, and he decides on three things: do you have the part for his model, how long it takes and what it costs. I put those answers on the page, by model, so he walks to you. Audit €250, ongoing €800 a month.",
   seo: {

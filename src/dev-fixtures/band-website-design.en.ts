@@ -147,7 +147,7 @@ export const bandWebsiteDesignEn = {
         p("The website shows the products in your design and hands the fan over to checkout. Tour-only items can appear on the page of the show where they are sold."),
         p("Video can be merch too: a recorded masterclass, a concert film or a backstage cut. Stripe Checkout takes the payment and the buyer gets a personal viewing link automatically. On the Landi Room course page I built, each link stops working after 14 days and the file stays stream-only; more than 100 courses sold, and nobody has passed access on."),
 
-        h2("Mailing list on a band website: owning your fan list instead of renting it"),
+        h2("Mailing list on a band website: a fan list you own"),
         p("Followers on Spotify, Instagram and TikTok belong to those platforms. When the algorithm changes or an account is locked, the way to reach those people goes with it. An email list is the one channel you own: you can move it to another provider and write to every fan on release day."),
         p("So the sign-up box appears on every page, not only in the footer, and asks for an email and a city. The city lets you write only to fans near a new date instead of the whole list. It connects to Mailchimp, Kit or the service you already use. A small reason to join — an unreleased demo, a presale code — works better than “subscribe to our newsletter”."),
 

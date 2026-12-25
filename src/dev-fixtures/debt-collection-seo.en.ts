@@ -41,7 +41,7 @@ export const debtCollectionSeoEn = {
   group: "debt-collection-seo",
   slug: "seo-for-debt-collection-agencies",
   title: "SEO for Debt Collection and Receivables Agencies",
-  heading: "SEO for a debt collection agency: how to win clients who are afraid of how you will treat their customer",
+  heading: "SEO for debt collection agencies: B2B and consumer debt recovery clients",
   excerpt:
     "Your client is not mainly worried that you will fail to recover the money. They are worried you will embarrass them in front of a customer they still want. That fear is what every page on your site is read through. Audit from €250.",
   seo: {
@@ -117,7 +117,7 @@ export const debtCollectionSeoEn = {
         li("what you decline to take on, and what happens when a debt is uncollectable;"),
         li("and how the client is kept informed, since silence is the second complaint in this trade."),
 
-        h2("The client searches mid-frustration, in words that are not your service name"),
+        h2("The client searches mid-frustration, in their own words: pages for those words"),
         p("Nobody wakes up wanting a debt collection agency. They have an invoice that is ninety days late, a customer who has stopped replying, and a cash-flow problem, and what they type is the problem rather than the service: a customer who will not pay, how to recover an unpaid invoice, what to do when a client ignores reminders, whether a late-payment charge can be added."),
         p("That makes process and explanatory content unusually effective here, more so than in most business-to-business work, because the searcher does not yet know what kind of help exists. The agency that answers the question clearly — including the parts where the answer is «send one more letter yourself first» — is the one they contact when the reminders fail, and that honesty is also what distinguishes the page from a competitor's sales copy."),
         p("Where the answer involves what the law allows, keep the page to the process you follow and point readers to proper advice. I am not a lawyer, this is a regulated area in most markets, and content that reads as legal guidance is a risk to the client that commissioned it."),
@@ -126,7 +126,7 @@ export const debtCollectionSeoEn = {
         p("Almost every business comparing agencies is comparing two things: whether there is a fee if nothing is recovered, and what percentage you take if there is. Keeping both off the site does not protect the margin; it just removes you from the comparison, and the client assumes the higher of the figures they have seen elsewhere."),
         p("Bands with the conditions attached work better: what the commission is for recent invoices, what it becomes for older ones, where the minimum sits, what changes if the debt is disputed or the debtor is abroad. It is also the kind of concrete figure a search engine or an AI assistant can quote, which matters more each year."),
 
-        h3("Business and consumer debt are two different pages with two different sets of rules"),
+        h3("Business and consumer debt collection: separate pages and rules"),
         p("Recovering money from a company and recovering it from a private individual are different operations with different obligations, and in most markets consumer debt is the more tightly regulated of the two. A single page addressing both tells a business client nothing specific and signals to a regulator's eye that the distinction is not being taken seriously."),
         p("If you work in both, they need separate pages written for separate readers. If you work only in business-to-business recovery, say so prominently: it removes enquiries you cannot take and it reassures the corporate client that your practice is built for their situation."),
 

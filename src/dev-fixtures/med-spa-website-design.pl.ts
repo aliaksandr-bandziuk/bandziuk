@@ -141,7 +141,7 @@ export const medSpaWebsiteDesignPl = {
         h2("Podstrony lekarzy i kosmetologów: wzór profilu na stronie kliniki"),
         p("Pacjentka wybiera osobę tak samo jak zabieg. Profil lekarza ma prawdziwe zdjęcie z gabinetu, tytuł i numer prawa wykonywania zawodu tekstem, specjalizację, szkolenia, listę wykonywanych zabiegów i przycisk rezerwacji do tej osoby. Profil kosmetologa — wykształcenie i zakres zabiegów. Dzięki jednemu wzorowi dodanie nowej osoby do zespołu zajmuje kilka minut, a podstrony zabiegów same pokazują, kto je wykonuje."),
 
-        h2("Projekt graficzny strony kliniki medycyny estetycznej: spokojny styl zamiast efektów"),
+        h2("Projekt graficzny strony kliniki medycyny estetycznej: spokojny styl"),
         p("Kliniki estetyczne chętnie sięgają po estetykę hoteli i marek kosmetycznych. Działa to, dopóki projekt zostaje spokojny: kilka kolorów, jeden kolor akcentu zarezerwowany dla rezerwacji, szeryfowy lub elegancki bezszeryfowy krój w nagłówkach, dużo przestrzeni i prawdziwe zdjęcia zespołu i gabinetów zamiast zdjęć modelek z banku zdjęć. Wiele osób boi się igły albo tego, jak będzie wyglądać po zabiegu, a strona powinna to napięcie zmniejszać."),
         p("Tak zaprojektowałem stronę Giuseppe, psychoterapeuty z Mediolanu: ciemny motyw z jasnymi sekcjami, szeryfowy krój z prawdziwą kursywą i żadnej presji. Włoskie zasady reklamy usług medycznych są surowe, dlatego panel tej strony sam podświetla ryzykowne zwroty: obietnice efektu, opinie pacjentów, rabaty, „darmową konsultację”. Strona kliniki może mieć podobną kontrolę dla słów takich jak „gwarantowany efekt” czy „bezbolesny”."),
 

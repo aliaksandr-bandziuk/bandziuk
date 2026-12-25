@@ -202,7 +202,7 @@ export const seoForArchitectsEn = {
         ol("Publish guides for homeowners and point publications to project pages."),
         p("An architecture marketing agency usually adds PR, social media and ads to this list. I do the SEO part myself: research, writing with your architects, changes in the CMS or the code, and reports. Whoever you hire, ask who will write about your projects and how results will be counted."),
 
-        h2("Measuring architect SEO in project inquiries, not visits"),
+        h2("Measuring architect SEO in project inquiries"),
         p("A studio needs a few of the right inquiries, not thousands of visitors, so the report counts:"),
         li("contact forms and calls from search, with the page where the visit began"),
         li("inquiries by project type and budget, when the form asks for them"),

@@ -169,7 +169,7 @@ export const geoServicesPl = {
           ".",
         ),
 
-        h2("Granice optymalizacji GEO: wyniki, których nikt nie zagwarantuje"),
+        h2("Granice optymalizacji GEO: co można obiecać"),
         p("Nikt nie zagwarantuje, co powie asystent. Odpowiedzi różnią się między uruchomieniami, zmieniają się w czasie i zależą od sformułowania, języka i tego, czy asystent w ogóle wyszukiwał. Nie ma też stałego terminu poprawek: zmiany w źródłach działają po ponownym odwiedzeniu przez roboty, zwykle po tygodniach, a twierdzenia z danych treningowych mogą się nie zmienić w tym kwartale. GEO nie zastępuje też pracy nad wyszukiwarką: widoczność w AI stoi na tej samej technicznej podstawie co Google, więc jeśli strona nie jest zaindeksowana albo wolno się ładuje, nie ma na czym budować."),
 
         h2("Ile kosztuje optymalizacja GEO"),

@@ -29,7 +29,7 @@ export const cardiologistSeoEn = {
   slug: "seo-for-cardiologists",
   title: "SEO for cardiologists",
   heading:
-    "SEO for cardiologists: winning the test and city queries instead of the symptom queries you cannot win",
+    "SEO for cardiologists: patients booking tests and consultations in your city",
   excerpt:
     "Search work for cardiology practices — SEO together with GEO and AEO: a page for every test a patient is sent for, prices and waiting times where the query actually is, a map listing written as a list of tests, and visibility in AI answers. Audit from €250.",
   seo: {
@@ -128,7 +128,7 @@ export const cardiologistSeoEn = {
           " page.",
         ),
 
-        h2("How long results take, and what I do not promise"),
+        h2("How long SEO results take and what I promise"),
         p("First movement usually shows at about a month and a half, growth over three to six months. I do not promise positions, and in cardiology I would distrust anyone who does: the symptom queries are not available at any budget, and the test queries move faster than anybody's forecast because they depend on how many practices in your city publish a price at all."),
       ],
     },
@@ -172,16 +172,16 @@ export const cardiologistSeoEn = {
         _type: "accordionBlock",
         items: [
           ["How much does SEO for a cardiologist cost?", "An audit is €250, one-off work €250–800, ongoing work €800 a month. The audit is the sensible first step: it says which test pages are missing, where prices and waiting times belong and what the map listing is losing."],
-          ["Why should we not target symptom queries?", "Because health publishers and hospital systems own them and a single practice will not take them — and because that traffic converts badly. Somebody searching «chest pain» wants reassurance; somebody searching «echocardiogram price Warsaw» wants an appointment."],
+          ["Cardiology SEO: test and city queries or symptom queries?", "Because health publishers and hospital systems own them and a single practice will not take them — and because that traffic converts badly. Somebody searching «chest pain» wants reassurance; somebody searching «echocardiogram price Warsaw» wants an appointment."],
           ["Do we really have to publish prices?", "In cardiology the price and the wait are the query itself. A test page without a number loses to one that has it, even when the other practice is less distinguished. One maintained line per test is enough."],
           ["Which pages should we build first?", "One page per test, starting with the ones patients are sent for: echocardiography, Holter and ambulatory blood pressure monitoring, stress testing. Each with price, duration, who performs it and how fast the report comes."],
-          ["What should the map listing say?", "Each test as a named service rather than the single word «cardiology», with prices where the platform allows, accurate hours, photographs of the real rooms, and replies to reviews. That is what makes «Holter near me» findable."],
+          ["Which details should a cardiologist's Google Maps listing include?", "Each test as a named service rather than the single word «cardiology», with prices where the platform allows, accurate hours, photographs of the real rooms, and replies to reviews. That is what makes «Holter near me» findable."],
           ["Can the site describe how you treat patients?", "It can describe conditions, tests and approaches, but not outcomes, and not by brand name: advertising prescription-only medicines to the public is prohibited across the EU. Pages also carry the doctor's name, registration and a real review date, because that is what medical search is assessed on."],
           ["Is a second-opinion service worth a page?", "Often it is the most profitable page on a cardiology site: the patient already has results, there is no local limit on who can book, and the page has to state which countries you can consult in and what you will not do remotely."],
           ["How long before we see results?", "First movement at about a month and a half, growth over three to six months. I do not promise positions, and in cardiology that promise would be worth even less than usual."],
           ["Do you work with medical practices?", "Yes, and the method accounts for it: wording without outcome claims, a review step before publishing, author and review data on every clinical page, and careful handling of patient data in booking forms."],
           ["Will the practice be named by ChatGPT and other assistants?", "Increasingly, when there is something to quote: tests named in text with their prices, the current waiting time, each physician with a specialisation and a registration number. An assistant repeats what it can read, so a price list kept as an image leaves the practice out of the answer."],
-          ["What do you need from us to start?", "The site address, your price list as it stands, the list of tests you actually perform and on what equipment, your waiting times, the doctors' names and registrations, and the languages you consult in."],
+          ["Which materials do you need to start cardiology SEO?", "The site address, your price list as it stands, the list of tests you actually perform and on what equipment, your waiting times, the doctors' names and registrations, and the languages you consult in."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },
     },

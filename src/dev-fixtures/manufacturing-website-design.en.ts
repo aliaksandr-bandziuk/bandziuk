@@ -141,7 +141,7 @@ export const manufacturingWebsiteDesignEn = {
         ol("Photos of real parts made with this process."),
         ol("A request button with the process already selected."),
         p("Every capability page uses the same template, so a new process your team adds looks like the others."),
-        h3("Equipment list layout: a sortable table rather than a gallery"),
+        h3("Equipment list layout: a sortable table"),
         p("An equipment page designed as a table — machine type, make and model, axes, work envelope, quantity — lets an engineer sort by size and see in seconds whether a part fits. A small photo can sit in each row; the data stays as text."),
 
         h2("Spec tables an engineer can read on a phone on the shop floor"),

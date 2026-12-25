@@ -36,7 +36,7 @@ export const beautySalonSeoEn = {
   group: "beauty-salon-seo",
   slug: "seo-for-beauty-salons",
   title: "SEO for Beauty Salons",
-  heading: "SEO for beauty salons: filled appointment slots, not a ranking report",
+  heading: "SEO for beauty salons: more online bookings from Google and AI search",
   excerpt:
     "I do SEO for beauty salons, including GEO and AEO — the work that gets a salon named in ChatGPT, Perplexity, Gemini and Google's AI answers. A page per treatment, a Google Business Profile that wins the map pack, prices and durations as text rather than as an Instagram photo, and a booking path short enough to finish. Whoever runs the audit also writes the fixes.",
   seo: {
@@ -94,7 +94,7 @@ export const beautySalonSeoEn = {
         p("Two groups carry the demand. Treatment plus location: «balayage <city>», «lash lift <district>», «laser hair removal <city>», «gel manicure near the office». And the «near me» group: «nail salon near me», «beauty salon open now», «brow bar near me». The second group is where local SEO lives, because the client has already decided what they want and is choosing only by distance and availability."),
         p("A site built around one «Services» page cannot answer either group. A site built around treatments answers both, and the same structure is what an AI assistant can read later."),
 
-        h2("A page for every treatment instead of one services list"),
+        h2("A separate page for every beauty treatment"),
         p("The backbone of salon SEO is separate pages for the work: colour and balayage, cuts, lash extensions and lifts, brows, manicure and gel, pedicure, facials, peels, laser, waxing."),
         p("Each page answers what gets asked at the desk and in DMs: how long it takes, what it costs or starts at, which specialist does it, how long the result lasts, whether preparation or a patch test is needed, what aftercare looks like. That is the content a client needs before booking, and it is also the content that ranks — a two-line treatment description ranks for nothing."),
         p("If one specialist is the reason people come, that specialist gets a page: name, specialisation, portfolio of work, and a direct booking link."),
@@ -103,11 +103,11 @@ export const beautySalonSeoEn = {
         p("For a salon, the local results and the map usually appear above the ordinary links, and often the client books without opening a site at all. Treating the profile as an afterthought while optimising the website is the single most common mistake in this niche."),
         p("So the work starts there: the full treatment list in the profile, hours that are actually right including the evenings, real photographs of the interior and of the work, reviews answered, and a booking link that leads to the treatment rather than to the home page. Then the site and the profile are made to agree with each other, because a client who sees two different prices stops trusting both."),
 
-        h2("Prices and durations on the site, not in a photographed price list"),
+        h2("Prices and durations as text on the salon website"),
         p("«Prices on request» costs a salon more bookings than a high price does. The client is choosing between three salons on a phone, and the one that states the number gets the message."),
         p("A price list as an image or a story screenshot does not work either: neither search engines nor AI assistants read text inside pictures, so it is invisible to exactly the channels this page is about. A range with what moves it — length and density of hair, condition of nails, the specialist's level — works better than a single number and loses fewer people."),
 
-        h2("Most salon websites do not rank, in order of frequency"),
+        h2("Common reasons a salon website is missing from Google, by frequency"),
         li("two lines of text per treatment, which is nothing to rank with;"),
         li("no location signals at all beyond an address in the footer;"),
         li("the price list only as an image;"),
@@ -140,7 +140,7 @@ export const beautySalonSeoEn = {
         ),
         p("Whoever runs the audit also writes the fixes. You do not get a list of problems and an invitation to find a developer for them."),
 
-        h2("Who SEO for a beauty salon suits, and who it does not"),
+        h2("Who SEO for a beauty salon suits"),
         p("It suits a salon with a steady treatment list and its own premises, willing to publish prices at least as a range, with somebody who answers messages during opening hours, and able to wait three to six months for the compounding part."),
         p("It does not suit a salon that works purely from Instagram and has no site to improve, one where «prices only by phone» is a rule, one with nobody to handle enquiries, or one that needs the chairs filled this week — that is an advertising budget, not SEO, and I do not run campaigns."),
       ],

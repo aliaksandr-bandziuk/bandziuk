@@ -129,7 +129,7 @@ export const saasSeoEn = {
         li("category education — “what is a customer data platform”"),
         p("A SaaS SEO strategy starts with the first two. Their volumes are small, but the people typing them are choosing a tool this month. Problem content comes next, each article linked to the solution page it leads to; broad education comes last, only where it is a natural road to the product. Beyond search data, I build the plan from sales call notes, support tickets and lost deals: the reasons buyers give for choosing a competitor are the pages you are missing."),
 
-        h2("SaaS content marketing that brings trials, not just visits"),
+        h2("SaaS content marketing that brings trials"),
         p("SaaS content marketing pays when an article does a job in the funnel. In practice:"),
         li("each article solves the reader’s task and shows the product doing that task, with real screenshots"),
         li("the call to action matches the article: a template that opens in the product, a trial with the right settings preloaded, a demo for a team-sized problem"),

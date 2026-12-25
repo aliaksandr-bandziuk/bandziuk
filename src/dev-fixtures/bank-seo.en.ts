@@ -86,7 +86,7 @@ export const bankSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("A bank's SEO report looks healthy and still brings no applications"),
+        h2("A bank's SEO report looks healthy, yet applications from search stay low"),
         p("I do SEO for banks and cooperative banks, and that includes being found in AI answers rather than only in Google. The first thing an analytics report hides is that almost all of a bank's organic traffic is branded: people typing the bank's own name plus login, hours, swift code or contact. That traffic would arrive with or without SEO, and it makes the chart look fine while the searches that decide where someone opens an account go to somebody else."),
         p("The searches that matter happen earlier and without your name in them: a mortgage with a given down payment, a business account for a one-person company, a deposit for a specific term, a card without a monthly fee, a branch in a particular district. Those are the ones to win, and they are won on pages that most bank sites do not have."),
 

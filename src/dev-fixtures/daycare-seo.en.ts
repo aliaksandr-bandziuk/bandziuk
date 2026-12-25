@@ -30,7 +30,7 @@ export const daycareSeoEn = {
   group: "daycare-seo",
   slug: "seo-for-daycares",
   title: "SEO for Daycares, Nurseries and Preschools",
-  heading: "SEO for a daycare or nursery: how to fill the places you actually have free",
+  heading: "SEO for daycare and nurseries: fill free places with local families",
   excerpt:
     "A nursery does not need more traffic. It needs a set number of children in one age band by September, and a parent who can see from the site that a place exists. Audit from €250, and if you are full I will say so rather than sell you a campaign.",
   seo: {
@@ -82,12 +82,12 @@ export const daycareSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("A nursery is the one business where more traffic is not the goal"),
+        h2("Daycare SEO: the goal is filled places"),
         p("I do SEO for daycares and preschools myself: audit, the fixes in the code and the text, and a monthly report on enquiries."),
         p("Almost every business I work with wants as many enquiries as it can handle. A nursery is the exception: the building holds a fixed number of children, the law sets how many of them can be in each age group, and the intake is seasonal. Success is not a larger number of visitors — it is four free places in the toddler group filled before September, and the parents of those four children living close enough to walk."),
         p("That changes what the work is for. The aim is to fill specific gaps, which means the site has to say which gaps exist, and it means the campaign has a natural end. If you are full across every group with a waiting list already, there is nothing for me to sell you that month, and I would rather say that than take a retainer for traffic you cannot use. What is worth doing in that situation is preparing for the next intake and keeping the waiting list growing."),
 
-        h2("Parents search an age band and a walking distance, not «daycare»"),
+        h2("Parents search daycare by age group and walking distance"),
         p("Nobody types the name of your category and reads a list. A parent types what they need in the words their country uses — daycare, nursery, crèche, preschool, kindergarten, or the local term — and attaches either their district, their street, their child's age, or the hours they need. The searches that end in an enrolment look like a nursery near a named street, a place for a two-year-old starting in January, somewhere open from seven, somewhere with hot meals included."),
         p("Each of those is a page or a clear section, and the words have to match the market rather than the brochure. This matters more in childcare than in most trades, because the age bands are legally defined differently from country to country, and a parent searching for care for a child under three is often looking for a different kind of institution than one searching for a preschool. A site that calls everything «our programme» answers neither."),
         li("a page or section per age group, with the hours and the ratio for that group;"),
@@ -96,11 +96,11 @@ export const daycareSeoEn = {
         li("what the fee includes — meals, nappies, trips — and what costs extra;"),
         li("and the local term for your type of setting, not an internal label."),
 
-        h3("Publishing availability, which almost no nursery does and every parent wants"),
+        h3("Publishing free places at your nursery, the information every parent wants"),
         p("The single most useful sentence a nursery can put on its website is how many places are free, in which group, and from when. Parents are not browsing; they are trying to solve a date — a return to work, the end of parental leave, a move. A site that answers «two places in the toddler group from January, infant group full until September» converts the visit immediately, and a site that says only «contact us for availability» sends the parent to the next result."),
         p("The objection is that availability changes and the page would go stale. It does change, and keeping it current is a five-minute job that belongs to whoever answers the phone. A stale availability note is worse than none, so the honest version is a dated line — availability as of the first of the month — which is both true and far more useful than silence."),
 
-        h3("Waiting lists are an asset, not an apology"),
+        h3("A daycare waiting list as a sign of demand"),
         p("A full nursery usually treats being full as a reason to stop marketing, which gets it exactly backwards. The parent searching today for a place next autumn is the easiest enrolment you will ever make, and they are often pregnant or on leave, deciding a year out. A waiting-list page that explains how the list works, where it currently stands and what happens when a place comes up collects those parents instead of losing them to whoever had a free place this week."),
         p("It also protects the intake. A nursery with forty names on a list does not have to discount in August, and it can plan staffing on something firmer than hope."),
 

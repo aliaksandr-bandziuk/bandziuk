@@ -92,7 +92,7 @@ export const websitePerformanceAndCodeAuditPl = {
           ".",
         ),
 
-        h2("Audyt kodu strony: co widzi przegląd kodu, czego nie widzi test szybkości"),
+        h2("Audyt kodu strony: co pokazuje przegląd kodu poza testem szybkości"),
         p("Test szybkości widzi gotową stronę. Audyt kodu widzi, jak została zbudowana, a tam siedzą problemy, które da się naprawić: komponenty przeliczane przy każdym przewinięciu, dane pobierane w przeglądarce, choć mogłyby przyjść razem ze stroną, obrazy nieprzepuszczone przez żadne przetwarzanie, paczka wysyłająca na każdy ekran biblioteki używane na jednym, i skrypty zewnętrzne wczytywane w sekcji head, bo tak było napisane w instrukcji."),
         p("Znajduje też to, czego taniej nie ruszać. Nie każda nieefektywność warta jest zapłaty za naprawę, a audyt, który zwraca listę czterdziestu punktów bez wskazania trzech istotnych, zadaje pracę domową, a nie daje odpowiedź."),
 
@@ -170,7 +170,7 @@ export const websitePerformanceAndCodeAuditPl = {
         _type: "accordionBlock",
         items: [
           ["Co obejmuje audyt wydajności strony?", "Zmierzone Core Web Vitals na szablonach, które się liczą, a nie na stronie głównej; przegląd kodu wyjaśniający przyczynę za każdą liczbą; wagę obrazów, fontów i skryptów zewnętrznych; odpowiedź serwera i cache; oraz listę napraw ułożoną według zyskanych milisekund wobec spędzonych godzin — razem z tym, czego bym nie ruszał."],
-          ["Czym to się różni od uruchomienia PageSpeed Insights samemu?", "Test daje objaw i wynik punktowy; audyt daje przyczynę i kolejność pracy. «LCP 4,1 s» zamienia się w «nagłówek to PNG 2,4 MB w pełnym rozmiarze, a font blokuje renderowanie», a z dwudziestu zgłoszonych punktów dostajesz te trzy, które odpowiadają za prawie całe opóźnienie."],
+          ["Audyt wydajności a samodzielny test PageSpeed Insights: jaka jest różnica?", "Test daje objaw i wynik punktowy; audyt daje przyczynę i kolejność pracy. «LCP 4,1 s» zamienia się w «nagłówek to PNG 2,4 MB w pełnym rozmiarze, a font blokuje renderowanie», a z dwudziestu zgłoszonych punktów dostajesz te trzy, które odpowiadają za prawie całe opóźnienie."],
           ["Wdrażasz poprawki, które audyt znajdzie?", "Tak, jako osobną pracę wycenioną po audycie, bo wycena naprawy przed pomiarem to zgadywanie. Możesz też przekazać raport swojemu programiście — jest napisany tak, żeby dał się wykonać komuś, kto go nie pisał."],
           ["Czy audyt poprawi pozycje w Google?", "Szybkość rozstrzyga między stronami w pozostałych sprawach porównywalnymi, więc pomaga tam, gdzie jesteś już blisko, i nie zrobi nic dla podstrony, która na żadne pytanie nie odpowiada. Jeśli problemem jest to, że strony w ogóle nie da się znaleźć, właściwym zakupem jest audyt SEO."],
           ["Czy wykonujesz audyt stron na WordPressie i Next.js?", "Obu, a wnioski zależą od technologii. Na WordPressie to zwykle wtyczki, page builder i nieprzetworzone obrazy; na Next.js i React zwykle paczka, pobieranie danych w przeglądarce i komponenty przeliczane częściej, niż trzeba."],
@@ -178,7 +178,7 @@ export const websitePerformanceAndCodeAuditPl = {
           ["A jeśli strona jest zbyt wolna, żeby warto ją było naprawiać?", "Tak się zdarza i powiem to, zamiast sprzedawać audyt wart łatania. Wtedy właściwą odpowiedzią jest przebudowa z zachowaniem pozycji, opisana na osobnej stronie."],
           ["Czy wystawiasz fakturę?", "Tak, prowadzę jednoosobową działalność w Warszawie i wystawiam fakturę za każdą pracę."],
           ["Czy ChatGPT i inni asystenci wymienią firmę?", "To zależy od tego, co strona mówi wprost. ChatGPT, Perplexity i Gemini wymieniają firmy, których usługi, ceny, obszar i kontakt stoją tekstem, zgadzają się z wizytówką Google i mają dane strukturalne."],
-          ["Czego potrzebujesz, żeby zacząć?", "Adresu, a jeśli poprawki mam też wdrażać — dostępu do hostingu albo kodu. Sam audyt nie potrzebuje niczego poza publiczną stroną."],
+          ["Jakie dostępy i materiały są potrzebne do audytu wydajności strony?", "Adresu, a jeśli poprawki mam też wdrażać — dostępu do hostingu albo kodu. Sam audyt nie potrzebuje niczego poza publiczną stroną."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },
     },

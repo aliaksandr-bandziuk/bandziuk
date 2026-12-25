@@ -34,7 +34,7 @@ export const seoPolandMarketEn = {
   stickyCta: true,
   heroLayout: "landing",
   heroChips: ["I work from Warsaw", "Audit from 1000 zł", "Visible in ChatGPT and AI"],
-  heroPhonePoints: ["Services", "Request an audit", "Polski · English · Русский", "Call"],
+  heroPhonePoints: ["Polski · English · Русский", "Polish keyword research", "Google Maps and ChatGPT", "Audit from 1000 zł"],
   offers: [
     { _key: "offer1", _type: "offer", name: "Website audit for the Polish market with a work plan", price: 1000, currency: "PLN", unit: "one-off" },
     { _key: "offer2", _type: "offer", name: "One-off SEO tasks for the Polish market", price: 1000, maxPrice: 3000, currency: "PLN", unit: "one-off" },

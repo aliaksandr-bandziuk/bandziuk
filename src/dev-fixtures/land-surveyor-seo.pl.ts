@@ -23,7 +23,7 @@ export const landSurveyorSeoPl = {
   slug: "pozycjonowanie-strony-geodety",
   title: "Pozycjonowanie strony geodety i SEO firmy geodezyjnej",
   heading:
-    "SEO i pozycjonowanie strony geodety: jak trafiać do klienta, któremu urząd, bank albo kierownik budowy kazał dostarczyć dokument",
+    "SEO i pozycjonowanie strony geodety: zlecenia na mapy, tyczenie i inwentaryzację",
   excerpt:
     "Zajmuję się SEO i pozycjonowaniem stron firm geodezyjnych. Robię osobną podstronę na każde opracowanie, podaję termin i widełki cenowe tam, gdzie klient je zobaczy, ustawiam pozycjonowanie lokalne i doprowadzam do tego, żeby wymieniał was ChatGPT, Perplexity i Gemini. Pomiaru nikt nie chce. Pomiar jest wymagany. Zlecenie bierze ta firma, która wytłumaczyła potrzebny dokument. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
   seo: {
@@ -193,7 +193,7 @@ export const landSurveyorSeoPl = {
           ["Pracujemy dokładniej od firmy, która jest nade mną. Dlaczego ona jest pierwsza?", "Dokładności wyszukiwarka nie widzi. Czyta tekst. Konkurencja napisała dwa zrozumiałe akapity o mapie do celów projektowych i odpowiedziała na pytanie, które wy zostawiliście bez odpowiedzi. Tę różnicę zasypuje się pisaniem."],
           ["Czy potrzebuję podstrony na każdy powiat?", "Nie. Kilkaset podstron z szablonu szkodzi, bo to treść uboga. Piszemy powiaty, w których składaliście operaty i możecie podać czas weryfikacji oraz koszt materiałów. Zwykle od trzech do kilkunastu."],
           ["Czy podawać ceny, skoro każda działka jest inna?", "Podawajcie widełki z warunkami, nie jedną kwotę. Do niczego nie zobowiązują, a odcinają tych, których nie stać, i zatrzymują tych, którzy mieli obdzwonić cztery firmy."],
-          ["Co zrobić z zapytaniami spoza profilu?", "Przebudować podstrony. Takie zapytania biorą się z jednej podstrony o usługach, która sugeruje, że robicie wszystko. Gdy każde opracowanie ma własną podstronę, niedopasowane telefony znikają same."],
+          ["Jak geodeta może obsłużyć zapytania spoza swojego profilu?", "Przebudować podstrony. Takie zapytania biorą się z jednej podstrony o usługach, która sugeruje, że robicie wszystko. Gdy każde opracowanie ma własną podstronę, niedopasowane telefony znikają same."],
           ["Po jakim czasie widać to w zleceniach?", "Pierwsze ruchy po około sześciu tygodniach. Realny wzrost w trzy do sześciu miesięcy. Tyczenie idzie szybciej: wykonawca, który znalazł was raz, dzwoni potem bez szukania."],
           ["Gwarantujesz pozycję?", "Nie. O kolejności decyduje system, nad którym nie panuje ani jedno, ani drugie z nas. Mówię, co zostanie zrobione, w jakiej kolejności i co mierzymy po miesiącu oraz po trzech."],
           ["Kto pisze podstrony o opracowaniach?", "Szkic ja, poprawki wy. Najcenniejsze na takiej podstronie jest to, jak naprawdę działa wasz ośrodek dokumentacji, dlaczego zlecenie się przeciąga i czego nie podpisujecie. Tego z zewnątrz się nie wymyśli."],

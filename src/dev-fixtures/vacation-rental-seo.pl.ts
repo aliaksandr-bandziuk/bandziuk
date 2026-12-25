@@ -111,7 +111,7 @@ export const vacationRentalSeoPl = {
         li("jasne zasady kaucji, przedpłaty i anulowania"),
         p("Gość z Booking, który wraca w przyszłym roku, często szuka nazwy obiektu w Google. Jeśli znajdzie własną stronę z tą samą ofertą, rezerwuje bez prowizji."),
 
-        h2("Opisy ofert na Booking i Airbnb: co da się poprawić, a czego nie"),
+        h2("Opisy ofert na Booking i Airbnb: co da się poprawić"),
         p("Kolejność ofert na Booking i Airbnb ustalają same platformy, według własnych zasad. Nikt z zewnątrz nie zagwarantuje miejsca w ich wynikach. Da się za to poprawić to, co od Was zależy:"),
         li("tytuł i opis napisane wokół tego, po czym goście filtrują: dzielnica, liczba sypialni, parking, zwierzęta"),
         li("wszystkie udogodnienia i zasady wypełnione, bo filtry ukrywają oferty z pustymi polami"),

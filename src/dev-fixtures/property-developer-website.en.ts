@@ -41,7 +41,7 @@ export const propertyDeveloperWebsiteEn = {
   group: "property-developer-website",
   slug: "property-developer-website",
   title: "Property Developer Website Development",
-  heading: "Property developer website development: selling a building the buyer cannot walk through yet",
+  heading: "Property developer website development: sell apartments off-plan online",
   excerpt:
     "I build websites for property developers: a page for every development, an availability board that stays current, floor plans that open on a phone, dated construction progress, CRM integration per development, and the languages your foreign buyers search in. I do it myself, from structure to code.",
   seo: {
@@ -120,7 +120,7 @@ export const propertyDeveloperWebsiteEn = {
         li("the finished previous project: the strongest page on the site, and usually the one nobody builds."),
         p("This is also the material that ages, so it needs to be editable by whoever is on site, not by whoever built the website."),
 
-        h2("A developer website needs traffic before the launch, not after"),
+        h2("A developer website needs traffic before the sales launch"),
         p("Search visibility takes months to build. A developer's selling window is fixed by the construction schedule, so a site that starts earning organic traffic at launch has already missed the part of the cycle where enquiries matter most."),
         p(
           "The work has to begin while the project is still in permits — the pages, the structure and the search visibility built ahead of the sales phase, not alongside it. ",

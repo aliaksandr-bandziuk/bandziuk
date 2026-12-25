@@ -144,11 +144,11 @@ export const financialAdvisorWebsiteDesignPl = {
           ".",
         ),
 
-        h2("Sylwetka doradcy finansowego: zdjęcia i historia zamiast stocku"),
+        h2("Sylwetka doradcy finansowego: własne zdjęcia i historia"),
         p("Klient wybiera człowieka, nie logo. Przed sesją zdjęciową wysyłam listę ujęć: portret w jednakowym świetle dla każdej osoby w zespole, kilka zdjęć przy pracy z klientem, wejście do biura, jeśli przyjmujesz na miejscu. Sylwetka doradcy ma prosty układ: zdjęcie, imię i nazwisko, uprawnienia, dwa–trzy zdania o tym, z kim pracujesz i dlaczego, oraz przycisk umówienia rozmowy właśnie z tą osobą."),
         p("Opinie klientów najlepiej pokazywać z miejsca, w którym klienci wystawiają je sami, na przykład z wizytówki Google, z nazwą źródła. Cytaty bez podpisu nikogo nie przekonują."),
 
-        h2("Formularz kontaktowy i umawianie spotkań na stronie doradcy: RODO i dane, o które nie pytać"),
+        h2("Formularz kontaktowy i umawianie spotkań na stronie doradcy: RODO i minimum danych"),
         p("Klient chętnie napisze w formularzu, ile zarabia, ile ma kredytu i jaki ma PESEL. Doradca nie powinien tego dostawać mailem przed rozmową. Formularz, który buduję:"),
         li("pyta o imię, telefon lub e-mail, temat z listy i dogodny termin"),
         li("ma prośbę, żeby nie wpisywać numeru PESEL, danych o dochodach ani numerów rachunków"),

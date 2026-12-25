@@ -34,7 +34,7 @@ export const drivingSchoolSeoEn = {
   group: "driving-school-seo",
   slug: "seo-for-driving-schools",
   title: "SEO for Driving Schools and Instructors",
-  heading: "SEO for a driving school: how to be found by learners searching for a gearbox, a test centre and a date",
+  heading: "SEO for driving schools: more learners booking lessons in your city",
   excerpt:
     "Learners do not search for a driving school. They search for automatic or manual, for a test centre, and for how soon they can take the test. A school that answers those three in text wins the enrolment. Audit from €250.",
   seo: {
@@ -104,11 +104,11 @@ export const drivingSchoolSeoEn = {
         h3("Test waiting times, which are the most urgent thing a learner wants to know"),
         p("In many markets test slots are booked out for months, and the wait is the single most pressing question a learner has. A school that publishes the current wait at the centres it uses, explains how it books tests and says what it can and cannot do to bring a date forward answers something nobody else answers, and it builds trust in the process — this is also the question most often answered dishonestly in this trade, so being plain about it stands out."),
 
-        h2("Intensive courses and weekly lessons are two different purchases"),
+        h2("Intensive driving courses and weekly lessons: separate pages"),
         p("A learner taking an hour a week for eight months and a learner who needs a licence in three weeks for a job are not the same customer. The second has a deadline, a reason, usually a higher budget, and a completely different set of questions: how many hours a day, whether a test is included, what happens if they are not ready, what the refund position is."),
         p("Intensive courses therefore deserve their own page with the price, the structure and the honest caveats, and they tend to be the most profitable thing a school sells. The weekly-lessons page can be calmer and should carry the things that worry a first-time learner instead: who the instructor will be, what happens in the first lesson, whether the car is dual-controlled, and how progress is tracked."),
 
-        h3("Instructors are your second audience, and almost no school writes for them"),
+        h3("Driving instructors as a second audience for your school website"),
         p("Driving schools are usually limited by instructors rather than by learners. Finding them is a recruitment problem, and it is also a search problem, because instructors looking for a school to join or franchise with search for exactly that — terms about joining, franchise fees, car provision, how much of the lesson fee they keep, how pupils are allocated."),
         p("A page answering those questions is rarely found on a school's website, which means the search is almost uncontested, and it addresses the constraint that actually caps the business. If you are turning learners away because you have no capacity, this is the page worth writing before any of the others."),
         p(
@@ -164,7 +164,7 @@ export const drivingSchoolSeoEn = {
         _type: "accordionBlock",
         items: [
           ["How much does SEO for a driving school cost?", "An audit is €250, one-off work €250–800 depending on scope, ongoing work €800 a month. What moves the number is how many test centres and areas you cover, whether both gearboxes need their own pages, and whether instructor recruitment is part of the job."],
-          ["Why does automatic or manual matter so much?", "Because it is the first thing a learner decides and a filter they will not cross. Automatic-only licences are a large and growing share, and a school with automatic cars that does not say so on a page of its own is invisible to every one of those searches."],
+          ["How does automatic or manual gearbox affect driving school SEO?", "Because it is the first thing a learner decides and a filter they will not cross. Automatic-only licences are a large and growing share, and a school with automatic cars that does not say so on a page of its own is invisible to every one of those searches."],
           ["Are test-centre pages really worth writing?", "They are the best content this trade has, because you are the only one who can write them. A page about what the roads around a centre demand of a driver will outrank a national site that has never been there, and it reaches the learner exactly when they are considering more lessons before the test."],
           ["Should I publish official test routes?", "I would not. They change, a supposed definitive list ages badly, and it teaches the wrong thing. Write what the roads there actually demand — the junctions that catch people, the speed changes, where learners typically make mistakes. More useful and it does not go out of date."],
           ["Should prices be on the site?", "Hourly and block prices, yes. Learners compare four or five schools in one sitting, and one without figures is skipped before the phone is picked up. It also gives assistants a number to quote instead of one a directory guessed."],

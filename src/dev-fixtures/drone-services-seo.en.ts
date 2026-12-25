@@ -24,7 +24,7 @@ export const droneServicesSeoEn = {
   slug: "seo-for-drone-service-companies",
   title: "SEO for Drone Service and Aerial Inspection Companies",
   heading:
-    "SEO for drone service companies: separating the work that pays from the weddings and selling it to an industrial buyer",
+    "SEO for drone service companies: industrial inspection and mapping orders",
   excerpt:
     "I do SEO for drone service companies. The words «drone services» cover three different businesses, and only two of them pay. I build pages for inspection and survey work, state the permissions and the deliverable as facts, and keep the cheap enquiries off your phone. Local SEO, and AI SEO so ChatGPT, Perplexity and Gemini name you. Audit €250, ongoing €800 a month.",
   seo: {
@@ -120,12 +120,12 @@ export const droneServicesSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Selling the deliverable instead of the footage"),
+        h2("Drone services sold as deliverables: reports, maps and models"),
         p("Operators sell flights. Buyers buy documents."),
         p("An orthophoto they can measure on. A 3D model their engineer can open. A thermal report with the anomalies marked and explained. A volume figure they can put in an invoice."),
         p("A page built around the deliverable converts a buyer who has never hired a drone before, because it describes something they already understand."),
 
-        h3("Pages that stop the enquiries you do not want"),
+        h3("Pages that filter out unwanted enquiries"),
         p("Most operators lose hours a week to enquiries they will never quote: a reel for a small business, a listing photo, a birthday."),
         p("Those arrive because the site invites them. Take the wedding gallery off, put the price range for inspection work on, and the mix of incoming enquiries changes within weeks. Saying no on the page is cheaper than saying no on the phone."),
 

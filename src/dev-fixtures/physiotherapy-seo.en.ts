@@ -36,7 +36,7 @@ export const physiotherapySeoEn = {
   group: "physiotherapy-seo",
   slug: "seo-for-physiotherapists",
   title: "SEO for Physiotherapists and Physical Therapy Clinics",
-  heading: "SEO for physiotherapists: how a clinic gets found by the patient with that specific injury",
+  heading: "SEO for physiotherapists: patients searching for treatment of their injury",
   excerpt:
     "Patients do not search for «physiotherapy». They search for the knee, the shoulder, the post-op week six, and the district they live in. The work is a page per condition and area, a profile that matches, and claims you can stand behind. Audit from €250.",
   seo: {
@@ -117,7 +117,7 @@ export const physiotherapySeoEn = {
           " for general practices and clinics.",
         ),
 
-        h3("A physiotherapy website: what it may and may not claim"),
+        h3("A physiotherapy website: what it may claim"),
         p("Health advertising is regulated, and the rules differ by country — in Poland and much of the EU a clinic may inform but not advertise in the way a shop may, and patient testimonials are restricted or forbidden outright depending on the jurisdiction. This matters for SEO because the usual conversion advice — before-and-after photos, outcome promises, patient stories — can be the exact thing that is not allowed. The safe and effective version is describing the method, the qualification, the equipment and the process precisely, which happens also to be what a search engine can read and what a cautious patient is actually looking for. I write to the rules of the country the clinic operates in and flag anything I am unsure about rather than guessing."),
       ],
     },

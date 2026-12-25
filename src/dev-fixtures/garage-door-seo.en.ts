@@ -104,7 +104,7 @@ export const garageDoorSeoEn = {
       content: [
         p("I do SEO for garage door companies: separate pages for repair, new door installation and openers, a Google Business Profile that covers your service area, and the brand and project pages that sell a new door. Garage door SEO serves two very different customers — the homeowner whose door will not open this morning and the one choosing a door that will face the street for years — and a site that treats them as one customer loses both."),
 
-        h2("Garage door SEO: repair, installation and openers are three different searches"),
+        h2("Garage door SEO: separate pages for repair, installation and openers"),
         p("Search data for garage door companies splits cleanly into three groups:"),
         li("repair — “garage door won’t close”, “broken garage door spring”, “garage door off track”: urgent, local, decided by phone"),
         li("installation and replacement — “new garage door cost”, “insulated garage doors”, “carriage house garage doors”: researched for weeks and decided after a quote"),

@@ -39,7 +39,7 @@ export const accountingFirmSeoEn = {
   group: "accounting-firm-seo",
   slug: "seo-for-accounting-firms",
   title: "SEO for Accounting Firms",
-  heading: "SEO for accounting firms: how a practice gets found by the clients it actually wants",
+  heading: "SEO for accounting firms: client enquiries by service, industry and city",
   excerpt:
     "Most accounting firms rank for their own name and nothing else. The work is not «more keywords» — it is a page per client type you serve, prices as far as you will go, and a Google profile that matches. Audit from €250, and I say what I would not bother changing.",
   seo: {
@@ -117,7 +117,7 @@ export const accountingFirmSeoEn = {
         p("The single most common complaint from accounting-firm visitors is that no price is shown anywhere. Buyers read «contact us for a quote» as «this will be expensive and awkward to ask about», and the ones who are price-sensitive leave without contacting you — which is also the point: a stated floor filters them out before they take an hour of your time."),
         p("Going as far as you are willing is enough. A monthly fee for a defined scope, a fixed price for an annual return at a stated revenue level, or a range with what moves it. The firms that refuse any figure are usually the ones whose enquiries are hardest to qualify."),
 
-        h2("Publishing content before the busy season, not during it"),
+        h2("Accounting content published ahead of the busy tax season"),
         p("Search demand in this profession is seasonal and the content calendar has to run ahead of it. A page written during the filing rush is indexed and starts gathering positions after the rush has ended; the same page published a few months earlier collects the season it was written for. The practical rule is that anything tied to a deadline is written in the quiet months, and the quiet months are exactly when nobody feels like writing it."),
 
         h2("SEO for bookkeepers: a smaller market with a different buyer"),
@@ -133,7 +133,7 @@ export const accountingFirmSeoEn = {
           ".",
         ),
 
-        h2("When the site has to be rebuilt instead of promoted"),
+        h2("When an accounting website needs a rebuild before SEO"),
         p(
           "If the firm sits on a vendor template where pages cannot be added, text cannot be edited without a support ticket and the address structure is fixed, SEO work on it is paying rent. In that case the cheaper route is a site you own: ",
           link("website development for an accounting firm", "/accounting-firm-website"),

@@ -96,7 +96,7 @@ export const psychiatristWebsitePl = {
         li("aktualny czas oczekiwania jako jedna linia, którą rejestracja zmienia w dziesięć sekund — najbardziej użyteczne zdanie na całej stronie;"),
         li("czy lista jest dziś w ogóle otwarta, bo to jest pytanie, z którym ktoś wchodzi."),
 
-        h2("Podstrona napisana dla lekarzy kierujących, nie dla pacjenta"),
+        h2("Podstrona napisana dla lekarzy kierujących"),
         p("Duża część pacjentów gabinetu psychiatrycznego przychodzi przez innych specjalistów: lekarzy rodzinnych, psychoterapeutów, pediatrów, medycynę pracy. Oni potrzebują z tej samej strony czegoś innego i szukają tego szybko, między wizytami: co przyjmujesz, co powinno znaleźć się w skierowaniu albo w liście, jak traktujesz przypadki pilne, numer, który nie jest ogólną rejestracją, i czy odpisujesz kierującemu po wizycie."),
         p("Jedna podstrona odpowiada na to wszystko i zwykle jest najtańsza do zrobienia i najbardziej opłacalna w utrzymaniu."),
 

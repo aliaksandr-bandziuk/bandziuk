@@ -151,7 +151,7 @@ export const pestControlWebsiteDesignPl = {
         li("informacja o dyskrecji — nieoznakowany samochód, technik bez napisów na plecach — jeśli to oferujecie"),
         p("Przy pluskwach i karaluchach dyskrecja bywa dla klienta ważniejsza niż cena, więc na tych podstronach stoi tuż przy przycisku."),
 
-        h2("Zdjęcia techników i samochodów zamiast stockowych kombinezonów na stronie firmy DDD"),
+        h2("Zdjęcia techników i samochodów na stronie firmy DDD"),
         p("Zdjęcie człowieka w masce i białym kombinezonie z banku zdjęć straszy i nic nie mówi o Twojej firmie. Twój technik w firmowej koszulce przy drzwiach klienta, samochód z logo, starannie postawiona stacja deratyzacyjna, uszczelniona szczelina przy drzwiach garażu — to pokazuje firmę, której sąsiedzi nie musieliby się wstydzić. Zdjęcia z telefonu wystarczą, jeśli są robione w dzień i według krótkiej listy ujęć, którą przygotowuję."),
 
         h2("Formularz zgodny z RODO, WhatsApp i zgłoszenia do biura firmy DDD"),

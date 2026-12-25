@@ -25,7 +25,7 @@ export const scanningCompanySeoEn = {
   slug: "seo-for-3d-scanning-companies",
   title: "SEO for 3D Laser Scanning and BIM Companies",
   heading:
-    "SEO for 3D laser scanning and BIM companies: ranking for the deliverable when nobody searches for the technology",
+    "SEO for 3D scanning and BIM companies: orders for as-built drawings and models",
   excerpt:
     "I do SEO for 3D laser scanning and BIM companies. I build pages around what the client receives — as-built drawings, a scan-to-BIM model, a point cloud — because almost nobody searches for laser scanning itself. Local SEO, and AI SEO so ChatGPT, Perplexity and Gemini name you. I have done this work on a scanning company's own site: organic traffic grew twenty-nine times. Audit €250, ongoing €800 a month.",
   seo: {
@@ -77,7 +77,7 @@ export const scanningCompanySeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("SEO for a 3D scanning company starts with the deliverable, not the scanner"),
+        h2("SEO for a 3D scanning company starts with the deliverable"),
         p("I do SEO for 3D scanning and BIM companies. The work starts with the files you hand over, and I give each one its own page. Then the site is found by the result, not by the scanner."),
         p("Your buyer has a building and no drawings. A renovation is starting. A tenant wants exact areas. A plant needs a model before a retrofit."),
         p("They do not type «3D laser scanning». Most of them have never heard the phrase."),
@@ -120,7 +120,7 @@ export const scanningCompanySeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Industry pages: reaching the buyers who do not know laser scanning exists"),
+        h2("Industry pages: reaching buyers who need laser scanning results"),
         p("This is the part that decides the outcome, and it is the part most scanning companies skip."),
         p("A facility manager with a 1970s plant, an insurer documenting a loss, a developer buying a building with no paperwork — none of them is searching for scanning. They are searching for their problem."),
         p("A page per industry, written in that industry's words, is how the service gets discovered at all. It describes the situation, then the deliverable, then what scanning has to do with it."),

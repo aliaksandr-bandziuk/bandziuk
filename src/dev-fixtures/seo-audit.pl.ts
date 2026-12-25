@@ -186,7 +186,7 @@ export const seoAuditPl = {
         p("Raport z narzędzia powstaje w kilka sekund i wylicza wszystkie odstępstwa od uniwersalnej listy, posortowane według skali samego narzędzia. Powie Ci, że osiemdziesiąt obrazków nie ma tekstu alternatywnego, a jeden nagłówek jest nie po kolei. Żaden z tych faktów nie wyjaśnia, dlaczego strona nie przynosi zapytań."),
         p("Prawdziwy audyt idzie od pytania biznesowego wstecz. Sprawdza, jakich zapytań naprawdę używają Twoi klienci, które Twoje podstrony ze sobą konkurują, na co i dlaczego jest wysoko konkurencja oraz które dwie-trzy zmiany dadzą najwięcej. Wynik jest ułożony według wpływu na Twoją sytuację, a nie według koloru ze skanera. Praktyczny test: jeśli dokument mógł powstać bez wiedzy o tym, co i komu sprzedajesz, to jest raport z narzędzia z okładką."),
 
-        h2("Granice audytu SEO: co może pokazać, a czego nie"),
+        h2("Granice audytu SEO: co pokazuje"),
         p("Audyt precyzyjnie odpowiada na wąski zestaw pytań: dlaczego nie są wysoko podstrony, które już masz, które z nich mają potencjał, a które są balastem, co blokuje indeksację i jak wygląda realna kolejność prac."),
         p("Audyt nie potrafi przewidzieć pozycji. Kto dokłada do diagnozy prognozę miejsc w Google, sprzedaje pewność, której nie ma: wyniki zależą od tego, co zrobi konkurencja. Audyt nie zastępuje też samej pracy — daje listę priorytetów, a nie gotową stronę. Kupujesz nim decyzję, a nie wynik. Jeśli wniosek będzie taki, że wyszukiwarka to zły kanał dla Twojej firmy, to też dobry wynik: oszczędza miesiące i budżet, które poszłyby na powolne przekonywanie się o tym."),
 

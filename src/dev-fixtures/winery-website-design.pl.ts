@@ -135,7 +135,7 @@ export const wineryWebsiteDesignPl = {
         li("sklep internetowy tylko tam, gdzie masz potwierdzenie, że ta forma sprzedaży jest dla Ciebie dozwolona"),
         p("Podstrona każdego wina ma jeden wzór: zdjęcie etykiety, szczep, rocznik, nuty, do czego podać, medale i właściwy przycisk — zarezerwuj butelki, zapisz się na degustację albo zobacz, gdzie kupić."),
 
-        h2("Bramka 18+ na stronie winnicy: jak ją zrobić, żeby nie przeszkadzała"),
+        h2("Bramka 18+ na stronie winnicy, która nie przeszkadza w zakupie"),
         p("Strona o winie zwykle pyta gościa o pełnoletność. Bramka powinna być lekka: jedno pytanie, zapamiętana odpowiedź, wygląd jak reszta strony, a nie szare okienko z innej epoki. Buduję ją jako warstwę nad gotową treścią, więc pierwsza wizyta nie zwalnia, a tekst pozostaje dostępny dla robotów. Weryfikację wieku przy odbiorze wina zostawiamy obsłudze winnicy."),
 
         h2("Wydarzenia, wesela i noclegi na stronie winnicy"),

@@ -31,7 +31,7 @@ export const beautySalonSeoPl = {
   group: "beauty-salon-seo",
   slug: "seo-salonu-kosmetycznego",
   title: "Pozycjonowanie strony salonu kosmetycznego",
-  heading: "Pozycjonowanie strony salonu kosmetycznego: zapełnione okna w grafiku, a nie raport o pozycjach",
+  heading: "Pozycjonowanie strony salonu kosmetycznego: więcej rezerwacji z Google i AI",
   excerpt:
     "Zajmuję się pozycjonowaniem stron salonów kosmetycznych razem z GEO i AEO — pracą, po której salon jest wymieniany w odpowiedziach ChatGPT, Perplexity, Gemini i przeglądów AI w Google. Podstrona pod każdy zabieg, profil Google wygrywający mapę, ceny i czas trwania tekstem, a nie zdjęciem cennika, i droga do rezerwacji, którą da się dokończyć. Audyt i poprawki robi jedna osoba.",
   seo: {
@@ -89,7 +89,7 @@ export const beautySalonSeoPl = {
         p("Popyt niosą dwie grupy. Zabieg plus miejsce: «koloryzacja <miasto>», «laminacja rzęs <dzielnica>», «depilacja laserowa <miasto>», «hybryda blisko biura». I grupa «w pobliżu»: «salon kosmetyczny w pobliżu», «paznokcie blisko mnie», «brwi w pobliżu», «salon otwarty teraz». Druga grupa to podstawa lokalnego SEO: klientka już wie, czego chce, i wybiera wyłącznie po odległości i wolnym terminie."),
         p("Strona zbudowana wokół jednej podstrony „Usługi” nie odpowiada żadnej z tych grup. Strona zbudowana wokół zabiegów odpowiada obu — i dokładnie tę strukturę może potem przeczytać asystent AI."),
 
-        h2("Podstrona pod każdy zabieg zamiast jednej listy usług"),
+        h2("Osobna podstrona pod każdy zabieg kosmetyczny"),
         p("Trzon SEO salonu to osobne podstrony pod pracę: koloryzacja i techniki rozjaśniające, strzyżenie, przedłużanie i laminacja rzęs, brwi, manicure hybrydowy, pedicure, oczyszczanie i peelingi, depilacja laserowa, woskowanie."),
         p("Każda odpowiada na to, o co pytają na recepcji i w wiadomościach: ile trwa, ile kosztuje albo od ilu, kto z zespołu wykonuje, jak długo trzyma się efekt, czy potrzebne jest przygotowanie albo próba uczuleniowa, jak pielęgnować potem. To właśnie jest treść, której klientka potrzebuje przed rezerwacją, i ta sama treść się wyświetla: opis zabiegu w dwóch linijkach nie wyświetla się na nic."),
         p("Jeśli ludzi przyprowadza konkretna osoba z zespołu, ta osoba dostaje własną podstronę: imię, specjalizacja, prace i bezpośredni link do rezerwacji właśnie u niej."),
@@ -98,11 +98,11 @@ export const beautySalonSeoPl = {
         p("U salonu wyniki lokalne i mapa zwykle stoją wyżej niż zwykłe linki, a często klientka rezerwuje, nie otwierając strony w ogóle. Traktowanie profilu jako drobiazgu przy jednoczesnym dopieszczaniu strony to najczęstszy błąd w tej niszy."),
         p("Dlatego praca zaczyna się stamtąd: pełna lista zabiegów w profilu, godziny, które naprawdę są aktualne, włącznie z wieczornymi, prawdziwe zdjęcia wnętrza i prac, odpowiedzi na opinie i link do rezerwacji prowadzący do zabiegu, a nie na stronę główną. Potem strona i profil są doprowadzane do zgodności: klientka, która zobaczy dwie różne ceny, przestaje wierzyć obu."),
 
-        h2("Ceny i czas trwania na stronie, a nie na zdjęciu cennika"),
+        h2("Ceny i czas trwania zabiegów tekstem na stronie salonu"),
         p("„Ceny na zapytanie” kosztuje salon więcej rezerwacji niż wysoka cena. Klientka wybiera między trzema salonami na telefonie, a wiadomość dostaje ten, który liczbę podał."),
         p("Cennik jako obrazek albo zrzut z relacji też nie działa: ani wyszukiwarka, ani asystent AI nie czytają tekstu wewnątrz zdjęcia, więc jest niewidoczny dokładnie dla tych kanałów, o których jest ta strona. Widełki z wyjaśnieniem, od czego zależą — długość i gęstość włosów, stan paznokci, poziom osoby wykonującej — działają lepiej niż jedna liczba i odstraszają mniej osób."),
 
-        h2("Strony salonów się nie wyświetlają, po częstotliwości przyczyn"),
+        h2("Najczęstsze przyczyny, dla których strony salonów nie wyświetlają się w Google"),
         li("dwie linijki tekstu na zabieg — nie ma czym się wyświetlać;"),
         li("żadnych sygnałów lokalnych poza adresem w stopce;"),
         li("cennik wyłącznie jako obrazek;"),
@@ -143,7 +143,7 @@ export const beautySalonSeoPl = {
         ),
         p("Audyt i poprawki robi jedna osoba. Nie dostajecie listy problemów i propozycji, żeby poszukać do niej programisty."),
 
-        h2("Dla kogo pozycjonowanie strony salonu kosmetycznego ma sens, a dla kogo nie"),
+        h2("Dla kogo pozycjonowanie strony salonu kosmetycznego ma sens"),
         p("Ma sens dla salonu ze stałym zestawem zabiegów i własnym lokalem, gotowego pokazać ceny choćby widełkami, u którego ktoś odpowiada na wiadomości w godzinach pracy i który może poczekać trzy do sześciu miesięcy na część kumulującą się."),
         p("Nie ma sensu, jeśli salon działa wyłącznie z Instagrama i nie ma czego poprawiać; jeśli „ceny tylko przez telefon” to zasada; jeśli nie ma kto odpowiadać na zgłoszenia; jeśli fotele mają się zapełnić w tym tygodniu — to budżet reklamowy, a nie SEO, a reklam nie prowadzę."),
       ],
@@ -171,7 +171,7 @@ export const beautySalonSeoPl = {
         h2("Salon kosmetyczny w wyszukiwaniu AI: czym są GEO i AEO i jak się to robi"),
         p("Rezerwacja w salonie coraz częściej zaczyna się od pytania do asystenta: „Gdzie blisko mnie zrobię hybrydę w sobotę wieczorem?”, „Poleć kosmetyczkę, która robi oczyszczanie i podaje cenę na stronie”, „W którym salonie w mojej dzielnicy jest depilacja laserowa i rezerwacja online?” Asystent odpowiada z tekstu, który potrafi przeczytać i streścić, i wymienia znalezione miejsca."),
         p("Pracę opisują dwa skróty. GEO, generative engine optimization, to doprowadzenie do tego, że asystent składając rekomendację weźmie do niej Wasz salon. AEO, answer engine optimization, to zdanie na stronie, które da się powtórzyć klientce niemal dosłownie."),
-        h3("Czego asystent potrzebuje znaleźć na stronie"),
+        h3("Informacje na stronie salonu, które czytają ChatGPT i Gemini"),
         li("cennik tekstem: zabiegi, cena „od”, czas trwania, osoby wykonujące i ich specjalizacja, godziny po dniach;"),
         li("znaczniki BeautySalon z adresem, współrzędnymi i godzinami, żeby godziny powtórzone przez asystenta zgadzały się z tymi na drzwiach;"),
         li("znaczniki Service z ceną dla każdego zabiegu, żeby maszyna nie zgadywała, co wchodzi w „pielęgnację twarzy”;"),

@@ -175,7 +175,7 @@ export const hotelSeoEn = {
           " page.",
         ),
 
-        h2("Seasonality in hotel SEO: publishing before the high season, not during it"),
+        h2("Hotel SEO content published ahead of the high season"),
         p("Guests plan summer holidays, ski trips and event weekends months ahead, and a new page needs weeks or months to rank. So seasonal pages go live or get updated well before the season:"),
         li("seasonal pages keep the same URL every year, with new dates and prices"),
         li("events that bring guests — a trade fair, a festival, a marathon — get a page as soon as the dates are announced"),

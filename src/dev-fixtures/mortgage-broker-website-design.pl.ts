@@ -125,7 +125,7 @@ export const mortgageBrokerWebsiteDesignPl = {
         h3("Oprocentowanie, RRSO i przykład reprezentatywny w panelu strony"),
         p("Jeśli na stronie pojawia się oprocentowanie albo przykładowa rata, panel wymaga wpisania RRSO, przykładu reprezentatywnego i daty, a bez nich nie opublikuje bloku. Data stoi obok liczby, więc przykład sprzed miesiąca nie udaje dzisiejszej oferty."),
 
-        h2("Wynagrodzenie pośrednika kredytowego i banki partnerskie na stronie: tekstem, nie logotypami"),
+        h2("Wynagrodzenie pośrednika kredytowego i banki partnerskie na stronie tekstem"),
         p("Zanim klient zadzwoni, chce wiedzieć dwie rzeczy: czy usługa jest dla niego bezpłatna i z iloma bankami pracujesz. Jedna krótka sekcja odpowiada na oba pytania:"),
         li("kto płaci za Twoją pracę — bank w formie prowizji, klient, czy obie strony — i w którym momencie"),
         li("z iloma bankami masz umowy i przy jakich kredytach pomagasz"),
@@ -139,7 +139,7 @@ export const mortgageBrokerWebsiteDesignPl = {
         li("każde zgłoszenie z informacją, z której podstrony przyszło, trafia na maila, do CRM albo do obu"),
         li("ochrona przed spamem, która nie każe klientom rozwiązywać zagadek"),
 
-        h2("Dokumenty do kredytu hipotecznego: bezpieczne przesyłanie zamiast maila i komunikatora"),
+        h2("Dokumenty do kredytu hipotecznego: bezpieczne przesyłanie przez stronę"),
         p("Zaświadczenie o zarobkach, PIT-y, wyciągi z konta, umowa przedwstępna czy odpis z księgi wieczystej nie powinny krążyć po skrzynkach mailowych ani czatach. Strona ich nie zbiera. Przycisk „Prześlij dokumenty” w nagłówku prowadzi do bezpiecznego kanału, z którego już korzystasz: portalu klienta w systemie sieci, CRM-u albo szyfrowanego udostępniania plików."),
         p("Obok stoi podstrona z listą dokumentów na każdy etap — przed analizą zdolności, do wniosku, przed podpisaniem umowy — zapisaną zwykłym językiem, żeby komplet przyszedł za pierwszym razem. Krótka informacja o tym, jak chronisz dane klienta, zgadza się z Twoją polityką prywatności."),
 

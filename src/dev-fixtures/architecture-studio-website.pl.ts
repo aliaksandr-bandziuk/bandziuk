@@ -116,7 +116,7 @@ export const architectureStudioWebsitePl = {
         li("żadnego ciężkiego slidera ani biblioteki animacji, które zasłaniają pracę"),
         p("Zdjęcia, które widzi odwiedzający, są tak ostre, jak je wyeksportowaliście, a portfolio pojawia się, zanim ktoś zdecyduje się wyjść."),
 
-        h2("Podstrony realizacji na stronie biura architektonicznego, a nie galeria"),
+        h2("Podstrony realizacji na stronie biura architektonicznego"),
         p("Większość stron pracowni traktuje projekty jak elementy galerii: miniatura, powiększenie, czasem podpis. Wyszukiwarka nie ma tam czego przeczytać, więc najmocniejszy atut pracowni nic nie robi dla jej widoczności. Każda realizacja dostaje własną podstronę:"),
         li("założenia i sytuacja klienta, działka i jej ograniczenia, miejscowy plan"),
         li("decyzje i ich uzasadnienie, materiały, powierzchnia i przedział budżetu, jeśli chcecie go podać"),

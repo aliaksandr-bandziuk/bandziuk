@@ -184,7 +184,7 @@ export const medicalSeoPl = {
           ".",
         ),
 
-        h2("Pozycjonowanie a marketing medyczny: czego specjalista SEO nie robi"),
+        h2("Pozycjonowanie a marketing medyczny: zakres pracy specjalisty SEO"),
         p("Marketing medyczny to szersze pole: reklamy, social media, mailing, czasem infolinia. Wiele firm sprzedających SEO medyczne to agencje, które łączą to wszystko ze stroną na własnej platformie. Ja jestem jednym specjalistą SEO, który buduje też strony. Nie prowadzę reklam ani social mediów; robię podstrony, wizytówki i fakty, na których opierają się wyszukiwarka i odpowiedzi AI, a strona zostaje Wasza."),
         p(
           "Placówki, które chcą przyjmować pacjentów z Niemiec, mają osobną usługę: ",

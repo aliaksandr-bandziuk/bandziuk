@@ -171,7 +171,7 @@ export const medicalSeoEn = {
           " page.",
         ),
 
-        h2("Medical SEO and medical marketing: what an SEO specialist does and does not do"),
+        h2("Medical SEO and medical marketing: what an SEO specialist does"),
         p("Medical marketing is the wider field: paid ads, social media, email, reputation management, sometimes a call center. Many firms that sell medical SEO are practice-marketing companies that bundle all of it with a website on their own platform. I am a single SEO specialist who also builds websites. I do not run ads or social media; I make the pages, the profile and the facts that search and AI answers rely on, and the site stays yours."),
         p(
           "Hospitals, health systems and multi-site groups are covered on the ",

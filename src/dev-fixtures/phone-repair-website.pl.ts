@@ -21,7 +21,7 @@ export const phoneRepairWebsitePl = {
   slug: "strona-internetowa-dla-serwisu-gsm",
   title: "Tworzenie strony internetowej dla serwisu GSM i punktu naprawy telefonów",
   heading:
-    "Tworzenie strony dla serwisu GSM: witryna, która doprowadza klienta z pękniętym ekranem do waszej lady",
+    "Tworzenie strony dla serwisu GSM: ceny modeli, części na stanie i dojazd",
   excerpt:
     "Buduję strony dla serwisów GSM i punktów naprawy elektroniki. Nikogo tu nie wysyłacie — klient przychodzi sam, i wchodzi do tego, kto pierwszy odpowie na cztery pytania: ile kosztuje naprawa jego modelu, czy część jest na miejscu, ile będzie czekał i na którym piętrze jesteście. Strona od 8500 zł, audyt istniejącej 1000 zł.",
   seo: {
@@ -73,7 +73,7 @@ export const phoneRepairWebsitePl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Strona serwisu GSM to witryna sklepowa, a nie system rezerwacji"),
+        h2("Strona serwisu GSM jako witryna dla klientów z ulicy"),
         p("Buduję strony dla serwisów GSM i punktów naprawy elektroniki. Praca zaczyna się od jednej listy: modele, do których trzymacie części, i cena naprawy każdego z nich."),
         p("W tej branży nikt nie wysyła serwisanta. Klient z pękniętym ekranem stoi na ulicy, przy której są trzy punkty naprawy, i wybiera, w które drzwi wejść."),
         p("Daje wam na to kilkadziesiąt sekund. W tym czasie strona musi odpowiedzieć na cztery rzeczy: ile to kosztuje przy jego modelu, czy część jest na miejscu, ile będzie czekał i gdzie dokładnie jest lada."),
@@ -93,7 +93,7 @@ export const phoneRepairWebsitePl = {
         p("„Część na miejscu” i „czterdzieści minut przy was” to dwa zdania, które ruszają człowieka stojącego na ulicy."),
         p("Jeśli stan magazynu jest w systemie, strona może pokazywać go przy modelu. Jeśli jest w głowie, wystarczy lista dwudziestu modeli, które macie zawsze, i zdanie, że resztę zamawiacie na następny dzień."),
 
-        h2("Dojście do lady: piętro, wejście i szyld, a nie tylko adres"),
+        h2("Dojście do lady: piętro, wejście i szyld"),
         p("Połowa punktów GSM siedzi w galerii handlowej, w przejściu albo na pierwszym piętrze bloku, a na stronie ma adres poprawny i bezużyteczny."),
         p("Napiszcie wejście, piętro, co jest na szyldzie, jaki lokal sąsiaduje i gdzie stanąć na dziesięć minut. Dodajcie zdjęcie witryny z tej strony, z której ludzie najczęściej nadchodzą."),
         p("Ludzie nie gubią się na mapie. Gubią się na ostatnich pięćdziesięciu metrach, a tę część pomija niemal każda strona w tej branży."),
@@ -176,7 +176,7 @@ export const phoneRepairWebsitePl = {
           ["Czy musimy podawać ceny według modelu?", "To jedyna rzecz, która sprawia, że ta strona działa. Konkurent z sąsiedniej witryny i tak zna wasze ceny; nie zna ich człowiek stojący na ulicy i wybierający drzwi."],
           ["Mamy tylko wizytówkę Google. Czy to wystarczy?", "Wizytówka daje widoczność, ale nie uniesie czterdziestu cen modeli, czasu naprawy i dojścia na wasze piętro. Wizytówka doprowadza do decyzji, a decyzja zapada na stronie."],
           ["Czy strona pomoże w Warszawie, gdzie punktów jest najwięcej?", "Właśnie w Warszawie najbardziej, bo klient dopisuje dzielnicę albo galerię. Osobna podstrona dzielnicy z dojściem, godzinami i cennikiem wygrywa z adresem w stopce."],
-          ["Co jeśli magazyn zmienia się codziennie?", "Wtedy publikujcie dwadzieścia modeli, które macie zawsze, i zdanie, że resztę zamawiacie na następny dzień. Mniej liczy się precyzja, więcej to, że klient nie przyjdzie na darmo."],
+          ["Jak strona serwisu GSM pokazuje stan magazynu, który zmienia się codziennie?", "Wtedy publikujcie dwadzieścia modeli, które macie zawsze, i zdanie, że resztę zamawiacie na następny dzień. Mniej liczy się precyzja, więcej to, że klient nie przyjdzie na darmo."],
           ["Czy można pracować na stronie, którą już mamy?", "Często tak i wychodzi taniej. Audyt mówi wprost, który to przypadek — trzy poprawki czy przebudowa — i nie mam interesu w sprzedawaniu przebudowy, która nie jest potrzebna."],
           ["Czy strona będzie widoczna w wyszukiwarce?", "Jest budowana tak, żeby mogła: struktura modeli i napraw, czysty tekst, dane strukturalne, szybkość. Samo wypozycjonowanie to praca ciągła, opisana na stronie o pozycjonowaniu serwisu GSM."],
           ["Czy punkt będzie widoczny w ChatGPT i innych asystentach?", "Coraz częściej, a ta branża ma tu dobrą pozycję: asystenci wymieniają punkty, których strony podają liczby do zacytowania — cenę modelu, czas naprawy, rodzaj części, gwarancję. Strona ze zdjęć nie ma czego zacytować."],

@@ -128,7 +128,7 @@ export const medSpaWebsiteDesignEn = {
         p("Memberships keep a calendar full, yet they are often explained in a block of small print. A membership page is designed like a product page: the monthly fee, what it includes, how credits roll over, member prices, how to cancel and a sign-up button that leads into your system’s membership checkout. Packages — a laser series, a facial program — get a small table that shows the price per session."),
         p("Prices are text, not images, and staff edit them in the CMS. Where you prefer ranges, the layout shows the range and what moves it: units, syringes, size of the area."),
 
-        h2("Before-and-after gallery design for med spas: consent, consistent photos, no editing"),
+        h2("Before-and-after gallery design for med spas: consent, consistent photos, original images"),
         p("The gallery is where clients slow down and look closely, so it should help them judge rather than dazzle them. Each case shows the treatment, area, number of sessions, time between photos and the provider, with filters by treatment and concern. Design rules keep it honest:"),
         li("photos published only with the client’s written consent, kept with the case record"),
         li("the same light, angle and background before and after, no filters and no retouching"),

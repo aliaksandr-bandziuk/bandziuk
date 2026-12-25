@@ -98,7 +98,7 @@ export const webDevelopmentCyprusPl = {
         li("Nikozja — administracja, finanse i B2B, gdzie strona jest czytana przez ludzi sprawdzających, czy firma jest wiarygodna"),
         p("Ile wersji językowych dostaje strona, sprawdzam na danych, a nie z przyzwyczajenia: nie ma sensu płacić za wersję grecką, jeśli nikt nie szuka Waszej usługi po grecku."),
 
-        h2("Wersja polska, angielska i grecka: osobne podstrony zamiast tłumacza w przełączniku"),
+        h2("Wersja polska, angielska i grecka jako osobne podstrony"),
         p("Strona w jednym języku z dołożoną wtyczką tłumaczącą obsługuje źle każdą grupę klientów. Wyszukiwarka traktuje stronę przetłumaczoną maszynowo jako słabszą wersję samej siebie, a turysta, który trafia na podstronę w niewłaściwym języku, wychodzi. Każda wersja językowa dostaje więc własne adresy, własne frazy i teksty pisane dla swojego odbiorcy, a nie przekład zdanie po zdaniu."),
         p("Układ podstron od początku projektuję z najdłuższym językiem w środku. To samo zdanie po polsku bywa wyraźnie dłuższe niż po angielsku, a układ narysowany pod angielską wersję łamie się na polskiej."),
 

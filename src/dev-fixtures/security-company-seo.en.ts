@@ -35,7 +35,7 @@ export const securityCompanySeoEn = {
   group: "security-company-seo",
   slug: "seo-for-security-companies",
   title: "SEO for Security Companies: Guarding, Alarms and CCTV",
-  heading: "SEO for a security company: how to reach the buyers who choose without running a tender",
+  heading: "SEO for security companies: clients who buy guarding and CCTV directly",
   excerpt:
     "A security company has two buyers who share nothing: procurement departments that run tenders, and a business owner who needs cameras this month. Search reaches the second, and shortcuts the first. Audit from €250, and I will say which of your work it cannot help.",
   seo: {
@@ -87,7 +87,7 @@ export const securityCompanySeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Which security businesses this page is for, and which it is not"),
+        h2("Which security businesses this page is for"),
         p("I do SEO for security companies myself: audit, the fixes in the code and the text, and a monthly report on enquiries."),
         p("This page is about physical security: manned guarding, monitored alarms, access control, and camera installation and monitoring. If you sell information security — penetration testing, managed detection, compliance work — the word is the same and nothing else is: that is a business-to-business software market with its own buyers, its own publications and a sales cycle that has little to do with being found locally."),
         p(
@@ -104,7 +104,7 @@ export const securityCompanySeoEn = {
         li("one page per type of site you protect, because a warehouse and a building site are different problems;"),
         li("and a separate page for events, which is a different purchase again — dated, short, and planned weeks ahead."),
 
-        h3("Limits of security company SEO: search will not win you a tender"),
+        h3("Limits of security company SEO: search and tenders"),
         p("I would rather say this before you pay me than after. Large guarding contracts are awarded through procurement, and procurement does not find suppliers through a search engine — it runs a process, often with a shortlist assembled before anything is published. No amount of content changes that, and an agency that tells you otherwise has not worked with a procurement timetable."),
         p("What search does do is three things that are worth real money: it brings installation and monitoring work, which is the higher-margin half of most security businesses and is bought like any other local service; it brings the small and mid-sized guarding contracts that are awarded by one person making a decision rather than by a committee; and it makes you findable to the procurement officer who has your name from a reference and is checking whether you look like a serious company. That third one is not lead generation, and it decides shortlists."),
 
@@ -171,7 +171,7 @@ export const securityCompanySeoEn = {
           ["Will this win us tenders?", "No, and I will say that before invoicing rather than after. Tenders are run as a process, often with the shortlist formed before publication, and no website changes that. What search does is bring installation and monitoring work, bring the contracts decided by one person rather than a committee, and make you look like a serious company to the procurement officer who already has your name and is checking you."],
           ["Should guarding and alarm installation be on the same site?", "On the same site, in two clearly separate parts. They are different buyers with different timescales and opposite needs — documents and evidence on one side, prices and response times on the other — and a single set of pages written for both usually convinces neither."],
           ["Should we publish a response time?", "Yes, as a range tied to an area. «Rapid response» with no figure reads as a number too poor to print, and the figure is what buyers compare. It also prevents the discovery, after signing, that you are forty minutes from the site."],
-          ["Why would we write about data protection? We only install the cameras.", "Because your customer acquires the obligations and usually does not know it — signage, retention periods, who may view recordings. A page explaining what you handle and what they must do is useful, almost unique among competitors, and it signals a company that will not cut corners on the installation either. It is not legal advice, and it should say so."],
+          ["How does writing about CCTV data protection help a company that installs cameras?", "Because your customer acquires the obligations and usually does not know it — signage, retention periods, who may view recordings. A page explaining what you handle and what they must do is useful, almost unique among competitors, and it signals a company that will not cut corners on the installation either. It is not legal advice, and it should say so."],
           ["Does the Google profile matter for contract work?", "For installation and small business work, a great deal. For large guarding contracts, less — though a thin or inconsistent profile is noticed by anyone checking you, which is the stage where most of this industry's reputational damage happens quietly."],
           ["How long before it produces work?", "First movement after about a month and a half, growth on a three to six month horizon. Installation enquiries tend to arrive first because the decision is fast; contract work follows later and usually starts as somebody checking you rather than enquiring."],
           ["How does a company get into AI answers?", "That is the GEO and AEO part of the work: text instead of pictures, structured data for the company and its services, and the same details everywhere. Progress is measured by putting a fixed set of questions to ChatGPT, Perplexity and Gemini before and after."],

@@ -93,7 +93,7 @@ export const tattooSeoPl = {
       content: [
         p("Zajmuję się pozycjonowaniem stron studiów tatuażu i tatuatorów: strona, wizytówka Google i dane o wyszukiwaniach w Waszym mieście. Wynik liczę w zapytaniach i rezerwacjach, a nie w odsłonach."),
 
-        h2("Pozycjonowanie strony studia tatuażu: klient szuka stylu i miasta, nie studia"),
+        h2("Pozycjonowanie strony studia tatuażu: klient szuka stylu i miasta"),
         p("Prawie nikt nie szuka „studio tatuażu” w ogóle. Klient wpisuje styl i miejsce albo problem:"),
         li("styl — „tatuaż fine line Kraków”, „minimalistyczne tatuaże Warszawa”, „tatuaż realistyczny portret”, „blackwork Wrocław”"),
         li("problem — „cover up tatuażu”, „zakrycie starego tatuażu”, „poprawa tatuażu”"),

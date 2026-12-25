@@ -1,0 +1,867 @@
+[
+ {
+  "doc": "5869ba72-348b-498e-b419-861e52ccb6ef",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for beauty salons: filled appointment slots, not a ranking report",
+  "to": "SEO for beauty salons: more online bookings from Google and AI search"
+ },
+ {
+  "doc": "61a47860-d61d-499c-8606-1831231b222e",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Garage and auto repair website design: booking a repair, not a brochure",
+  "to": "Auto repair shop website design with online repair booking"
+ },
+ {
+  "doc": "9b8d7d33-0df4-4d4f-967c-9ff454a07a39",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for real estate: enquiries that reach your own site, not the portal",
+  "to": "SEO for real estate agencies: buyer enquiries straight to your own website"
+ },
+ {
+  "doc": "d629bed8-f17a-47df-9ced-ba4c8236a463",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Web design and website development in Cyprus: a site that brings enquiries, not a brochure nobody reads",
+  "to": "Website design and development in Cyprus for local and international businesses"
+ },
+ {
+  "doc": "d629bed8-f17a-47df-9ced-ba4c8236a463",
+  "op": "fieldJ",
+  "path": "heroPhonePoints",
+  "frm": [
+   "Our services",
+   "Request a quote",
+   "English · Ελληνικά · Русский",
+   "Call us"
+  ],
+  "to": [
+   "English · Ελληνικά · Русский",
+   "Enquiries via WhatsApp",
+   "Found in Google and ChatGPT",
+   "Websites from €2,000"
+  ]
+ },
+ {
+  "doc": "d629bed8-f17a-47df-9ced-ba4c8236a463",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "I design and build websites for companies in Cyprus — Limassol, Paphos, Larnaca and Nicosia. One developer rather than a studio, SEO written into the code rather than added later, and the two or three languages a Cyprus business actually needs. From €2,000, and I say before quoting whether a site is what you need at all.",
+  "to": "I design and build websites for companies in Cyprus — Limassol, Paphos, Larnaca and Nicosia. You work directly with the developer, SEO is built into the code from day one, and the site comes in the two or three languages your clients use. From €2,000, and before quoting I tell you whether a new site is what your business needs."
+ },
+ {
+  "doc": "singlepage-accounting-firm",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Accounting firm website development: a site that tells a client you handle their case specifically",
+  "to": "Accounting firm website development: service pages that bring client enquiries"
+ },
+ {
+  "doc": "singlepage-accounting-firm-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for accounting firms: how a practice gets found by the clients it actually wants",
+  "to": "SEO for accounting firms: client enquiries by service, industry and city"
+ },
+ {
+  "doc": "singlepage-appliance-repair-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for appliance repair companies: calls from homeowners who book you directly instead of a lead platform",
+  "to": "SEO for appliance repair companies: direct repair calls from homeowners nearby"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Website design for appliance repair companies: a site that books the visit and tells the technician which part to bring",
+  "to": "Appliance repair website design: online booking with model and fault details"
+ },
+ {
+  "doc": "singlepage-artist-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for artists: how a collector finds your work when they do not yet know your name",
+  "to": "SEO for artists: get found by collectors and galleries searching for art like yours"
+ },
+ {
+  "doc": "singlepage-author-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for authors: how a book and its writer get found by readers who have not heard of them yet",
+  "to": "SEO for authors: help new readers find your books in Google and AI search"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for CAD drafting companies: getting found by the architect or engineer whose own team has run out of hours",
+  "to": "SEO for CAD drafting companies: outsourcing orders from architects and engineers"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for cardiologists: winning the test and city queries instead of the symptom queries you cannot win",
+  "to": "SEO for cardiologists: patients booking tests and consultations in your city"
+ },
+ {
+  "doc": "singlepage-carpentry-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for carpenters and joiners: how to be found for the work you want rather than the work you are offered",
+  "to": "SEO for carpenters and joiners: enquiries for fitted furniture, kitchens and stairs"
+ },
+ {
+  "doc": "singlepage-coaching-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for coaches: how a coach gets found by the person they can actually help",
+  "to": "SEO for coaches: clients searching for your coaching niche in Google and AI"
+ },
+ {
+  "doc": "singlepage-courier-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a courier company: how to be found for a route, a deadline and a kind of cargo",
+  "to": "SEO for courier companies: orders by route, deadline and cargo type"
+ },
+ {
+  "doc": "singlepage-daycare-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a daycare or nursery: how to fill the places you actually have free",
+  "to": "SEO for daycare and nurseries: fill free places with local families"
+ },
+ {
+  "doc": "singlepage-debt-collection-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a debt collection agency: how to win clients who are afraid of how you will treat their customer",
+  "to": "SEO for debt collection agencies: B2B and consumer debt recovery clients"
+ },
+ {
+  "doc": "singlepage-driving-school-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a driving school: how to be found by learners searching for a gearbox, a test centre and a date",
+  "to": "SEO for driving schools: more learners booking lessons in your city"
+ },
+ {
+  "doc": "singlepage-drone-services-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for drone service companies: separating the work that pays from the weddings and selling it to an industrial buyer",
+  "to": "SEO for drone service companies: industrial inspection and mapping orders"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for engineering firms: getting found by the architect, developer or contractor who needs a stamped answer",
+  "to": "SEO for engineering firms: enquiries from architects, developers and contractors"
+ },
+ {
+  "doc": "singlepage-furniture-store-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a furniture store: how a buyer who has measured the room finds the piece that fits it",
+  "to": "SEO for furniture stores: buyers searching by size, style and stock"
+ },
+ {
+  "doc": "singlepage-handyman-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a handyman business: how to attract the jobs worth driving to instead of more small ones",
+  "to": "SEO for handyman businesses: bigger jobs worth the drive in your area"
+ },
+ {
+  "doc": "singlepage-land-surveyor-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for land surveyors: getting found by the client whose lender, city or closing demanded a survey",
+  "to": "SEO for land surveyors: orders for ALTA, boundary and topographic surveys"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Website design for land surveyors: a site that takes the enquiry with the parcel already in it",
+  "to": "Land surveyor website design: an enquiry form with parcel details built in"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a massage therapist: how to attract the clients you want and filter out the enquiries you do not",
+  "to": "SEO for massage therapists: more bookings from Google and AI search"
+ },
+ {
+  "doc": "singlepage-musician-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for musicians: how a band gets found by the people who book, write about and buy from it",
+  "to": "SEO for musicians and bands: bookings, press and fans from Google and AI"
+ },
+ {
+  "doc": "singlepage-nail-salon-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a nail salon: how to stay findable when the technique names change every season",
+  "to": "SEO for nail salons: bookings for the latest nail techniques in your city"
+ },
+ {
+  "doc": "singlepage-pharmacy-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a pharmacy: how to be found in markets where advertising a pharmacy is restricted or banned",
+  "to": "SEO for pharmacies: local visibility where pharmacy advertising is restricted"
+ },
+ {
+  "doc": "singlepage-phone-repair-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for phone repair shops: being the shop someone walks into with a cracked screen instead of the one next door",
+  "to": "SEO for phone repair shops: walk-in customers searching by phone model"
+ },
+ {
+  "doc": "singlepage-phone-repair-website",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Website design for phone repair shops: a shop window that gets him to walk the four hundred metres to your counter",
+  "to": "Phone repair shop website design: model prices, parts in stock and directions"
+ },
+ {
+  "doc": "singlepage-photographer-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for photographers: how a photographer gets found by the client who already picked the date and the place",
+  "to": "SEO for photographers: bookings from clients who already have a date and venue"
+ },
+ {
+  "doc": "singlepage-physiotherapy-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for physiotherapists: how a clinic gets found by the patient with that specific injury",
+  "to": "SEO for physiotherapists: patients searching for treatment of their injury"
+ },
+ {
+  "doc": "singlepage-podiatrist-website",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Podiatrist website design: for the person whose foot hurts today and for the doctor who refers them",
+  "to": "Podiatrist website design: online booking for patients and referring doctors"
+ },
+ {
+  "doc": "singlepage-printing-3d-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for 3D printing companies: filtering a very large search demand down to the orders that are worth quoting",
+  "to": "SEO for 3D printing companies: qualified quote requests by material and part"
+ },
+ {
+  "doc": "singlepage-property-developer-website",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Property developer website development: selling a building the buyer cannot walk through yet",
+  "to": "Property developer website development: sell apartments off-plan online"
+ },
+ {
+  "doc": "singlepage-real-estate-agency-website",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Real estate agency website development: a catalogue that brings enquiries, not just listings",
+  "to": "Real estate agency website development: listings that bring buyer enquiries"
+ },
+ {
+  "doc": "singlepage-remodeling-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a remodeling company: how to win a job that a homeowner decides over three months and three quotes",
+  "to": "SEO for remodeling companies: kitchen and bathroom project enquiries"
+ },
+ {
+  "doc": "singlepage-scanning-company-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for 3D laser scanning and BIM companies: ranking for the deliverable when nobody searches for the technology",
+  "to": "SEO for 3D scanning and BIM companies: orders for as-built drawings and models"
+ },
+ {
+  "doc": "singlepage-security-company-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a security company: how to reach the buyers who choose without running a tender",
+  "to": "SEO for security companies: clients who buy guarding and CCTV directly"
+ },
+ {
+  "doc": "singlepage-speech-therapist-website",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Speech therapist website design: pages by the child's age, bilingual families, and the licence question answered before the booking",
+  "to": "Speech therapist website design: pages by age and concern, online booking"
+ },
+ {
+  "doc": "singlepage-tattoo-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for tattoo artists and studios: how a client who searches by style and city finds you",
+  "to": "SEO for tattoo artists and studios: clients searching by style and city"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO for a wedding planner: how to be found by a couple who has never hired one before",
+  "to": "SEO for wedding planners: couples searching for full planning and coordination"
+ },
+ {
+  "doc": "singlepage-ecommerce-web-design",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Ecommerce web design and online store development: a shop that sells, not just one that looks finished",
+  "to": "Ecommerce web design and online store development that brings sales"
+ },
+ {
+  "doc": "singlepage-technical-seo",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": null,
+  "to": "Technical SEO services: indexing, speed and code fixes done for you"
+ },
+ {
+  "doc": "405bd22d-5aee-45a3-8f9b-108821d9006a",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Beauty salon website design: a site that books the appointment, not a brochure",
+  "to": "Beauty salon website design with online booking and price list"
+ },
+ {
+  "doc": "34295d10-118c-4e25-aacd-599fab92f23f",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony nieruchomości: zapytania trafiają na Waszą stronę, a nie na portal",
+  "to": "Pozycjonowanie strony nieruchomości: zapytania od kupujących prosto na Waszą stronę"
+ },
+ {
+  "doc": "6d8ed7b1-9fac-49b9-b25f-632f52e94ae3",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony salonu kosmetycznego: zapełnione okna w grafiku, a nie raport o pozycjach",
+  "to": "Pozycjonowanie strony salonu kosmetycznego: więcej rezerwacji z Google i AI"
+ },
+ {
+  "doc": "f62631da-bb64-44fb-8a41-6f2ee35d13c5",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony dla warsztatu samochodowego: zapis na naprawę zamiast wizytówki",
+  "to": "Tworzenie strony dla warsztatu samochodowego z zapisem na naprawę online"
+ },
+ {
+  "doc": "singlepage-accounting-firm.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony internetowej dla biura rachunkowego: taka, po której klient widzi, że prowadzisz właśnie jego przypadek",
+  "to": "Tworzenie strony internetowej dla biura rachunkowego, która przynosi klientów"
+ },
+ {
+  "doc": "singlepage-appliance-repair-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony serwisu AGD: zgłoszenia od ludzi, którym dziś zepsuła się pralka, a nie zlecenia z portali",
+  "to": "Pozycjonowanie strony serwisu AGD: zgłoszenia napraw od klientów z okolicy"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony dla serwisu AGD: strona, która przyjmuje zgłoszenie i mówi serwisantowi, jaką część zabrać",
+  "to": "Tworzenie strony dla serwisu AGD: zgłoszenia online z modelem i opisem usterki"
+ },
+ {
+  "doc": "singlepage-b2b-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony firmy B2B: zapytania od firm, a nie ruch",
+  "to": "Pozycjonowanie strony firmy B2B: zapytania ofertowe od firm z Google i AI"
+ },
+ {
+  "doc": "singlepage-bank-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony internetowej dla banku i banku spółdzielczego: witryna, która stoi obok logowania",
+  "to": "Tworzenie strony dla banku spółdzielczego: oferta, placówki i kalkulatory"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO i pozycjonowanie strony firmy usług CAD: jak trafiać do architekta i inżyniera, któremu zabrakło rąk do rysunków",
+  "to": "SEO i pozycjonowanie strony firmy usług CAD: zlecenia od architektów i inżynierów"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony kardiologa: zapytania o badania i terminy, a nie o objawy",
+  "to": "Pozycjonowanie strony kardiologa: pacjenci zapisujący się na badania i wizyty"
+ },
+ {
+  "doc": "singlepage-coaching-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony coacha: jak zostać znalezionym przez osobę, której naprawdę pomożecie",
+  "to": "Pozycjonowanie strony coacha: klienci szukający Waszej specjalizacji w Google i AI"
+ },
+ {
+  "doc": "singlepage-daycare-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony żłobka i przedszkola: jak zapełnić miejsca, które naprawdę macie wolne",
+  "to": "Pozycjonowanie strony żłobka i przedszkola: zapisy rodziców z okolicy"
+ },
+ {
+  "doc": "singlepage-drone-services-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO i pozycjonowanie strony firmy usług dronowych: oddzielamy inspekcje i pomiary od wesel i piszemy do klienta przemysłowego",
+  "to": "SEO i pozycjonowanie strony firmy dronowej: zlecenia inspekcji i pomiarów"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO i pozycjonowanie strony biura projektowego: jak trafiać do architekta i wykonawcy, którym potrzebny jest podpis pod obliczeniami",
+  "to": "SEO i pozycjonowanie strony biura projektowego: zlecenia od architektów i wykonawców"
+ },
+ {
+  "doc": "singlepage-land-surveyor-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO i pozycjonowanie strony geodety: jak trafiać do klienta, któremu urząd, bank albo kierownik budowy kazał dostarczyć dokument",
+  "to": "SEO i pozycjonowanie strony geodety: zlecenia na mapy, tyczenie i inwentaryzację"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony internetowej dla geodety: serwis, który przyjmuje zapytanie z numerem działki w środku",
+  "to": "Tworzenie strony internetowej dla geodety: formularz zlecenia z numerem działki"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony gabinetu masażu i masażysty: właściwi klienci, odsiane niechciane zapytania",
+  "to": "Pozycjonowanie strony gabinetu masażu i masażysty: więcej rezerwacji z Google i AI"
+ },
+ {
+  "doc": "singlepage-pediatrician-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony internetowej dla pediatry i poradni dziecięcej: dla rodzica z dzieckiem na ręku",
+  "to": "Tworzenie strony dla pediatry i poradni dziecięcej: godziny, wizyty, zapisy"
+ },
+ {
+  "doc": "singlepage-phone-repair-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony serwisu GSM: żeby człowiek z pękniętą szybką trafił do was, a nie do punktu obok",
+  "to": "Pozycjonowanie strony serwisu GSM: klienci z pękniętym ekranem trafiają do Was"
+ },
+ {
+  "doc": "singlepage-phone-repair-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony dla serwisu GSM: witryna, która doprowadza klienta z pękniętym ekranem do waszej lady",
+  "to": "Tworzenie strony dla serwisu GSM: ceny modeli, części na stanie i dojazd"
+ },
+ {
+  "doc": "singlepage-podiatrist-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony internetowej dla podologa: dla osoby, którą dziś boli stopa, i dla lekarza, który kieruje",
+  "to": "Tworzenie strony dla podologa: zapisy pacjentów i skierowania od lekarzy"
+ },
+ {
+  "doc": "singlepage-printing-3d-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO i pozycjonowanie strony firmy druku 3D: jak z ogromnego ruchu wyłowić zamówienia, które warto wyceniać",
+  "to": "Pozycjonowanie strony firmy druku 3D: zapytania o wycenę według materiału"
+ },
+ {
+  "doc": "singlepage-property-developer-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony dla dewelopera: sprzedać budynek, po którym kupujący nie może jeszcze przejść",
+  "to": "Tworzenie strony dla dewelopera: sprzedaż mieszkań z planów i wizualizacji"
+ },
+ {
+  "doc": "singlepage-psychiatrist-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony internetowej dla psychiatry: kryteria przyjęć, lista oczekujących i podstrona dla lekarzy kierujących",
+  "to": "Tworzenie strony dla psychiatry: zapisy, lista oczekujących i skierowania"
+ },
+ {
+  "doc": "singlepage-real-estate-agency-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony dla agencji nieruchomości: katalog, który przynosi zapytania, a nie tylko pokazuje oferty",
+  "to": "Tworzenie strony dla agencji nieruchomości: oferty, które przynoszą zapytania"
+ },
+ {
+  "doc": "singlepage-scanning-company-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO dla firmy skanowania 3D i BIM: jak rankować po efekcie, skoro samej technologii nikt nie szuka",
+  "to": "SEO dla firmy skanowania 3D i BIM: zlecenia na inwentaryzacje i modele BIM"
+ },
+ {
+  "doc": "singlepage-speech-therapist-website.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony internetowej dla logopedy: podstrony według wieku dziecka, dzieci dwujęzyczne i termin, na który rodzic nie czeka pół roku",
+  "to": "Tworzenie strony dla logopedy: podstrony według wieku i zapisy na diagnozę"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Pozycjonowanie strony agencji ślubnej i wedding plannera: jak znajdzie Was para, która nigdy nie zatrudniała konsultantki",
+  "to": "Pozycjonowanie strony agencji ślubnej i wedding plannera: zapytania od par"
+ },
+ {
+  "doc": "singlepage-ecommerce-web-design.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie sklepu internetowego: katalog, koszyk, płatności i dostawa, które naprawdę sprzedają",
+  "to": "Tworzenie sklepu internetowego: katalog, koszyk, płatności i dostawa pod sprzedaż"
+ },
+ {
+  "doc": "singlepage-technical-seo.pl",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": null,
+  "to": "SEO techniczne: indeksacja, szybkość i poprawki w kodzie strony"
+ },
+ {
+  "doc": "a095405f-8a0a-4f89-ba80-8e287923e2a8",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Tworzenie strony salonu kosmetycznego: strona, która zapisuje klientkę, a nie opowiada o sobie",
+  "to": "Tworzenie strony salonu kosmetycznego z rezerwacją online i cennikiem"
+ },
+ {
+  "doc": "078241d2-78f2-4f3c-a919-022e1de7b2da",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO для недвижимости: заявки приходят на ваш сайт, а не на портал объявлений",
+  "to": "Продвижение сайта агентства недвижимости: заявки покупателей на ваш сайт"
+ },
+ {
+  "doc": "79ec90f6-dd97-4c3d-8378-83a4512cc676",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO-продвижение сайта салона красоты: заполненные окна в расписании, а не отчёт о позициях",
+  "to": "SEO-продвижение сайта салона красоты: больше онлайн-записей из Google и ИИ"
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайтов на Кипре: сайт делается под один из четырёх рынков острова, а не под Кипр вообще",
+  "to": "Создание сайтов на Кипре для туристического, местного и международного бизнеса"
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "fieldJ",
+  "path": "heroPhonePoints",
+  "frm": [
+   "Кто ваш клиент",
+   "Языки сайта",
+   "Написать в WhatsApp",
+   "Запросить расчёт"
+  ],
+  "to": [
+   "Греческий, английский, русский",
+   "Заявки в WhatsApp",
+   "Видно в Google и ChatGPT",
+   "Сайт от 2000 €"
+  ]
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Делаю сайты для компаний на Кипре. Туристы, местные клиенты, русскоязычное сообщество острова и зарубежные клиенты кипрской компании — это четыре разных сайта, и первый разговор о том, который из них ваш. Дизайн входит в цену, от 2000 €.",
+  "to": "Делаю сайты для компаний на Кипре: для туристического бизнеса, местных клиентов, русскоязычного сообщества острова и зарубежных заказчиков. Сначала разбираемся, кто ваш клиент и на каком языке он ищет, и под него делаем сайт. Дизайн входит в цену, от 2000 €."
+ },
+ {
+  "doc": "d0a6b052-1ea6-41ba-9e6f-4bb873946e29",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта для автосервиса: запись на ремонт вместо визитки",
+  "to": "Создание сайта для автосервиса с онлайн-записью на ремонт"
+ },
+ {
+  "doc": "singlepage-accounting-firm.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта для бухгалтерской фирмы: такой, по которому клиент видит, что вы ведёте именно его случай",
+  "to": "Создание сайта для бухгалтерской фирмы, который приводит клиентов"
+ },
+ {
+  "doc": "singlepage-appliance-repair-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта сервиса по ремонту бытовой техники: заявки от людей, у которых техника сломалась сегодня",
+  "to": "Продвижение сайта сервиса ремонта бытовой техники: срочные заявки из района"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта для сервиса по ремонту бытовой техники: сайт принимает заявку и говорит мастеру, какую запчасть везти",
+  "to": "Создание сайта для сервиса ремонта бытовой техники: онлайн-заявки с моделью"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO и продвижение сайта компании CAD-услуг: как приходит архитектор или инженер, у которого закончились руки на чертежи",
+  "to": "SEO и продвижение сайта компании CAD-услуг: заказы от архитекторов и инженеров"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта кардиолога: запросы на исследования, а не на симптомы",
+  "to": "Продвижение сайта кардиолога: записи на исследования и консультации"
+ },
+ {
+  "doc": "singlepage-coaching-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта коуча: как вас находит человек, которому вы действительно поможете",
+  "to": "Продвижение сайта коуча: клиенты, которые ищут вашу специализацию в Google и ИИ"
+ },
+ {
+  "doc": "singlepage-daycare-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта детского сада: как заполнить места, которые у вас действительно свободны",
+  "to": "Продвижение сайта детского сада: записи родителей из вашего района"
+ },
+ {
+  "doc": "singlepage-drone-services-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO и продвижение сайта компании услуг дронов: отделяем заказы, которые платят, от свадеб и пишем промышленному заказчику",
+  "to": "SEO и продвижение сайта компании услуг дронов: заказы на инспекции и съёмку"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO и продвижение сайта проектного бюро: как приходит архитектор или подрядчик, которому нужна подпись под расчётом",
+  "to": "SEO и продвижение сайта проектного бюро: заказы от архитекторов и подрядчиков"
+ },
+ {
+  "doc": "singlepage-land-surveyor-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO и продвижение сайта геодезической компании: как приходит заказчик, которому съёмку потребовал банк, город или подрядчик",
+  "to": "SEO и продвижение сайта геодезической компании: заказы на топосъёмку"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта массажиста и массажного кабинета: нужные клиенты, отсеянные лишние заявки",
+  "to": "Продвижение сайта массажиста и массажного кабинета: больше записей из Google и ИИ"
+ },
+ {
+  "doc": "singlepage-phone-repair-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта сервиса по ремонту телефонов: чтобы человек с разбитым экраном дошёл до вас, а не до точки напротив",
+  "to": "Продвижение сайта сервиса ремонта телефонов: клиенты с разбитым экраном идут к вам"
+ },
+ {
+  "doc": "singlepage-phone-repair-website.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта для сервиса ремонта телефонов: витрина, которая доводит клиента с разбитым экраном до вашей стойки",
+  "to": "Создание сайта для сервиса ремонта телефонов: цены по моделям, запчасти и как дойти"
+ },
+ {
+  "doc": "singlepage-podiatrist-website.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта для подолога: для человека, у которого стопа болит сегодня, и для врача, который направляет",
+  "to": "Создание сайта для подолога: запись пациентов и направления от врачей"
+ },
+ {
+  "doc": "singlepage-printing-3d-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO и продвижение сайта компании 3D-печати: как из огромного потока запросов выловить заказы, которые стоит считать",
+  "to": "SEO и продвижение сайта компании 3D-печати: заявки на расчёт по материалам"
+ },
+ {
+  "doc": "singlepage-property-developer-website.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Разработка сайта для застройщика: продать дом, по которому покупатель ещё не может пройти",
+  "to": "Создание сайта для застройщика: продажа квартир на этапе строительства"
+ },
+ {
+  "doc": "singlepage-psychiatrist-website.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта для психиатра: критерии приёма, лист ожидания и страница для коллег, которые направляют",
+  "to": "Создание сайта для психиатра: запись, лист ожидания и направления от коллег"
+ },
+ {
+  "doc": "singlepage-real-estate-agency-website.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Разработка сайта для агентства недвижимости: каталог, который приносит заявки, а не просто показывает объекты",
+  "to": "Создание сайта для агентства недвижимости: каталог объектов, который приносит заявки"
+ },
+ {
+  "doc": "singlepage-scanning-company-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "SEO и продвижение сайта компании 3D-сканирования: как ранжироваться по результату, если саму технологию никто не ищет",
+  "to": "SEO и продвижение сайта компании 3D-сканирования: заказы на обмерные планы и BIM"
+ },
+ {
+  "doc": "singlepage-speech-therapist-website.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта для логопеда: страницы по возрасту и жалобе, двуязычные дети и прямой ответ про число занятий",
+  "to": "Создание сайта для логопеда: страницы по возрасту и проблеме, запись на диагностику"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта свадебного агентства и организатора: как вас находит пара, которая впервые нанимает организатора",
+  "to": "Продвижение сайта свадебного агентства и организатора: заявки от пар из Google и ИИ"
+ },
+ {
+  "doc": "singlepage-seo-poland-market.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Продвижение сайта в Польше: как получать клиентов из польского поиска",
+  "to": "Продвижение сайта в Польше: клиенты из польского Google и ИИ-поиска"
+ },
+ {
+  "doc": "singlepage-seo-poland-market.ru",
+  "op": "fieldJ",
+  "path": "heroPhonePoints",
+  "frm": [
+   "Услуги",
+   "Запросить аудит",
+   "Polski · Русский · English",
+   "Позвонить"
+  ],
+  "to": [
+   "Polski · Русский · English",
+   "Запросы на польском",
+   "Google Карты и ChatGPT",
+   "Аудит от 1000 zł"
+  ]
+ },
+ {
+  "doc": "ec128e15-9d97-47df-9aaa-d5b0db480966",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайта салона красоты: сайт, который записывает клиента, а не рассказывает о себе",
+  "to": "Создание сайта салона красоты с онлайн-записью и прайсом"
+ },
+ {
+  "doc": "singlepage-ecommerce-web-design.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Разработка интернет-магазина: каталог, корзина, оплата и доставка, которые действительно продают",
+  "to": "Создание интернет-магазина: каталог, корзина, оплата и доставка под продажи"
+ },
+ {
+  "doc": "singlepage-technical-seo.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": null,
+  "to": "Техническое SEO: индексация, скорость и правки в коде сайта"
+ },
+ {
+  "doc": "singlepage-limassol-website-development",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Web development in Limassol: a website for a company people check before they call",
+  "to": "Web development in Limassol: company websites that win trust before the first call"
+ },
+ {
+  "doc": "singlepage-limassol-website-development",
+  "op": "fieldJ",
+  "path": "heroPhonePoints",
+  "frm": [
+   "Services",
+   "Request a quote",
+   "English · Русский · Ελληνικά",
+   "Call"
+  ],
+  "to": [
+   "English · Русский · Ελληνικά",
+   "Enquiries via WhatsApp",
+   "Found in Google and ChatGPT",
+   "Websites from €2,000"
+  ]
+ },
+ {
+  "doc": "singlepage-limassol-website-development.ru",
+  "op": "fieldJ",
+  "path": "heading",
+  "frm": "Создание сайтов в Лимассоле: сайт компании, которую проверяют до первой встречи",
+  "to": "Создание сайтов в Лимассоле: сайт, которому клиент доверяет до первой встречи"
+ },
+ {
+  "doc": "singlepage-limassol-website-development.ru",
+  "op": "fieldJ",
+  "path": "heroPhonePoints",
+  "frm": [
+   "Услуги",
+   "Запросить расчёт",
+   "English · Русский · Ελληνικά",
+   "Позвонить"
+  ],
+  "to": [
+   "English · Русский · Ελληνικά",
+   "Заявки в WhatsApp",
+   "Видно в Google и ChatGPT",
+   "Сайт от 2000 €"
+  ]
+ },
+ {
+  "doc": "singlepage-seo-poland-market",
+  "op": "fieldJ",
+  "path": "heroPhonePoints",
+  "frm": [
+   "Services",
+   "Request an audit",
+   "Polski · English · Русский",
+   "Call"
+  ],
+  "to": [
+   "Polski · English · Русский",
+   "Polish keyword research",
+   "Google Maps and ChatGPT",
+   "Audit from 1000 zł"
+  ]
+ }
+]

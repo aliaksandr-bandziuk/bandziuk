@@ -87,7 +87,7 @@ export const restaurantWebsiteDesignEn = {
         li("one photograph that shows the food or the room as guests will actually see it"),
         p("The story of the chef, the interior, the awards and the gift vouchers go below. They matter, but nobody reads them before deciding where to eat tonight. On a phone the booking button stays fixed at the bottom of the screen, so it is one tap away from anywhere on the page."),
 
-        h2("Restaurant menu design: readable on a phone, not a PDF"),
+        h2("Restaurant menu design readable on a phone"),
         p("The online menu is the page guests open most, and it is where most restaurant websites fail. A PDF menu opens in a separate viewer, needs zooming, is slow on mobile data and is often out of date because updating it means sending a new file to someone."),
         p("A menu designed for the web works differently:"),
         li("sections in the order guests read them — starters, mains, desserts, drinks — with a jump bar at the top"),

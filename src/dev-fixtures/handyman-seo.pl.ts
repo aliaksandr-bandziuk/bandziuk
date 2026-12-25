@@ -96,7 +96,7 @@ export const handymanSeoPl = {
         p("Zajmuję się pozycjonowaniem stron złotych rączek i małych firm remontowych: audyt, poprawki na stronie i w wizytówce Google, raport w zleceniach."),
         p("Złota rączka rzadko ma za mało telefonów. Częściej ma ich za dużo — w sprawie zleceń za 50 zł na drugim końcu miasta — więc wynik liczę w średniej wartości zlecenia i w krótszym dojeździe, a nie w liczbie zapytań."),
 
-        h2("Pozycjonowanie firmy remontowej i złotej rączki: większe zlecenia zamiast więcej telefonów"),
+        h2("Pozycjonowanie firmy remontowej i złotej rączki: większe zlecenia"),
         p("Większość branż przychodzi do mnie, bo telefon milczy. U złotej rączki telefon dzwoni cały czas, tylko połowa dnia schodzi na dojazdy do prac na czterdzieści minut. Kalendarz jest pełny, samochód ciągle w drodze, a na koniec miesiąca pieniądze nie odzwierciedlają ani jednego, ani drugiego."),
         p("Dlatego celem nie jest wolumen. Celem jest wyższa średnia wartość zlecenia i krótszy średni dojazd, i to te dwie liczby porównuję przed pracą i po niej. To zmienia, co powstaje na stronie: nie podstrona na najszersze możliwe hasło, tylko podstrony prac, których chcecie, z minimalną stawką i obszarem podanymi tak wyraźnie, że reszta odsieje się sama."),
 
@@ -112,7 +112,7 @@ export const handymanSeoPl = {
         h3("Pakiet „pół dnia pracy”: lista drobnych napraw w jednym przyjeździe"),
         p("Najbardziej opłacalna podstrona złotej rączki nie dotyczy żadnej pracy, tylko czasu. Prawie każde mieszkanie ma listę: drzwi, które się zacinają, dwa obrazy do powieszenia, cieknący kran, karnisz, półka. Ludzie odkładają telefon, bo żadna pozycja z osobna nie wydaje się warta przyjazdu."),
         p("Podstrona, która sprzedaje pół dnia albo cały dzień pracy, mówi, ile drobnych napraw zwykle się w nim mieści, i prosi o listę ze zdjęciami, zamienia to wahanie w zlecenie. Jeden dojazd, jedno rozłożenie narzędzi, cztery godziny pracy i klient, który zadzwoni znowu za pół roku."),
-        h3("Obszar dojazdu, minimalna stawka i prace, których nie wykonujecie"),
+        h3("Obszar dojazdu, minimalna stawka i zakres prac na stronie"),
         p(
           "Trzy zdania usuwają większość zbędnych telefonów: lista dzielnic albo gmin zamiast „Warszawa i okolice”, minimalna stawka za przyjazd i stawka godzinowa, oraz jasna granica — których prac elektrycznych i gazowych, wymagających uprawnień, nie wykonujecie. Fachowiec, który pisze, czego nie dotyka, wygląda na kogoś, kto zna przepisy. Elektrycy mają osobną stronę: ",
           link("pozycjonowanie strony elektryka", "/pl/pozycjonowanie-strony-elektryka"),

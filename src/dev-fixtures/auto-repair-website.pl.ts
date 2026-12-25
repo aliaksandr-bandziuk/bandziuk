@@ -21,7 +21,7 @@ export const autoRepairWebsitePl = {
   group: "auto-repair-website",
   slug: "tworzenie-stron-dla-warsztatow-samochodowych",
   title: "Tworzenie strony dla warsztatu samochodowego",
-  heading: "Tworzenie strony dla warsztatu samochodowego: zapis na naprawę zamiast wizytówki",
+  heading: "Tworzenie strony dla warsztatu samochodowego z zapisem na naprawę online",
   excerpt:
     "Tworzę strony internetowe dla warsztatów samochodowych i serwisów: podstrona pod każdą naprawę, widełki cenowe zamiast „ceny po telefonie”, zapis online i techniczna podstawa pod wyszukiwarkę. Robię to sam — od struktury po kod, bez pośredników między Wami a wykonawcą.",
   seo: {
@@ -77,7 +77,7 @@ export const autoRepairWebsitePl = {
         p("Na stronę warsztatu wchodzi się w jednym z dwóch stanów: albo auto już stoi i jest pilnie, albo ktoś planuje przegląd i porównuje. W obu przypadkach decyzja zapada szybko i na te same pytania: czy robicie dokładnie to, ile to mniej więcej kosztuje, kiedy można przyjechać i kto będzie pracował przy aucie."),
         p("Strona, która odpowiada na to w minutę, wygrywa z ładniejszą, która każe szukać. Dlatego strukturę buduję od pytań, a nie od działów przyjętych w agencjach: „O nas”, „Nasze atuty” i „Dlaczego my” czyta się na końcu albo wcale."),
 
-        h2("Podstrona pod każdą naprawę zamiast jednego działu „usługi”"),
+        h2("Osobna podstrona pod każdą naprawę w warsztacie"),
         p("Podstawą strony warsztatu są osobne podstrony pod konkretne prace: wymiana sprzęgła, naprawa skrzyni automatycznej, diagnostyka komputerowa, geometria kół, zawieszenie, blacharka, wymiana opon. Potrzebuje tego i kierowca, i wyszukiwarka: klient przychodzi z jednym konkretnym problemem, a nie z chęcią „udania się do warsztatu”."),
         p("Każda taka podstrona odpowiada na to, o co pytają przez telefon: co wchodzi w zakres, ile trwa, czy auto zostaje, od czego zależy cena, jaka gwarancja i co, jeśli usterka wróci. Jeśli specjalizujecie się w markach, one dostają własne podstrony — mniejsza konkurencja i bardziej zdecydowany klient."),
         p(
@@ -86,16 +86,16 @@ export const autoRepairWebsitePl = {
           ".",
         ),
 
-        h2("Ceny na stronie: widełki zamiast „zadzwoń”"),
+        h2("Widełki cen napraw podane na stronie"),
         p("„Ceny po telefonie” odsiewa więcej klientów niż cena wysoka. Człowiek z zepsutym autem nie będzie obdzwaniał pięciu warsztatów dla rzędu wielkości."),
         p("Na stronie stoi przedział i wyjaśnienie, od czego zależy: zakres prac, część oryginalna czy zamiennik, stan sąsiednich podzespołów widoczny po rozebraniu. Osobno: czy diagnostyka jest płatna i czy wlicza się w naprawę. Cennik grafiką albo w PDF tego nie załatwia — ani wyszukiwarka, ani asystent AI nie czytają tekstu w obrazku. Obecność w odpowiedziach asystentów ma dwie nazwy: generative engine optimization (GEO) i answer engine optimization (AEO)."),
 
-        h2("Zapis online: o co formularz ma pytać, a o co nie"),
+        h2("Zapis online: o co pyta formularz"),
         p("Formularz zapisu to nie ankieta. Każde dodatkowe pole kosztuje zgłoszenia, a szczegóły i tak wychodzą w rozmowie."),
         p("Wystarczą cztery rzeczy: co się dzieje z autem, marka i rocznik, telefon, dogodny termin. Marka nie jest statystyką — od niej zależy, czy w ogóle się podejmiecie. Jeśli zapisy prowadzicie w kalendarzu albo w systemie warsztatowym, formularz podłączam do niego, żeby zgłoszenie nie ginęło w skrzynce."),
         p("I to, o czym strony zwykle zapominają: napisać, co dzieje się po wysłaniu — kiedy ktoś oddzwoni i o co zapyta."),
 
-        h2("Zdjęcia hali zamiast zdjęć stockowych"),
+        h2("Zdjęcia Waszej hali i mechaników na stronie"),
         p("Stockowy mechanik z idealnym uśmiechem czyta się jako brak własnej hali. Prawdziwe zdjęcia podnośników, sprzętu, poczekalni i ludzi, którzy pracują, budują zaufanie skuteczniej niż jakikolwiek dział „o firmie”."),
         p("To samo dotyczy wizytówki Google: te zdjęcia widać, zanim ktokolwiek otworzy stronę, a często zamiast niej."),
 
@@ -169,7 +169,7 @@ export const autoRepairWebsitePl = {
           ["Czy strona jest potrzebna, skoro mamy wizytówkę Google i media społecznościowe?", "Wizytówka przyprowadza klientów pilnych, media społecznościowe utrzymują uwagę, ale żadne z nich nie odpowiada na pytanie „ile kosztuje wymiana sprzęgła w moim aucie”. Robi to strona — i jako jedyna z tej trójki należy do Was."],
           ["Czy zapis można podłączyć do systemu warsztatowego?", "Tak. Formularz łączy się z kalendarzem albo z systemem zarządzania warsztatem, żeby zgłoszenia trafiały tam, gdzie ktoś je widzi."],
           ["Czy robicie strony na kreatorach?", "Nie. Kreator ogranicza strukturę i szybkość, a przeniesienie z niego strony później jest trudniejsze niż zbudowanie od razu na Next.js albo WordPressie."],
-          ["Czego potrzebujecie od nas na start?", "Listy usług z orientacyjnymi cenami, zdjęć hali, informacji, jakimi markami się zajmujecie, i tego, kto będzie obsługiwał zgłoszenia. Resztę zbieramy po drodze."],
+          ["Jakie materiały są potrzebne na start strony warsztatu?", "Listy usług z orientacyjnymi cenami, zdjęć hali, informacji, jakimi markami się zajmujecie, i tego, kto będzie obsługiwał zgłoszenia. Resztę zbieramy po drodze."],
           ["Czy klienci znajdą firmę przez ChatGPT?", "Coraz częściej, jeśli jest co zacytować: usługi nazwane tekstem razem z cenami, obszar działania i godziny. ChatGPT, Perplexity i Gemini powtarzają to, co przeczytają, więc fakty zamknięte w grafikach dla niego nie istnieją."],
           ["Do kogo należy strona po uruchomieniu?", "Do Was: kod, domena, treści i dostępy do CMS. Strona nie stoi na moim hostingu, eksport nie jest zablokowany, a projekt można w każdej chwili przekazać komu innemu."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),

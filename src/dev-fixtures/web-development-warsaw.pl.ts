@@ -109,7 +109,7 @@ export const webDevelopmentWarsawPl = {
       content: [
         p("Jestem programistą i specjalistą SEO z Warszawy: sam projektuję stronę, programuję ją, ustawiam SEO i uruchamiam, bez przekazywania pracy między ludźmi. Większość pracy dzieje się zdalnie, ale działalność jest zarejestrowana tutaj, wystawiam fakturę VAT i mogę spotkać się w Warszawie, gdy pierwsza rozmowa twarzą w twarz ustali więcej niż trzy maile."),
 
-        h2("Strony internetowe Warszawa: co wie lokalny wykonawca, a czego nie wie zdalny"),
+        h2("Strony internetowe Warszawa: co wie lokalny wykonawca"),
         p("Strony da się robić skądkolwiek, więc argumentem za wykonawcą z Warszawy nie jest bliskość sama w sobie, tylko rzeczy, których ktoś spoza rynku zwykle nie wie:"),
         li("faktura zgodna z polskimi wymogami i faktury VAT, których oczekują Wasi klienci"),
         li("płatności, których szukają tu klienci: najpierw BLIK, potem Przelewy24 i karty"),

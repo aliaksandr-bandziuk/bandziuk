@@ -114,7 +114,7 @@ export const fitnessStudioWebsiteEn = {
         li("one real photo or a short silent clip of a class"),
         p("A club with several locations adds a location switch here, so the schedule and prices on every following page are the right ones."),
 
-        h2("A class schedule on a fitness studio website that never goes out of date"),
+        h2("A class schedule on a fitness studio website that updates itself"),
         p("The schedule is the page members open most, and a PDF or a photo of the whiteboard is wrong the day a coach calls in sick. It should come straight from the software you already run. Depending on your plan, that means a widget from Mindbody, Glofox, Wodify or ClubReady styled to match the site, or — where the platform offers an API — a schedule built from its data and shown as ordinary text that loads fast and can be read by search engines."),
         p("Filters matter more than decoration: location, class type, coach, time of day and level. Every class in the list links to its own class page, and every “Book” button opens that exact class in the booking flow, not the app’s home screen."),
 

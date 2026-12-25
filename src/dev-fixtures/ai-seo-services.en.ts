@@ -101,7 +101,7 @@ export const aiSeoServicesEn = {
         li("whether those facts agree with each other, so the assistant is sure it is talking about you"),
         p("AI SEO services work on all of these, and regular SEO stays part of the job: Google’s AI Overviews draw on pages that already rank, while ChatGPT and Perplexity lean more on video, professional networks, forums and established publishers. Effort on one channel does not carry over to the other by itself, so it is split between them on purpose."),
 
-        h2("AI SEO: what it is and what it is not"),
+        h2("AI SEO: what the service includes"),
         p("“AI SEO” is used for two different things. One is SEO for AI search: making a business visible and correctly described in AI answers. The other is SEO done with AI tools: content generators, “AI humanizers”, automated link building. These services are the first. I use AI tools where they save time — clustering keywords, checking pages at scale — but I do not sell mass-generated content: it rarely ranks, and assistants have little reason to quote a page that says what a thousand other pages say."),
 
         h2("How AI assistants decide which businesses to name"),

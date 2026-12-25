@@ -150,7 +150,7 @@ export const seoForRealtorsEn = {
         p("Homeowners search “home values in [neighborhood]” and “is it a good time to sell in [city]” months before they call an agent. A short monthly or quarterly report per area answers that: median sale price, days on market, months of inventory, price per square foot, and a few sentences on what you saw at showings and offers. The numbers come from your MLS; check its rules on publishing statistics and attribution before the first report goes out."),
         p("Each report links to its neighborhood page and to your valuation form. The page keeps one address while each new month replaces the old figures, so links and rankings build up; the same report goes to your sphere by email."),
 
-        h2("IDX and MLS listings on a realtor website: what helps SEO and what does not"),
+        h2("IDX and MLS listings on a realtor website: what helps SEO"),
         p("An IDX feed shows MLS listings on your site, and most agent platforms — Luxury Presence, Real Geeks, Placester, or an iHomefinder plugin on WordPress — include one. Whether those pages help you in search depends on how they are built:"),
         li("listings loaded in an iframe or on the vendor’s subdomain count for the vendor, not for your domain"),
         li("the same listing descriptions appear on every IDX site in the MLS, so single listing pages rarely rank on their own"),

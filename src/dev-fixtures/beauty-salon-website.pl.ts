@@ -33,7 +33,7 @@ export const beautySalonWebsitePl = {
   group: "beauty-salon-website",
   slug: "strona-salonu-kosmetycznego",
   title: "Tworzenie strony salonu kosmetycznego",
-  heading: "Tworzenie strony salonu kosmetycznego: strona, która zapisuje klientkę, a nie opowiada o sobie",
+  heading: "Tworzenie strony salonu kosmetycznego z rezerwacją online i cennikiem",
   excerpt:
     "Buduję strony salonów kosmetycznych: podstrona pod każdy zabieg z ceną i czasem trwania, rezerwacja podłączona do systemu, w którym już pracuje recepcja, podstrony osób z zespołu, prawdziwe zdjęcia Waszych gabinetów i baza techniczna, której potrzebuje wyszukiwarka i asystenci AI. Robię to sam, od struktury do kodu.",
   seo: {
@@ -102,7 +102,7 @@ export const beautySalonWebsitePl = {
         p("W tym biznesie klientka rezerwuje u osoby nie mniej niż na zabieg, a strona pisząca „nasz profesjonalny zespół” bez nazwisk to wyrzuca."),
         p("Każda osoba dostaje zdjęcie, opis tego, co robi, od ilu lat, przykłady prac i rezerwację właśnie u niej. To pomaga klientce wybrać, daje nowej osobie sposób na zapełnienie pierwszych tygodni i tworzy podstrony, które znajdują się po nazwisku, którego i tak się szuka."),
 
-        h2("Zdjęcia Waszych gabinetów zamiast zdjęć stockowych"),
+        h2("Zdjęcia Waszych gabinetów i zespołu na stronie"),
         p("Stockowa modelka z idealnymi włosami czyta się jako „to nie nasz salon”. Prawdziwe zdjęcia wnętrza, foteli, sprzętu i samych prac budzą więcej zaufania niż jakikolwiek tekst o jakości."),
         h3("Przed rozpoczęciem pracy: co warto sfotografować"),
         li("wnętrze, w świetle dziennym, bez ludzi w kadrze;"),
@@ -132,7 +132,7 @@ export const beautySalonWebsitePl = {
         p("Rozbudowana strona z podstronami zabiegów, zespołem i rezerwacją to trzy do sześciu tygodni. Dodatkowe wersje językowe wydłużają termin, a ja podaję go przed startem, nie w trakcie."),
         p("Budowę wydłuża zwykle nie kod, a materiał: zdjęcia, lista zabiegów z cenami i czasem trwania oraz odpowiedź, kto po Waszej stronie zatwierdza teksty. Jeśli czegoś nie ma, pomagam to zebrać."),
 
-        h2("Analityka od pierwszego dnia, a nie potem"),
+        h2("Analityka na stronie od pierwszego dnia"),
         p("Google Analytics i Search Console konfiguruję jako część pracy, z przyciskiem rezerwacji i kliknięciem w numer jako zdarzeniami. Bez tego po trzech miesiącach nie ma czym odpowiedzieć na pytanie, czy strona działa, a rozmowa zamienia się w opinie o grafice."),
 
         h2("Po uruchomieniu: co zostaje u Was"),
@@ -186,7 +186,7 @@ export const beautySalonWebsitePl = {
           ["Czy rezerwacja połączy się z naszym systemem salonu", "Tak. Przycisk albo formularz podłącza się do kalendarza lub systemu, w którym już pracuje recepcja, żeby rezerwacje trafiały tam, gdzie ktoś faktycznie patrzy, a nie do drugiego systemu."],
           ["Czy będziemy mogli sami zmieniać ceny", "Tak, i o to chodzi. Ceny, czas trwania, listę zabiegów i podstrony zespołu zmienia się w panelu bez programisty, bo w tym biznesie zmieniają się często."],
           ["Budujecie na kreatorach stron", "Nie. Kreatory ograniczają strukturę i szybkość, a zejście z kreatora później kosztuje więcej niż zbudowanie od razu na Next.js albo WordPressie."],
-          ["Co jest potrzebne od nas na start", "Lista zabiegów z cenami i czasem trwania, zdjęcia wnętrza i prac, kto jest w zespole i z jakiego systemu rezerwacji korzystacie. Resztę zbieramy po drodze."],
+          ["Jakie materiały są potrzebne na start strony dla branży beauty?", "Lista zabiegów z cenami i czasem trwania, zdjęcia wnętrza i prac, kto jest w zespole i z jakiego systemu rezerwacji korzystacie. Resztę zbieramy po drodze."],
           ["Czy to działa też w wyszukiwaniu AI, nie tylko w Google?", "Zwykle tak, bo pytania zadawane ChatGPT, Perplexity i Gemini to te same, na które ta strona i tak odpowiada: co robicie, gdzie, jak szybko i za ile. Czego asystent nie przeczyta, tego nie zacytuje."],
           ["Do kogo należy strona po uruchomieniu", "Do Was: kod, domena, treści i dostępy do panelu. Strona nie stoi na moim hostingu, eksporty nie są zablokowane, a projekt można w każdej chwili przekazać innemu programiście."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),

@@ -93,7 +93,7 @@ export const musicianSeoPl = {
       content: [
         p("Zajmuję się pozycjonowaniem stron zespołów, DJ-ów i muzyków: audyt, poprawki w kodzie i tekstach oraz comiesięczny raport z zapytań o terminy."),
 
-        h2("Pozycjonowanie strony zespołu muzycznego: gdzie Google pomaga, a gdzie nie"),
+        h2("Pozycjonowanie strony zespołu muzycznego: gdzie Google pomaga"),
         p("Zacznę od tego, co strony o SEO dla muzyków zwykle pomijają. Jeśli celem są słuchacze, Google nie jest głównym narzędziem: muzykę odkrywa się w Spotify, YouTube i TikToku, a tam pracuje się metadanymi, playlistami i strategią wydań. To inna praca niż ta i nie będę jej sprzedawał jako pozycjonowania."),
         p("Google rozstrzyga drugą połowę — tę, która płaci. Kogo zatrudnią na wesele, imprezę firmową, oprawę ślubu, festiwal. Kogo znajdzie dziennikarz. Kto ma pierwszy ekran, gdy ktoś usłyszy Was na weselu znajomych i wpisze nazwę zespołu. Tę połowę da się wygrać własną stroną."),
 
@@ -104,7 +104,7 @@ export const musicianSeoPl = {
         li("linki ze strony do profili i z profili do strony"),
         li("dane strukturalne zespołu z najbliższymi występami"),
 
-        h2("Zespół na wesele, DJ na wesele, impreza firmowa: podstrony okazji, a nie gatunku"),
+        h2("Zespół na wesele, DJ na wesele, impreza firmowa: podstrony okazji"),
         p("Para młoda nie szuka gatunku, tylko okazji i miejsca: „zespół na wesele Kraków”, „DJ na wesele Podkarpacie”, „oprawa muzyczna ślubu kościelnego”, „muzyka na imprezę firmową Warszawa”. Każda z tych sytuacji to osobna podstrona, która odpowiada na to, co klient chce wiedzieć przed napisaniem:"),
         li("jak wygląda występ, ile trwa, jaki jest skład i sprzęt"),
         li("repertuar zapisany tekstem — piosenki, które ludzie wpisują w wyszukiwarkę"),

@@ -23,7 +23,7 @@ export const accountingFirmWebsitePl = {
   group: "accounting-firm-website",
   slug: "strona-dla-biura-rachunkowego",
   title: "Tworzenie strony internetowej dla biura rachunkowego",
-  heading: "Tworzenie strony internetowej dla biura rachunkowego: taka, po której klient widzi, że prowadzisz właśnie jego przypadek",
+  heading: "Tworzenie strony internetowej dla biura rachunkowego, która przynosi klientów",
   excerpt:
     "Większość stron biur rachunkowych to ten sam szablon z innym logo, i czytają się jako wymienne, bo są wymienne. Ta strona jest o budowie: podstrona na każdy typ klienta, ceny na tyle, na ile jesteś gotów, przekazywanie dokumentów bez tworzenia ryzyka i strona, którą zmieniasz sam. Od 8500 zł.",
   seo: {
@@ -83,7 +83,7 @@ export const accountingFirmWebsitePl = {
         p("Pytanie projektowe w tej branży nie dotyczy odcienia niebieskiego. Dotyczy tego, co widać na pierwszym ekranie: hasło o zaufanym partnerze czy zdanie, z którego klient rozpoznaje własny przypadek. Z tego wyboru wynika wszystko dalsze — nawigacja, długość podstron, miejsce dla ceny i to, czy zdjęcia zespołu idą przed usługami czy po nich."),
         p("Co rozstrzyga projekt konkretnie: jak wybiera się typ klienta już z pierwszego ekranu; czy kwota jest widoczna bez przewijania; jak zrobić czytelnym długie wyjaśnienie przepisu, którego inaczej nikt nie przeczyta; i jak strona wygląda na telefonie między spotkaniami, bo właśnie tak się ją najczęściej otwiera."),
 
-        h2("Podstrona na każdy typ klienta, a nie lista usług"),
+        h2("Osobna podstrona na każdy typ klienta biura rachunkowego"),
         p("Księgowość kupuje się segmentami. Jednoosobowa działalność na ryczałcie, spółka z o.o. z pełną księgowością, sklep internetowy z VAT OSS i zwrotami, firma budowlana z podwykonawcami, freelancer, który właśnie przekroczył próg VAT — inne pytania, inne programy, inne obawy. Jedna podstrona z listą wszystkiego nie odpowiada żadnemu z nich."),
         li("typ klienta nazwany w nagłówku, nie w trzecim akapicie;"),
         li("konkretne problemy tego segmentu, jego własnymi słowami;"),

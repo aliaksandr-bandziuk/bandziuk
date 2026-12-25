@@ -25,7 +25,7 @@ export const b2bSeoPl = {
   group: "b2b-seo",
   slug: "pozycjonowanie-strony-firmy-b2b",
   title: "Pozycjonowanie strony firmy B2B",
-  heading: "Pozycjonowanie strony firmy B2B: zapytania od firm, a nie ruch",
+  heading: "Pozycjonowanie strony firmy B2B: zapytania ofertowe od firm z Google i AI",
   excerpt:
     "Zajmuję się pozycjonowaniem stron firm B2B — producentów, hurtowni, dystrybutorów, firm IT i usługowych: podstrony branż i zastosowań, karty produktów z parametrami tekstem, wersje językowe na eksport i widoczność w odpowiedziach AI, mierzone w zapytaniach ofertowych, a nie w odwiedzinach.",
   seo: {
@@ -100,7 +100,7 @@ export const b2bSeoPl = {
       content: [
         p("Zajmuję się pozycjonowaniem stron firm, które sprzedają innym firmom: producentów, hurtowni, dystrybutorów, software house'ów i firm usługowych B2B. Robię to sam, jako jeden specjalista, który buduje też strony. Miara jest prosta: ile właściwych firm znajduje Was w wyszukiwarce i w odpowiedziach AI i prosi o ofertę, próbkę albo prezentację."),
 
-        h2("Pozycjonowanie B2B: wynik liczony w zapytaniach ofertowych, a nie w ruchu"),
+        h2("Pozycjonowanie B2B rozliczane w zapytaniach ofertowych"),
         p("SEO B2B używa tych samych narzędzi co każde pozycjonowanie, ale celuje w inny wynik. Sklep internetowy wygrywa skalą: tysiące wizyt, mały procent kupujących. Firmie B2B może wystarczyć dziesięć dobrych zapytań miesięcznie, a jedna podpisana umowa potrafi opłacić rok pracy. To zmienia trzy pytania:"),
         li("kto szuka: inżynier szukający części, zaopatrzeniowiec porównujący dostawców, kierownik szukający oprogramowania"),
         li("co wpisuje: problem, parametr, zastosowanie albo normę — rzadko nazwę Waszej kategorii"),
@@ -137,7 +137,7 @@ export const b2bSeoPl = {
           ".",
         ),
 
-        h2("Karty produktów i katalog w SEO B2B: parametry tekstem, a nie w PDF"),
+        h2("Karty produktów i katalog w SEO B2B: parametry zapisane tekstem"),
         p("U producentów i dystrybutorów na karcie produktu ląduje większość wartościowych wyszukiwań, a wiele katalogów ten ruch traci:"),
         li("parametry są tylko w PDF, więc sama strona nie ma tekstu, który mógłby się pozycjonować"),
         li("tysiące kombinacji filtrów tworzą zduplikowane adresy"),

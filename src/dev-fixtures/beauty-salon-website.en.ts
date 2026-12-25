@@ -33,7 +33,7 @@ export const beautySalonWebsiteEn = {
   group: "beauty-salon-website",
   slug: "beauty-salon-website",
   title: "Beauty Salon Website Design",
-  heading: "Beauty salon website design: a site that books the appointment, not a brochure",
+  heading: "Beauty salon website design with online booking and price list",
   excerpt:
     "I design and build websites for beauty salons: a page per treatment with price and duration, a booking form connected to the system your front desk already uses, team profiles, real photographs of your rooms, and the technical base search and AI assistants need. I do it myself, from structure to code.",
   seo: {
@@ -103,7 +103,7 @@ export const beautySalonWebsiteEn = {
         p("In this business the client books a person as much as a treatment, and a site that lists «our professional team» without names throws that away."),
         p("Each specialist gets a photograph, what they do, how long they have been doing it, examples of their work and a booking link to them specifically. It helps the client choose, it gives new specialists a way to fill their first weeks, and it produces pages that rank for a name people already search for."),
 
-        h2("Photographs of your own rooms instead of stock images"),
+        h2("Photographs of your own salon rooms and team on the website"),
         p("A stock model with perfect hair reads as «not our salon». Real photographs of the interior, the chairs, the equipment and the actual work build more trust than any text about quality."),
         h3("Before the build starts: what is worth photographing"),
         li("the interior, in daylight, without people in frame;"),
@@ -133,7 +133,7 @@ export const beautySalonWebsiteEn = {
         p("A landing page takes two to three weeks. A full salon site with treatment pages, team profiles and booking takes three to six weeks. Additional languages extend that, and I give the figure before we start rather than during."),
         p("What usually stretches a build is not the code but the material: photographs, the treatment list with prices and durations, and who on your side signs off on the text. If some of it does not exist, I help put it together."),
 
-        h2("Analytics from the first day, not added later"),
+        h2("Analytics set up from the first day of the website"),
         p("Google Analytics and Search Console are set up as part of the build, with the booking button and the phone tap counted as events. Without that, three months later there is no way to tell whether the site is working, and the conversation turns into opinions about the design."),
 
         h2("After launch: what stays with you"),
@@ -187,7 +187,7 @@ export const beautySalonWebsiteEn = {
           ["Can the booking form connect to our salon system?", "Yes. The button or form connects to the calendar or system the front desk already uses, so bookings land where somebody actually looks rather than in a second system nobody watches."],
           ["Can we edit prices ourselves?", "Yes, and that is the point. Prices, durations, the treatment list and the team page are edited in the CMS without a developer, because in this business they change often."],
           ["Do you build on website builders?", "No. Builders limit structure and speed, and moving off one later is harder than building on Next.js or WordPress in the first place."],
-          ["What do you need from us to start?", "A treatment list with prices and durations, photographs of the interior and of the work, who is on the team, and which booking system you use. The rest we assemble as we go."],
+          ["Which materials do you need to start a beauty salon website?", "A treatment list with prices and durations, photographs of the interior and of the work, who is on the team, and which booking system you use. The rest we assemble as we go."],
           ["Does this work for AI search as well as Google?", "Usually yes, because the questions people put to ChatGPT, Perplexity and Gemini are the ones these pages answer anyway: what you do, where, how soon and for how much. What an assistant cannot read, it cannot quote."],
           ["Who owns the site after launch?", "You do: the code, the domain, the content and the CMS logins. The site does not live on my hosting, exports are not blocked, and it can be handed to another developer at any time."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),

@@ -75,7 +75,7 @@ export const speechTherapistWebsitePl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Strona logopedy zaczyna się od słów rodzica, a nie od nazw diagnoz"),
+        h2("Strona logopedy zaczyna się od słów rodzica"),
         p("Buduję strony dla gabinetów logopedycznych: podstrony problemów, czas zajęć i ceny tekstem, zapis online i struktura czytelna dla asystentów AI."),
         p("Projektuję i buduję strony dla logopedów i gabinetów logopedycznych, a projekt graficzny jest w cenie wykonania, nie na osobnej fakturze. Największy problem prawie każdej strony logopedy nie leży w wyglądzie: specjalista pisze „dyslalia”, „opóźniony rozwój mowy”, „jąkanie wczesnodziecięce”, a rodzic w wyszukiwarce wpisuje „dwulatek nie mówi”, „sepleni”, „nie wymawia r”, „zacina się”. To dwa różne języki i strona napisana pierwszym nie spotyka się z człowiekiem, który szuka drugim."),
         p("Dlatego struktura powstaje z formułowań rodzica, a terminy stoją obok nich, w tym samym akapicie: podstrona jest znajdowana na żywe zapytanie i zostaje poprawna zawodowo. Daje to jeszcze jedno: rodzic, który słowo „dyslalia” słyszy pierwszy raz od pediatry, trafia na stronę, gdzie jest ono wyjaśnione jego słowami, i zostaje."),
@@ -107,7 +107,7 @@ export const speechTherapistWebsitePl = {
         p("Rodzic pyta o to w pierwszej wiadomości, a wymijająca odpowiedź kosztuje zapis. Dokładnej liczby podać nie można i terminu obiecać nie można, ale można opisać, jak to działa: diagnoza trwa tyle, po niej podajesz przedział i częstotliwość, po kilku tygodniach patrzysz, co się zmieniło, i przedział się uściśla."),
         p("Tam samo stoi zdanie o zadaniach domowych: że od rodzica potrzebne jest dziesięć–piętnaście minut dziennie. Postawione przed zapisem, a nie po, działa jak filtr — odchodzą ci, którzy liczą, że specjalista zrobi wszystko sam, zostają ci, z którymi będzie efekt. Obok tego cena diagnozy i cena zajęć, bo rodzic i tak liczy miesiąc."),
 
-        h2("Zajęcia online u logopedy: co robi, a czego nie robi"),
+        h2("Zajęcia online u logopedy: zakres pracy"),
         p("Zajęcia online otworzyły gabinety na całą Polskę i na rodziny za granicą, i właśnie dlatego na stronie potrzebna jest granica. Część pracy idzie przez wideo normalnie: automatyzacja głoski, słownictwo i gramatyka, praca z czytaniem i pisaniem, zajęcia z nastolatkiem i z dorosłym. Część wymaga obecności albo zastrzeżeń: wywołanie niektórych głosek, gdzie trzeba blisko widzieć układ artykulacyjny, praca z małym dzieckiem, które nie utrzyma uwagi przy ekranie, zadania miofunkcjonalne."),
         p("Strona, która to rozdziela, dostaje zgłoszenia z innych miast i krajów, a nie dostaje odwołanych zajęć i zwrotów. Tam też wymóg techniczny dla rodzica: komputer, nie telefon, i dorosły obok dziecka na pierwszych zajęciach."),
 
@@ -165,7 +165,7 @@ export const speechTherapistWebsitePl = {
           ["Czy potrzebna jest osobna podstrona o dzieciach dwujęzycznych?", "Dla gabinetu, który pracuje z rodzinami ukraińskimi, białoruskimi i rosyjskojęzycznymi, to zwykle najczęściej odwiedzana podstrona po stronie głównej. Rodzice boją się, że drugi język szkodzi dziecku, i nie znajdują specjalisty, który zajmuje się właśnie tym."],
           ["Czy pisać o czasie oczekiwania?", "Tak, podając własny najbliższy termin. Rodzic, który płaci prywatnie, robi to głównie dlatego, że nie chce czekać, a zestawienie z tym, co usłyszał w przychodni, zrobi sam."],
           ["Czy pisać, że wydaję opinię logopedyczną?", "Tak, jednym zdaniem: czy ją wydajesz, po jakiej liczbie spotkań i ile to kosztuje. Część rodziców szuka właśnie tego dokumentu z nazwy i dzwoni po kolei do gabinetów, które o tym milczą."],
-          ["Co pisać o liczbie zajęć?", "Nie liczbę i nie termin, a porządek pracy: ile trwa diagnoza, że po niej podajesz przedział i częstotliwość, po jakim czasie przedział się uściśla. Ten akapit zdejmuje więcej obiekcji niż podstrona o kwalifikacjach."],
+          ["Jak pisać o liczbie zajęć na stronie logopedy?", "Nie liczbę i nie termin, a porządek pracy: ile trwa diagnoza, że po niej podajesz przedział i częstotliwość, po jakim czasie przedział się uściśla. Ten akapit zdejmuje więcej obiekcji niż podstrona o kwalifikacjach."],
           ["Jak opisać zajęcia online?", "Z granicą: co przez wideo idzie normalnie — automatyzacja głoski, słownictwo i gramatyka, czytanie i pisanie, nastolatki i dorośli — a co wymaga obecności albo zastrzeżeń. Taka strona przynosi zgłoszenia z innych miast, a nie odwołania i zwroty."],
           ["Czy potrzebna jest podstrona dla dorosłych po udarze?", "Jeśli bierzesz takich pacjentów — tak, osobna. Czyta ją nie sam pacjent, a jego dorosłe dzieci, w pierwszych tygodniach po zdarzeniu, i potrzebują innych odpowiedzi niż rodzice dzieci."],
           ["Czy da się przebudować stronę bez utraty ruchu z wyszukiwania?", "Da się. Każdy istniejący adres zostaje spisany, każdy zmieniony przekierowany, a podstrony, które już przynoszą zgłoszenia, zachowują tekst zamiast być przepisane pod nowy wygląd."],

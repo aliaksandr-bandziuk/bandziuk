@@ -117,7 +117,7 @@ export const localSeoForLawyersEn = {
         p("The profile is the center of lawyer local SEO. Each office where you meet clients gets its own profile, linked to its own office page on the website."),
         h3("Choosing Google categories for a law firm"),
         p("Google has categories by practice area: “Family law attorney”, “Divorce lawyer”, “Immigration attorney”, “Criminal justice attorney”, “DUI attorney”, “Employment attorney”, “Personal injury attorney” and others; the list changes, so I check it when setting up the profile. The primary category should be the practice that brings the most valuable cases; secondary categories cover the other practices you really handle. “Law firm” alone is too broad to win specific searches."),
-        h3("The firm name in the profile: no keywords added"),
+        h3("The firm name in the Google profile: exactly as registered"),
         p("The name must match what is on your sign, your letterhead and your bar registration. “Smith & Lee Law” is correct; “Smith & Lee Law — Best Divorce Lawyer Chicago” breaks Google’s guidelines, invites edits from competitors and can get the profile suspended."),
         h3("A lawyer's Google profile: the fields worth filling in"),
         li("services listed per practice area, each with a short plain description"),

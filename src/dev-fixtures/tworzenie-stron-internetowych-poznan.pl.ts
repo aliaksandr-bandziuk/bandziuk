@@ -108,7 +108,7 @@ export const tworzenieStronInternetowychPoznanPl = {
 
         h2("Strony internetowe w Poznaniu dla wystawców targów, producentów i firm logistycznych"),
         p("Poznań to miasto targów, handlu i logistyki. Wiele firm z miasta i z gmin wokół niego sprzedaje innym firmom: produkuje, magazynuje, przewozi, hurtowo handluje. Ich strona ma inne zadanie niż strona salonu kosmetycznego. Klient B2B wraca na nią kilka razy, przekazuje link szefowi, porównuje dostawców i szuka konkretów."),
-        h3("Czego potrzebuje strona firmy, która wystawia się na Międzynarodowych Targach Poznańskich"),
+        h3("Strona firmy wystawiającej się na Międzynarodowych Targach Poznańskich: podstrony i funkcje"),
         li("podstrony dla każdej grupy produktów lub usług z parametrami zapisanymi tekstem, a nie tylko w katalogu PDF"),
         li("wersji angielskiej, a przy partnerach z Niemiec — niemieckiej, z tą samą treścią co polska"),
         li("kontaktu do konkretnej osoby, która odpowie na zapytanie po targach"),

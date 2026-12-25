@@ -138,7 +138,7 @@ export const fitnessStudioWebsitePl = {
           ".",
         ),
 
-        h2("Zdjęcia stref siłowni i wideo z zajęć zamiast zdjęć ze stocka"),
+        h2("Zdjęcia stref siłowni i wideo z zajęć na stronie studia fitness"),
         p("Osoba, która nigdy nie była na siłowni, chce zobaczyć, gdzie stanie: strefę wolnych ciężarów, cardio, salę zajęć, saunę, szatnię. Każda strefa ma na stronie kilka zdjęć i zdanie opisu, a zajęcia — krótkie, wyciszone nagranie. Klubowicze pojawiają się na zdjęciach tylko za pisemną zgodą na wykorzystanie wizerunku, a na sesję wybiera się godzinę, gdy sala żyje, ale nie jest zatłoczona. Zdjęć z banku zdjęć nie ma wcale: każdy, kto przyjdzie na pierwszy trening, porówna stronę z tym, co zobaczy w drzwiach."),
 
         h2("Szybka strona dla studia fitness: grafik, wideo i widżety na telefonie"),

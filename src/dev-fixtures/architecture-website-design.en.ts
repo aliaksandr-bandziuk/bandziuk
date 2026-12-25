@@ -112,7 +112,7 @@ export const architectureWebsiteDesignEn = {
         p("I build websites for architecture practices myself: structure, design, build and launch, with no handover between people."),
         p("I offer architecture website design for studios, interior architects and landscape practices, and the same person — me — builds the site, so one price covers the design and the code. An architect’s website is a portfolio first, but a portfolio that sells: a future client should leave a project page knowing what the studio would do with a brief like theirs and how to take the first step."),
 
-        h2("Architecture website design that brings commissions, not only admiration"),
+        h2("Architecture website design that brings new commissions"),
         p("Many architecture sites are made to impress other architects: a full-screen slideshow, a cryptic menu, project names that mean something only inside the office. A client about to spend years and a large budget with you is looking for other things:"),
         li("the kind of work you do and where, in one line on the first screen"),
         li("projects like their own within one or two clicks"),

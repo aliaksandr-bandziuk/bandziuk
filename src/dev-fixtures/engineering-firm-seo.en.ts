@@ -26,7 +26,7 @@ export const engineeringFirmSeoEn = {
   slug: "seo-for-engineering-firms",
   title: "SEO for Engineering Firms and Consulting Engineers",
   heading:
-    "SEO for engineering firms: getting found by the architect, developer or contractor who needs a stamped answer",
+    "SEO for engineering firms: enquiries from architects, developers and contractors",
   excerpt:
     "I do SEO for engineering firms. I split the disciplines onto separate pages and put your licensure into the text, because that is what the buyer checks first. Local SEO, and AI SEO so ChatGPT, Perplexity and Gemini name you. Nobody searches for an engineering firm. They search for the discipline and the standard somebody told them to satisfy. Audit €250, ongoing €800 a month.",
   seo: {
@@ -62,7 +62,7 @@ export const engineeringFirmSeoEn = {
       _type: "portfolioPickBlock",
       _key: k("b"),
       eyebrow: "Portfolio",
-      title: "Portfolio: technical firms whose buyers read specifications, not slogans",
+      title: "Portfolio: technical firms whose buyers read specifications",
       subtitle:
         "What these share with an engineering practice: the buyer is a professional, the decision rests on evidence, and the growth came from structure and content rather than bought links. A 3D laser scanning and BIM company whose organic traffic grew twenty-nine times. An internet provider checked address by address. An investment platform explaining a complex product. A multilingual property platform. A retail-analytics consultant selling expertise alone.",
       picks: [
@@ -78,7 +78,7 @@ export const engineeringFirmSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("SEO for engineering firms starts with the discipline and the code, not the company name"),
+        h2("SEO for engineering firms starts with disciplines and codes"),
         p("I do SEO for engineering firms. The work starts with what your firm may sign, and I write that into the site: the disciplines, the codes, the stages. Then the site is found by the discipline, not by the company name."),
         p("Nobody searches for an engineering firm. They search for the thing they were told to produce."),
         p("A permit office asked for a stamped letter. A lender asked for a soils report. An architect needs the systems designed before the drawings go in. The words typed into search are the discipline and the standard, not your name."),
@@ -141,7 +141,7 @@ export const engineeringFirmSeoEn = {
           ".",
         ),
 
-        h2("Project sheets instead of a gallery: loads, spans, standards and what you signed"),
+        h2("Engineering project sheets: loads, spans, standards and your role"),
         p("Architects post photographs. Engineers copy them, and it costs them the enquiry."),
         p("Your buyer is reading for competence, not for beauty. A project sheet with the building type, the structural system, the spans, the codes applied and the role you held proves more than any render."),
         p("It also ranks, because it contains the words an engineer would search."),

@@ -34,7 +34,7 @@ export const realEstateSeoPl = {
   group: "real-estate-seo",
   slug: "seo-dla-stron-nieruchomosci",
   title: "Pozycjonowanie stron nieruchomości",
-  heading: "Pozycjonowanie strony nieruchomości: zapytania trafiają na Waszą stronę, a nie na portal",
+  heading: "Pozycjonowanie strony nieruchomości: zapytania od kupujących prosto na Waszą stronę",
   excerpt:
     "Zajmuję się pozycjonowaniem stron nieruchomości — biur, firm inwestycyjnych i deweloperskich — razem z GEO i AEO, czyli pracą, po której stronę wymieniają odpowiedzi ChatGPT, Perplexity, Gemini i AI Overviews. Katalog, który wyszukiwarka potrafi przejść, podstrony lokalizacji, jakich nie mają portale, i ceny, które klient widzi. Audyt i poprawki robi jedna osoba.",
   seo: {
@@ -97,7 +97,7 @@ export const realEstateSeoPl = {
         p("Praca jest tu niewdzięczna i decyduje o wszystkim dalszym: które kombinacje filtrów zostają podstronami do indeksu, a które nie; gdzie prowadzą adresy kanoniczne; jak działa paginacja, żeby czternasta strona nie została bez linków; dane strukturalne ofert; mapa strony odpowiadająca temu, co faktycznie istnieje. Zrobione raz, porządnie, jest to najbardziej opłacalna inwestycja techniczna na stronie nieruchomości."),
         p("Dotyczy to też ofert sprzedanych. Zniknięta podstrona oferty zostawia albo martwy adres, albo miękki błąd 404 — żadne z tego nie jest neutralne, a przy tempie, w jakim zmienia się taki katalog, to wymierna wielkość."),
 
-        h2("Podstrony lokalizacji i dzielnic: to, czego nie da ogłoszenie na portalu"),
+        h2("Podstrony lokalizacji i dzielnic na stronie agencji: popyt, którego nie obsłuży portal"),
         p("Podstrony lokalizacji to podstawa SEO w nieruchomościach, a większość stron albo ich nie ma, albo wstawia tam mapę i listę ogłoszeń."),
         p("Podstrona lokalizacji zaczyna przynosić ruch, kiedy odpowiada na to, czego z ogłoszenia nie da się wyczytać: jaka to dzielnica, kto tam mieszka, co z komunikacją i szkołami, jak zmieniały się ceny, jakie są koszty utrzymania, co powstaje w okolicy. Portal takiego tekstu nie napisze z powodu modelu biznesowego: sprzedaje ogłoszenia, nie wiedzę o miejscu."),
         p("Tak samo działają podstrony pod typy nieruchomości: nowe inwestycje, rynek wtórny, domy, lokale usługowe, działki. Każdy ma innego klienta z innymi pytaniami i własny popyt w wyszukiwarce."),
@@ -130,7 +130,7 @@ export const realEstateSeoPl = {
         ),
         p("Audyt i poprawki robi jedna osoba. Nie dostajecie listy problemów i propozycji, żeby poszukać do niej programisty."),
 
-        h2("Dla kogo pozycjonowanie strony nieruchomości ma sens, a dla kogo nie"),
+        h2("Dla kogo pozycjonowanie strony nieruchomości ma sens"),
         p("Ma sens, jeśli sprzedajecie albo wynajmujecie przez własną stronę, macie katalog wart przechodzenia i jesteście gotowi publikować treści o lokalizacjach i procesie zakupu. Ma sens dla firmy inwestycyjnej lub deweloperskiej, gdzie jedno zapytanie jest warte tyle, że kilka miesięcy przygotowania jest wyraźnie tańsze niż ta sama kwota w reklamie."),
         p("Nie ma sensu, jeśli cały biznes idzie przez ogłoszenia na portalach, a strona jest formalnością; jeśli na stronie nic nie można zmieniać; jeśli zapytania są potrzebne w tym tygodniu — to budżet reklamowy, a nie SEO."),
       ],

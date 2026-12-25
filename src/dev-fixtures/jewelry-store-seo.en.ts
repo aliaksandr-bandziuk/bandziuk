@@ -120,7 +120,7 @@ export const jewelryStoreSeoEn = {
         li("recipient, occasion and budget — “silver bracelet for women”, “anniversary gift for wife under $500”"),
         li("style — “vintage engagement rings”, “dainty gold necklace”, “art deco ring”"),
         li("service and place — “jeweler near me”, “ring resizing [town]”, “custom engagement ring [city]”"),
-        h3("SEO keywords for jewelry: why a keyword list is not a plan"),
+        h3("SEO keywords for jewelry: turning a keyword list into a plan"),
         p("Lists of “top jewelry keywords” go around the internet, and every store that copies one ends up chasing the same phrases. What matters for your store is narrower: which attribute combinations you really stock, how many people search for each in your market, and which single page answers each one. I map every search to one URL, so two of your own pages never compete for the same query."),
 
         h2("Category and filter pages for a jewelry website: what to index and what to keep out"),

@@ -55,7 +55,7 @@ export const landSurveyorWebsitePl = {
       _type: "portfolioPickBlock",
       _key: k("b"),
       eyebrow: "Portfolio",
-      title: "Portfolio: serwisy, które przyjmują zapytania techniczne, a nie opowiadają o firmie",
+      title: "Portfolio: serwisy, które przyjmują zapytania techniczne",
       subtitle:
         "Wspólne z firmą geodezyjną: klient nie oceni pracy, zapytanie jest przypisane do adresu, a serwis musiał zebrać tyle, żeby dało się wycenić. Firma skanowania laserowego 3D i BIM z dwudziestodziewięciokrotnym wzrostem ruchu. Dostawca internetu sprawdzany adres po adresie. Platforma nieruchomości z tysiącami obiektów. Warsztat i serwis samochodowy z tym samym schematem zapytań.",
       picks: [
@@ -71,7 +71,7 @@ export const landSurveyorWebsitePl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Tworzenie strony dla geodety zaczyna się od formularza, nie od strony głównej"),
+        h2("Tworzenie strony dla geodety zaczyna się od formularza zlecenia"),
         p("Buduję strony dla firm geodezyjnych. Praca zaczyna się od zapytania, które chcecie dostawać, i projektuję stronę od niego do tyłu: najpierw formularz, potem podstrony, które go karmią."),
         p("Większość serwisów geodezyjnych otwiera zdjęcie tachimetru i słowo „precyzja”. Potem formularz pyta o imię, e-mail i wiadomość."),
         p("Taki formularz gwarantuje jedną odpowiedź: „proszę podać adres działki”. Dzień przepada, zanim cokolwiek da się wycenić."),
@@ -118,7 +118,7 @@ export const landSurveyorWebsitePl = {
         p("Dlatego serwis potrzebuje drugich drzwi. Nie podstrony-wizytówki, tylko roboczej. Dopasowanie do harmonogramu. Jak szybko wracacie po zmianie projektu. Kto płaci za ponowne tyczenie. Co robicie na budowie, która ruszyła bez was."),
         p("Kierownik budowy, który raz znajdzie te odpowiedzi, przestaje szukać. To różnica między zapytaniem a klientem."),
 
-        h2("Szybkość strony i telefon: serwis otwierają w terenie, nie przy biurku"),
+        h2("Szybkość strony geodety na telefonie w terenie"),
         p("Strony geodezyjne są ciężkie. Skany, przykładowe mapy, rysunki wyeksportowane prosto z CAD-a."),
         p("Otwierają je ludzie stojący na działce z jedną kreską zasięgu. Dziewięć sekund ładowania to zapytanie, którego już nie macie."),
         p("Naprawa to zwykła inżynieria: poprawne formaty i rozmiary obrazów, nic niewczytywanego poza ekranem, PDF-y linkowane zamiast osadzanych. To też najtańsza część wdrożenia."),
@@ -170,7 +170,7 @@ export const landSurveyorWebsitePl = {
           ["Czy ChatGPT albo Perplexity będą nas wymieniać?", "Wymieniają firmy, których podstrony tłumaczą opracowanie zwykłym tekstem i podają konkretne liczby. Serwis z wyjaśnieniami w zeskanowanych PDF-ach jest dla nich niewidoczny. Tutaj jest to wbudowane od początku, nie dokładane później."],
           ["Czy możemy sami edytować stronę?", "Tak. Dostajecie panel, w którym podstrony, ceny i przykładowe dokumenty zmienia się beze mnie. Wolę, żebyście zmienili termin w minutę, niż pisali do mnie o tym maila."],
           ["Kto pisze teksty?", "Szkic ja, poprawki wy. To, co sprawia, że te podstrony działają, wie tylko firma: jak naprawdę pracuje wasz ośrodek, dlaczego zlecenie się przeciąga, czego nie podpisujecie."],
-          ["Czego potrzebujecie od nas na start?", "Przykładowych opracowań, które wolno pokazać, listy powiatów, prawdziwego terminu w dniach roboczych i widełek cenowych, które jesteście gotowi opublikować."],
+          ["Jakie materiały są potrzebne na start strony geodety?", "Przykładowych opracowań, które wolno pokazać, listy powiatów, prawdziwego terminu w dniach roboczych i widełek cenowych, które jesteście gotowi opublikować."],
           ["Pracujecie z firmami spoza Polski?", "Tak. Praca jest zdalna, po polsku, angielsku albo rosyjsku, a większość tych projektów powstała dla klientów z innych krajów."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },

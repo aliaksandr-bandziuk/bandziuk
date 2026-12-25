@@ -115,7 +115,7 @@ export const websiteWithOnlineBookingPl = {
         li("„kiedy macie wolne?” powtarzane kilkadziesiąt razy w tygodniu, każda wymiana na całe popołudnie, to nieopłacona praca kogoś z zespołu zamiast jego właściwych obowiązków"),
         li("bez przypomnień i zadatków umówiona wizyta to tylko obietnica, a każda nieodwołana wizyta to termin, który ktoś inny by wziął"),
 
-        h2("Rezerwacja wbudowana w stronę, a nie widżet innej firmy"),
+        h2("Rezerwacja online wbudowana w Waszą stronę"),
         p("Osadzone panele platform rezerwacyjnych to typowy skrót i przynoszą trzy koszty, które wychodzą później: spowalniają stronę, wyglądają i działają jak inny produkt, a wiele z nich staje między Wami a klientem — bierze prowizję i zatrzymuje jego dane. Rezerwacja zbudowana w stronie ma jej wygląd, ładuje się razem z nią i zostawia relację z klientem u Was. Jeśli Booksy albo ZnanyLekarz przynoszą Wam nowych klientów, profil zostaje; własna rezerwacja obsługuje tych, którzy już Was wybrali."),
 
         h2("System rezerwacji online na stronę: prawdziwa dostępność z kalendarza"),

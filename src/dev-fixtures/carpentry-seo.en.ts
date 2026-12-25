@@ -27,7 +27,7 @@ export const carpentrySeoEn = {
   group: "carpentry-seo",
   slug: "seo-for-carpenters",
   title: "SEO for Carpenters, Joiners and Bespoke Furniture Makers",
-  heading: "SEO for carpenters and joiners: how to be found for the work you want rather than the work you are offered",
+  heading: "SEO for carpenters and joiners: enquiries for fitted furniture, kitchens and stairs",
   excerpt:
     "Carpentry is two businesses with one name. Site work is sold to contractors, fitted furniture to homeowners who search by room and by timber. One page cannot win both, and most carpentry sites try. Audit from €250.",
   seo: {

@@ -38,7 +38,7 @@ export const realEstateAgencyWebsitePl = {
   group: "real-estate-agency-website",
   slug: "strona-dla-agencji-nieruchomosci",
   title: "Tworzenie stron internetowych dla agencji nieruchomości",
-  heading: "Tworzenie strony dla agencji nieruchomości: katalog, który przynosi zapytania, a nie tylko pokazuje oferty",
+  heading: "Tworzenie strony dla agencji nieruchomości: oferty, które przynoszą zapytania",
   excerpt:
     "Buduję strony dla agencji nieruchomości: katalog ofert z filtrami, z których ktoś naprawdę korzysta, import ofert, który się nie psuje, połączenie z CRM, żeby żadne zapytanie nie przepadło, i drugą oraz trzecią wersję językową jako osobną pracę, a nie tłumaczenie. Robię to sam, od struktury do kodu.",
   seo: {

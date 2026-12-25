@@ -45,7 +45,7 @@ export const propertyDeveloperWebsitePl = {
   group: "property-developer-website",
   slug: "strona-dla-dewelopera",
   title: "Tworzenie stron internetowych dla deweloperów",
-  heading: "Tworzenie strony dla dewelopera: sprzedać budynek, po którym kupujący nie może jeszcze przejść",
+  heading: "Tworzenie strony dla dewelopera: sprzedaż mieszkań z planów i wizualizacji",
   excerpt:
     "Buduję strony dla firm deweloperskich: podstrona na każdą inwestycję, szachownica mieszkań, która zostaje aktualna, plany otwierające się na telefonie, postęp budowy z datami, podłączenie zapytań do CRM per inwestycja i wersje językowe dla kupujących z zagranicy. Robię to sam, od struktury do kodu.",
   seo: {
@@ -97,7 +97,7 @@ export const propertyDeveloperWebsitePl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Strona dewelopera sprzedaje to, czego kupujący jeszcze nie może zobaczyć"),
+        h2("Strona dewelopera sprzedaje mieszkania na etapie budowy"),
         p("Buduję strony dla firm deweloperskich sam: struktura, projekt, wdrożenie i start, bez przekazywania zadań."),
         p("Deweloper sprzedaje budynek, którego nie ma. Nie da się po nim przejść ani go dotknąć, a na placu często nie ma nic poza ogrodzeniem i tablicą. Wszystko, na czym kupujący buduje decyzję, musi przenieść strona — i to czyni z niej inne narzędzie niż strona agencji: nie katalog tego, co jest w sprzedaży, a zamiennik fizycznego obiektu."),
         p("To zmienia jej zawartość. Plany i wizualizacje są łatwą częścią. O zapytaniu decyduje materiał, od którego niewybudowana nieruchomość staje się prawdziwa i bezpieczna: postęp budowy z datami, pozwolenia i prawna konstrukcja zakupu, harmonogram płatności oraz to, kto dokładnie stoi za firmą."),
@@ -124,7 +124,7 @@ export const propertyDeveloperWebsitePl = {
         li("oddana poprzednia inwestycja: najmocniejsza podstrona na stronie i zwykle ta, której nikt nie robi."),
         p("To również materiał, który się starzeje — więc zmieniać go ma ten, kto jest na budowie, a nie ten, kto robił stronę."),
 
-        h2("Strona dewelopera potrzebuje ruchu przed startem sprzedaży, a nie po nim"),
+        h2("Strona dewelopera potrzebuje ruchu przed startem sprzedaży"),
         p("Widoczność w wyszukiwarce narasta miesiącami. Okno sprzedaży dewelopera wyznacza harmonogram budowy, więc strona, która zaczyna zdobywać ruch organiczny na starcie, przegapiła już tę część cyklu, w której zapytania są najważniejsze."),
         p(
           "Pracę trzeba zaczynać, kiedy inwestycja jest jeszcze w pozwoleniach: podstrony, struktura i widoczność budowane przed fazą sprzedaży, a nie razem z nią. ",

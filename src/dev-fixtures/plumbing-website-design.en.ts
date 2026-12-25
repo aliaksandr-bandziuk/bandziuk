@@ -123,7 +123,7 @@ export const plumbingWebsiteDesignEn = {
         li("a review score with two or three recent reviews that name the job: a drain, a water heater, a leak"),
         li("badges such as Google Screened or a trade association membership — only those you really hold"),
 
-        h2("Photos of your vans and plumbers instead of stock images on a plumbing website"),
+        h2("Photos of your own vans and plumbers on a plumbing website"),
         p("A stock photo of a smiling model holding a wrench is recognized at once and says nothing about you. Your own van with the logo, a plumber in your uniform at a real job, a neat water heater installation, a cleaned-up crawl space — these show that the company exists and cares about its work. They also help the customer recognize the van that pulls up outside and the person who knocks."),
         p("Phone photos are enough if they are taken in daylight and the same way each time. I give your team a short shot list: each van, each plumber, before and after of typical jobs, and the shop or warehouse if you have one."),
 

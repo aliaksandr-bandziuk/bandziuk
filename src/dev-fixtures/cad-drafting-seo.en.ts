@@ -22,7 +22,7 @@ export const cadDraftingSeoEn = {
   slug: "seo-for-cad-drafting-companies",
   title: "SEO for CAD Drafting and Reverse Engineering Services",
   heading:
-    "SEO for CAD drafting companies: getting found by the architect or engineer whose own team has run out of hours",
+    "SEO for CAD drafting companies: outsourcing orders from architects and engineers",
   excerpt:
     "I do SEO for CAD drafting shops. Your client is not a building owner — it is a professional with a deadline and no spare draughtsman. I build pages around what you are handed and what you hand back, put your standards and turnaround on the page, and win the enquiry before the first call. Audit €250, ongoing €800 a month.",
   seo: {
@@ -117,12 +117,12 @@ export const cadDraftingSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("The one page in this trade that is not bought locally"),
+        h2("The page in this trade that sells beyond your local area"),
         p("A surveyor is hired by distance. A drafting shop is not."),
         p("Files move by email, so the question is never «are you nearby». It is which time zone you answer in, which language the redlines come back in, and whether you work in the standards of the country the project is built in."),
         p("That is a different kind of page. Instead of a city list, it carries the markets you work for and the standards you know, and it is written in the language of the buyer rather than of your own office."),
 
-        h3("Sample files instead of a gallery"),
+        h3("Sample CAD files on the drafting company website"),
         p("Most drafting sites show renders. Renders are what the client's own architect produces, not what you deliver."),
         p("One downloadable sample sheet — real, anonymised, with the title block and layers visible — converts better than twenty images. It answers in ten seconds the question the whole enquiry hangs on."),
 

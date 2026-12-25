@@ -12,9 +12,9 @@ export const cadDraftingSeoPl = {
   slug: "pozycjonowanie-strony-firmy-uslug-cad",
   title: "SEO i pozycjonowanie strony firmy usług CAD",
   heading:
-    "SEO i pozycjonowanie strony firmy usług CAD: jak trafiać do architekta i inżyniera, któremu zabrakło rąk do rysunków",
+    "SEO i pozycjonowanie strony firmy usług CAD: zlecenia od architektów i inżynierów",
   excerpt:
-    "Zajmuję się SEO firm rysunkowych i usług CAD. Waszym klientem nie jest właściciel budynku, a projektant z terminem i bez wolnego kreślarza. Buduję podstrony wokół tego, co dostajecie i co oddajecie, wpisuję standardy i terminy na stronę, i zapytanie przychodzi już policzone. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
+    "Zajmuję się SEO firm rysunkowych i usług CAD. Waszym klientem jest projektant z terminem, któremu brakuje wolnego kreślarza. Buduję podstrony wokół tego, co dostajecie i co oddajecie, wpisuję standardy i terminy na stronę, i zapytanie przychodzi już policzone. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
   seo: {
     metaTitle: "SEO firmy CAD: moce, standardy i widoczność w AI",
     metaDescription:
@@ -107,12 +107,12 @@ export const cadDraftingSeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Jedyna taka usługa w branży: tej nie kupuje się lokalnie"),
+        h2("Usługa w tej branży, którą kupuje się poza okolicą"),
         p("Geodetę bierze się po odległości. Firmy rysunkowej nie."),
         p("Pliki jadą mailem, więc pytanie nigdy nie brzmi „czy jesteście blisko”. Brzmi: w jakiej strefie czasowej odpowiadacie, w jakim języku wracają poprawki i czy pracujecie w normach kraju, w którym stanie budynek."),
         p("To inny rodzaj podstrony. Zamiast listy miast nosi rynki, dla których pracujecie, i standardy, które znacie, a napisana jest językiem klienta, nie waszego biura."),
 
-        h3("Przykładowe pliki zamiast galerii"),
+        h3("Przykładowe pliki CAD na stronie firmy"),
         p("Większość stron rysunkowych pokazuje wizualizacje. Wizualizacje robi architekt klienta, a nie wy."),
         p("Jeden arkusz do pobrania — prawdziwy, zanonimizowany, z widoczną tabelką i warstwami — przekonuje lepiej niż dwadzieścia obrazków. W dziesięć sekund odpowiada na pytanie, od którego zależy całe zapytanie."),
 

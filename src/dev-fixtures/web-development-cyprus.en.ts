@@ -36,9 +36,9 @@ export const webDevelopmentCyprusEn = {
   group: "web-development-cyprus",
   slug: "web-development-cyprus",
   title: "Web Design and Website Development in Cyprus",
-  heading: "Web design and website development in Cyprus: a site that brings enquiries, not a brochure nobody reads",
+  heading: "Website design and development in Cyprus for local and international businesses",
   excerpt:
-    "I design and build websites for companies in Cyprus — Limassol, Paphos, Larnaca and Nicosia. One developer rather than a studio, SEO written into the code rather than added later, and the two or three languages a Cyprus business actually needs. From €2,000, and I say before quoting whether a site is what you need at all.",
+    "I design and build websites for companies in Cyprus — Limassol, Paphos, Larnaca and Nicosia. You work directly with the developer, SEO is built into the code from day one, and the site comes in the two or three languages your clients use. From €2,000, and before quoting I tell you whether a new site is what your business needs.",
   seo: {
     metaTitle: "Website design and development in Cyprus from €2,000",
     metaDescription:
@@ -47,7 +47,7 @@ export const webDevelopmentCyprusEn = {
   stickyCta: true,
   heroLayout: "landing",
   heroChips: ["Limassol, Paphos, Larnaca, Nicosia", "Websites from €2,000", "Named by ChatGPT and AI search"],
-  heroPhonePoints: ["Our services", "Request a quote", "English · Ελληνικά · Русский", "Call us"],
+  heroPhonePoints: ["English · Ελληνικά · Русский", "Enquiries via WhatsApp", "Found in Google and ChatGPT", "Websites from €2,000"],
   offers: [
     { _key: "offer1", _type: "offer", name: "Business website: structure, pages, forms, multilingual", price: 2000, currency: "EUR", unit: "one-off" },
     { _key: "offer2", _type: "offer", name: "Single-service landing page for a Cyprus business", price: 700, maxPrice: 1400, currency: "EUR", unit: "one-off" },
@@ -87,7 +87,7 @@ export const webDevelopmentCyprusEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Websites in Cyprus that bring no enquiries: three common reasons"),
+        h2("Websites in Cyprus without enquiries: three common reasons"),
         p("I design and build websites for companies in Cyprus myself: structure, design, build and launch, with no handover between people."),
         p("Most Cyprus business sites are built as brochures: a homepage, an «about us», a services page listing everything in one block, and a contact form. They look finished and they rank for the company name, which is the one query where the company would be found anyway. Nothing on them answers the question a buyer actually types, so nothing on them can be found by a buyer who does not yet know the company exists."),
         p("The second reason is language. A Cyprus business often serves three audiences at once — local Greek-speaking customers, English-speaking expats and residents, and Russian-speaking buyers and business owners — and a site built in one language with a translation plugin bolted on serves none of them properly. Search engines treat a half-translated site as a weaker version of itself, and a buyer who lands on a page in the wrong language leaves."),
@@ -132,7 +132,7 @@ export const webDevelopmentCyprusEn = {
         li("speed on a phone, measured on the templates that carry the business, not on the homepage;"),
         li("a content management system you can edit without calling a developer, because prices and services change."),
 
-        h2("Custom and bespoke web development in Cyprus: when a standard site is not enough"),
+        h2("Custom and bespoke web development in Cyprus for complex projects"),
         p("Some businesses here need more than pages. A property agency needs listings that filter by city, type and price, and that stay findable one by one. A law firm needs practice-area pages that read differently for a local client and for a foreign one. A hotel needs availability and a booking path. A school or clinic needs accounts and records."),
         p(
           "That is custom development, and it is where most of my work sits: listings, filters, user accounts, and data arriving from a system the client already runs. The technical side of it is ",
@@ -152,7 +152,7 @@ export const webDevelopmentCyprusEn = {
           " walks through the whole sequence.",
         ),
 
-        h2("Web maintenance in Cyprus after launch: what I support and what I do not"),
+        h2("Web maintenance in Cyprus after launch: what is included"),
         p("A site is not finished at launch, and the first weeks are when the unpredicted things surface: a form a mail provider rejects, a page that reads badly on one phone, a price that changed before the site was published. Support covering that is included for one to six months by agreement, as part of the build rather than as a separate subscription."),
         p("After that window I go on supporting what I built, for as long as it is useful to you — updates, fixes, new pages and new services. That is ordinary work and it is priced per case, because a site with four pages and a site with listings and accounts are not the same commitment. The site is also built so that the everyday part does not need me: the content lives in a system you edit yourself, so a new price or a new team member is your change to make."),
         p("What I do not take on is maintaining a site somebody else built. Inheriting unfamiliar code means quoting for a risk neither of us can see yet, and the first month goes on reading another developer's decisions rather than on your business. If that is what you need, a local studio that works with your platform will serve you better than I would, and I will say so rather than take the work."),
@@ -198,7 +198,7 @@ export const webDevelopmentCyprusEn = {
       _type: "textContent",
       _key: k("b"),
       content: [
-        h2("Being found by AI assistants, not only by Google (GEO, AEO)"),
+        h2("Visibility in AI assistants and Google for Cyprus companies (GEO, AEO)"),
         p("People choosing a supplier in Cyprus increasingly ask ChatGPT, Perplexity, Gemini or Google's AI Overviews first — «who builds websites in Limassol», «which firms handle multilingual property sites». An assistant answers from text it can read and from sources that agree with each other. What that requires of a site: services and prices written as text rather than shown in images, markup that matches the visible page, and the same company name, address and service names on the site, the Google Business Profile and any directory that lists you."),
         p(
           "Getting an existing site into that state is a separate job: ",

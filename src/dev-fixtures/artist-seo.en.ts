@@ -29,7 +29,7 @@ export const artistSeoEn = {
   group: "artist-seo",
   slug: "seo-for-artists",
   title: "SEO for Artists: Selling Paintings and Sculpture from Your Own Site",
-  heading: "SEO for artists: how a collector finds your work when they do not yet know your name",
+  heading: "SEO for artists: get found by collectors and galleries searching for art like yours",
   excerpt:
     "Most artist websites give a search engine nothing to read: one portfolio page, images without text, no page per work. Collectors search by subject, medium, size and colour — and those searches can only be answered by a page about the piece. Audit from €250.",
   seo: {
@@ -107,7 +107,7 @@ export const artistSeoEn = {
         li("framing, hanging, edition size for prints, and what shipping involves;"),
         li("and an image with alt text that describes the work rather than repeating the title."),
 
-        h3("Sold works should stay published instead of being deleted"),
+        h3("Sold artworks stay published on the artist's website"),
         p("Artists routinely remove a piece from the site once it sells, which is understandable and costs them twice. The sold pages are the body of text that makes the site legible to a search engine in the first place, and they are the strongest evidence a hesitant buyer can be given — that work at this size, in this medium, at this price, has been bought before by somebody."),
         p("The version that works keeps the page, marks it sold clearly so nobody enquires about it in vain, and links from it to the series and to available work of a similar size. Over a few years that turns into the part of the site that brings people in, and it costs nothing to build because the pages already existed."),
 
@@ -126,7 +126,7 @@ export const artistSeoEn = {
           ".",
         ),
 
-        h3("Commissions and prints are two separate searches and two separate pages"),
+        h3("Commissions and prints: a separate page for each"),
         p("Commissions and prints look like extensions of the same business and behave like different ones. Someone commissioning a portrait or a large piece for a specific wall wants process, timeline, price range and reassurance that they can see progress; someone buying a print wants size, paper, edition and delivery. They search differently, they decide differently, and a single page trying to serve both converts neither."),
         p(
           "Commissions are a service page: what you take on, what you decline, how long it takes, what it costs from and to. Prints are closer to a shop, and once there are more than a handful the work overlaps with ",

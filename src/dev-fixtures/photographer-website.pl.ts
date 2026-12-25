@@ -100,7 +100,7 @@ export const photographerWebsitePl = {
       content: [
         p("Tworzę strony dla fotografów ślubnych, portretowych, rodzinnych, biznesowych i produktowych oraz małych studiów fotograficznych. Sam planuję strukturę, projektuję i programuję stronę, przygotowuję galerie tak, żeby były ostre i szybkie, podłączam zapytania o termin, zaliczki i galerie klientów, a potem oddaję panel, w którym sam publikujesz nowe sesje, za cenę ustaloną przed startem prac."),
 
-        h2("Strona internetowa dla fotografa: styl ocenia się w kilka sekund, a gatunki się nie mieszają"),
+        h2("Strona internetowa dla fotografa: styl widoczny w kilka sekund, osobne gatunki"),
         p("Wybór fotografa nie przypomina wyboru większości usług. Nie ma specyfikacji do porównania i niewiele do sprawdzenia: decyzję podejmuje się patrząc, szybko, i pytając, czy te zdjęcia wyglądają tak, jak chcę. Para planująca ślub przewija zdjęcia produktów i firmowe portrety, a firma szukająca portretów pracowników przewija śluby. Obie strony wychodzą mniej przekonane, niż przyszły. Stronę buduję tak, żeby każdy w jednym kliknięciu trafiał do spójnego zbioru zdjęć w stylu, po który przyszedł."),
 
         h2("Galerie portfolio rozdzielone według gatunków"),

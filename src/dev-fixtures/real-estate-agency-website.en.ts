@@ -36,7 +36,7 @@ export const realEstateAgencyWebsiteEn = {
   group: "real-estate-agency-website",
   slug: "real-estate-agency-website",
   title: "Real Estate Agency Website Development",
-  heading: "Real estate agency website development: a catalogue that brings enquiries, not just listings",
+  heading: "Real estate agency website development: listings that bring buyer enquiries",
   excerpt:
     "I build websites for real estate agencies: a property catalogue with filters that work, listing import that does not break, CRM integration so no enquiry is lost, and the second and third language done as separate work rather than as translation. I do it myself, from structure to code.",
   seo: {

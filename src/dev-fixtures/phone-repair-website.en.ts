@@ -22,7 +22,7 @@ export const phoneRepairWebsiteEn = {
   slug: "phone-repair-website-design",
   title: "Website Design for Phone and Electronics Repair Shops",
   heading:
-    "Website design for phone repair shops: a shop window that gets him to walk the four hundred metres to your counter",
+    "Phone repair shop website design: model prices, parts in stock and directions",
   excerpt:
     "I build websites for phone and electronics repair shops. Nobody is dispatched in this trade — the customer walks in, and he walks in to whoever answers four questions first: the price for his model, whether the part is in stock, how long he waits and which floor you are on. Website from €2000, audit of an existing one €250.",
   seo: {
@@ -74,7 +74,7 @@ export const phoneRepairWebsiteEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("A phone repair website is a shop window, not a booking system"),
+        h2("A phone repair website as a shop window for walk-in customers"),
         p("I build websites for phone and electronics repair shops. The work starts with one list I need from you: the models you keep parts for, and the price for each."),
         p("This trade does not dispatch anybody. No van leaves, no appointment is agreed. A man with a cracked screen is standing on a street that has three repair counters on it, and he is deciding which door to open."),
         p("He gives you about forty seconds. In that time your site has to answer four things: what it costs for his exact model, whether you have the part now, how long he will wait, and where your counter actually is."),
@@ -91,11 +91,11 @@ export const phoneRepairWebsiteEn = {
         p("A table of models and repairs with real numbers does the selling. Screen for his model, battery, charging port, each with a price, the part type and the time."),
         p("The part that costs nothing and converts: a line saying what changes the price — original versus compatible part, a bent frame, water damage found after opening. Nobody argues at the counter about a number he already read."),
 
-        h3("Stock and waiting time, written like a shop and not like a service centre"),
+        h3("Stock and waiting time on a phone repair website, written like a shop"),
         p("«In stock today» and «forty minutes while you wait» are the two phrases that move someone standing in the street."),
         p("If your stock is in a system, the site can show it per model. If it is in your head, the simple version works almost as well: the twenty models you always have, listed by name, and a line saying anything else is ordered by tomorrow."),
 
-        h2("Directions that get him to the counter, not to the building"),
+        h2("Directions to your counter: floor, entrance and sign"),
         p("Half of these shops sit inside a shopping centre, a passage or on the first floor of a block, and their websites give an address that is technically correct and practically useless."),
         p("Write the entrance, the floor, what the sign says, the shop next door, and where to park for ten minutes. Add a photo of the storefront taken from the direction most people arrive from."),
         p("People do not get lost on the map. They get lost in the last fifty metres, and that is the part every site leaves out."),
@@ -164,7 +164,7 @@ export const phoneRepairWebsiteEn = {
           ["Who builds websites for phone repair shops?", "Mostly general studios working from templates, which is why these sites all look alike and convert badly. The work that matters here is unglamorous: a price table by model, stock, waiting time and directions to the counter."],
           ["Do we have to publish prices by model?", "It is the single thing that makes this site work. Your competitor already knows your prices; the person who does not is the customer standing in the street deciding which door to open."],
           ["We only have a Google listing. Is that enough?", "It gets you seen and it cannot carry forty model prices, the waiting time or the directions to your floor. The listing brings him to the decision, the site is where the decision is made."],
-          ["What if our stock changes every day?", "Then publish the twenty models you always have and a line saying anything else arrives by tomorrow. Precision matters less than the customer knowing he will not walk over for nothing."],
+          ["How does a phone repair website show stock that changes every day?", "Then publish the twenty models you always have and a line saying anything else arrives by tomorrow. Precision matters less than the customer knowing he will not walk over for nothing."],
           ["Can you work with the site we already have?", "Often yes and it is cheaper. The audit says plainly which it is — three fixes or a rebuild — and I have no interest in selling a rebuild that is not needed."],
           ["Will the site rank in search?", "It is built so that it can: model and repair structure, clean text, structured data, speed. Ranking it is the ongoing work described on the phone repair SEO page."],
           ["Will the shop be found through ChatGPT and other assistants?", "Increasingly, and this trade is well placed for it: assistants name shops whose pages carry figures they can quote — price by model, waiting time, part type, warranty. A site made of photographs has nothing to quote; a site built as a price list is nothing but quotable facts."],

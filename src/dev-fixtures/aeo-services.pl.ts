@@ -159,7 +159,7 @@ export const aeoServicesPl = {
         p("Pozycjonowanie pod AI oferują agencje SEO, które dodały je do pakietów, agencje zbudowane wokół narzędzi do widoczności w AI i niezależni konsultanci. Użyteczna różnica to nie wielkość, tylko to, czy ta sama osoba ustala pytania, zmienia podstrony i mierzy wynik. Większość pracy kończy się w tekście i kodzie Waszej strony, a raport, który tylko wymienia pytania, zostawia tę część Wam."),
         p("Zanim kogoś zatrudnicie, także mnie, poproście o pokazanie punktu wyjścia, który zapisze, silników, w których będzie sprawdzał wyniki, sposobu przypisania pytania do podstrony i tego, co zaraportuje przy pytaniach, które się nie ruszyły. Kto gwarantuje miejsce w AI Overviews, obiecuje coś, czego nikt nie kontroluje."),
 
-        h2("Kiedy pozycjonowanie w AI nie jest tym, czego potrzebujecie"),
+        h2("Pozycjonowanie w AI czy poprawa błędnych danych: jak wybrać usługę"),
         li("Asystenci opisują Waszą firmę błędnie — nieaktualne ceny, usługi, z których zrezygnowaliście: to ", link("poprawa błędnych danych w AI", "/pl/oferty/poprawa-blednych-danych-w-ai"), ", naprawiana przy źródle, które czytają."),
         li("Strony nie da się przeczytać bez JavaScriptu albo fakty nie są nigdzie podane: najpierw idzie ", link("przygotowanie strony do wyszukiwania AI", "/pl/oferty/przygotowanie-strony-do-wyszukiwania-ai"), "."),
         li("Nie wiecie jeszcze, co asystenci w ogóle o Was mówią: tańszym pierwszym krokiem jest ", link("audyt widoczności w AI", "/pl/oferty/audyt-widocznosci-w-ai"), "."),

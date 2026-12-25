@@ -156,7 +156,7 @@ export const winerySeoPl = {
 
         h2("Podstrony win w pozycjonowaniu strony winnicy: Solaris, Johanniter, Regent, Rondo"),
         p("W Polsce rosną głównie odmiany odporne na chłód i choroby: Solaris, Johanniter, Seyval Blanc, Hibernal, Regent, Rondo, a coraz częściej także vinifera. Wiele osób nie zna tych nazw i szuka ich po degustacji albo po butelce kupionej w prezencie. Podstrona każdego wina — szczep, rocznik, siedlisko, nuty, do czego podać, medale z nazwą konkursu i rokiem — trafia w takie wyszukiwania."),
-        h3("Wyprzedany rocznik: zostaw podstronę zamiast usuwać"),
+        h3("Wyprzedany rocznik: podstrona zostaje na stronie winnicy"),
         p("Gdy rocznik się skończy, podstrona zostaje z informacją „wyprzedane” i odnośnikiem do następnego rocznika. Usunięcie jej kasuje to, co zdobyła w Google przez kilka sezonów."),
 
         h2("Reklama wina a treści na stronie winnicy: ograniczenia w Polsce"),

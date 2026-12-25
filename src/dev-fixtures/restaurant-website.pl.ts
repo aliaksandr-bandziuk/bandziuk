@@ -109,7 +109,7 @@ export const restaurantWebsitePl = {
       content: [
         p("Tworzę strony internetowe dla właścicieli i menedżerów restauracji: sam projektuję i programuję stronę, podłączam rezerwacje i płatności i oddaję panel, z którego zespół korzysta prosto z sali, za cenę ustaloną przed startem prac. Prawie każda wizyta na stronie restauracji odpowiada na jedno z trzech pytań: co podają, czy są otwarci, czy dostanę stolik. Strona działa, gdy na telefonie odpowiada na wszystkie trzy w kilka sekund."),
 
-        h2("Strona internetowa dla restauracji: menu jako podstrony, a nie PDF"),
+        h2("Strona internetowa dla restauracji: menu jako podstrony"),
         p("Najczęściej otwierana część strony restauracji zwykle ma najmniej wygodną formę. Menu w PDF trzeba powiększać palcami, wyszukiwarki go nie czytają, a nieaktualne jest od pierwszej zmiany dania, bo edycja pliku po każdej zmianie to dodatkowa praca, której nikt nie robi. Menu jako podstrony rozwiązuje wszystkie trzy problemy:"),
         li("dania pogrupowane tak, jak goście czytają kartę, z krótkim opisem, ceną i informacją o alergenach"),
         li("lunch dnia, menu degustacyjne albo sezonowe, które kuchnia włącza i wyłącza w panelu"),
@@ -127,7 +127,7 @@ export const restaurantWebsitePl = {
           ".",
         ),
 
-        h2("Imprezy, kolacje firmowe i grupy: własna podstrona, a nie zdanie w kontakcie"),
+        h2("Imprezy, kolacje firmowe i grupy: własna podstrona"),
         p("Kolacje firmowe, urodziny, chrzciny i zamknięte wieczory to często najbardziej dochodowe dni miesiąca, a na większości stron restauracji zajmują jedno zdanie w zakładce kontakt. Z własną podstroną stają się czymś, co da się zaplanować:"),
         li("formaty, które oferujecie: osobna sala, cały lokal, menu okolicznościowe, bankiet na stojąco"),
         li("dla ilu gości jest każdy format i z jakim wyprzedzeniem pytać"),

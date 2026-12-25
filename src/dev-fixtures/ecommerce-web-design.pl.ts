@@ -27,7 +27,7 @@ export const ecommerceWebDesignPl = {
   parentPath: ["oferty"],
   slug: "tworzenie-sklepu-internetowego",
   title: "Tworzenie sklepu internetowego",
-  heading: "Tworzenie sklepu internetowego: katalog, koszyk, płatności i dostawa, które naprawdę sprzedają",
+  heading: "Tworzenie sklepu internetowego: katalog, koszyk, płatności i dostawa pod sprzedaż",
   excerpt:
     "Projektuję i buduję sklepy internetowe: katalog, koszyk, płatności, dostawa i zwroty. Projekt decyduje o tym, czy odwiedzający dojdzie do kasy, a wdrożenie o tym, czy katalog da się w ogóle znaleźć. Na tej stronie piszę, co wchodzi w jedno i drugie, ile to kosztuje i ile trwa.",
   seo: {
@@ -78,7 +78,7 @@ export const ecommerceWebDesignPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Projektowanie sklepu internetowego: co rozstrzyga, czego nie da szablon"),
+        h2("Projektowanie sklepu internetowego: decyzje, których szablon nie podejmie"),
         p("Projektuję i buduję sklepy internetowe sam: struktura, projekt, wdrożenie i start, bez przekazywania zadań."),
         p("Szablon daje siatkę produktów i kasę. Czego nie daje — decyzji, od których zależy, czy ktoś kupi: jak pokazać produkt w czterech wariantach, co się dzieje, gdy jednego rozmiaru nie ma na stanie, w którym miejscu pojawia się koszt dostawy i ile kroków stoi między koszykiem a płatnością. To jest właśnie praca projektowa i podejmuje się ją osobno dla każdego sklepu, bo zależy od tego, co sprzedajesz."),
         p("Dwa przykłady, co to znaczy w praktyce. Sklep z odzieżą, który chowa tabelę rozmiarów w zakładce, traci niepewnego kupującego — ten woli zamknąć stronę niż zgadywać; ten sam sklep z tabelą rozmiarów obok wyboru rozmiaru sprzedaje temu samemu odwiedzającemu. Sklep z darmową dostawą od pewnej kwoty, który wspomina o niej dopiero w ostatnim kroku, zbiera porzucone koszyki, bo kupujący na początku policzył zamówienie inaczej."),

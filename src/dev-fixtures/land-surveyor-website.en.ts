@@ -26,7 +26,7 @@ export const landSurveyorWebsiteEn = {
   slug: "website-design-for-land-surveyors",
   title: "Website Design for Land Surveyors and Surveying Companies",
   heading:
-    "Website design for land surveyors: a site that takes the enquiry with the parcel already in it",
+    "Land surveyor website design: an enquiry form with parcel details built in",
   excerpt:
     "I build websites for land surveying companies. The form asks for the parcel, the deadline and who demanded the survey. Sample deliverables replace stock photos of tripods. Turnaround and price range sit where the client reads them. Contractors get their own entrance. A site from €2,000, a single landing page €700–1,400.",
   seo: {
@@ -62,7 +62,7 @@ export const landSurveyorWebsiteEn = {
       _type: "portfolioPickBlock",
       _key: k("b"),
       eyebrow: "Portfolio",
-      title: "Portfolio: sites that take technical enquiries, not brochures",
+      title: "Portfolio: websites that take technical enquiries",
       subtitle:
         "What these share with a surveying firm: the buyer cannot judge the work, the enquiry is tied to an address or an object, and the site had to collect enough to quote. A 3D laser scanning and BIM company whose organic traffic grew twenty-nine times. An internet provider checked address by address. A multilingual property platform with thousands of objects. A workshop and a car service with the same enquiry pattern.",
       picks: [
@@ -78,7 +78,7 @@ export const landSurveyorWebsiteEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Website design for land surveyors starts with the enquiry form, not the home page"),
+        h2("Website design for land surveyors starts with the enquiry form"),
         p("I build websites for land surveying companies. The work starts with the enquiry you want to receive, and I design the site backwards from it: the form first, then the pages that feed it."),
         p("Most surveying sites open with a photograph of a total station and the word «precision». Then a form asks for a name, an email and a message."),
         p("That form guarantees one reply: «could you tell me the address». A day is gone before anything can be quoted."),
@@ -177,7 +177,7 @@ export const landSurveyorWebsiteEn = {
           ["Will ChatGPT or Perplexity mention us?", "They mention firms whose pages explain the deliverable in readable text and commit to figures. A site whose explanations sit inside scanned PDFs is invisible to them. That is built in from the start here, not added later."],
           ["Can we edit the site ourselves?", "Yes. You get an admin where pages, prices and sample documents are edited without me. I would rather you change a turnaround figure in a minute than email me about it."],
           ["Do you write the text?", "I draft and you correct. What makes these pages work is what only the firm knows: what the recording office is really like, why a job runs long, what you refuse to sign."],
-          ["What do you need from us to start?", "Sample deliverables you are allowed to show, the counties you cover, your real turnaround in working days, and a price range you are comfortable publishing."],
+          ["Which materials do you need to start a land surveyor website?", "Sample deliverables you are allowed to show, the counties you cover, your real turnaround in working days, and a price range you are comfortable publishing."],
           ["Do you work with firms outside Poland?", "Yes. The work is remote, in English, Polish or Russian, and most of these projects were built for clients in other countries."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },

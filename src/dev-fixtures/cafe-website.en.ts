@@ -115,7 +115,7 @@ export const cafeWebsiteEn = {
         li("the gift cards, beans and event tickets you sell"),
         p("The website is also the only one of the three you own. Platforms change their feeds and rules; your domain and your menu page stay where you put them. Your Google listing links to the site, and the site carries the same name, address and hours."),
 
-        h2("A cafe menu on the website: written as text, not a photo of the board"),
+        h2("A cafe menu on the website as readable text"),
         p("The most common cafe menu online is a photo of the chalkboard above the counter, taken at an angle, or a PDF made two price changes ago. A cafe menu has a structure a photo cannot carry: one drink in two or three sizes, a choice of milk, an extra shot, syrups, decaf. On the site I set it up as data:"),
         li("drinks grouped the way guests order — espresso drinks, filter and pour-over, tea, cold drinks, non-coffee"),
         li("each drink with its sizes and a price per size, and add-ons stored as options with their surcharge, so a new price for oat milk is one edit in the admin panel"),

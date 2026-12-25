@@ -140,7 +140,7 @@ export const mortgageBrokerWebsiteDesignEn = {
         li("each request tagged with the page and campaign it came from and sent to your CRM, email or both"),
         li("spam protection that does not make borrowers solve puzzles"),
 
-        h2("Secure document upload for mortgage borrowers: your portal, not email attachments"),
+        h2("Secure document upload for mortgage borrowers through your own portal"),
         p("Pay stubs, W-2s, tax returns and bank statements should never sit in an inbox or travel as attachments. The website has no upload widget of its own; it sends borrowers to the secure portal of your loan origination system, point-of-sale platform or CRM:"),
         li("an “Upload documents” button in the header that opens your portal login, so returning borrowers find it in one tap"),
         li("a page that lists what borrowers are asked for at each stage, so files arrive complete"),

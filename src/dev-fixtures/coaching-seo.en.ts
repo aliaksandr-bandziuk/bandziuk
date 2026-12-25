@@ -35,7 +35,7 @@ export const coachingSeoEn = {
   group: "coaching-seo",
   slug: "seo-for-coaches",
   title: "SEO for Coaches and Consultants",
-  heading: "SEO for coaches: how a coach gets found by the person they can actually help",
+  heading: "SEO for coaches: clients searching for your coaching niche in Google and AI",
   excerpt:
     "Coaching pages read the same because many were written from the same certification template. The work is not more keywords — it is naming who you coach and the situation they are in, proof a search engine can read, and a price. Audit from €250, and I say what I would not bother changing.",
   seo: {

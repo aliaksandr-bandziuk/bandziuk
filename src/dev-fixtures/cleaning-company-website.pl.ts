@@ -106,7 +106,7 @@ export const cleaningCompanyWebsitePl = {
       content: [
         p("Tworzę strony internetowe dla firm sprzątających: sam projektuję i programuję stronę, buduję kalkulator ceny i rezerwacje i oddaję panel, z którego korzysta biuro, za cenę ustaloną przed startem prac. Ktoś, kto szuka firmy sprzątającej, przychodzi z dwoma pytaniami — ile to będzie kosztować i czy mogę wpuścić tych ludzi do domu — a prawie każda strona w branży na pierwsze odpowiada „skontaktuj się z nami”, a na drugie wcale."),
 
-        h2("Strona dla firmy sprzątającej: decydują cena i zaufanie, a większość stron nie odpowiada na żadne"),
+        h2("Strona dla firmy sprzątającej: cena i zaufanie na pierwszym planie"),
         p("Brak ceny dziwi najbardziej, bo sprzątanie naprawdę da się policzyć. Metraż, liczba pokoi i łazienek, częstotliwość, sprzątanie stałe czy gruntowne, okna, piekarnik, balkon — kilka danych daje rzetelnie wyliczoną kwotę. Kalkulator, który pokazuje liczbę od razu, zamienia osobę, która tylko porównywała, w zamówienie, bo zwykle wygrywa pierwsza firma, która odpowie na to pytanie. Zaufanie to drugie pytanie i to, które konkurencja zostawia bez odpowiedzi: prosicie o dostęp do czyjegoś domu albo biura, często z kluczami i bez nikogo na miejscu."),
 
         h2("Kalkulator ceny sprzątania na stronie firmy"),

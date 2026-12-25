@@ -124,7 +124,7 @@ export const plumbingWebsiteDesignPl = {
         li("faktura i sposoby płatności: gotówka, karta, BLIK"),
         li("opinie z wizytówki Google, które wymieniają pracę i dzielnicę"),
 
-        h2("Zdjęcia Twojego auta i ekipy zamiast zdjęć z banku"),
+        h2("Zdjęcia Twojego auta i ekipy na stronie hydraulika"),
         p("Zdjęcie z banku z hydraulikiem w nowym kombinezonie klienci rozpoznają od razu. Twoje auto, Twoja ekipa i Twoje realizacje — łazienka przed i po, nowy pion, uporządkowana kotłownia — budują zaufanie i pomagają rozpoznać firmę, gdy auto stoi pod sąsiednim blokiem."),
 
         h2("Kolory, kontrast i wielkość tekstu strony hydraulika dla klienta w stresie"),

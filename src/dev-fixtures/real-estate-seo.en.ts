@@ -34,7 +34,7 @@ export const realEstateSeoEn = {
   group: "real-estate-seo",
   slug: "seo-for-real-estate",
   title: "SEO for Real Estate Websites",
-  heading: "SEO for real estate: enquiries that reach your own site, not the portal",
+  heading: "SEO for real estate agencies: buyer enquiries straight to your own website",
   excerpt:
     "I do SEO for real estate websites — agencies, investment companies and property businesses — including GEO and AEO, the work that gets a site named in ChatGPT, Perplexity, Gemini and AI Overviews. A catalogue search engines can crawl, location pages portals cannot match, and prices a buyer can see. Whoever runs the audit also writes the fixes.",
   seo: {
@@ -134,7 +134,7 @@ export const realEstateSeoEn = {
         ),
         p("Whoever runs the audit also writes the fixes. You do not get a list of problems and an invitation to find a developer for them."),
 
-        h2("Who SEO for a real estate website suits, and who it does not"),
+        h2("Who SEO for a real estate website suits"),
         p("It suits you if you sell or let property through your own site, have a catalogue worth crawling, and are willing to publish content about locations and the buying process. It also suits an investment or development business where a single enquiry is worth enough that a few months of groundwork is obviously cheaper than the equivalent in advertising."),
         p("It does not suit you if the entire business runs through portal listings and the site is a formality, if nothing on the site may be changed, or if you need enquiries this week — that is an advertising budget, not SEO."),
       ],

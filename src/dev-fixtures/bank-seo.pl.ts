@@ -84,7 +84,7 @@ export const bankSeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Raport SEO banku wygląda dobrze, a wniosków z niego nie ma"),
+        h2("Raport SEO banku wygląda dobrze, a wniosków z wyszukiwarki jest mało"),
         p("Zajmuję się pozycjonowaniem stron banków i banków spółdzielczych — w Google i w odpowiedziach asystentów AI. Raport z analityki zwykle ukrywa jedno: prawie cały ruch organiczny banku to ruch z własnej nazwy — logowanie, godziny, numer rachunku, kontakt. Ten ruch przyszedłby i bez pozycjonowania, a wykres przy nim wygląda zdrowo, podczas gdy wyszukiwania, które decydują o tym, gdzie klient założy konto, trafiają gdzie indziej."),
         p("Te wyszukiwania dzieją się wcześniej i bez nazwy banku: kredyt hipoteczny przy określonym wkładzie własnym, konto dla jednoosobowej działalności, lokata na konkretny termin, karta bez opłaty miesięcznej, placówka w danej dzielnicy albo w małym mieście. To są zapytania do wygrania, a odpowiadają na nie podstrony, których większość stron bankowych nie ma."),
 

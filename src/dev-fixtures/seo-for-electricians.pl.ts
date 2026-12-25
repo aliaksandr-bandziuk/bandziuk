@@ -99,7 +99,7 @@ export const seoForElectriciansPl = {
       content: [
         p("Zajmuję się pozycjonowaniem stron elektryków, firm elektroinstalacyjnych i elektryków pracujących na własny rachunek: strona, wizytówka Google i dane o wyszukiwaniach w Waszym mieście. Wynik liczę w telefonach i zleceniach: awaria w niedzielę wieczorem, wymiana instalacji w mieszkaniu z lat siedemdziesiątych, pomiary przed odbiorem, wallbox w garażu."),
 
-        h2("Pozycjonowanie strony elektryka: awaria, remont i nowa instalacja to trzy różne wyszukiwania"),
+        h2("Pozycjonowanie strony elektryka: osobne podstrony awarii, remontu i nowej instalacji"),
         p("Klienci elektryka szukają w trzech sytuacjach i każda potrzebuje innej podstrony:"),
         li("awaria — „pogotowie elektryczne”, „elektryk 24h [miasto]”, „wybija bezpiecznik co robić”"),
         li("remont — „wymiana instalacji elektrycznej w bloku cena”, „cena za punkt elektryczny”, „podłączenie płyty indukcyjnej”"),

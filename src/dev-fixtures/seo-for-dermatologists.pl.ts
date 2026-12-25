@@ -149,7 +149,7 @@ export const seoForDermatologistsPl = {
           ".",
         ),
 
-        h2("Lekarz dermatolog jako autor: informacja zamiast reklamy i wiarygodność strony (YMYL)"),
+        h2("Lekarz dermatolog jako autor: rzetelna informacja i wiarygodność strony (YMYL)"),
         p("Lekarze w Polsce mogą informować o swojej pracy, a nie ją reklamować, i ta zasada obejmuje stronę gabinetu, wizytówkę i profile. Google ocenia treści o zdrowiu surowiej niż inne (YMYL), więc oba wymagania prowadzą do tego samego:"),
         li("każda podstrona choroby i zabiegu wymienia lekarza, który ją napisał lub sprawdził, z tytułem, specjalizacją z dermatologii i wenerologii albo informacją o jej trakcie i linkiem do jego sylwetki"),
         li("data ostatniej weryfikacji treści i opis metod leczenia z ograniczeniami, bez obietnic efektów"),

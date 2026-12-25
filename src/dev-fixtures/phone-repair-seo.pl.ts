@@ -18,7 +18,7 @@ export const phoneRepairSeoPl = {
   slug: "pozycjonowanie-strony-serwisu-gsm",
   title: "SEO i pozycjonowanie strony serwisu GSM",
   heading:
-    "Pozycjonowanie strony serwisu GSM: żeby człowiek z pękniętą szybką trafił do was, a nie do punktu obok",
+    "Pozycjonowanie strony serwisu GSM: klienci z pękniętym ekranem trafiają do Was",
   excerpt:
     "Zajmuję się pozycjonowaniem stron serwisów GSM i punktów naprawy elektroniki. Wasz klient stoi na ulicy ze zbitym telefonem i wybiera między trzema punktami: sprawdza, czy macie szybkę do jego modelu, ile to potrwa i ile kosztuje. Wpisuję te odpowiedzi na stronę, model po modelu. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
   seo: {
@@ -88,7 +88,7 @@ export const phoneRepairSeoPl = {
         p("Dlatego strona główna musi jasno mówić, że jesteście serwisem GSM, a podstrony modeli i napraw stoją pod nią i zbierają dokładne zapytania: konkretny iPhone i szybka, konkretny Samsung i bateria, gniazdo, które przestało ładować."),
         p("Jedna podstrona na model i naprawę, z ceną, czasem, gwarancją i informacją, czy część jest oryginalna, zamiennik czy regenerowana — bo o tę różnicę i tak będzie pytał przy ladzie."),
 
-        h2("Naprawa laptopów: w Polsce prawie tak duża jak telefony, a prawie nikt o niej nie pisze"),
+        h2("Naprawa laptopów: w Polsce popyt prawie jak na telefony i mało treści"),
         p("„Naprawa laptopów” to 4 400 wyszukiwań miesięcznie, czyli ponad trzy razy więcej niż „naprawa telefonów”."),
         p("Większość serwisów GSM naprawia laptopy od lat i nie ma o tym na stronie ani jednej podstrony. To najszybsza możliwa wygrana w tej branży: wyższy rachunek, mniej konkurencji i klient, który i tak musi gdzieś pojechać."),
         p("Wystarczą dwie porządne podstrony: naprawa laptopów z listą marek, typowymi usterkami i czasem, oraz wymiana matrycy albo baterii z ceną. Tablety dopisujemy trzecią."),
@@ -131,7 +131,7 @@ export const phoneRepairSeoPl = {
           ".",
         ),
 
-        h2("Cennik serwisu GSM na stronie: dlaczego strach przed nim jest nie na miejscu"),
+        h2("Cennik serwisu GSM na stronie przynosi klientów"),
         p("Większość punktów nie podaje cen, z pozornie rozsądnego powodu: konkurencja zejdzie niżej."),
         p("Ona i tak zna wasze ceny. Wystarczy, że ktoś zadzwoni albo wejdzie. Milczenie odstrasza wyłącznie klienta, który decyduje w tej chwili."),
         p("Cena przy modelu i naprawie, ze zdaniem o tym, co ją zmienia — oryginał czy zamiennik, wygięta ramka, zalanie odkryte po otwarciu — przyprowadza ludzi gotowych zapłacić i kończy dwadzieścia telefonów dziennie zaczynających się od „ile za szybkę”."),

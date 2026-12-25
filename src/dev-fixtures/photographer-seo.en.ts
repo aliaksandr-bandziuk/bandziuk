@@ -33,7 +33,7 @@ export const photographerSeoEn = {
   group: "photographer-seo",
   slug: "seo-for-photographers",
   title: "SEO for Photographers and Wedding Photographers",
-  heading: "SEO for photographers: how a photographer gets found by the client who already picked the date and the place",
+  heading: "SEO for photographers: bookings from clients who already have a date and venue",
   excerpt:
     "A search engine cannot tell a good photograph from a bad one, which is why the best portfolio in the city can be invisible. What it reads is the text around the pictures, the genre, the place and the venue. Audit from €250, and I say which pages are not worth writing.",
   seo: {
@@ -107,7 +107,7 @@ export const photographerSeoEn = {
         li("include the practical details a couple cannot find elsewhere;"),
         li("and check with the venue before using their name prominently — many will link back."),
 
-        h3("Blogging every wedding does not rank, and what to publish instead"),
+        h3("Photographer blog content that ranks beyond wedding recaps"),
         p("The standard recommendation in photography circles is to blog every single wedding. As a content habit it is sound: it produces text, images and venue names regularly. As an SEO plan it produces two hundred near-identical posts titled with two first names, which compete with each other and rank for nothing, and the practice has a name in search — thin pages."),
         p("The version that works keeps the habit and changes the shape. The gallery post stays as a gallery post for the clients and for social media. The searchable material inside it — the venue, the season, the style, the logistics — is lifted into pages built around those things, where one strong venue page replaces eleven weak ones that happened to be shot at the same place."),
 

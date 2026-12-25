@@ -21,7 +21,7 @@ export const engineeringFirmSeoPl = {
   slug: "pozycjonowanie-strony-biura-projektowego",
   title: "Pozycjonowanie strony biura projektowego i firmy inżynierskiej",
   heading:
-    "SEO i pozycjonowanie strony biura projektowego: jak trafiać do architekta i wykonawcy, którym potrzebny jest podpis pod obliczeniami",
+    "SEO i pozycjonowanie strony biura projektowego: zlecenia od architektów i wykonawców",
   excerpt:
     "Zajmuję się SEO i pozycjonowaniem stron biur projektowych. Rozdzielam branże na osobne podstrony i wynoszę do tekstu zakres uprawnień — po nim klient decyduje, czy do was pisać. Pozycjonowanie lokalne i AI SEO, żeby wymieniał was ChatGPT, Perplexity i Gemini. Nikt nie szuka „biura projektowego”. Szukają branży i dokumentu, którego od nich zażądano. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
   seo: {
@@ -57,7 +57,7 @@ export const engineeringFirmSeoPl = {
       _type: "portfolioPickBlock",
       _key: k("b"),
       eyebrow: "Portfolio",
-      title: "Portfolio: firmy techniczne, których klient czyta specyfikacje, a nie hasła",
+      title: "Portfolio: firmy techniczne, których klienci czytają specyfikacje",
       subtitle:
         "Wspólne z biurem projektowym: kupującym jest profesjonalista, decyzja opiera się na dowodach, a wzrost dała struktura i treść, nie kupione linki. Firma skanowania laserowego 3D i BIM z dwudziestodziewięciokrotnym wzrostem ruchu. Dostawca internetu sprawdzany adres po adresie. Platforma inwestycyjna tłumacząca złożony produkt. Wielojęzyczna platforma nieruchomości. Konsultantka analityki handlu sprzedająca samą wiedzę.",
       picks: [
@@ -73,7 +73,7 @@ export const engineeringFirmSeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("SEO dla biura projektowego zaczyna się od branży i przepisu, nie od nazwy firmy"),
+        h2("SEO dla biura projektowego zaczyna się od branży i przepisu"),
         p("Zajmuję się SEO biur projektowych. Praca zaczyna się od tego, co wasze biuro może podpisać, i to wpisuję na stronę: branże, przepisy, etapy. Potem strona jest znajdowana po branży, a nie po nazwie firmy."),
         p("Nikt nie szuka biura projektowego. Szukają tego, co kazano im dostarczyć."),
         p("Urząd zażądał ekspertyzy. Inwestor potrzebuje projektu budowlanego przed wnioskiem. Architekt nie zamknie projektu bez instalacji. W wyszukiwarce ląduje nazwa branży i dokumentu, a nie wasza nazwa."),
@@ -136,7 +136,7 @@ export const engineeringFirmSeoPl = {
           ".",
         ),
 
-        h2("Karty realizacji zamiast galerii: rozpiętości, układ konstrukcyjny, normy i wasza rola"),
+        h2("Karty realizacji biura projektowego: rozpiętości, układ konstrukcyjny, normy i Wasza rola"),
         p("Architekci wrzucają zdjęcia. Biura projektowe je kopiują i tracą na tym zapytania."),
         p("Wasz klient czyta pod kątem kompetencji, nie estetyki. Karta realizacji z typem obiektu, układem konstrukcyjnym, rozpiętościami, zastosowanymi normami i waszą rolą dowodzi więcej niż wizualizacja."),
         p("Rankuje też lepiej, bo zawiera słowa, których szuka inżynier."),

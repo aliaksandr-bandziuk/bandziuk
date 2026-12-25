@@ -29,7 +29,7 @@ export const bankWebsitePl = {
   group: "bank-website",
   slug: "strona-internetowa-dla-banku",
   title: "Tworzenie strony internetowej dla banku",
-  heading: "Tworzenie strony internetowej dla banku i banku spółdzielczego: witryna, która stoi obok logowania",
+  heading: "Tworzenie strony dla banku spółdzielczego: oferta, placówki i kalkulatory",
   excerpt:
     "Projektuję i buduję strony dla banków i banków spółdzielczych: warunki produktów trzymane jako dane, jedna domena bez podobnych adresów, dokumenty możliwe do przeczytania, dostępność jako wymóg i budowa, która przechodzi audyt bezpieczeństwa dostawcy. Projekt w cenie, od 8500 zł.",
   seo: {
@@ -85,11 +85,11 @@ export const bankWebsitePl = {
         p("Projektuję i buduję strony dla banków i banków spółdzielczych, a projekt graficzny jest częścią budowy, nie osobną fakturą. Pierwsza rzecz do ustalenia to styk. Bank prowadzi dwie rzeczy, które klient przeżywa jako jedną: publiczną stronę opisującą produkty i aplikację bankową za logowaniem. To różne systemy o różnym profilu ryzyka, a prawie każdy kosztowny błąd na stronie banku dzieje się tam, gdzie się spotykają."),
         p("W praktyce znaczy to tyle: strona publiczna nie udaje logowania, nie zbiera niczego, co wygląda jak dane do logowania, i nie mieszka na domenie podobnej do głównej. Mikrostrona kampanijna pod własnym adresem uczy klientów, że adresom podobnym do bankowego można ufać — czyli dokładnie nawyku, na którym żyje phishing — a przy okazji dzieli moc wypracowaną przez lata."),
 
-        h2("Warunki produktów trzymamy jako dane, a nie jako przepisany tekst"),
+        h2("Warunki produktów banku zapisane jako dane na stronie"),
         p("Na większości bankowych stron oprocentowanie występuje w sześciu miejscach: na podstronie produktu, w tabeli porównawczej, w banerze kampanii, w FAQ, w PDF-ie i na starym landingu, o którym nikt nie pamięta. Gdy zgodność zatwierdza nową liczbę, pięć z nich zostaje poprawionych, a jedno nie — i właśnie to jedno klient zrobi zrzutem ekranu."),
         p("Dlatego warunki są modelowane jako dane z datą obowiązywania: zatwierdzone raz, publikowane wszędzie, a poprzednia wartość trafia do archiwum zamiast zostać nadpisana. Znika cała kategoria ryzyka, a przy okazji to właśnie sprawia, że te same warunki są czytelne dla wyszukiwarki i asystentów AI, zamiast siedzieć w obrazku z tabelą."),
 
-        h2("Tabele opłat, regulaminy i dokumenty, których nie da się przeczytać"),
+        h2("Tabele opłat, regulaminy i dokumenty banku czytelne na stronie"),
         p("Banki publikują dużo PDF-ów i muszą to robić. Psuje się wtedy, gdy PDF jest jedyną wersją: tabela opłat istniejąca wyłącznie jako skan jest niewidoczna dla wyszukiwarki, nieużyteczna dla czytnika ekranu i nieczytelna na telefonie. Budowa zostawia dokument tam, gdzie prawnie należy, i stawia obok czytelną podstronę: ta sama treść tekstem, z plikiem podlinkowanym."),
 
         h2("Dostępność jest wymogiem, zanim stanie się zaletą"),

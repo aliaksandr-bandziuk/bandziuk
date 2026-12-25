@@ -25,7 +25,7 @@ export const cardiologistSeoPl = {
   slug: "pozycjonowanie-strony-kardiologa",
   title: "Pozycjonowanie strony kardiologa",
   heading:
-    "Pozycjonowanie strony kardiologa: zapytania o badania i terminy, a nie o objawy",
+    "Pozycjonowanie strony kardiologa: pacjenci zapisujący się na badania i wizyty",
   excerpt:
     "Zajmuję się pozycjonowaniem stron kardiologów — w Google i w odpowiedziach AI, czyli SEO razem z GEO i AEO: podstrona na każde badanie, cena i termin tam, gdzie mieści się zapytanie, wizytówka jako lista badań i druga opinia na podstawie gotowych wyników. Audyt od 1000 zł.",
   seo: {
@@ -91,7 +91,7 @@ export const cardiologistSeoPl = {
         p("Każde badanie to własna podstrona, bo to własne zapytanie i własna decyzja. Podstrona, która zrzuca je do listy usług, nie konkuruje o nic."),
         h3("Podstrona echa serca nazywa rodzaj badania, osobę wykonującą i termin opisu"),
         p("Najczęściej szukane badanie w kardiologii i najłatwiej tracone na ogólnikach. Na podstronie nazwany jest rodzaj — echo w spoczynku, echo wysiłkowe, przezprzełykowe — kto wykonuje i na jakim aparacie, ile to trwa, czy opis jest tego samego dnia i ile kosztuje."),
-        h3("Podstrony holtera i ABPM sprzedają się terminem, a nie opisem urządzenia"),
+        h3("Podstrony holtera i ABPM: najbliższy termin badania na pierwszym planie"),
         p("Tu decyduje logistyka, nie medycyna: kiedy zwalnia się urządzenie, czy zakładacie je w dniu zgłoszenia, na ile godzin, czy można wysłać pocztą, jak przychodzi wynik. Podstrona, która odpowiada na te pięć rzeczy, wyprzedza podstronę wyjaśniającą, czym jest holter."),
         h3("Podstrony prób wysiłkowych i wskaźnika uwapnienia mówią, komu badanie służy"),
         p("Tutaj pacjent często szuka bez skierowania — z powodu historii w rodzinie albo ogólnej kontroli — więc podstrona mówi, komu badanie jest wskazane, czego nie obejmuje i co dalej z wynikiem."),
@@ -126,7 +126,7 @@ export const cardiologistSeoPl = {
           ".",
         ),
 
-        h2("Kiedy spodziewać się efektów i czego nie obiecuję"),
+        h2("Kiedy spodziewać się efektów pozycjonowania i co obiecuję"),
         p("Pierwszy ruch widać zwykle po około półtora miesiąca, wzrost w horyzoncie trzech–sześciu miesięcy. Pozycji nie obiecuję, a w kardiologii nie wierzyłbym nikomu, kto obiecuje: zapytania o objawy nie są dostępne za żaden budżet, a zapytania o badania ruszają się szybciej niż każda prognoza, bo zależą od tego, ile praktyk w twoim mieście w ogóle publikuje cenę."),
       ],
     },
@@ -170,16 +170,16 @@ export const cardiologistSeoPl = {
         _type: "accordionBlock",
         items: [
           ["Ile kosztuje pozycjonowanie strony kardiologa?", "Audyt 1000 zł, prace jednorazowe 1000–3000 zł, prowadzenie 3500 zł miesięcznie. Rozsądnie zacząć od audytu: mówi, jakich podstron badań nie ma, gdzie powinny stać ceny i terminy i co traci wizytówka."],
-          ["Dlaczego nie iść w zapytania o objawy?", "Bo trzymają je portale zdrowotne i sieci kliniczne, i jedna praktyka ich nie weźmie — a ten ruch słabo się konwertuje. Ktoś z zapytaniem „ból w klatce” szuka uspokojenia, ktoś z zapytaniem „echo serca cena Warszawa” szuka terminu."],
+          ["Pozycjonowanie kardiologa: zapytania o badania czy o objawy?", "Bo trzymają je portale zdrowotne i sieci kliniczne, i jedna praktyka ich nie weźmie — a ten ruch słabo się konwertuje. Ktoś z zapytaniem „ból w klatce” szuka uspokojenia, ktoś z zapytaniem „echo serca cena Warszawa” szuka terminu."],
           ["Czy trzeba publikować ceny?", "W kardiologii cena i termin są samym zapytaniem, a uchwała NRL 29/11/VI wprost dopuszcza podanie cen w informacji na własnej stronie praktyki. Podstrona badania bez liczby przegrywa z tą, na której liczba stoi."],
           ["Od jakich podstron zacząć?", "Od osobnej podstrony na każde badanie, a pierwsze te, na które pacjent dostaje skierowanie: echo serca, holter i ABPM, próba wysiłkowa. Z ceną, czasem trwania, osobą wykonującą i terminem opisu."],
           ["Czy warto pisać o kolejce NFZ?", "Nie o kolejce, tylko o swoim najbliższym wolnym terminie i czasie wydania opisu. Pacjent sam zestawi to z tym, co usłyszał w poradni, i to zestawienie jest całym argumentem."],
-          ["Co powinno stać w wizytówce?", "Każde badanie jako osobna usługa zamiast jednego słowa „kardiologia”, ceny tam, gdzie platforma pozwala, dokładne godziny, zdjęcia prawdziwych gabinetów i odpowiedzi na opinie. To właśnie czyni znajdywalnym zapytanie „holter w pobliżu”."],
+          ["Jakie dane powinny znaleźć się w wizytówce Google kardiologa?", "Każde badanie jako osobna usługa zamiast jednego słowa „kardiologia”, ceny tam, gdzie platforma pozwala, dokładne godziny, zdjęcia prawdziwych gabinetów i odpowiedzi na opinie. To właśnie czyni znajdywalnym zapytanie „holter w pobliżu”."],
           ["Czy strona może opisywać, jak leczycie?", "Może opisywać schorzenia, badania i podejścia, ale bez cech reklamy i bez nazw handlowych: art. 14 ust. 1 ustawy o działalności leczniczej wyłącza formę reklamową, a art. 57 ust. 1 Prawa farmaceutycznego zakazuje reklamy publicznej leków na receptę. Odpowiedzialność za treści publikowane w imieniu lekarza nakłada art. 71 KEL."],
           ["Czy warto zrobić podstronę drugiej opinii?", "Często to najbardziej opłacalna podstrona na stronie kardiologa: wyniki pacjent ma już w ręku, miasta taka usługa nie ma, a na podstronie trzeba napisać, w jakich krajach konsultujesz i czego nie robisz bez badania."],
           ["Kiedy będzie efekt?", "Pierwszy ruch po około półtora miesiąca, wzrost w horyzoncie trzech–sześciu miesięcy. Pozycji nie obiecuję, a w kardiologii taka obietnica byłaby warta jeszcze mniej niż zwykle."],
           ["Czy ChatGPT i inni asystenci będą wymieniać praktykę?", "Coraz częściej, jeśli jest co zacytować: badania nazwane tekstem razem z ceną, aktualny termin, każdy lekarz ze specjalizacją i numerem prawa wykonywania zawodu. Asystent powtarza to, co potrafi przeczytać, więc cennik na zdjęciu wyklucza praktykę z odpowiedzi."],
-          ["Co jest potrzebne, żeby zacząć?", "Adres strony, obecny cennik, lista badań, które faktycznie wykonujecie, i na jakim sprzęcie, wasze terminy, imiona i numery prawa wykonywania zawodu lekarzy oraz języki konsultacji."],
+          ["Jakie materiały są potrzebne na start pozycjonowania kardiologa?", "Adres strony, obecny cennik, lista badań, które faktycznie wykonujecie, i na jakim sprzęcie, wasze terminy, imiona i numery prawa wykonywania zawodu lekarzy oraz języki konsultacji."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },
     },

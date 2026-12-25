@@ -23,7 +23,7 @@ export const massageTherapySeoPl = {
   group: "massage-therapy-seo",
   slug: "pozycjonowanie-strony-gabinetu-masazu",
   title: "Pozycjonowanie strony gabinetu masażu",
-  heading: "Pozycjonowanie strony gabinetu masażu i masażysty: właściwi klienci, odsiane niechciane zapytania",
+  heading: "Pozycjonowanie strony gabinetu masażu i masażysty: więcej rezerwacji z Google i AI",
   excerpt:
     "Zajmuję się pozycjonowaniem stron gabinetów masażu i masażystów: podstrony rodzajów masażu i celów wizyty, kwalifikacje i cennik zapisane tekstem, wizytówka Google z właściwą kategorią, vouchery i karnety oraz widoczność w odpowiedziach AI.",
   seo: {
@@ -111,7 +111,7 @@ export const massageTherapySeoPl = {
           ". Jeśli gabinet naprawdę łączy dwie z tych usług, potrzebuje dwóch wyraźnie rozdzielonych sekcji, a nie jednej podstrony, która próbuje być obiema.",
         ),
 
-        h2("Gabinet masażu i niechciane zapytania: problem, którego nie ma inna branża"),
+        h2("Gabinet masażu i niechciane zapytania: jak je odsiać"),
         p("Masaż to jedyna usługa, w której zwykły opis pracy przyciąga też zapytania, których profesjonalny gabinet nie przyjmie. Każdy masażysta to zna i prawie nikt nie rozwiązuje tego na stronie — a to właśnie tekst strony decyduje, kto do Was napisze."),
         p("To nie jest praca obronna, tylko konkretna. Gabinet, który nazywa rodzaje masażu po zawodowemu, podaje kwalifikacje, pracuje na wizyty pod podanym adresem, publikuje cennik za długość sesji i ma właściwą kategorię w wizytówce Google, jest jednoznaczny i dla klienta, i dla wyszukiwarki."),
         p("Najgorzej mają zwykle strony, które mówią najmniej: zdjęcie, słowo „relaks” i numer telefonu."),
@@ -121,7 +121,7 @@ export const massageTherapySeoPl = {
         li("cennik za 30, 60 i 90 minut na stronie, nie „na zapytanie”"),
         li("właściwa kategoria główna w wizytówce Google — zaskakująco często ustawiona źle"),
 
-        h3("Masaż z dojazdem do domu i gabinet: dwa różne wyszukiwania"),
+        h3("Masaż z dojazdem do domu i w gabinecie: osobne podstrony"),
         p("Masaż u klienta w domu to legalna i dobrze płatna część pracy wielu masażystów, a jednocześnie miejsce, gdzie niejasny opis szkodzi najbardziej."),
         p("Dlatego podstrona dojazdu powinna być dokładniejsza niż podstrona gabinetu: obszar, godziny, co przywozicie, ile miejsca potrzeba, czego klient może się spodziewać i te same kwalifikacje. Tak napisana pozycjonuje się na osobne wyszukiwania i wygląda jak profesjonalna usługa."),
 
@@ -132,7 +132,7 @@ export const massageTherapySeoPl = {
         p("Działa opis sesji zamiast obietnicy efektu: co dzieje się w trakcie, ile trwa, o co masażysta zapyta wcześniej, z czym klienci zwykle przychodzą — ich słowami — kto powinien najpierw porozmawiać z lekarzem i czego gabinet nie robi."),
         p("Taki tekst łapie wyszukiwanie, bo wyszukiwanie jest celem, a nie obietnicą. Przy sformułowaniach granicznych warto zapytać prawnika albo organizację zawodową, a nie mnie."),
 
-        h2("Jeden masażysta, ograniczona liczba godzin: wyższa stawka zamiast większego ruchu"),
+        h2("Jeden masażysta, ograniczona liczba godzin: wyższa stawka za wizytę"),
         p("Masażysta pracujący sam ma stałą liczbę godzin w tygodniu i dobra strona tego nie zmieni. Celem tej pracy nie są więc dodatkowe zapytania, tylko pełniejszy kalendarz po lepszej stawce, mniej dziur w niewygodnych porach i mniej wizyt przyjmowanych niechętnie."),
         p("Wolę to powiedzieć przed wystawieniem faktury. Jeśli kalendarz jest pełny i macie listę oczekujących, nie ma czego kupować co miesiąc — przyda się audyt i podstrony, które pozwolą podnieść cenę."),
         p("A jeśli we wtorek o jedenastej jest pusto, a soboty są pełne, praca to nie ogólna widoczność, tylko pokazanie i udostępnienie do rezerwacji tych pustych godzin."),

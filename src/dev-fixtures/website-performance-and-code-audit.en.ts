@@ -73,7 +73,7 @@ export const websitePerformanceAndCodeAuditEn = {
       _type: "portfolioPickBlock",
       _key: k("b"),
       eyebrow: "Portfolio",
-      title: "Portfolio: measured performance, not promised performance",
+      title: "Portfolio: website speed results measured before and after",
       subtitle:
         "These cases carry their Lighthouse numbers because here the numbers are the point: a renovation and investment site at 96/98/100/100, a consultant's site at 100/100/100/100, an education agency site taken from 61 to 91 on performance, a full WordPress rebuild, and a multilingual property platform with a large catalogue.",
       picks: [
@@ -188,7 +188,7 @@ export const websitePerformanceAndCodeAuditEn = {
           ["How soon do the numbers change?", "The report takes three working days. After the fixes ship, your own measurements change immediately, but Search Console field data moves on a 28-day rolling window, so the official Core Web Vitals follow about a month later."],
           ["What if the site is too slow to be worth fixing?", "That happens, and I will say so instead of selling an audit's worth of patches. A rebuild that keeps the existing rankings starts at €1,000, which is often cheaper than a year of fighting the current build."],
           ["Will customers find us through ChatGPT?", "Increasingly, when there is something to quote: services named in text with prices, the area you cover and your hours. ChatGPT, Perplexity and Gemini repeat what they can read, so facts kept inside images stay invisible to them."],
-          ["What do you need from me to start?", "The address, and access to the hosting or the code if the fixes are also mine to make. The audit itself needs nothing but the public site."],
+          ["Which access and materials do you need for a performance and code audit?", "The address, and access to the hosting or the code if the fixes are also mine to make. The audit itself needs nothing but the public site."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),
       },
     },

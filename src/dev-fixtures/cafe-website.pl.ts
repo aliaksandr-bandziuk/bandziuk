@@ -118,7 +118,7 @@ export const cafeWebsitePl = {
         li("adres z przyciskiem trasy, a jeśli przyjmujecie zamówienia — przycisk „Zamów i odbierz”"),
         p("Strona jest też jedynym kanałem, który naprawdę należy do kawiarni. Zasięgi i zasady Instagrama zmienia ktoś inny, a domena i menu zostają tam, gdzie je postawicie."),
 
-        h2("Menu kawiarni na stronie: tekst zamiast zdjęcia tablicy i PDF-a"),
+        h2("Menu kawiarni na stronie zapisane tekstem"),
         p("W wielu kawiarniach menu w sieci to zdjęcie kredowej tablicy zza lady albo PDF sprzed dwóch podwyżek. Karta kawiarni ma jednak układ, którego zdjęcie nie odda: ten sam napój w dwóch rozmiarach, wybór mleka — owsiane, sojowe, bez laktozy — dodatkowe espresso, syropy. Na stronie zapisuję ją jako dane:"),
         li("grupy w kolejności, w jakiej zamawiają goście: espresso i kawy mleczne, przelewowe, herbaty, napoje na zimno, bez kawy"),
         li("przy każdym napoju rozmiary i cena za rozmiar, a dopłaty za mleko roślinne i syropy jako opcje — nowa cena mleka owsianego to jedna zmiana w panelu"),

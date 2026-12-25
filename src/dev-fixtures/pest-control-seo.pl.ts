@@ -108,7 +108,7 @@ export const pestControlSeoPl = {
         p("Zajmuję się pozycjonowaniem firm DDD sam: audyt, poprawki w kodzie i treściach oraz miesięczny raport o zapytaniach."),
         p("Pozycjonowanie strony firmy DDD to praca nad tym, żeby osoba z pluskwami w wynajmowanym mieszkaniu, właściciel restauracji przed kontrolą sanepidu i zarządca, który szuka wykonawcy deratyzacji dla kilku budynków, znajdowali w Google Twoją firmę, a nie kolejny portal z ofertami. Pracuję sam, bez opiekuna klienta: ten, kto przegląda Twoją stronę i wizytówkę, sam pisze podstrony, zmienia kod i przygotowuje raport."),
 
-        h2("Pozycjonowanie strony firmy DDD: dom, gastronomia i wspólnoty to trzy różne rynki"),
+        h2("Pozycjonowanie strony firmy DDD: osobne podstrony dla domów, gastronomii i wspólnot"),
         p("Firma DDD sprzedaje tę samą wiedzę trzem klientom, którzy szukają zupełnie inaczej:"),
         li("osoby prywatne — zlecenie jednorazowe, pilne i często krępujące: pluskwy, prusaki, myszy w ścianie, gniazdo os nad drzwiami balkonowymi"),
         li("gastronomia, piekarnie, sklepy i magazyny żywności — umowa stała, wizyty co miesiąc albo co kwartał, monitoring i dokumenty, które trzeba pokazać przy kontroli"),

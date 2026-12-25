@@ -41,7 +41,7 @@ export const remodelingSeoEn = {
   group: "remodeling-seo",
   slug: "seo-for-remodeling-companies",
   title: "SEO for Remodeling and Renovation Companies",
-  heading: "SEO for a remodeling company: how to win a job that a homeowner decides over three months and three quotes",
+  heading: "SEO for remodeling companies: kitchen and bathroom project enquiries",
   excerpt:
     "A kitchen is a five-figure decision made slowly, against two other quotes, by someone who will read your site three times. The remodeler who publishes what his own projects actually cost beats the national estimator sites for his own city. Audit from €250.",
   seo: {
@@ -129,7 +129,7 @@ export const remodelingSeoEn = {
         p("After cost, the two questions are duration and disruption, and they are asked constantly: how long a kitchen takes, whether the family can stay in the house, whether there will be water, which weeks are the worst. Almost no remodeling site answers them, which is strange, because they are the cheapest pages to write — the answers are the same on every job — and they catch the homeowner at the exact moment they are deciding whether to do the work at all."),
         p("These pages also pre-empt the awkward part of the sale. A company that has already written down that the bathroom is unusable for nine days is not going to be accused of hiding it in week two."),
 
-        h2("Owning the search instead of buying the same enquiry four times"),
+        h2("Owning the search for your remodeling services"),
         p("Most remodeling companies buy leads from a platform, where one homeowner's form is sold to three or four firms at once. You pay for the enquiry, you compete on price against two companies who paid for the same enquiry, and the homeowner — who never learned any of your names — picks on the cheapest quote. The margin for the whole arrangement comes out of the job."),
         p("Search works the other way round: the enquiry arrives with your name attached, having read your project pages and your cost bands, and usually without the other two quotes being in the same conversation. That is the economic case for this work, and it is also the honest limit of it: it takes months to build, it does not replace the platform in the first quarter, and anyone who tells you otherwise is selling you a campaign rather than a plan."),
         p(

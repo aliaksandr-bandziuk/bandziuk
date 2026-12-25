@@ -31,7 +31,7 @@ export const authorSeoEn = {
   group: "author-seo",
   slug: "seo-for-authors",
   title: "SEO for Authors and Novelists",
-  heading: "SEO for authors: how a book and its writer get found by readers who have not heard of them yet",
+  heading: "SEO for authors: help new readers find your books in Google and AI search",
   excerpt:
     "Amazon owns the search for your book title and that will not change. What is winnable is your own name, the series, and the recommendation questions readers now ask an assistant. Audit from €250, and I say which of it is not worth doing.",
   seo: {
@@ -83,7 +83,7 @@ export const authorSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h3("Three different things are called author SEO, and this is one of them"),
+        h3("Author SEO for books and author names in Google and AI search"),
         p("I do SEO for authors and their books myself: audit, the fixes in the code and the text, and a monthly report on enquiries."),
         p("The phrase is used for three unrelated jobs. Academic publishers use it for helping researchers get papers found and cited. SEO software uses it for author bylines and expertise as a ranking factor on any website. Writers use it for getting books and themselves discovered by readers. This page is about the third one: novelists, non-fiction authors and self-published writers with a backlist to sell."),
 

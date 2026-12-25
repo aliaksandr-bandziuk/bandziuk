@@ -24,9 +24,9 @@ export const printing3dSeoEn = {
   slug: "seo-for-3d-printing-services",
   title: "SEO for 3D Printing and Rapid Prototyping Services",
   heading:
-    "SEO for 3D printing companies: filtering a very large search demand down to the orders that are worth quoting",
+    "SEO for 3D printing companies: qualified quote requests by material and part",
   excerpt:
-    "I do SEO for 3D printing shops. Your trade is the rare one with too much demand rather than too little, and most of it is one hobby part for five euros. I build pages per material and technology, put an instant quote and a minimum order on the site, and let the production enquiries through. Audit €250, ongoing €800 a month.",
+    "I do SEO for 3D printing shops. Demand in your trade is high, and most of it is one hobby part for five euros. I build pages per material and technology, put an instant quote and a minimum order on the site, and let the production enquiries through. Audit €250, ongoing €800 a month.",
   seo: {
     metaTitle: "3D Printing SEO: Materials, Quotes, AI Search",
     metaDescription:
@@ -76,7 +76,7 @@ export const printing3dSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("SEO for 3D printing starts by filtering demand, not by attracting it"),
+        h2("SEO for 3D printing starts by filtering demand"),
         p("I do SEO for 3D printing shops. The work starts with one decision you make and I write into the site: the smallest order you actually want. Everything else follows from that line."),
         p("This is the one trade on my list with too much search demand rather than too little."),
         p("«3D printing services» draws 49 500 searches a month and «3D printing service near me» another 8 100. Most of that is a student with one part, a hobbyist with a phone holder, somebody who wants a figurine printed for five euros."),
@@ -151,7 +151,7 @@ export const printing3dSeoEn = {
           ".",
         ),
 
-        h2("Technical SEO: photo weight, speed and an upload that does not fail"),
+        h2("Technical SEO: photo weight, speed and a reliable file upload"),
         p("Print shop sites are built from photographs of parts, and they are heavy. A gallery that takes six seconds on a phone costs more orders than it wins."),
         p("Keep the photographs, serve them at a sane size, and let the page open in under two seconds."),
         p("Then test the upload itself on a phone, with a 60 MB STEP file, on a weak connection. A quote form that silently fails on large files is the most expensive bug in this trade, and almost nobody checks it."),

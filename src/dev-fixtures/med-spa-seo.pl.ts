@@ -139,7 +139,7 @@ export const medSpaSeoPl = {
           ".",
         ),
 
-        h2("Informacja, nie reklama: treści na stronie kliniki medycyny estetycznej"),
+        h2("Rzetelna informacja na stronie kliniki medycyny estetycznej"),
         p("Treść i forma informacji o udzielanych świadczeniach nie mogą mieć cech reklamy — art. 14 ust. 1 ustawy o działalności leczniczej wiąże tu i lekarza prowadzącego praktykę, i klinikę jako podmiot wykonujący działalność leczniczą. Do tego reklama leków na receptę kierowana do pacjentów jest zakazana, a reklamy wyrobów medycznych przeznaczonych dla użytkowników innych niż laicy nie wolno kierować do publicznej wiadomości. Dotyczy to wielu preparatów używanych w medycynie estetycznej."),
         p("Dlatego podstrona opisuje zabieg, a nie markę preparatu: na czym polega, kto go wykonuje, przeciwwskazania, możliwe działania niepożądane i cenę. Bez obietnic „odmłodzenia o dziesięć lat”, bez promocji „drugi obszar gratis” przy zabiegach lekarskich, bez „najlepszej kliniki w mieście”. Potoczne słowo „botoks” może pojawić się w tekście, bo tak szukają pacjenci, ale granicę między informacją a reklamą uzgodnijcie z prawnikiem. To ogólne wskazówki, nie porada prawna."),
 

@@ -109,7 +109,7 @@ export const logisticsCompanyWebsiteEn = {
       content: [
         p("I build websites for road hauliers, freight forwarders, courier and moving companies, warehouses and logistics operators. I plan the structure, design and develop the site myself, build the quote request around what your dispatchers need to price a job, and hand over an admin panel for services, vacancies and news, at a price fixed before work starts."),
 
-        h2("Logistics company website development: a site serving two markets that never meet"),
+        h2("Logistics company website development: separate paths for shippers and drivers"),
         p("A transport company’s site speaks to two groups that have nothing in common. Shippers — a production manager, a purchasing department, an e-commerce owner — want to know whether you cover their route and cargo, how fast you reply, what insurance you carry and how they will know where the goods are. Drivers want routes, trucks, pay, rotation and time at home. Most transport sites serve neither: a fleet photo, a list of countries and a phone number. Each audience gets its own path from the home page, with its own pages, language and call to action."),
 
         h2("A transport quote request built around route, cargo, weight and dates"),

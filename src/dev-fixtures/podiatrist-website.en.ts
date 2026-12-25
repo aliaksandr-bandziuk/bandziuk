@@ -30,7 +30,7 @@ export const podiatristWebsiteEn = {
   slug: "podiatrist-website-design",
   title: "Podiatrist website design",
   heading:
-    "Podiatrist website design: for the person whose foot hurts today and for the doctor who refers them",
+    "Podiatrist website design: online booking for patients and referring doctors",
   excerpt:
     "Websites for podiatry and foot clinics: the earliest free slot on the first screen, prices listed per procedure, before-and-after photographs published properly, and a page for diabetic foot patients and referring doctors. Design included, from €2,000.",
   seo: {
@@ -98,7 +98,7 @@ export const podiatristWebsiteEn = {
         li("a phone number that is tappable, because this visitor is standing up and holding the phone in one hand;"),
         li("whether you see children, diabetic patients and people who need a home visit — three questions that otherwise become three phone calls."),
 
-        h2("Prices listed per procedure, not per consultation"),
+        h2("Podiatry prices listed per procedure"),
         p("Podiatry is unusual among medical services in that visitors ask the price of a specific thing: nail correction, a partial nail plate removal, a wart treatment, custom orthoses, treatment of a diabetic foot ulcer. One figure for an appointment leaves them guessing and sends them to whoever published a table."),
         p("The site carries a procedure-level price list where each line names the procedure, says whether it covers one foot or both, and says what the follow-up visit costs. That is the page competitors most often leave out, and it is usually the second most visited page on the site after the home page."),
 
@@ -109,7 +109,7 @@ export const podiatristWebsiteEn = {
         p("Diabetic foot care is where podiatry stops being cosmetic and starts being clinically serious, and it is where referrals come from: diabetologists, GPs, dermatologists, nurses in diabetes clinics. They need to know what you take, what you will not take, how fast you can see an urgent case and whether you write back after the visit."),
         p("Patients looking for the same page need the opposite tone: what the first visit involves, why regular appointments matter, and that an inspection today is better than a decision next month. Two audiences, one page, two blocks — and it is usually the page that brings the practice its steadiest work."),
 
-        h2("Custom orthoses explained as two appointments, not one product"),
+        h2("Custom orthoses explained as two appointments"),
         p("Insoles are the most misunderstood thing a podiatry practice sells. People expect to walk in and buy them, and the actual path is a measurement visit, manufacture, a fitting visit and often an adjustment. A page that says so — with the total cost, the time between the visits and what happens if they do not feel right — removes the complaint that follows every order placed under the wrong expectation."),
 
         h2("Showing hygiene and sterilisation without turning the site into a brochure"),

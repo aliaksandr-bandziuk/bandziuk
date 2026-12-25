@@ -104,7 +104,7 @@ export const medicalWebsiteDesignPl = {
         p("Buduję strony dla przychodni i gabinetów lekarskich: podstrony usług, profile lekarzy, ceny tekstem, zapis online i struktura czytelna dla asystentów AI."),
         p("Tworzę strony internetowe dla lekarzy — prywatnych gabinetów lekarskich, praktyk specjalistycznych i przychodni — od struktury i projektu po wykonanie i uruchomienie, więc za wygląd i działanie odpowiada jedna osoba. Strona lekarza ma pomóc pacjentowi w trzech sprawach: sprawdzić, kto przyjmuje i z jakimi kwalifikacjami, zrozumieć, z czym może przyjść, i umówić wizytę bez dzwonienia w godzinach pracy rejestracji."),
 
-        h2("Strona www dla lekarza: informacja o usługach, nie reklama"),
+        h2("Strona www dla lekarza: rzetelna informacja o usługach"),
         p("Treść i forma informacji o udzielanych świadczeniach nie mogą mieć cech reklamy — to art. 14 ust. 1 ustawy o działalności leczniczej, wiążący każdy podmiot wykonujący działalność leczniczą, od praktyki jednego lekarza do przychodni. Kodeks Etyki Lekarskiej mówi o tym od 1 stycznia 2025 roku inaczej niż wcześniej: art. 71 pozwala lekarzowi posługiwać się informacją o oferowanych usługach, jeśli jest zgodna z zasadami etyki, i jednocześnie czyni go odpowiedzialnym za to, co publikują w jego imieniu osoby trzecie. Dla strony internetowej to najważniejsza zasada projektu: strona jest rzetelną informacją, a dobrze zbudowana i widoczna w Google strona to jeden z niewielu kanałów, z których lekarz może korzystać bez obaw."),
         p("W praktyce oznacza to, że na stronie są:"),
         li("imię, nazwisko, tytuł, specjalizacja i numer prawa wykonywania zawodu"),

@@ -29,7 +29,7 @@ export const musicianSeoEn = {
   group: "musician-seo",
   slug: "seo-for-musicians",
   title: "SEO for Musicians, Bands and DJs",
-  heading: "SEO for musicians: how a band gets found by the people who book, write about and buy from it",
+  heading: "SEO for musicians and bands: bookings, press and fans from Google and AI",
   excerpt:
     "Most of a musician's discovery happens inside Spotify and YouTube, not Google — and I will say so rather than sell you the wrong thing. Google decides the other half: who owns your name in search, whether bookers find you, and whether an assistant recommends you. Audit from €250.",
   seo: {
@@ -81,7 +81,7 @@ export const musicianSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Where Google helps a musician and where it does not"),
+        h2("Where Google helps a musician"),
         p("I do SEO for musicians and bands myself: audit, the fixes in the code and the text, and a monthly report on enquiries."),
         p("Start with the part most SEO pages for musicians leave out. If your goal is more listeners, Google is not the main instrument: discovery of music happens inside Spotify, YouTube and TikTok search, and the work there is metadata, playlists and release strategy, which is a different job from this one. Hiring me to do Google SEO for streaming numbers would be selling you the wrong thing."),
         p("Google decides a different half, and it is the half that pays. Who gets booked for the wedding, the corporate night, the festival slot. Who is found by the journalist writing about the scene. Who owns the first screen when somebody hears a track in a bar, remembers the name and searches it. That half is winnable by a site you control, and it is what this page is about."),
@@ -95,7 +95,7 @@ export const musicianSeoEn = {
         li("mark up releases and dates so an assistant can read them;"),
         li("and claim the name in the directories that already outrank you."),
 
-        h2("Pages for the work you are hired for, not for the music you make"),
+        h2("Pages for the events you are hired for: weddings, corporate, private parties"),
         p("A booker does not search for your genre; they search for the occasion. A wedding in a particular city, a corporate event, a club night of a certain style, a session player on a certain instrument, a teacher for a certain level. Each of those is a page, and each page answers what that buyer needs to know before writing: what the set looks like, how long it runs, what the line-up and equipment are, what it costs or starts at, and how far you travel."),
         p("This is also where the local half belongs and where it should stop. A city page is worth having for a city you actually take work in and worth nothing for a city you would decline — the measured experience on this site is that a page for a place where the service is not really delivered settles in the fifties and stays there."),
         p(

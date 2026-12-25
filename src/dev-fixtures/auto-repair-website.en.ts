@@ -21,7 +21,7 @@ export const autoRepairWebsiteEn = {
   group: "auto-repair-website",
   slug: "garage-and-auto-repair-website",
   title: "Garage and Auto Repair Website Design",
-  heading: "Garage and auto repair website design: booking a repair, not a brochure",
+  heading: "Auto repair shop website design with online repair booking",
   excerpt:
     "I design and build websites for garages and auto repair shops: a page per repair, price ranges instead of «call for pricing», online booking and the technical base search needs. I do it myself, from structure to code, with nobody in between.",
   seo: {
@@ -78,7 +78,7 @@ export const autoRepairWebsiteEn = {
         p("People arrive on a garage website in one of two states: the car is already off the road and it is urgent, or they are planning maintenance and comparing. Either way the decision is quick and runs on the same questions — do you do the specific thing, roughly what does it cost, when can I come in, and who will be working on my car."),
         p("A site that answers that in a minute beats a prettier one that makes people hunt. So the structure follows the questions, not the sections agencies default to: «About us», «Why choose us» and «Our advantages» are read last, if at all."),
 
-        h2("A page for every repair rather than a single services section"),
+        h2("A separate page for every car repair"),
         p("The backbone of a garage site is separate pages for the actual work: clutch replacement, transmission repair, diagnostics, wheel alignment, suspension, bodywork, tyres. That serves both the driver, who arrives with one specific problem, and search, which has a different query for each."),
         p("Each page answers what gets asked on the phone: what is included, how long it takes, whether the car stays overnight, what moves the price, what warranty applies and what happens if the fault returns. If you specialise in particular makes, those get their own pages — less competition and a more committed customer."),
         p(
@@ -87,16 +87,16 @@ export const autoRepairWebsiteEn = {
           ".",
         ),
 
-        h2("Prices on the site: a range instead of «call us»"),
+        h2("Repair price ranges published on the garage website"),
         p("«Call for pricing» loses more customers than a high price does. Somebody with a broken car will not ring five garages to find the ballpark."),
         p("The site carries a range and explains what moves it: scope, OEM or aftermarket parts, the condition of neighbouring components that only shows once it is apart. State whether diagnostics is charged and whether it comes off the bill. A price list as an image or a PDF does not work — neither search engines nor AI assistants read text inside pictures. Work on being named in assistant answers goes by two labels: generative engine optimization (GEO) and answer engine optimization (AEO)."),
 
-        h2("Online booking: what the form should ask and what it should not"),
+        h2("Online booking form for a salon: which questions to ask"),
         p("A booking form is not a questionnaire. Every extra field costs you bookings, and the detail comes out in conversation anyway."),
         p("Four things are enough: what is wrong, make and year, phone, preferred time. The make matters because it decides whether you will take the job at all. If bookings run through a calendar or a shop management system, the form connects to it so nothing is lost in an inbox."),
         p("And the thing most sites forget: say what happens after the form is sent — when somebody will call and what they will ask."),
 
-        h2("Photographs of your bays instead of stock images"),
+        h2("Photographs of your own workshop and mechanics"),
         p("A stock mechanic with perfect teeth reads as «no workshop of our own». Real photographs of the lifts, the equipment, the waiting area and the people who do the work build more trust than any «about us» page."),
         p("The same applies to the Google Business Profile: those photos are seen before the site is opened, and often instead of it."),
 
@@ -170,7 +170,7 @@ export const autoRepairWebsiteEn = {
           ["Do we need a website if we have social media and a Google Business Profile?", "The profile brings urgent customers and social media holds attention, but neither answers «what does a clutch replacement cost on my car». The site does that, and it is the only one of the three that belongs to you."],
           ["Can the booking form connect to our shop management system?", "Yes. The form connects to a calendar or a management system so bookings land where somebody sees them."],
           ["Do you build on website builders?", "No. Builders limit structure and speed, and moving off one later is harder than building on Next.js or WordPress in the first place."],
-          ["What do you need from us to start?", "A service list with rough prices, photographs of the workshop, which makes you work with, and who will handle enquiries. The rest we assemble as we go."],
+          ["Which materials do you need to start an auto repair website?", "A service list with rough prices, photographs of the workshop, which makes you work with, and who will handle enquiries. The rest we assemble as we go."],
           ["Will customers find us through ChatGPT?", "Increasingly, when there is something to quote: services named in text with prices, the area you cover and your hours. ChatGPT, Perplexity and Gemini repeat what they can read, so facts kept inside images stay invisible to them."],
           ["Who owns the site after launch?", "You do: the code, the domain, the content and the CMS logins. The site does not live on my hosting, exports are not blocked, and it can be handed to another developer at any time."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),

@@ -99,7 +99,7 @@ export const logisticsCompanyWebsitePl = {
       content: [
         p("Tworzę strony dla przewoźników, spedycji, firm kurierskich i przeprowadzkowych, magazynów i operatorów logistycznych. Sam planuję strukturę, projektuję i programuję stronę, buduję formularz wyceny wokół tego, czego potrzebują Wasi dyspozytorzy, i oddaję panel do usług, ofert pracy i aktualności, za cenę ustaloną przed startem prac."),
 
-        h2("Strona internetowa dla firmy transportowej: dwa rynki, które się nie spotykają"),
+        h2("Strona internetowa dla firmy transportowej: osobne ścieżki dla nadawców i kierowców"),
         p("Strona firmy transportowej mówi do dwóch grup, które nie mają ze sobą nic wspólnego. Nadawcy — kierownik produkcji, dział zakupów, właściciel sklepu internetowego — chcą wiedzieć, czy obsługujecie ich trasę i ładunek, jak szybko odpowiadacie, jakie macie ubezpieczenie i skąd będą wiedzieć, gdzie jest towar. Kierowcy chcą znać trasy, auta, wynagrodzenie, system pracy i zjazdy do domu. Większość stron transportowych nie obsługuje żadnej z tych grup: zdjęcie floty, lista krajów i numer telefonu. Każda grupa dostaje własną ścieżkę ze strony głównej, z własnymi podstronami, językiem i wezwaniem do działania."),
 
         h2("Formularz wyceny transportu: trasa, ładunek, waga i terminy"),

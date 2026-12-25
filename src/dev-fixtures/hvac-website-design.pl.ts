@@ -118,7 +118,7 @@ export const hvacWebsiteDesignPl = {
         li("faktura, raty i sposoby płatności"),
         li("opinie z wizytówki Google, które wymieniają pracę i miejscowość"),
 
-        h2("Prawdziwi technicy i auta zamiast zdjęć z banku"),
+        h2("Prawdziwi technicy i auta firmy na zdjęciach"),
         p("Zdjęcia z banku z uśmiechniętym monterem w czystym kombinezonie klienci rozpoznają od razu. Twoja ekipa, Twoje auta i Twoje realizacje — jednostka na elewacji, pompa ciepła przy domu, rekuperator na poddaszu — budują zaufanie i mówią wyszukiwarce, czym naprawdę się zajmujesz."),
 
         h2("Szablon czy projekt indywidualny strony dla firmy klimatyzacyjnej"),

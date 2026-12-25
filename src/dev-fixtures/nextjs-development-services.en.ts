@@ -136,7 +136,7 @@ export const nextjsDevelopmentServicesEn = {
           " page.",
         ),
 
-        h2("Headless CMS website with Next.js and Sanity: editors change content, not the layout"),
+        h2("Headless CMS website with Next.js and Sanity: editors change the content safely"),
         p("A headless CMS keeps content separate from design. In Sanity your team fills in structured fields — a heading, a price, a list of benefits, a set of FAQs — and the Next.js site decides how they look. Pasting text from a Word document or uploading an oversized photo does not break the page."),
         li("content types are modeled on your site: a service, a case study, an article, a team member, each with only the fields it needs"),
         li("a live preview shows the page before it goes public"),

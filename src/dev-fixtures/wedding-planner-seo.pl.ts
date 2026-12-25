@@ -21,7 +21,7 @@ export const weddingPlannerSeoPl = {
   group: "wedding-planner-seo",
   slug: "pozycjonowanie-strony-agencji-slubnej",
   title: "Pozycjonowanie strony agencji ślubnej",
-  heading: "Pozycjonowanie strony agencji ślubnej i wedding plannera: jak znajdzie Was para, która nigdy nie zatrudniała konsultantki",
+  heading: "Pozycjonowanie strony agencji ślubnej i wedding plannera: zapytania od par",
   excerpt:
     "Zajmuję się pozycjonowaniem stron agencji ślubnych, wedding plannerów i konsultantek ślubnych: podstrony, które wyjaśniają, czym jest organizacja wesela i koordynacja w dniu ślubu, pakiety z cenami, ślub za granicą, sezon rezerwacji i widoczność w odpowiedziach AI — mierzone w zapytaniach par.",
   seo: {
@@ -109,7 +109,7 @@ export const weddingPlannerSeoPl = {
         h3("Ile kosztuje wedding planner: pakiety z cenami na stronie"),
         p("Najczęstsze pytanie w tej branży to cena, a większość agencji odpowiada na nie formularzem. Para zgaduje kwotę, zwykle za niską albo tak wysoką, że w ogóle nie pisze. Pakiety z realnymi cenami — od ilu zaczyna się koordynacja w dniu ślubu, ile kosztuje częściowa, a ile pełna organizacja dla wesela danej wielkości — odsiewają zapytania, których nie obsłużycie, i dają wyszukiwarce i asystentom kwotę do zacytowania."),
 
-        h2("Ślub za granicą: to pozycjonowanie międzynarodowe, nie lokalne"),
+        h2("Ślub za granicą jako zadanie pozycjonowania międzynarodowego"),
         p("Jeśli organizujecie śluby we Włoszech, Grecji czy Portugalii albo wesela w Polsce dla par mieszkających za granicą, wyszukiwanie nie odbywa się tam, gdzie jest wesele. Para w jednym kraju szuka w swoim języku kogoś, kto zorganizuje ślub w innym. Podstrona, która do niej dociera, musi istnieć w tym języku, być skierowana do tego kraju i odpowiadać na pytania o ślub za granicą: dokumenty, terminy, ceremonia cywilna czy symboliczna."),
         p(
           "To inna praca techniczna niż wyszukiwanie lokalne: wersje językowe, ich oznaczenie dla wyszukiwarek i kraj, do którego kieruje każda z nich. Większość stron agencji kończy na przetłumaczeniu jednej podstrony. Opisuję to na stronie ",
@@ -117,7 +117,7 @@ export const weddingPlannerSeoPl = {
           ". To największa szansa w tej branży: ślub za granicą to największy projekt i najmniejsza konkurencja w wynikach.",
         ),
 
-        h2("Treści agencji ślubnej publikuje się na przyszły sezon, a nie na obecny"),
+        h2("Treści agencji ślubnej publikowane na przyszły sezon"),
         p("Pary rezerwują konsultantkę z dużym wyprzedzeniem, więc podstrona opublikowana wiosną nie konkuruje o to lato, tylko o następne. Dlatego harmonogram jest ważniejszy niż liczba tekstów: podstrony pisane w spokojnych miesiącach dojrzewają na sezon zapytań. Kto zaczyna w szczycie sezonu, powinien liczyć efekt rok później — i wolę to powiedzieć na początku."),
 
         h3("Sale, regiony, katalogi ślubne i wielkość kalendarza"),

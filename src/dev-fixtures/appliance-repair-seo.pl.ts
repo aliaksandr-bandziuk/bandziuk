@@ -31,7 +31,7 @@ export const applianceRepairSeoPl = {
   slug: "pozycjonowanie-strony-serwisu-agd",
   title: "SEO i pozycjonowanie strony serwisu AGD",
   heading:
-    "Pozycjonowanie strony serwisu AGD: zgłoszenia od ludzi, którym dziś zepsuła się pralka, a nie zlecenia z portali",
+    "Pozycjonowanie strony serwisu AGD: zgłoszenia napraw od klientów z okolicy",
   excerpt:
     "Zajmuję się pozycjonowaniem serwisów AGD: podstrony urządzeń i marek, obszar dojazdu, koszt diagnozy, naprawy gwarancyjne, wizytówka Google i odpowiedzi AI, żeby klient z zepsutą pralką dzwonił do Was, a nie do portalu.",
   seo: {

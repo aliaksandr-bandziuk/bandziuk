@@ -176,7 +176,7 @@ export const seoForInteriorDesignersEn = {
           " page.",
         ),
 
-        h2("Measuring interior designer SEO in project inquiries, not visits"),
+        h2("Measuring interior designer SEO in project inquiries"),
         p("Traffic is easy to grow with articles nobody hires from. My report counts what a studio lives on: project inquiries from search with the page they came from, the project type and the budget range chosen on the form; calls and website clicks from the Google Business Profile; and rankings for the searches you care about, shown next to those numbers. If inquiries land in Studio Designer, Houzz Pro or a CRM, the source travels with them."),
 
         h2("Choosing an SEO company for interior designers or a single consultant"),

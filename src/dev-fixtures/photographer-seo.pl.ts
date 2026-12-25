@@ -153,7 +153,7 @@ export const photographerSeoPl = {
           ".",
         ),
 
-        h2("Instagram a strona fotografa w Google: dlaczego profil nie zastąpi pozycjonowania"),
+        h2("Instagram a strona fotografa w Google: rola pozycjonowania"),
         p("Wielu fotografów dostaje zlecenia z Instagrama i pyta, po co im strona. Instagram dobrze pokazuje zdjęcia ludziom, którzy już Cię obserwują albo trafili na profil z polecenia. Słabo radzi sobie z kimś, kto wpisuje w Google „fotograf na komunię Bydgoszcz” — taka osoba trafia na strony i wizytówki. Konto należy do platformy, która w każdej chwili może zmienić zasięgi, a strona i jej pozycje są Twoje."),
         p("Najlepiej działa połączenie: Instagram jako bieżąca galeria, strona jako miejsce, gdzie są ceny, terminy, opisy gatunków i formularz. Link w profilu prowadzi do konkretnej podstrony, a nie na stronę główną."),
 

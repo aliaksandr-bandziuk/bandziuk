@@ -89,7 +89,7 @@ export const pediatricianWebsiteEn = {
         p("I design and build websites for pediatric practices and children's clinics, and design comes with the build rather than on a separate invoice. The design brief here is unusual and it is worth stating plainly: a large share of your visitors arrive at night, one-handed, with a child who is crying, and they are frightened. They are not browsing. They want three things in the first five seconds — whether you are open now, what the phone number is, and whether this can wait until morning."),
         p("Almost every pediatric site fails that moment in the same way: the first screen carries a photograph of a smiling family and a slogan about care, the hours are three clicks away inside a page called Contact, and the phone number is an image. The fix costs nothing in design quality and everything in outcomes: today's hours as text that changes itself, a phone number that dials on one tap, and a short block about what to do outside working hours."),
 
-        h2("Pages arranged by the child's age, not by medical specialty"),
+        h2("Pages arranged by the child's age on a pediatrician website"),
         p("A general clinic site is organised by specialty, because that is how a clinic is organised. Parents do not search that way. They search by age and by what they are seeing: a newborn's jaundice, a two-month vaccination, a toddler's fever at night, a school medical certificate, a teenager's check-up before sport."),
         p("So the structure follows the child's age, and inside each age the two or three questions parents actually bring. This is also the part that earns traffic, because an age-and-situation page matches a real query, while a page called Pediatrics matches nothing anyone types."),
 

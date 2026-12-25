@@ -32,7 +32,7 @@ export const pediatricianWebsitePl = {
   group: "pediatrician-website",
   slug: "strona-internetowa-dla-pediatry",
   title: "Tworzenie strony internetowej dla pediatry",
-  heading: "Tworzenie strony internetowej dla pediatry i poradni dziecięcej: dla rodzica z dzieckiem na ręku",
+  heading: "Tworzenie strony dla pediatry i poradni dziecięcej: godziny, wizyty, zapisy",
   excerpt:
     "Strony dla pediatrów i poradni dziecięcych: pierwszy ekran, który odpowiada przestraszonemu rodzicowi w kilka sekund, podstrony według wieku dziecka, sekcja o szczepieniach i jasne zasady publikowania zdjęć dzieci. Informacja bez cech reklamy, projekt w cenie, od 8500 zł.",
   seo: {
@@ -89,7 +89,7 @@ export const pediatricianWebsitePl = {
         p("Projektuję i buduję strony dla pediatrów i poradni dziecięcych, a projekt graficzny jest częścią budowy, nie osobną fakturą. Brief jest tu nietypowy i warto powiedzieć go wprost: spora część odwiedzających trafia na stronę w nocy, jedną ręką, z płaczącym dzieckiem na drugiej, i jest przestraszona. Nie przegląda strony. Chce trzech rzeczy w pięć sekund: czy jesteście teraz otwarci, jaki jest numer telefonu i czy to może poczekać do rana."),
         p("Prawie każda strona pediatryczna przegrywa ten moment tak samo: na pierwszym ekranie zdjęcie uśmiechniętej rodziny i hasło o trosce, godziny trzy kliknięcia dalej w zakładce Kontakt, a numer telefonu wstawiony jako obrazek. Poprawka nic nie kosztuje projektu, a zmienia wynik: dzisiejsze godziny jako tekst, który zmienia się sam, numer dzwoniący po jednym dotknięciu i krótka informacja, co robić poza godzinami przyjęć."),
 
-        h2("Podstrony według wieku dziecka, a nie według specjalizacji"),
+        h2("Podstrony według wieku dziecka na stronie pediatry"),
         p("Strona przychodni jest zwykle ułożona według specjalizacji, bo tak ułożona jest przychodnia. Rodzice nie szukają w ten sposób. Szukają według wieku i tego, co widzą: żółtaczka u noworodka, szczepienie w drugim miesiącu, gorączka u rocznego dziecka w nocy, bilans sześciolatka, zaświadczenie do szkoły, badanie przed sezonem sportowym u nastolatka."),
         p("Dlatego struktura idzie za wiekiem dziecka, a w każdym wieku za dwoma–trzema pytaniami, które rodzice rzeczywiście przynoszą. To też ta część, która przyciąga ruch: podstrona „wiek plus sytuacja” odpowiada realnemu zapytaniu, a podstrona o nazwie Pediatria nie odpowiada żadnemu."),
 
@@ -165,7 +165,7 @@ export const pediatricianWebsitePl = {
           ["Ile kosztuje strona internetowa dla pediatry?", "Od 8500 zł z projektem w cenie, landing pod jedną usługę albo pakiet 3000–6000 zł, przebudowa z zachowaniem pozycji od 4000 zł. Cenę przesuwa liczba lekarzy z podstronami, liczba języków i tempo akceptacji treści medycznych."],
           ["Czy pediatra może mieć stronę z cenami?", "Tak. Uchwała NRL 29/11/VI wprost dopuszcza podawanie cen i sposobu płatności na własnej stronie praktyki — i tego nie daje żaden katalog lekarzy. Reszta informacji musi mieścić się w wykazie i nie mieć cech reklamy."],
           ["Czy strona nie narusza zakazu reklamy?", "Zakazu reklamy jako takiego nie ma; art. 14 ust. 1 ustawy o działalności leczniczej mówi, że informacja o świadczeniach nie może mieć cech reklamy. Od 2025 roku art. 71 KEL wprost pozwala informować o usługach i czyni lekarza odpowiedzialnym także za to, co publikuje w jego imieniu wykonawca strony — dlatego sformułowania ustalamy przed publikacją."],
-          ["Co powinno być na pierwszym ekranie?", "Czy jesteście teraz otwarci, numer telefonu do dotknięcia i krótka informacja, co robić poza godzinami. Rodzic w nocy decyduje na podstawie tych trzech rzeczy."],
+          ["Jakie informacje powinny być na pierwszym ekranie strony pediatry?", "Czy jesteście teraz otwarci, numer telefonu do dotknięcia i krótka informacja, co robić poza godzinami. Rodzic w nocy decyduje na podstawie tych trzech rzeczy."],
           ["Czy publikować kalendarz szczepień?", "To zwykle najdłużej czytana podstrona. Warto podać go jako informację: wiek, odstępy, co obowiązkowe w PSO, a co zalecane, oraz stanowisko poradni napisane raz własnymi słowami."],
           ["Czy możemy pokazywać zdjęcia dzieci?", "Tylko za udokumentowaną zgodą rodzica, udzieloną na to użycie i możliwą do wycofania. Układ strony jest budowany tak, żeby działał bez nich."],
           ["Robimy wizyty domowe. Gdzie to umieścić?", "Na pierwszym ekranie i na osobnej podstronie, z obszarem dojazdu i ceną. Razem z godzinami wieczornymi decyduje to o większej liczbie zapytań niż cokolwiek w projekcie graficznym."],

@@ -25,7 +25,7 @@ export const limassolWebsiteDevelopmentEn = {
   group: "limassol-website-development",
   slug: "web-development-limassol",
   title: "Web development in Limassol",
-  heading: "Web development in Limassol: a website for a company people check before they call",
+  heading: "Web development in Limassol: company websites that win trust before the first call",
   excerpt:
     "I build websites for companies working out of Limassol — international offices, shipping, corporate and professional services, and the local business that serves them. One developer instead of a studio, English and Russian as working languages, SEO built into the code. From €2,000, answer within one working day.",
   seo: {
@@ -36,7 +36,7 @@ export const limassolWebsiteDevelopmentEn = {
   stickyCta: true,
   heroLayout: "landing",
   heroChips: ["Companies in Limassol", "Websites from €2,000", "Named by ChatGPT and AI search"],
-  heroPhonePoints: ["Services", "Request a quote", "English · Русский · Ελληνικά", "Call"],
+  heroPhonePoints: ["English · Русский · Ελληνικά", "Enquiries via WhatsApp", "Found in Google and ChatGPT", "Websites from €2,000"],
   offers: [
     { _key: "offer1", _type: "offer", name: "Company website in Limassol: structure, service pages, forms, languages", price: 2000, currency: "EUR", unit: "one-off" },
     { _key: "offer2", _type: "offer", name: "Landing page for one service for a Limassol company", price: 700, maxPrice: 1400, currency: "EUR", unit: "one-off" },

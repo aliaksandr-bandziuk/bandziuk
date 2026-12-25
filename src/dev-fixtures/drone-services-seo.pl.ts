@@ -13,7 +13,7 @@ export const droneServicesSeoPl = {
   slug: "pozycjonowanie-strony-firmy-uslug-dronowych",
   title: "SEO i pozycjonowanie strony firmy usług dronowych",
   heading:
-    "SEO i pozycjonowanie strony firmy usług dronowych: oddzielamy inspekcje i pomiary od wesel i piszemy do klienta przemysłowego",
+    "SEO i pozycjonowanie strony firmy dronowej: zlecenia inspekcji i pomiarów",
   excerpt:
     "Zajmuję się SEO firm dronowych. Pod hasłem „usługi dronem” kryją się trzy różne biznesy i tylko dwa z nich płacą. Buduję podstrony pod inspekcje i pomiary, wpisuję pozwolenia i wynik jako fakty, a tanie zapytania przestają dzwonić. Lokalne SEO i widoczność w ChatGPT, Perplexity i Gemini. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
   seo: {
@@ -109,12 +109,12 @@ export const droneServicesSeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Sprzedajemy wynik, a nie nagranie"),
+        h2("Sprzedajemy wynik pracy drona: raporty, ortofotomapy i modele"),
         p("Operator sprzedaje lot. Klient kupuje dokument."),
         p("Ortofotomapę, na której da się mierzyć. Model 3D, który otworzy jego projektant. Raport termowizyjny z zaznaczonymi i opisanymi anomaliami. Kubaturę, którą można wpisać na fakturę."),
         p("Podstrona zbudowana wokół wyniku sprzedaje klientowi, który nigdy wcześniej nie wynajmował drona. Bo opisuje rzecz, którą on już rozumie."),
 
-        h3("Podstrony, które odcinają zapytania, których nie chcecie"),
+        h3("Podstrony, które odsiewają niechciane zapytania"),
         p("Operatorzy tracą po kilka godzin w tygodniu na zapytania, których nigdy nie wycenią. Materiał dla małej firmy, zdjęcie do ogłoszenia, urodziny."),
         p("Przychodzą, bo strona je zaprasza. Zdejmijcie galerię z wesel, wpiszcie widełki za inspekcję, a struktura zapytań zmieni się w ciągu kilku tygodni. Odmowa na stronie jest tańsza niż odmowa przez telefon."),
 

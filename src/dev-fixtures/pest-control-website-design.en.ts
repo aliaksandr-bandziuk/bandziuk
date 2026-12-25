@@ -148,7 +148,7 @@ export const pestControlWebsiteDesignEn = {
         li("your star rating and a couple of fresh reviews that mention the pest"),
         li("association memberships, only those you really hold"),
 
-        h2("Technician and truck photos instead of hazmat stock images on a pest control website"),
+        h2("Technician and truck photos on a pest control website"),
         p("Stock photos of a masked figure in a hazmat suit frighten people and say nothing about you. Your technician in uniform at a front door, a truck with your logo, a bait station placed neatly by a foundation, a sealed gap under a garage door — these show a careful company the neighbors would not mind seeing. Phone photos work if they are taken in daylight; I send your team a short shot list."),
         p("Some customers, bed bug customers above all, prefer that nobody sees a pest control truck outside. If you send unmarked vehicles, the bed bug page says so right beside its button."),
 

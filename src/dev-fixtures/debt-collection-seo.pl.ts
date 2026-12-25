@@ -140,7 +140,7 @@ export const debtCollectionSeoPl = {
         p("Opóźnienia w płatnościach nie rozkładają się równo. W budownictwie są łańcuchy podwykonawców i kaucje gwarancyjne, w transporcie długie terminy płatności i spory o dostawę, agencje pracy wypłacają wynagrodzenia, zanim dostaną zapłatę od klienta. Każda z tych branż ma swój typowy scenariusz."),
         p("Podstrona branżowa, napisana jej językiem, trafia do przedsiębiorcy, który rozpoznaje swoją sytuację w pierwszym akapicie. To także jedne z najłatwiejszych do wygrania wyszukiwań w tej branży, bo konkurencja pisze o windykacji ogólnie."),
 
-        h2("Treści prawne na stronie firmy windykacyjnej: proces tak, porady nie"),
+        h2("Treści prawne na stronie firmy windykacyjnej: opis procesu"),
         p("Tam, gdzie odpowiedź zależy od przepisów — przedawnienie, odsetki, rekompensata za koszty odzyskiwania należności — strona opisuje Wasz proces i kieruje do porady prawnej dla konkretnej sprawy. Nie jestem prawnikiem; treści na granicy porady powinien przejrzeć prawnik przed publikacją."),
         p("Jeśli należycie do związku branżowego i stosujecie jego zasady dobrych praktyk, napiszcie to na stronie z odnośnikiem: to jeden z niewielu sygnałów zaufania, które klient może sam sprawdzić."),
 

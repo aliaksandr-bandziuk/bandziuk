@@ -84,7 +84,7 @@ export const autoRepairSeoEn = {
         p("On urgent searches most people never reach the regular results: the decision happens in the map pack, on distance, rating and whether you are open now. At that moment the site is not a showroom, it is confirmation — people open it to check that you do the specific repair and roughly what it costs."),
         p("So local SEO here starts with the Google Business Profile, not the copy: the right primary category, services with descriptions, real photos of the bays and the lifts, hours, and a phone somebody answers. And I will say plainly what cannot be fixed: distance is not optimisable. If you are out of town and a competitor is round the corner, «auto repair near me» goes to the competitor whatever anyone does. Repair-specific and make-specific searches depend on distance far less — and that is where there is something to win."),
 
-        h2("A page for every repair instead of one services list"),
+        h2("A separate page for every repair service"),
         p("The main SEO work on a garage site is turning the service list into separate pages. Clutch replacement, transmission repair, diagnostics, wheel alignment, suspension work, bodywork — different searches, different volumes, different questions, each needing its own page."),
         p("On that page a driver should find what they would otherwise ask on the phone: how long it takes, whether the car stays overnight, what is included, what the price depends on, what warranty applies and what happens if the fault comes back. That is the content — not «quality repairs on modern equipment», but answers."),
         p("If you specialise in certain makes, those get pages too: «transmission repair» and «transmission repair Passat» behave differently, and the second is usually less competitive with a warmer customer."),
@@ -108,7 +108,7 @@ export const autoRepairSeoEn = {
         p("The first movement in visibility usually shows after about six weeks — new pages starting to collect impressions on long-tail searches. The growth the work is for builds over three to six months, and it is not slower because of effort but because search needs time to crawl pages and accumulate data on them."),
         p("Anyone promising calls in two weeks is promising something they do not control."),
 
-        h2("Who auto repair SEO suits and who it does not"),
+        h2("Who auto repair SEO suits"),
         p("SEO for an auto repair shop suits:"),
         li("shops with a steady service list and their own address;"),
         li("owners willing to show at least a price range;"),
@@ -168,7 +168,7 @@ export const autoRepairSeoEn = {
           ["What is the difference between SEO, GEO and AEO?", "SEO decides your position in Google. GEO is about generative models naming your business. AEO is about the page answering directly so an assistant can quote it. Different jobs, same website, and they reinforce each other."],
           ["How do you get an auto repair shop mentioned by ChatGPT?", "Through text the assistant can read and restate: concrete facts about services, prices and conditions, direct answers at the top of sections, structured data. There is no advertising slot in ChatGPT — there are sources it draws answers from."],
           ["Does SEO work for a two-bay shop?", "Often better than for a large one. Repair-specific and make-specific searches are less competitive, and a small shop can genuinely own them because it really does that work."],
-          ["What if the shop is out of town?", "Stop fighting for «near me» — distance wins those. Take repair, component and make searches where distance matters less, and the specific areas people actually drive from."],
+          ["How does SEO work for an auto repair shop outside town?", "Stop fighting for «near me» — distance wins those. Take repair, component and make searches where distance matters less, and the specific areas people actually drive from."],
           ["Do we need to show prices if they depend on the car?", "A range and an explanation of what moves it. No price filters out more customers than a high price does."],
           ["Can we skip the Google Business Profile?", "On urgent local searches, almost not: the decision happens in the map pack. The profile and the site work as a pair; separately each loses part of the calls."],
           ["How is this different from running ads?", "Ads bring calls immediately and stop with the budget. SEO builds over months and keeps working afterwards. I do the second and do not run campaigns."],

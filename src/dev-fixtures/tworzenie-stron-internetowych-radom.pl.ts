@@ -153,7 +153,7 @@ export const tworzenieStronInternetowychRadomPl = {
         li("zdjęcie z prawdziwego zlecenia albo z Waszego zakładu, a nie ze stocku"),
         p("Niżej są ceny lub widełki, realizacje, opinie z wizytówki Google i obszar działania. Projekt uzgadniamy na podglądzie w przeglądarce, zanim powstanie reszta stron."),
 
-        h2("Przebudowa starej strony albo strona zamiast profilu na Facebooku"),
+        h2("Przebudowa starej strony albo nowa strona w miejsce profilu na Facebooku"),
         p(
           "Częsty punkt wyjścia w Radomiu to strona sprzed wielu lat, której nikt nie umie edytować, albo tylko profil na Facebooku i wpis na Oferteo. Przy przebudowie zachowuję domenę i adresy, które Google już zna, przekierowując je na nowe podstrony, i przenoszę dobre zdjęcia oraz opinie. Profil na Facebooku zostaje, ale to strona staje się miejscem, które należy do Was. Proces opisuję na stronie ",
           link("przebudowa strony internetowej", "/pl/oferty/przebudowa-strony-internetowej"),

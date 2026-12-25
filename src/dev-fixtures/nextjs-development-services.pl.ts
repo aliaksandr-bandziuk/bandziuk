@@ -137,7 +137,7 @@ export const nextjsDevelopmentServicesPl = {
           ".",
         ),
 
-        h2("Headless CMS Sanity: redakcja zmienia treści, a nie wygląd strony"),
+        h2("Headless CMS Sanity: redakcja zmienia treści bez ryzyka dla wyglądu"),
         p("Headless CMS przechowuje treści osobno od wyglądu. W Sanity marketing wypełnia pola — nagłówek, cenę, listę korzyści, pytania i odpowiedzi — a Next.js decyduje, jak je pokazać. Wklejenie tekstu z Worda czy zbyt dużego zdjęcia nie rozsypie układu."),
         li("typy treści projektuję pod Waszą firmę: usługa, realizacja, artykuł, członek zespołu"),
         li("podgląd pokazuje podstronę przed publikacją"),

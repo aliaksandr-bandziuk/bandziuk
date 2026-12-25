@@ -92,7 +92,7 @@ export const bankWebsiteEn = {
         p("I design and build websites for banks and cooperative banks, and design is part of the build rather than a separate invoice. The first thing to settle is the seam. A bank runs two things that customers experience as one: a public site that explains products and a banking application behind a login. They are different systems with different risk profiles, and almost every expensive mistake on a bank website happens where they meet."),
         p("The practical version of that: the public site must never imitate the login, never collect anything that looks like a credential, and never live on a domain that merely resembles the main one. A campaign microsite on its own address teaches customers that bank-like domains are fine to trust — which is exactly the habit phishing depends on, and it also splits the search authority you already paid for."),
 
-        h2("Product conditions belong in data, not in hand-typed pages"),
+        h2("Bank product conditions stored as data on the website"),
         p("On most bank sites a rate appears in six places: the product page, the comparison table, the campaign banner, the FAQ, a PDF and an old landing page nobody remembers. When compliance approves a new figure, five of those get updated and one does not, and the one that does not is the one a customer screenshots."),
         p("So conditions are modelled as structured data with an effective date: approved once, published everywhere, with the old value kept for the archive rather than overwritten. It removes an entire category of risk, and as a side effect it is what makes the same conditions readable by search engines and AI assistants instead of being locked inside an image."),
 

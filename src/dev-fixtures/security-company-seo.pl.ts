@@ -84,7 +84,7 @@ export const securityCompanySeoPl = {
         li("osobna podstrona dla każdego typu obiektu, bo magazyn i budowa to różne problemy"),
         li("osobna podstrona dla ochrony imprez, bo to jeszcze inny zakup: z datą, krótki i planowany z wyprzedzeniem"),
 
-        h3("Przetargi na ochronę: czego pozycjonowanie nie załatwi"),
+        h3("Przetargi na ochronę a pozycjonowanie strony"),
         p("Wolę to powiedzieć przed wystawieniem faktury. Duże kontrakty na ochronę rozstrzyga postępowanie: zamówienie publiczne albo zapytanie ofertowe z listą firm ustaloną wcześniej. Dział zakupów nie szuka wykonawcy w Google i żadna treść tego nie zmieni."),
         p("Wyszukiwarka daje trzy rzeczy warte pieniędzy: przynosi montaż i monitoring, czyli zwykle bardziej marżową część firmy; przynosi mniejsze umowy, o których decyduje jedna osoba, a nie komisja; i sprawia, że wyglądacie poważnie dla osoby, która ma Waszą nazwę z polecenia i sprawdza firmę przed zaproszeniem do przetargu."),
 
@@ -95,7 +95,7 @@ export const securityCompanySeoPl = {
         h2("Koncesja MSWiA i kwalifikowani pracownicy ochrony na stronie agencji"),
         p("Działalność w zakresie usług ochrony osób i mienia wymaga w Polsce koncesji wydawanej przez ministra właściwego do spraw wewnętrznych, a część zadań mogą wykonywać tylko kwalifikowani pracownicy ochrony fizycznej. Numer koncesji i jej zakres zapisane tekstem na stronie to sygnał zaufania, który poważni klienci sprawdzają, i fraza, której szukają osoby poproszone o zweryfikowanie wykonawcy."),
 
-        h2("Monitoring wizyjny i RODO: obowiązki klienta, o których nikt nie mówi"),
+        h2("Monitoring wizyjny i RODO: obowiązki klienta wyjaśnione na stronie"),
         p("Gdy kamera zostaje zamontowana, klient zyskuje obowiązki: co kamery mogą obejmować, jak oznakować teren, jak długo przechowywać nagrania i kto ma do nich dostęp. W rozumieniu RODO administratorem jest zwykle klient, a nie instalator, i większość klientów dowiaduje się o tym dopiero, gdy coś pójdzie nie tak."),
         p("Podstrona, która wyjaśnia to wprost — za co odpowiada instalator, co musi zrobić klient, jaki okres przechowywania da się obronić, gdzie kamery nie powinny patrzeć — to jedna z najbardziej przydatnych podstron, jakie agencja ochrony może opublikować. Pozycjonuje się na pytania zadawane tymi słowami i przekonuje, bo firma, która ostrzega przed obowiązkiem, nie wygląda na taką, która oszczędza na montażu. To ogólny opis przepisów, a nie porada prawna, i podstrona powinna to mówić."),
 

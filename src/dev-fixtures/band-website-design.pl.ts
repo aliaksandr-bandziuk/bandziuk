@@ -144,7 +144,7 @@ export const bandWebsiteDesignPl = {
         p("Płyty, winyle i koszulki często przynoszą więcej niż streaming. Mały sklep na WooCommerce działa w Waszym projekcie graficznym i przyjmuje płatności BLIK, kartą i przez Przelewy24, a wysyłka idzie paczkomatem albo kurierem. Jeśli wolicie nie trzymać kartonów w sali prób, strona może prowadzić do Bandcampa lub drukarni na żądanie, która sama drukuje i wysyła zamówienia. Rzeczy sprzedawane tylko na trasie mogą pojawić się przy konkretnym koncercie."),
         p("Sprzedawać można też wideo: zapis koncertu, warsztaty gry na instrumencie, materiał zza kulis. Płatność przyjmuje Stripe Checkout, a kupujący automatycznie dostaje osobisty link do obejrzenia. Na stronie kursu, którą zrobiłem dla warszawskiego salonu Landi Room, taki link wygasa po 14 dniach, a nagrania nie da się pobrać — przy ponad stu sprzedanych kursach nie było ani jednego przypadku udostępnienia dalej."),
 
-        h2("Newsletter zespołu: własna lista fanów zamiast zasięgów na Instagramie"),
+        h2("Newsletter zespołu: własna lista fanów"),
         p("Obserwujący na Instagramie, Facebooku i TikToku należą do platform. Gdy zmieni się algorytm albo ktoś przejmie konto, tracicie drogę do tych ludzi. Lista mailowa jest Wasza: można ją przenieść do innego dostawcy i napisać do każdego fana w dniu premiery. Zapis jest na każdej podstronie i pyta o e-mail i miasto, żeby o koncercie w Poznaniu napisać tylko fanom z okolic. Podłączam MailerLite albo narzędzie, którego już używacie. Lepiej działa konkretny powód zapisu — demo przed premierą, wcześniejszy dostęp do biletów — niż „zapisz się do newslettera”."),
 
         h2("Strona internetowa dla DJ-a: miksy, oferta na wesela i eventy, rider"),

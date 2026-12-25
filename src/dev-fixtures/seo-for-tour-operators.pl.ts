@@ -181,7 +181,7 @@ export const seoForTourOperatorsPl = {
           ".",
         ),
 
-        h2("Raport z pozycjonowania strony biura podróży: rezerwacje i zapytania, nie tylko pozycje"),
+        h2("Raport z pozycjonowania strony biura podróży: rezerwacje i zapytania"),
         p("Ruch na stronie łatwo zwiększyć artykułami, po których nikt nie kupuje wyjazdu. Mój raport liczy to, z czego żyje biuro: rezerwacje i zapytania z wyszukiwarki z podstroną, z której przyszły, telefony i kliknięcia z wizytówki Google, udział rezerwacji bezpośrednich obok platform, a pozycje na wybrane frazy pokazuję obok tych liczb, a nie zamiast nich. Jeśli zapytania wpadają na e-mail, do systemu rezerwacji albo do CRM, źródło trafia tam razem z nimi, więc wiesz, które wyjazdy sprzedaje Google, a które polecenia."),
 
         h2("Ile kosztuje pozycjonowanie strony biura podróży"),

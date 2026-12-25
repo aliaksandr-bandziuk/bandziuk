@@ -22,7 +22,7 @@ export const daycareSeoPl = {
   group: "daycare-seo",
   slug: "pozycjonowanie-strony-zlobka-i-przedszkola",
   title: "Pozycjonowanie strony żłobka i przedszkola",
-  heading: "Pozycjonowanie strony żłobka i przedszkola: jak zapełnić miejsca, które naprawdę macie wolne",
+  heading: "Pozycjonowanie strony żłobka i przedszkola: zapisy rodziców z okolicy",
   excerpt:
     "Zajmuję się pozycjonowaniem stron żłobków, klubów dziecięcych i przedszkoli niepublicznych: podstrony grup wiekowych, wolne miejsca i lista oczekujących, wpis do rejestru i kwalifikacje kadry na stronie, wizytówka Google i widoczność w odpowiedziach AI — mierzone w zapisach na konkretne miejsca.",
   seo: {
@@ -97,11 +97,11 @@ export const daycareSeoPl = {
       content: [
         p("Zajmuję się pozycjonowaniem stron żłobków, klubów dziecięcych i przedszkoli niepublicznych: audyt, poprawki w kodzie i tekstach oraz comiesięczny raport z zapytań i zapisów."),
 
-        h2("Pozycjonowanie strony żłobka i przedszkola: tu celem nie jest więcej ruchu"),
+        h2("Pozycjonowanie strony żłobka i przedszkola: zapełnione miejsca w grupach"),
         p("Prawie każda firma, z którą pracuję, chce tylu zapytań, ile da radę obsłużyć. Żłobek i przedszkole to wyjątek: budynek mieści określoną liczbę dzieci, przepisy ograniczają liczebność grup, a nabór jest sezonowy. Sukces to nie większa liczba odwiedzin, tylko cztery wolne miejsca w grupie maluchów zajęte przed wrześniem — przez rodziny, które mieszkają na tyle blisko, żeby przyprowadzać dziecko pieszo."),
         p("To zmienia sens pracy. Celem jest zapełnienie konkretnych miejsc, więc strona musi mówić, które są wolne, a praca ma naturalny koniec. Jeśli wszystkie grupy są pełne i jest lista oczekujących, w tym miesiącu nie mam czego sprzedać — wolę to powiedzieć, niż brać abonament za ruch, którego nie wykorzystacie. Wtedy warto przygotować następny nabór i dbać o listę."),
 
-        h2("Rodzic szuka grupy wiekowej i odległości, a nie „przedszkola”"),
+        h2("Rodzic szuka przedszkola po grupie wiekowej i odległości od domu"),
         p("Rodzic wpisuje to, czego potrzebuje, razem z dzielnicą, wiekiem dziecka albo godzinami: „żłobek Mokotów”, „przedszkole niepubliczne Wrocław Krzyki”, „klub dziecięcy od 1 roku”, „przedszkole dwujęzyczne”, „żłobek otwarty do 18”."),
         p("W Polsce to ważniejsze niż gdzie indziej, bo żłobek i klub dziecięcy (dla dzieci do lat trzech) to inne placówki niż przedszkole, działające na innych zasadach. Rodzic, który szuka opieki dla dwulatka, szuka czegoś innego niż rodzic trzylatka. Strona, która nazywa wszystko „naszą ofertą”, nie odpowiada żadnemu z nich."),
         li("podstrona albo wyraźna sekcja dla każdej grupy wiekowej, z godzinami i liczbą dzieci w grupie"),
@@ -109,11 +109,11 @@ export const daycareSeoPl = {
         li("godziny zapisane jako godziny, z najwcześniejszym przyprowadzeniem i najpóźniejszym odbiorem"),
         li("co obejmuje czesne — wyżywienie, zajęcia dodatkowe, wycieczki — a co jest dodatkowo płatne"),
 
-        h3("Wolne miejsca w żłobku i przedszkolu: informacja, której prawie nikt nie publikuje"),
+        h3("Wolne miejsca w żłobku i przedszkolu na stronie: informacja, której szukają rodzice"),
         p("Najbardziej przydatne zdanie na stronie placówki to ile jest wolnych miejsc, w której grupie i od kiedy. Rodzic nie przegląda stron dla przyjemności; rozwiązuje datę — powrót do pracy, koniec urlopu rodzicielskiego, przeprowadzkę. Strona, która odpowiada „dwa miejsca w grupie maluchów od stycznia”, zamienia wizytę w telefon."),
         p("Informacja się zmienia, więc piszcie ją z datą: „wolne miejsca na 1 grudnia”. Nieaktualna informacja szkodzi bardziej niż jej brak, a aktualizacja to pięć minut pracy osoby, która odbiera telefon."),
 
-        h3("Lista oczekujących to atut, a nie przeprosiny"),
+        h3("Lista oczekujących żłobka jako dowód popytu"),
         p("Pełna placówka zwykle przestaje się pokazywać, a to odwrotność tego, co warto robić. Rodzic, który dziś szuka miejsca na przyszły wrzesień, to najłatwiejszy zapis, jaki zrobicie: często jest jeszcze na urlopie i decyduje z rocznym wyprzedzeniem. Podstrona listy oczekujących, która wyjaśnia, jak działa lista i co dzieje się, gdy zwolni się miejsce, zbiera tych rodziców, zamiast oddawać ich innym."),
 
         h2("Rejestr, kadra i bezpieczeństwo: rodzic sprawdza placówkę, zanim zadzwoni"),

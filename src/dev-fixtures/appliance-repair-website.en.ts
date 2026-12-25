@@ -19,7 +19,7 @@ export const applianceRepairWebsiteEn = {
   slug: "appliance-repair-website-design",
   title: "Website Design for Appliance Repair Companies",
   heading:
-    "Website design for appliance repair companies: a site that books the visit and tells the technician which part to bring",
+    "Appliance repair website design: online booking with model and fault details",
   excerpt:
     "I build websites for appliance repair companies. The customer is standing next to a leaking washing machine with one hand free. The site has to take the booking in under two minutes and pass you the model, the fault and the address, so the van arrives with the right part. Website from €2000, audit of an existing one €250.",
   seo: {
@@ -55,7 +55,7 @@ export const applianceRepairWebsiteEn = {
       _type: "portfolioPickBlock",
       _key: k("b"),
       eyebrow: "Portfolio",
-      title: "Portfolio: service businesses whose website has to take the job, not describe it",
+      title: "Portfolio: service business websites that take bookings and orders",
       subtitle:
         "What these share with an appliance repair company: the customer decides in minutes, the enquiry has to arrive complete, and the growth came from structure and content rather than bought links. A car service with the same call-now pattern. A wheel repair workshop in Warsaw. An internet provider checked address by address. A beauty studio selling one service online. A 3D scanning company whose organic traffic grew twenty-nine times.",
       picks: [
@@ -71,7 +71,7 @@ export const applianceRepairWebsiteEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("An appliance repair website is a dispatch desk, not a brochure"),
+        h2("An appliance repair website that works as a dispatch desk"),
         p("I build websites for appliance repair companies. The work starts with one thing I need from you: what the technician must know before he loads the van."),
         p("Picture the person who is about to become your customer. The washing machine has stopped mid-cycle with water in the drum. There is a towel on the floor. He has one hand free and a phone he is holding over the mess."),
         p("He is not reading about your twenty years of experience. He wants to hand the problem to somebody today, and he will give it to whoever makes that easiest in the next two minutes."),
@@ -96,7 +96,7 @@ export const applianceRepairWebsiteEn = {
         p("Write it on the page: what the call-out costs, what the diagnosis costs, whether it is deducted from the repair, and what happens if he decides not to repair."),
         p("That paragraph does two jobs. It removes the argument at the door, and it quietly filters out the people who were hoping somebody would look at a fifteen-year-old dryer for free."),
 
-        h3("Service area on an appliance repair website: a list of towns, not a circle on a map"),
+        h3("Service area on an appliance repair website as a list of towns"),
         p("Every appliance repair site has a map with a circle. Nobody reads a circle."),
         p("Write the towns and districts you actually drive to, with the ones that cost extra marked as such. A person checking whether you come to his village wants to see its name, and he wants to see it in text, because that is also how a search engine and an assistant read it."),
 
@@ -159,7 +159,7 @@ export const applianceRepairWebsiteEn = {
           ["How long does it take to build?", "Three to five weeks for a full site, less for a landing page. The slow part is never the code — it is getting the real figures out of you: fees, warranty terms, which towns you actually drive to."],
           ["Do we have to publish the call-out and diagnostic fee?", "I strongly recommend it. Hiding it moves the argument to the doorstep, where it costs you the job and a review. Published, it filters out the people who expected a free look at a fifteen-year-old dryer."],
           ["Our customers just phone us. Why do we need a site at all?", "They phone because they found you somewhere, and they decided to phone you rather than the next number because of what they saw. The site is where that decision is made, and it is also what your Google listing links to."],
-          ["Why only four fields in the booking form?", "Because every extra field loses bookings invisibly: the customer does not complain, he calls a competitor. The appliance, the fault, a photo of the model plate and the address are the four things that let you arrive with the right part."],
+          ["Four fields in an appliance repair booking form: is that enough?", "Because every extra field loses bookings invisibly: the customer does not complain, he calls a competitor. The appliance, the fault, a photo of the model plate and the address are the four things that let you arrive with the right part."],
           ["Can you work with the site we already have?", "Often yes, and it is cheaper. The audit answers that honestly — three fixes or a rebuild. I will say which, and I have no interest in selling a rebuild that is not needed."],
           ["Will the new site rank, or is SEO separate work?", "The site is built so that ranking is possible: appliance and brand structure, clean text, structured data, speed. Actually ranking it is the ongoing work described on the appliance repair SEO page."],
           ["Do you build in Polish, English and Russian?", "Yes, and it matters here: a repair company in a city with a mixed population loses bookings when the site exists in one language only."],

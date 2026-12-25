@@ -34,7 +34,7 @@ export const accountingFirmWebsiteEn = {
   group: "accounting-firm-website",
   slug: "accounting-firm-website",
   title: "Accounting Firm Website Development",
-  heading: "Accounting firm website development: a site that tells a client you handle their case specifically",
+  heading: "Accounting firm website development: service pages that bring client enquiries",
   excerpt:
     "Most accounting firm sites are the same template with a different logo, and they read as interchangeable because they are. This page is about the build: a page per client type, prices as far as you will go, document exchange that does not become a liability, and a site you can edit yourself. From €2,000.",
   seo: {
@@ -98,7 +98,7 @@ export const accountingFirmWebsiteEn = {
         h2("Accounting firm website design that survives contact with the content"),
         p("A design shown as three pretty screens usually falls apart when the real material arrives: a service list with twenty items, a bio that runs to two paragraphs, a fee table with footnotes, and a disclaimer the firm is obliged to carry. So the design is built against the real content — your service list, your bios, your fee structure — rather than against placeholder text. That is also why I ask for the material before drawing anything."),
 
-        h2("A page per client type, as pages rather than a list"),
+        h2("A separate page for each type of accounting client"),
         p("Accounting is bought by segment. An e-commerce seller with inventory across states, a construction firm with progress billing and retainage, a dental practice with equipment leases, a freelancer who has just crossed a registration threshold — different questions, different software, different anxieties. One page listing all of them answers none of them."),
         li("the segment named in the heading, not in the third paragraph;"),
         li("the specific problems that segment brings, in its own words;"),
@@ -178,7 +178,7 @@ export const accountingFirmWebsiteEn = {
           ["How much does a website for an accounting firm cost?", "From €2,000 for a full site with client-type pages, fees, document routing and an editable CMS. €700–1,400 for a landing page covering one segment. From €1,000 to move off a vendor template while keeping the rankings. The number of segments, offices and team members is what moves it."],
           ["Should we publish our fees?", "As far as you are willing, and something is much better than nothing. A monthly fee for a defined scope or a fixed price for an annual return at a stated revenue level. «Contact us for a quote» reads as expensive and awkward, and it guarantees that every unqualified enquiry reaches you by phone."],
           ["Can clients send documents through the site?", "They should not upload them to the website itself — that puts sensitive material on web hosting, outside the system your practice runs on. The site routes clients into the portal your practice software already provides, with a clear explanation of what to send."],
-          ["Why separate pages for different client types?", "Because that is how accounting is bought and how it is searched for. A page that names the visitor's own situation does not get compared on price with three identical pages; a page listing every service does."],
+          ["How do separate pages for each client type help an accounting firm?", "Because that is how accounting is bought and how it is searched for. A page that names the visitor's own situation does not get compared on price with three identical pages; a page listing every service does."],
           ["We are on an industry template. Is it worth moving?", "If pages can be added and text edited, often not. If the structure is fixed and every change goes through a support ticket, then yes, and within a year it is cheaper. I say which case it is before quoting rather than after."],
           ["Do you design as well as build?", "Both, and the design is included in the price rather than quoted separately — a design nobody builds is not worth paying for. The design is also drawn against your real service list and bios, not against placeholder text, because that is where template designs fall apart."],
           ["Can we update the site ourselves?", "Yes, and in this profession you will need to: fees, people and deadline dates change. Those are edited without a developer. Structural changes, like adding a new client segment, are quick work but not yours to do."],

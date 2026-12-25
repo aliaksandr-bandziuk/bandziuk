@@ -106,7 +106,7 @@ export const smallBusinessWebsiteDesignPl = {
         p("Strony dla małych firm buduję sam: struktura, projekt, wdrożenie i start, bez przekazywania zadań."),
         p("Tworzę strony internetowe dla małych firm — projekt graficzny, wykonanie, teksty i uruchomienie — więc za całość odpowiada jedna osoba, a cena jest znana, zanim napiszecie. Właściciel małej firmy zwykle sam odbiera telefony, wystawia faktury i jeździ do klientów. Strona ma mu w tym pomagać: przyprowadzać zapytania, odpowiadać na powtarzające się pytania i nie wymagać opieki co tydzień."),
 
-        h2("Czego mała firma potrzebuje od strony internetowej"),
+        h2("Strona internetowa dla małej firmy: oferta, okolica i kontakt"),
         p("Klient, który trafia na stronę małej firmy, chce w kilka sekund sprawdzić trzy rzeczy: czy robicie to, czego szuka, czy działacie w jego okolicy i jak się z Wami skontaktować. Dopiero potem patrzy na ceny, zdjęcia i opinie. Strona internetowa dla małej firmy jest układana właśnie w tej kolejności:"),
         li("pierwsze zdanie mówi, co robicie i gdzie — „Hydraulik Warszawa Bemowo”, a nie „Profesjonalizm i pasja”"),
         li("telefon i WhatsApp są widoczne bez przewijania, na każdej podstronie"),

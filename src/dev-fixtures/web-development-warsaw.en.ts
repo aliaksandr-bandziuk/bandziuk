@@ -109,7 +109,7 @@ export const webDevelopmentWarsawEn = {
       content: [
         p("I am a web developer and SEO specialist based in Warsaw: I design the site, build it, set up the SEO and launch it myself, with no handover between people. Most of the work happens remotely, but I am registered here, invoice in Poland, and can meet in Warsaw when a first conversation face to face settles more than three emails."),
 
-        h2("Web design in Warsaw: what a local developer knows that a remote one does not"),
+        h2("Web design in Warsaw: what a local developer knows"),
         p("Web development can be done from anywhere, so the argument for someone in Warsaw is not proximity for its own sake. It is the set of things a developer from elsewhere tends not to know:"),
         li("invoicing that fits Polish requirements, and VAT invoices your own clients will expect"),
         li("the payment methods customers here look for at checkout: BLIK first, then Przelewy24 and cards"),

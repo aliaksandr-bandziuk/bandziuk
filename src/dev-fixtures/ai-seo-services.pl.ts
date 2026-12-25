@@ -98,7 +98,7 @@ export const aiSeoServicesPl = {
         li("czy te fakty się ze sobą zgadzają"),
         p("Usługi AI SEO obejmują to wszystko, a zwykłe SEO zostaje częścią pracy: podsumowania AI w Google korzystają ze stron, które już są wysoko, a ChatGPT i Perplexity częściej sięgają po wideo, sieci zawodowe, fora i duże serwisy. Wysiłek w jednym kanale sam nie przenosi się na drugi, więc dzielę go między nie świadomie."),
 
-        h2("Czym jest SEO AI, a czym nie jest"),
+        h2("SEO AI: widoczność w odpowiedziach ChatGPT, Perplexity i Gemini"),
         p("„SEO AI” oznacza dwie różne rzeczy. Pierwsza to SEO pod wyszukiwanie AI: widoczność firmy i poprawny opis w odpowiedziach asystentów. Druga to SEO robione narzędziami AI: generatory tekstów, masowe treści, automatyczne linki. Moje usługi to pierwsze. Narzędzi AI używam tam, gdzie oszczędzają czas — przy grupowaniu fraz czy sprawdzaniu stron — ale nie sprzedaję masowo generowanych treści: rzadko się pozycjonują, a asystent nie ma powodu cytować strony, która mówi to samo co tysiąc innych."),
 
         h2("Jak asystenci AI wybierają firmy, które wymieniają"),

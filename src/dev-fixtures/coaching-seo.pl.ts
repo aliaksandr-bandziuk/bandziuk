@@ -20,7 +20,7 @@ export const coachingSeoPl = {
   group: "coaching-seo",
   slug: "pozycjonowanie-strony-coacha",
   title: "Pozycjonowanie strony coacha",
-  heading: "Pozycjonowanie strony coacha: jak zostać znalezionym przez osobę, której naprawdę pomożecie",
+  heading: "Pozycjonowanie strony coacha: klienci szukający Waszej specjalizacji w Google i AI",
   excerpt:
     "Zajmuję się pozycjonowaniem stron coachów i firm coachingowych: podstrony sytuacji, z którymi przychodzą klienci, certyfikaty i opinie zapisane tekstem, ceny sesji i pakietów oraz widoczność w odpowiedziach AI — mierzone w umówionych rozmowach, a nie w odsłonach.",
   seo: {
@@ -109,7 +109,7 @@ export const coachingSeoPl = {
         li("nie twórzcie podstron pod pracę, której wolelibyście nie brać"),
         p("To także uczciwy filtr. Coach, który nie potrafi nazwać trzech sytuacji, w których jest lepszy od przeciętnej, ma problem z pozycjonowaniem na rynku, a nie w wyszukiwarce."),
 
-        h2("Coaching online: strona coacha konkuruje w całej Polsce, a nie w mieście"),
+        h2("Coaching online: strona coacha zdobywa klientów w całej Polsce"),
         p("Prawie każdy inny zawód, dla którego piszę takie strony, kupuje się lokalnie. Coaching zwykle nie: sesje odbywają się na wideo. Coach z małego miasta konkuruje na równi z coachem z Warszawy, ale polem gry jest cały język, a nie dwadzieścia gabinetów w okolicy."),
         p(
           "Są dwa wyjątki. Coaching prowadzony na miejscu — warsztaty dla zespołów, praca z zarządem w firmie — jest lokalny i wtedy wizytówka Google i podstrona miasta mają znaczenie. Opisuję to na stronie ",

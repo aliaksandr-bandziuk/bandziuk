@@ -123,7 +123,7 @@ export const seoForLawFirmsPl = {
         li("imiona i nazwiska prawników, tytuł zawodowy, izba, języki"),
         li("adres, godziny i sposób umówienia spotkania, także konsultacji online"),
         li("artykuły objaśniające przepisy i procedury, podpisane przez autora"),
-        h3("Czego nie robię przy pozycjonowaniu strony adwokata i radcy prawnego"),
+        h3("Pozycjonowanie strony adwokata i radcy prawnego w granicach zasad etyki"),
         li("tytułów typu „najlepszy adwokat w mieście” i porównań z innymi kancelariami"),
         li("obietnic wygranej, gwarantowanych kwot czy terminów"),
         li("cen i rabatów podawanych jako zachęta do powierzenia sprawy"),
@@ -180,7 +180,7 @@ export const seoForLawFirmsPl = {
         li("zastrzeżenie, że tekst nie jest poradą w indywidualnej sprawie"),
         p("Teksty mogę przygotować na podstawie notatek albo nagrania prawnika, ale treść merytoryczną sprawdza i podpisuje autor z kancelarii. Jeden rzetelny artykuł miesięcznie daje więcej niż dziesięć ogólnych."),
 
-        h2("Linki do strony kancelarii prawnej: skąd je zdobywam i czego nie kupuję"),
+        h2("Linki do strony kancelarii prawnej: skąd je zdobywam"),
         p("Pozycja strony kancelarii zależy nie tylko od tego, co na niej napisano, ale i od tego, kto się do niej odwołuje. W branży prawniczej widać to wyraźniej niż gdzie indziej: Google ocenia treści prawne surowiej i szuka potwierdzenia, że za stroną stoi kancelaria z nazwiskami i adresem, a nie witryna postawiona na kwartał."),
         p("Punkt wyjścia zwykle już istnieje i nic nie kosztuje. Zaczynam od listy miejsc, które wymieniają nazwiska prawników z kancelarii — część z nich nie prowadzi żadnego odnośnika, choć mogłaby:"),
         li("rejestry zawodowe i katalogi prowadzone przez izby, z aktualnym adresem strony"),

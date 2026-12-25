@@ -112,7 +112,7 @@ export const recruitmentAgencyWebsitePl = {
         h2("Strona agencji rekrutacyjnej: dwie grupy, które chcą przeciwnych rzeczy"),
         p("Strona agencji rekrutacyjnej ma problem, którego nie zna większość firm: musi przekonać dwie grupy, których interesy idą w przeciwne strony, pod jednym adresem i w tym samym czasie. Pracodawca chce dowodów rzetelności — jak szukacie kandydatów, jak ich sprawdzacie, co się dzieje, gdy zatrudnienie nie wyjdzie. Kandydat chce szybkości i dyskrecji — właściwych ofert, krótkiej aplikacji i pewności, że obecny pracodawca się nie dowie. Większość stron agencji obsługuje jedną stronę: korporacyjną broszurę z ofertami trzy kliknięcia dalej albo tablicę ogłoszeń bez niczego, co przekonałoby firmę do zlecenia."),
 
-        h2("Strona agencji pracy: dwie ścieżki zamiast kompromisu"),
+        h2("Strona agencji pracy: osobne ścieżki dla pracodawców i kandydatów"),
         p("Rozdzielenie odbiorców to decyzja o strukturze, a nie o wyglądzie. Ścieżka dla pracodawców odpowiada na pytania, które decydują o zleceniu: sposób pozyskiwania kandydatów, głębokość weryfikacji, terminy, wynagrodzenie agencji, gwarancje, branże, które znacie, i numer w rejestrze agencji zatrudnienia (KRAZ). Ścieżka dla kandydatów służy przeglądaniu i aplikowaniu: wyszukiwarka, filtry, podstrony ofert, krótki formularz, powiadomienia o nowych ofertach. Każda ma własną nawigację, ton i wezwania, a strona główna kieruje każdego na właściwą jednym kliknięciem."),
 
         h2("Podstrony ofert pracy z danymi strukturalnymi JobPosting"),

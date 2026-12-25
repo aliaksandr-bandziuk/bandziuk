@@ -138,7 +138,7 @@ export const optometrySeoPl = {
         p("Najczęstsze pytania przed wizytą dotyczą pieniędzy: ile kosztuje badanie, ile szkła progresywne, czy salon realizuje zlecenia NFZ na okulary i czy można rozłożyć płatność. Cennik tekstem — widełki dla szkieł jednoogniskowych i progresywnych, cena badania, cena doboru soczewek — odpowiada na te wyszukiwania i oszczędza telefonów. Jeśli realizujecie zlecenia NFZ, osobna podstrona wyjaśnia, co zabrać i jak wygląda dopłata."),
         p("Raty albo płatność odroczona przy droższych okularach to informacja, której klient szuka przy cenniku szkieł progresywnych. Wystarczy jedno zdanie z nazwą operatora i uwagą, że decyzję kredytową podejmuje on, a nie salon. Cennik w PDF albo na zdjęciu witryny nie odpowie na żadne z tych wyszukiwań, bo wyszukiwarka i asystent AI czytają tekst."),
 
-        h2("Informacja zamiast reklamy: okulista, optometrysta i RODO na stronie salonu optycznego"),
+        h2("Strona salonu optycznego: okulista, optometrysta i RODO w granicach zasad"),
         p("Informacja o świadczeniach lekarza okulisty nie może mieć cech reklamy (art. 14 ust. 1 ustawy o działalności leczniczej); optometrysta jest dziś zawodem medycznym, więc warto pisać o badaniu tak samo rzeczowo i sprawdzić aktualne zasady dla tego zawodu. W praktyce: fakty o badaniu, kwalifikacje osoby, która bada, ceny i godziny — bez obietnic „idealnego widzenia” i bez porównań z innymi salonami. Sprzedaż oprawek i okularów przeciwsłonecznych to zwykły handel, ale strona powinna wyraźnie oddzielać go od części zdrowotnej."),
         p("Każda podstrona o zdrowiu oczu podaje autora albo osobę sprawdzającą, z kwalifikacjami i datą weryfikacji. Formularz zapisu pyta o imię, telefon, salon i termin, a nie o objawy; dane o zdrowiu to w RODO szczególna kategoria. Odpowiedzi na opinie nie potwierdzają, że ktoś był pacjentem. To ogólne wskazówki, nie opinia prawna."),
 
@@ -157,7 +157,7 @@ export const optometrySeoPl = {
           ".",
         ),
 
-        h2("Pozycjonowanie a marketing salonu optycznego: co robię, a czego nie"),
+        h2("Pozycjonowanie a marketing salonu optycznego: zakres mojej pracy"),
         p("Marketing salonu optycznego to zwykle gazetki promocyjne, media społecznościowe, kampanie i przypomnienia o kolejnym badaniu. Mój zakres jest węższy: wyszukiwarka i sama strona, którą mogę też zbudować. Gazetki, reklamy i profile w mediach społecznościowych zostają przy Waszym zespole lub agencji. Ja zostawiam po sobie podstrony, uporządkowane wizytówki i fakty, które Google i asystenci AI potrafią odczytać — na stronie, która należy do Was."),
         p(
           "Gdy obecnej strony nie opłaca się poprawiać, zajrzyjcie na stronę ",

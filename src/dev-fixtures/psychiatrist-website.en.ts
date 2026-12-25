@@ -100,7 +100,7 @@ export const psychiatristWebsiteEn = {
         li("the current wait as one editable line that a receptionist can change in ten seconds — the single most useful sentence on the whole site;"),
         li("whether the book is open at all today, because that is the question behind the visit."),
 
-        h2("A page written for referring doctors, not for patients"),
+        h2("A page written for referring doctors"),
         p("A psychiatric practice gets a large share of its patients through other professionals: GPs, therapists, paediatricians, occupational health. They need different things from the same site and they look for them quickly between appointments — what you accept, what to put in a referral letter, how urgent cases are handled, a direct line that is not the general phone number, and whether you write back to the referrer afterwards."),
         p("One page answers all of it, and it is usually the cheapest page on the site to build and the most profitable to have."),
 
@@ -166,7 +166,7 @@ export const psychiatristWebsiteEn = {
           ["How is this different from a therapist website?", "Three things only a psychiatric practice has: prescribing, which limits what the site may say; a closed or nearly closed book, which makes intake criteria and the current wait the most important text on the page; and referring colleagues, who need their own page. The therapist page covers the rest."],
           ["Should we publish our waiting time?", "Yes, as one line a receptionist can edit in seconds. It is the single most useful sentence on a psychiatric practice site: it stops unsuitable enquiries, sets expectations and saves your team the same phone call many times a day."],
           ["Can the site mention the medicines we prescribe?", "It can describe conditions, assessment and treatment approaches, but across the EU advertising prescription-only medicines to the public is prohibited, so brand names and promises about what a medicine will do stay off the page."],
-          ["What about people who arrive in crisis?", "The site carries a short, calm block, visible on every page, that says what to do when it cannot wait, gives the local emergency and crisis numbers, and states plainly that the practice does not provide urgent care out of hours."],
+          ["How does a psychiatrist website help people who arrive in crisis?", "The site carries a short, calm block, visible on every page, that says what to do when it cannot wait, gives the local emergency and crisis numbers, and states plainly that the practice does not provide urgent care out of hours."],
           ["We see patients abroad by video. Does that change the site?", "Yes. The site states which jurisdictions you are licensed in and which patients you can see remotely, and the booking form asks before the slot is taken rather than after."],
           ["Do you work with medical practices?", "Yes, and the method accounts for it: wording that avoids promises, a review step before publishing, and forms that handle health data carefully rather than as an afterthought."],
           ["Will patients be able to book online?", "Where it suits the practice. Many psychiatric practices prefer a request form that your team triages against intake criteria rather than an open calendar, and the site is built for whichever of the two you actually want."],

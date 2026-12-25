@@ -145,7 +145,7 @@ export const seoForChiropractorsPl = {
         p("Profile w Booksy i ZnanyLekarz przynoszą wielu gabinetom rezerwacje i są wysoko dla fraz „fizjoterapeuta + miasto”. Obok Waszego profilu serwis pokazuje jednak innych terapeutów z okolicy, a opis metod jest krótki. Profil warto prowadzić starannie i jednocześnie budować własną stronę, która wygrywa wyszukiwania nazwy gabinetu i problemów. Kalendarz z serwisu można osadzić na stronie, a nazwa, adres i godziny muszą być wszędzie takie same."),
         p("Formularz kontaktowy na stronie nie powinien pytać o objawy i wyniki badań: dane o zdrowiu to w RODO szczególna kategoria. Imię, telefon i preferowany termin wystarczą, a do tego klauzula informacyjna i umowa powierzenia z dostawcą formularza. To ogólne wskazówki, nie opinia prawna."),
 
-        h2("Informacja, nie reklama: zasady dla fizjoterapeutów a treści na stronie gabinetu"),
+        h2("Zasady dla fizjoterapeutów a rzetelna treść na stronie gabinetu"),
         p("Gabinet zarejestrowany jako podmiot wykonujący działalność leczniczą może informować o świadczeniach, ale nie powinien ich reklamować, a fizjoterapeutów obowiązują też zasady etyki zawodowej Krajowej Izby Fizjoterapeutów. W praktyce strona podaje fakty — zakres usług, kwalifikacje, cennik, godziny — bez obietnic wyleczenia, bez „najlepszego fizjoterapeuty w mieście” i bez porównań z innymi gabinetami."),
         p("U Giuseppe system zarządzania treścią ostrzega przy zapisie tekstu, który zawiera sformułowania ryzykowne w świetle włoskich zasad reklamy usług medycznych. Podobną listę słów można przygotować dla gabinetu fizjoterapii. Zasady się zmieniają, więc sprawdźcie aktualne stanowisko KIF albo skonsultujcie treści z prawnikiem; nie udzielam porad prawnych."),
 

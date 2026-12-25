@@ -120,7 +120,7 @@ export const architectureStudioWebsiteEn = {
         li("no heavy slider or animation library in the way of the work"),
         p("The images a visitor sees are as sharp as you exported them, and the portfolio appears before they decide to leave."),
 
-        h2("Project pages on an architecture website, not a gallery"),
+        h2("Project pages on an architecture website: one page per building"),
         p("Most studio sites treat projects as gallery items: a thumbnail, a lightbox, perhaps a caption. Search engines find nothing there to read, so the studio’s strongest asset contributes nothing to being found. Each project gets its own page:"),
         li("the brief and the client’s situation, the site and its constraints"),
         li("the decisions and why they were made, materials, area and budget range if you share it"),

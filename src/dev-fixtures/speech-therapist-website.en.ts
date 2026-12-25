@@ -26,7 +26,7 @@ export const speechTherapistWebsiteEn = {
   slug: "speech-therapist-website-design",
   title: "Speech therapist website design",
   heading:
-    "Speech therapist website design: pages by the child's age, bilingual families, and the licence question answered before the booking",
+    "Speech therapist website design: pages by age and concern, online booking",
   excerpt:
     "Websites for speech and language therapy practices: pages written in the parent's words rather than in clinical terms, a page for bilingual and expat families, your credential and jurisdictions stated plainly, and a clear line around what works online. Design included, from €2,000.",
   seo: {
@@ -78,7 +78,7 @@ export const speechTherapistWebsiteEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("A speech therapist's website opens with the parent's words, not clinical terms"),
+        h2("A speech therapist's website opens with the parent's words"),
         p("I build websites for speech therapy practices: pages per problem, session length and prices in text, booking, and a structure assistants can read."),
         p("I design and build websites for speech and language therapy practices, and design comes with the build rather than on a separate invoice. The biggest problem with almost every speech therapy site is not the design: the therapist writes «expressive language delay», «articulation disorder», «childhood-onset fluency disorder», and the parent types «two year old not talking», «can't say r», «stutters», «hard to understand». Those are two different languages, and a site written in the first never meets the person searching in the second."),
         p("So the structure is built out of the parent's phrasing, with the clinical term standing next to it in the same paragraph: the page gets found on the live query and stays professionally correct. There is a second gain. A parent who hears «articulation disorder» for the first time from a paediatrician lands on a page where that term is explained in their own words, and stays."),
@@ -95,7 +95,7 @@ export const speechTherapistWebsiteEn = {
         li("what the evaluation will actually involve for that concern, and the span of time usually discussed;"),
         li("when this is not a speech therapist at all but an audiologist, a neurologist or an orthodontist — that directness brings more enquiries than it loses."),
 
-        h2("Bilingual and expat families: the page almost no practice has written"),
+        h2("Bilingual and expat families: a page of their own"),
         p("In families living outside the country of their language this is the main question and the main fear: whether the second language is holding the child back, whether mixing words is normal, whether that is why they spoke later. Parents look for the answer in their own language, find general articles, and do not find a therapist who works with exactly this."),
         p("A page for bilingual families closes a query the competition leaves open: what is expected in bilingual development and what genuinely needs attention; which language the evaluation runs in and why both have to be assessed; how sessions work when home is one language and school is another. For a practice serving expat families it is usually the most visited page on the site after the home page."),
 
@@ -110,7 +110,7 @@ export const speechTherapistWebsiteEn = {
         p("Parents ask this in their first message, and an evasive answer costs the booking. You cannot give a number and you cannot promise a date, but you can describe how it works: the evaluation takes this long, after it you give a range and a frequency, after a few weeks you look at what changed and the range narrows."),
         p("The same place carries the sentence about practice at home — ten to fifteen minutes a day from the parent. Placed before the booking rather than after, it works as a filter: the families expecting the therapist to fix it alone go elsewhere, and the ones who will see progress stay. Next to it goes the price of the evaluation and of a session, because the parent is working out a monthly figure either way."),
 
-        h2("Online speech therapy: what a therapist does and does not do"),
+        h2("Online speech therapy: what a therapist does"),
         p("Teletherapy made practices international, which is exactly why the site needs a line. Some work goes well over video: carryover of a sound, vocabulary and grammar, reading and writing, sessions with teenagers and adults. Some needs presence or at least caveats: eliciting certain sounds, where you have to see the articulators closely; a small child who will not hold attention at a screen; myofunctional work."),
         p("A site that separates the two gets enquiries from other countries and does not get cancellations and refunds. The same block carries the technical ask: a computer rather than a phone, and an adult sitting with the child for the first sessions."),
 
@@ -168,7 +168,7 @@ export const speechTherapistWebsiteEn = {
           ["Do we need a page for bilingual families?", "For a practice serving expat families it is usually the most visited page after the home page. Parents fear the second language is holding the child back, look for an answer in their own language and cannot find a therapist who works with exactly that."],
           ["What should the site say about licensing?", "The credential you hold and the body behind it, the states or countries where you are licensed, whether you hold a privilege under an interstate compact if you use one, and what you can offer a family outside those borders. It reads like administration and works like sales."],
           ["Should we mention written evaluation reports?", "Yes, in one sentence: whether you provide one, after how many appointments and at what cost. Many parents are looking for that document by name and phone down the list of sites that stay silent about it."],
-          ["What do we say about the number of sessions?", "Not a number and not a date, but the order of work: how long the evaluation takes, that you then give a range and a frequency, and after what period the range narrows. That paragraph removes more objections than a page about qualifications."],
+          ["How should a speech therapist website talk about the number of sessions?", "Not a number and not a date, but the order of work: how long the evaluation takes, that you then give a range and a frequency, and after what period the range narrows. That paragraph removes more objections than a page about qualifications."],
           ["How should teletherapy be described?", "With a line drawn: what goes well over video — carryover of a sound, vocabulary and grammar, reading and writing, teenagers and adults — and what needs presence or caveats. That site brings enquiries from other regions and avoids cancellations and refunds."],
           ["Do we need a page for adults after a stroke?", "If you take those patients, yes, a separate one. It is read by the patient's adult children in the first weeks after the event, and they need different answers from the parents of young children."],
           ["Can you redesign our site without losing search traffic?", "Yes. Every existing address is mapped, every changed one redirected, and pages that already bring enquiries keep their text instead of being rewritten for a new look."],

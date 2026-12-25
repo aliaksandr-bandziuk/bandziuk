@@ -10,9 +10,9 @@ export const printing3dSeoPl = {
   slug: "pozycjonowanie-strony-firmy-druku-3d",
   title: "SEO i pozycjonowanie strony firmy druku 3D",
   heading:
-    "SEO i pozycjonowanie strony firmy druku 3D: jak z ogromnego ruchu wyłowić zamówienia, które warto wyceniać",
+    "Pozycjonowanie strony firmy druku 3D: zapytania o wycenę według materiału",
   excerpt:
-    "Zajmuję się SEO drukarni 3D. To rzadka branża, w której zapytań jest za dużo, a nie za mało — i większość z nich to jedna hobbystyczna część za pięć euro. Buduję podstrony pod materiały i technologie, wstawiam wycenę z wgranego pliku i minimalne zamówienie, a zapytania produkcyjne przechodzą dalej. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
+    "Zajmuję się SEO drukarni 3D. Zapytań w tej branży jest dużo, a większość z nich to jedna hobbystyczna część za pięć euro. Buduję podstrony pod materiały i technologie, wstawiam wycenę z wgranego pliku i minimalne zamówienie, a zapytania produkcyjne przechodzą dalej. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
   seo: {
     metaTitle: "SEO drukarni 3D: materiały, wycena i widoczność w AI",
     metaDescription:
@@ -62,7 +62,7 @@ export const printing3dSeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("SEO drukarni 3D zaczyna się od filtrowania zapytań, a nie od ich zdobywania"),
+        h2("SEO drukarni 3D zaczyna się od filtrowania zapytań"),
         p("Zajmuję się SEO drukarni 3D. Praca zaczyna się od jednej waszej decyzji, którą wpisuję na stronę: jakie jest najmniejsze zamówienie, które naprawdę chcecie. Cała reszta wynika z tej linijki."),
         p("To jedyna branża na mojej liście, w której zapytań jest za dużo, a nie za mało."),
         p("Po angielsku „3d printing services” to 49 500 wyszukiwań miesięcznie, po polsku „wydruki 3d na zamówienie” 590 i „druk 3d usługi” 210. Duża część tego to student z jedną częścią, hobbysta z uchwytem do telefonu, ktoś, kto chce figurkę za dwadzieścia złotych."),
@@ -137,7 +137,7 @@ export const printing3dSeoPl = {
           ".",
         ),
 
-        h2("Techniczne SEO: waga zdjęć, szybkość i wgrywanie pliku, które nie zawodzi"),
+        h2("Techniczne SEO: waga zdjęć, szybkość i niezawodne wgrywanie plików"),
         p("Strony drukarni są zbudowane ze zdjęć wydruków i przez to ciężkie. Galeria, która ładuje się sześć sekund na telefonie, kosztuje więcej zamówień, niż przynosi."),
         p("Zdjęcia zostawcie, podajcie je w rozsądnym rozmiarze, a strona niech otwiera się poniżej dwóch sekund."),
         p("Potem przetestujcie samo wgrywanie: na telefonie, plikiem STEP o wadze sześćdziesięciu megabajtów, na słabym zasięgu. Formularz, który po cichu odrzuca duże pliki, to najdroższy błąd w tej branży i prawie nikt go nie sprawdza."),

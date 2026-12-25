@@ -35,9 +35,9 @@ export const weddingPlannerSeoEn = {
   group: "wedding-planner-seo",
   slug: "seo-for-wedding-planners",
   title: "SEO for Wedding Planners and Destination Weddings",
-  heading: "SEO for a wedding planner: how to be found by a couple who has never hired one before",
+  heading: "SEO for wedding planners: couples searching for full planning and coordination",
   excerpt:
-    "Your client buys this service once in their life and cannot tell a full-service planner from the venue's coordinator. The pages that win the enquiry explain the service and its price, not the portfolio. Audit from €250.",
+    "I do SEO for wedding planners. Your client buys this service once in their life and cannot tell a full-service planner from the venue's coordinator. The pages that win the enquiry explain the service and its price. Audit from €250.",
   seo: {
     metaTitle: "Wedding Planner SEO — audit from €250",
     metaDescription:
@@ -87,7 +87,7 @@ export const weddingPlannerSeoEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Your client is a first-time buyer who does not know what a planner does"),
+        h2("Your client is a first-time buyer: pages that explain what a planner does"),
         p("I do SEO for wedding planners myself: audit, the fixes in the code and the text, and a monthly report on enquiries."),
         p("Almost every other business I work with sells to someone who has bought the thing before. A wedding planner does not. The couple is buying this service once, they have no reference price, no vocabulary for the different levels of it, and no way to judge a portfolio of twelve beautiful weddings against another portfolio of twelve beautiful weddings."),
         p("The practical consequence is counter-intuitive: the pages that win enquiries are not the gallery. They are the pages that explain the service. Couples routinely believe that the venue's coordinator will do what a planner does, that a planner is only for very large budgets, or that hiring one costs a percentage they have invented. Each of those beliefs is a page, and the planner who writes them gets the enquiry, because they are the only one in the search results who answered the question the couple was actually asking."),
@@ -102,7 +102,7 @@ export const weddingPlannerSeoEn = {
         p("The most searched question in this trade is what a wedding planner costs, and most planners answer it with a contact form. The couple then assumes a figure, and the figure they assume is usually either absurdly low or high enough that they do not write at all. Neither outcome is improved by keeping the number off the site."),
         p("Tiers with real figures fix it: what day-of coordination starts at, what partial planning runs to, what full planning costs for a wedding of a given size, and what moves a project between the bands. It filters the enquiries you cannot serve, it ranks for the question itself, and it gives search engines and assistants a number to quote rather than one a directory invented."),
 
-        h2("Destination weddings are an international SEO problem, not a local one"),
+        h2("Destination weddings as an international SEO task"),
         p("For a planner taking destination work, the search does not happen where the wedding happens. A couple in one country is searching, in their own language, for someone who can run a wedding in another — and the page that reaches them has to exist in that language, be aimed at that country, and answer the questions specific to marrying abroad: what paperwork is required, how far ahead it has to start, whether the legal ceremony has to happen elsewhere, who deals with suppliers who do not speak the couple's language."),
         p("This is a different technical job from local search. It involves which language versions exist, how they are signposted to search engines, and which country each one is meant for — and it is the part most planner websites get wrong by translating a page and stopping there."),
         p(
@@ -111,7 +111,7 @@ export const weddingPlannerSeoEn = {
           ", and it is the strongest opportunity in this trade, because a destination wedding is both the largest project a planner takes and the one with the least competition in search.",
         ),
 
-        h2("A wedding planner's pages have to be published for next season rather than this one"),
+        h2("A wedding planner's pages published for next season"),
         p("Couples book a planner twelve to eighteen months ahead, which means content published in spring is not competing for this summer. It is competing for the summer after, and a page that goes live in March for a season already full has missed by a year rather than by a month."),
         p("So the schedule matters more here than the volume. Pages written in the quiet months mature in time for the enquiry season that leads to the season after. And the measurement window stretches accordingly: first movement in search within about six weeks, enquiries on the couple's planning cycle rather than the search engine's. A planner who starts this work in peak season should expect the return a year out, and I would rather set that expectation now than explain it in August."),
 
@@ -172,7 +172,7 @@ export const weddingPlannerSeoEn = {
         _type: "accordionBlock",
         items: [
           ["How much does SEO for a wedding planner cost?", "An audit is €250, one-off work €250–800 depending on scope, ongoing work €800 a month. What moves the number is whether destination work is part of the plan, since that means more than one language and a different technical job, and how many service levels and regions need pages."],
-          ["Why would pages explaining the service beat my portfolio?", "Because the couple cannot judge portfolios and does not know what they are buying. They do not know whether the venue coordinator covers what you cover, or what partial planning means. Whoever answers that in the search results gets the enquiry, and the gallery then closes it."],
+          ["How do pages explaining the service win more wedding enquiries than a portfolio?", "Because the couple cannot judge portfolios and does not know what they are buying. They do not know whether the venue coordinator covers what you cover, or what partial planning means. Whoever answers that in the search results gets the enquiry, and the gallery then closes it."],
           ["Should I publish prices?", "Tiers with figures, and what moves a wedding between them. Couples guess otherwise, and they guess badly in both directions — some never write because they assume you are out of reach, others write with a budget a third of the project. A published range fixes both and ranks for the most asked question in the trade."],
           ["Is it worth paying for directory listings as well?", "Often yes, at least while search is building. Directory enquiries are rarely exclusive and arrive alongside competitors, while a search enquiry arrives with your name attached. The honest version is that search takes months and does not replace a listing in the first quarter."],
           ["Do I need pages for specific venues?", "Only where you genuinely work repeatedly, and then write what you actually know — logistics, where guests stay, what the weather does in that month. A thin page per venue scraped from the venue's own site is worse than none."],

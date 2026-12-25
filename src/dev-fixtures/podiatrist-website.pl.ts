@@ -96,7 +96,7 @@ export const podiatristWebsitePl = {
         li("numer telefonu, który da się kliknąć, bo ten odbiorca stoi i trzyma telefon w jednej ręce;"),
         li("czy przyjmujesz dzieci, pacjentów z cukrzycą i czy jeździsz do domu — trzy pytania, które inaczej zamieniają się w trzy telefony."),
 
-        h2("Cennik podany za zabieg, a nie za wizytę"),
+        h2("Cennik podologa podany za zabieg"),
         p("Podologia różni się od większości usług medycznych tym, że odbiorca pyta o cenę konkretnej rzeczy: korekcji wrastającego paznokcia, usunięcia fragmentu płytki, zabiegu na brodawkę, wkładek, opracowania rany w stopie cukrzycowej. Jedna kwota za wizytę zostawia go z domysłami i wysyła do tego, kto opublikował tabelę."),
         p("Na stronie stoi cennik na poziomie zabiegu: każda pozycja nazywa zabieg, mówi, czy dotyczy jednej stopy czy dwóch, i podaje cenę wizyty kontrolnej. To podstrona, którą konkurencja najczęściej pomija, i zwykle druga najczęściej odwiedzana po stronie głównej."),
 
@@ -107,7 +107,7 @@ export const podiatristWebsitePl = {
         p("Stopa cukrzycowa to moment, w którym podologia przestaje być kosmetyczna i staje się poważna klinicznie, i to stąd biorą się skierowania: diabetolodzy, lekarze rodzinni, dermatolodzy, pielęgniarki z poradni diabetologicznych. Oni muszą wiedzieć, co bierzesz, czego nie weźmiesz, jak szybko przyjmiesz przypadek pilny i czy odpisujesz po wizycie."),
         p("Pacjent szukający tej samej podstrony potrzebuje odwrotnego tonu: jak wygląda pierwsza wizyta, dlaczego ważna jest regularność i że obejrzenie stopy dziś jest lepsze niż decyzja za miesiąc. Dwóch odbiorców, jedna podstrona, dwa bloki — i zwykle to ona przynosi gabinetowi najstabilniejszą pracę."),
 
-        h2("Wkładki ortopedyczne opisane jako dwie wizyty, a nie jeden produkt"),
+        h2("Wkładki ortopedyczne opisane jako dwie wizyty"),
         p("Wkładki są najczęściej źle rozumianą rzeczą, którą sprzedaje gabinet podologiczny. Ludzie spodziewają się, że przyjdą i kupią, a prawdziwa droga to wizyta pomiarowa, wykonanie, wizyta dopasowania i często korekta. Podstrona, która to mówi — z pełnym kosztem, odstępem między wizytami i informacją, co się dzieje, jeśli wkładki nie leżą — usuwa reklamację, która idzie za każdym zamówieniem złożonym w złych oczekiwaniach."),
 
         h2("Sterylizacja i higiena pokazane wprost, bez broszury"),

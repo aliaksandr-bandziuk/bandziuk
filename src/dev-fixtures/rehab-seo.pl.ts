@@ -133,7 +133,7 @@ export const rehabSeoPl = {
           ".",
         ),
 
-        h2("Informacja zamiast reklamy: E-E-A-T i przepisy dla stron ośrodków leczenia"),
+        h2("Strona ośrodka leczenia w granicach przepisów: E-E-A-T i rzetelna informacja"),
         p("Podmiot leczniczy może informować o zakresie i rodzajach świadczeń, ale treść i forma tej informacji nie mogą mieć cech reklamy. Google z kolei ocenia strony o zdrowiu surowiej i szuka oznak doświadczenia, wiedzy i wiarygodności. Oba wymagania prowadzą do tego samego:"),
         li("zespół z kwalifikacjami na osobnych podstronach"),
         li("autor lub osoba sprawdzająca i data przy każdej podstronie o leczeniu"),

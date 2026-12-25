@@ -119,7 +119,7 @@ export const websiteWithOnlineBookingEn = {
         li("“when are you free?” repeated dozens of times a week, each exchange stretched over an afternoon, is an unpaid job someone on your team does instead of their real work"),
         li("without reminders or deposits a booked slot is only a promise, and every no-show is a slot someone else would have taken"),
 
-        h2("Booking that lives in your site, not a widget from another company"),
+        h2("Online booking built into your own website"),
         p("Embedded booking panels from platforms are the usual shortcut, and they bring three costs that surface later: they slow the page, they look and behave like a different product, and many of them stand between you and your client — taking a commission and keeping the client’s details. A booking flow built into the site matches its design, loads with it, and keeps the relationship yours. If a platform brings you new clients, it can stay; the site’s own booking serves the people who already chose you."),
 
         h2("Online booking system for a website: real availability, synced"),

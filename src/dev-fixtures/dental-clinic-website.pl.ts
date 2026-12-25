@@ -162,7 +162,7 @@ export const dentalClinicWebsitePl = {
           ".",
         ),
 
-        h2("Informacja zamiast reklamy: zasady dla stron gabinetów stomatologicznych"),
+        h2("Strona gabinetu stomatologicznego w granicach zasad informacji o usługach"),
         p("Lekarz dentysta w Polsce może informować o swoich usługach, ale nie może ich reklamować. Strona gabinetu przekonuje więc w tych granicach: rzeczowo opisuje zabiegi, ludzi i ceny, bez obietnic efektów, bez „najlepszego dentysty w mieście” i bez zachęt w stylu promocji. Dobrze zrobione, to nie jest ograniczenie: konkretna informacja buduje więcej zaufania niż reklamowy język. Teksty piszę tak, żeby informowały, a zdjęcia, które wymagają zgody pacjenta, są oznaczone."),
 
         h2("Strona kliniki stomatologicznej w kilku językach"),

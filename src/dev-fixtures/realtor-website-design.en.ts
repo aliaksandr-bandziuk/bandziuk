@@ -197,7 +197,7 @@ export const realtorWebsiteDesignEn = {
         li("reviews with their sources, placed next to the contact buttons"),
         p("Galleries on Awwwards or Dribbble show home pages; open the neighborhood and listing pages too — that is where a visitor decides to call."),
 
-        h2("Owning your realtor website and domain instead of renting a platform"),
+        h2("Owning your realtor website and domain"),
         p("Agents change brokerages and software more often than careers. A brokerage page stays with the brokerage when you leave, and a builder site usually stays with the builder when you cancel: the domain can be pointed elsewhere, but the design, the neighborhood guides and years of market notes rarely move with it."),
         p("Here the domain is registered in your name, the hosting is on your account, and the code and content are handed over at launch. When you join another brokerage, the logo and footer change and everything else stays. After launch you pay for hosting, the domain and your IDX provider, if you use one — there is no monthly fee to me."),
 

@@ -88,7 +88,7 @@ export const constructionCompanyWebsitePl = {
         p("Strony dla firm budowlanych buduję sam: struktura, projekt, wdrożenie i start, bez przekazywania zadań."),
         p("Tworzę strony internetowe dla firm budowlanych od początku do końca — struktura, projekt, wykonanie i uruchomienie — więc jedna osoba odpowiada za to, jak strona wygląda i jak działa. Strona firmy budowlanej ma jedno zadanie: zamieniać ludzi, którzy porównują wykonawców, w prośby o wycenę. Wszystko na niej jest zaplanowane pod to."),
 
-        h2("Czego potrzebuje strona firmy budowlanej: podstrony i funkcje"),
+        h2("Podstrony i funkcje strony firmy budowlanej"),
         p("Większość stron firm budowlanych to strona główna, „o nas”, galeria i formularz kontaktowy. To za mało, żeby firmę znaleźć i wybrać. Strona, która przynosi zlecenia, ma:"),
         li("podstronę dla każdej usługi, którą sprzedajecie — budowa domów, remonty, rozbudowy, dachy, wykończenia"),
         li("podstronę dla każdego miasta lub regionu, w którym działacie, z realizacjami stamtąd"),

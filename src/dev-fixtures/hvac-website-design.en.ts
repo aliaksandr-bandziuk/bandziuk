@@ -147,7 +147,7 @@ export const hvacWebsiteDesignEn = {
         li("reviews that name the technician and the job, on the matching service page"),
         li("a satisfaction guarantee only if you offer one"),
 
-        h2("Real technicians and trucks instead of stock photos on an HVAC website"),
+        h2("Real HVAC technicians and trucks in website photos"),
         p("Stock HVAC photos are easy to spot: a model in a spotless uniform pointing a screwdriver at a unit that has never been connected. Homeowners want to see who will come to the door and how the finished job will look. The design is built around your own photos:"),
         li("portraits of your technicians, so the customer recognizes the person who arrives"),
         li("your trucks with the logo — the same trucks neighbors see in the street"),

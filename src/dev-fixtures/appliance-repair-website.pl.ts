@@ -15,7 +15,7 @@ export const applianceRepairWebsitePl = {
   slug: "strona-internetowa-dla-serwisu-agd",
   title: "Tworzenie strony internetowej dla serwisu AGD",
   heading:
-    "Tworzenie strony dla serwisu AGD: strona, która przyjmuje zgłoszenie i mówi serwisantowi, jaką część zabrać",
+    "Tworzenie strony dla serwisu AGD: zgłoszenia online z modelem i opisem usterki",
   excerpt:
     "Buduję strony dla serwisów AGD. Klient stoi przy cieknącej pralce i ma wolną jedną rękę. Strona ma przyjąć zgłoszenie w dwie minuty i przekazać wam model, usterkę i adres, żeby serwisant przyjechał z właściwą częścią. Strona od 8500 zł, audyt istniejącej 1000 zł.",
   seo: {
@@ -51,7 +51,7 @@ export const applianceRepairWebsitePl = {
       _type: "portfolioPickBlock",
       _key: k("b"),
       eyebrow: "Portfolio",
-      title: "Portfolio: firmy usługowe, których strona ma przyjąć zlecenie, a nie je opisać",
+      title: "Portfolio: strony firm usługowych, które przyjmują zlecenia",
       subtitle:
         "Co łączy te projekty z serwisem AGD: klient decyduje w kilka minut, zgłoszenie musi przyjść kompletne, a wzrost wziął się ze struktury i treści, nie z kupionych linków. Serwis samochodowy z tym samym schematem „dzwonię teraz”. Warsztat renowacji felg w Warszawie. Dostawca internetu rozliczany adres po adresie. Studio urody sprzedające jedną usługę online. Firma skanowania 3D, w której ruch z wyszukiwarki wzrósł dwudziestodziewięciokrotnie.",
       picks: [
@@ -67,7 +67,7 @@ export const applianceRepairWebsitePl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Strona serwisu AGD to pulpit zgłoszeń, a nie broszura"),
+        h2("Strona serwisu AGD jako pulpit przyjmowania zgłoszeń"),
         p("Buduję strony dla serwisów AGD. Praca zaczyna się od jednej rzeczy, którą muszę od was usłyszeć: co serwisant musi wiedzieć, zanim załaduje auto."),
         p("Wyobraźcie sobie człowieka, który za chwilę zostanie waszym klientem. Pralka stanęła w połowie prania, w bębnie woda, na podłodze ręcznik. Ma wolną jedną rękę i telefon, który trzyma nad tym bałaganem."),
         p("On nie czyta o waszym dwudziestoletnim doświadczeniu. Chce komuś oddać ten problem dzisiaj i odda go temu, kto w ciągu dwóch minut najbardziej mu to ułatwi."),
@@ -98,7 +98,7 @@ export const applianceRepairWebsitePl = {
         p("Strona kosztuje raz. Zgłoszenie z własnej strony przychodzi bez konkurenta w tle, z modelem i zdjęciem tabliczki, i można na nim trzymać własną stawkę, a nie tę wymuszoną przez licytację."),
         p("Nie namawiam, żeby porzucić portale z dnia na dzień — przez pierwsze miesiące to one trzymają kalendarz. Sens jest w tym, żeby ich udział spadał, zamiast rosnąć z roku na rok."),
 
-        h3("Obszar dojazdu na stronie serwisu AGD: lista miast zamiast okręgu na mapie"),
+        h3("Obszar dojazdu na stronie serwisu AGD jako lista miast"),
         p("Każda strona serwisu AGD ma mapę z okręgiem. Okręgu nikt nie czyta."),
         p("Wypiszcie miejscowości i dzielnice, do których realnie jeździcie, zaznaczając te z dopłatą. Człowiek sprawdzający, czy przyjedziecie do jego gminy, chce zobaczyć jej nazwę — i chce ją zobaczyć w tekście, bo tak samo czyta ją wyszukiwarka i asystent."),
 
@@ -176,7 +176,7 @@ export const applianceRepairWebsitePl = {
           ["Ile trwa budowa?", "Trzy do pięciu tygodni na pełną stronę, mniej na landing page. Najwolniejszy nigdy nie jest kod — najwolniejsze jest wyciągnięcie od was realnych liczb: kosztów dojazdu, zasad gwarancji, miejscowości, do których naprawdę jeździcie."],
           ["Czy musimy podać koszt dojazdu i diagnozy?", "Mocno to odradzam ukrywać. Ukryty przenosi kłótnię na próg, gdzie kosztuje zlecenie i opinię. Podany odsiewa ludzi, którzy liczyli na darmowe obejrzenie piętnastoletniej suszarki."],
           ["Mamy zlecenia z Fixly i Oferteo. Po co nam strona?", "Portal bierze pieniądze za sam kontakt i wysyła to samo zgłoszenie do kilku serwisów, więc wygrywa najtańszy. Strona kosztuje raz, a zgłoszenie z niej przychodzi bez licytacji. Nie chodzi o to, żeby rzucić portale z dnia na dzień, tylko żeby ich udział spadał."],
-          ["Dlaczego tylko cztery pola w formularzu?", "Bo każde dodatkowe pole traci zgłoszenia niewidocznie: klient nie narzeka, tylko dzwoni do konkurencji. Urządzenie, usterka, zdjęcie tabliczki i adres to cztery rzeczy, które pozwalają przyjechać z właściwą częścią."],
+          ["Cztery pola w formularzu serwisu AGD: czy to wystarczy?", "Bo każde dodatkowe pole traci zgłoszenia niewidocznie: klient nie narzeka, tylko dzwoni do konkurencji. Urządzenie, usterka, zdjęcie tabliczki i adres to cztery rzeczy, które pozwalają przyjechać z właściwą częścią."],
           ["Czy da się pracować na stronie, którą już mamy?", "Często tak i jest to tańsze. Audyt odpowiada na to uczciwie: trzy poprawki albo przebudowa. Powiem, które z nich, i nie mam interesu w sprzedawaniu przebudowy, która nie jest potrzebna."],
           ["Czy nowa strona będzie się pozycjonować?", "Strona powstaje tak, żeby pozycjonowanie było możliwe: struktura urządzeń i marek, czysty tekst, dane strukturalne, szybkość. Samo pozycjonowanie to praca opisana na stronie o pozycjonowaniu serwisu AGD."],
           ["Robicie strony po polsku, angielsku i rosyjsku?", "Tak, i w tej branży to ma znaczenie: serwis w mieście z mieszaną ludnością traci zgłoszenia, gdy strona istnieje w jednym języku."],

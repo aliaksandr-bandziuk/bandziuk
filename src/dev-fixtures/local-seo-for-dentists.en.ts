@@ -171,7 +171,7 @@ export const localSeoForDentistsEn = {
           " page.",
         ),
 
-        h2("Proximity in dentist local SEO: why you cannot rank on the map where you have no office"),
+        h2("Proximity in dentist local SEO: map rankings around your office"),
         p("Distance is the factor local SEO cannot change. Dental practices are not service-area businesses: patients come to the chair, so Google ranks the office from its real address. A practice in one town will not appear on the map in the next town for “dentist near me”, however good its profile. A virtual office or a mailbox address used to get there breaks Google’s guidelines and is a common reason for suspension."),
         p("What does work for patients from neighboring towns: a strong profile that ranks for searches with the town name, an office page that names the area and the travel time, listings on Healthgrades and ZocDoc, which do not limit by distance in the same way, and the regular results, where a good page can rank beyond the map’s radius."),
 

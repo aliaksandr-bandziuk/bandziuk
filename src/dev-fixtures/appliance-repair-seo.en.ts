@@ -29,7 +29,7 @@ export const applianceRepairSeoEn = {
   slug: "appliance-repair-seo",
   title: "SEO for Appliance Repair Companies and Technicians",
   heading:
-    "SEO for appliance repair companies: calls from homeowners who book you directly instead of a lead platform",
+    "SEO for appliance repair companies: direct repair calls from homeowners nearby",
   excerpt:
     "I do appliance repair SEO for repair companies and independent technicians: pages for each appliance and brand you fix, your service area, diagnostic fee and warranty work, Google Maps and AI answers, so local customers book you.",
   seo: {

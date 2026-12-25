@@ -95,7 +95,7 @@ export const seoForPlumbersPl = {
       content: [
         p("Zajmuję się pozycjonowaniem stron hydraulików i firm hydraulicznych: strona, wizytówka Google i dane o wyszukiwaniach w Waszym mieście. Wynik liczę w telefonach i zleceniach: pęknięta rura w sobotę w nocy, zatkana kanalizacja w restauracji, wymiana pionów w bloku, nowa łazienka do podłączenia."),
 
-        h2("Pozycjonowanie strony hydraulika: awaria, usługa i remont to trzy różne wyszukiwania"),
+        h2("Pozycjonowanie strony hydraulika: osobne podstrony awarii, usług i remontów"),
         p("Klienci hydraulika szukają w trzech sytuacjach i każda potrzebuje innej podstrony:"),
         li("awaria — „pogotowie hydrauliczne”, „hydraulik 24h [miasto]”, „pękła rura co robić”, „zalane mieszkanie”"),
         li("usługa — „udrażnianie kanalizacji”, „przepychanie rur cena”, „wymiana podgrzewacza wody”, „naprawa spłuczki”"),

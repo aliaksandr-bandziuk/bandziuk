@@ -31,7 +31,7 @@ export const ecommerceWebDesignEn = {
   parentPath: ["services"],
   slug: "ecommerce-web-design",
   title: "Ecommerce Web Design and Store Development",
-  heading: "Ecommerce web design and online store development: a shop that sells, not just one that looks finished",
+  heading: "Ecommerce web design and online store development that brings sales",
   excerpt:
     "I design and build online stores: catalogue, cart, payments, delivery and returns. The design decides whether a visitor reaches the checkout, and the build decides whether the catalogue can be found at all. This page says what goes into both, what it costs and how long it takes.",
   seo: {
@@ -83,7 +83,7 @@ export const ecommerceWebDesignEn = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Ecommerce web design: what it decides that a template does not"),
+        h2("Ecommerce web design: decisions a template leaves open"),
         p("I design and build online stores myself: structure, design, build and launch, with no handover between people."),
         p("A store template gives you a grid of products and a checkout. What it does not give you is the set of decisions that determine whether someone buys: how a product with four variants is shown, what happens when a size is out of stock, where the delivery cost appears, and how many steps stand between the cart and the payment. Those decisions are the design work, and they are made per store, because they depend on what you sell."),
         p("Two examples of what this means in practice. A clothing store that hides the size chart behind a tab loses the hesitant buyer, who would rather close the page than guess; the same store that shows the size chart next to the size selector converts the same visitor. A store with free delivery above a threshold that mentions it only at the final step gets abandoned carts, because the visitor priced the order wrong at the start."),

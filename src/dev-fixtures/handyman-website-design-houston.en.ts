@@ -122,7 +122,7 @@ export const handymanWebsiteDesignHoustonEn = {
         p("The Atlantic hurricane season runs from June to November, and after a big storm requests come in all at once. The form asks whether the job is urgent and adds photos, so you can sort the list in one look."),
         p("When you are booked, a notice at the top of the site says until when and offers a waiting list. Customers stop calling to ask, and nobody waits for an answer that is not coming."),
 
-        h2("Houston handyman service area: drive-time zones instead of miles"),
+        h2("Houston handyman service area shown as drive-time zones"),
         p("Houston is a large metro, and an hour in traffic can cost more than a small job earns. The site describes the area the way customers do — by neighborhood and city — and prices it by zone."),
         p("For example: the Heights, Montrose, Bellaire, Meyerland and Spring Branch inside or near the Loop; Katy, Cypress, Spring, The Woodlands and Kingwood to the west and north; Sugar Land, Pearland and Pasadena to the south and east."),
         p("The request form checks the ZIP code first and shows the trip fee for that zone. A separate area page is added only where you have done jobs and can show them, not for every suburb on the map."),
@@ -179,7 +179,7 @@ export const handymanWebsiteDesignHoustonEn = {
           ["Does a handyman in Houston need a state license?", "Texas does not license general handyman work at state level. Electrical and air conditioning work are licensed by TDLR and plumbing by the Texas State Board of Plumbing Examiners, so the site lists those jobs only if you hold the license or work with someone who does."],
           ["Can my website offer light fixture or ceiling fan installation?", "Only if you or a partner hold a Texas electrician license. TDLR’s list of exemptions from electrician licensing has no general handyman exemption; without a license the site leaves electrical work out or names the licensed electrician you bring in."],
           ["Should my handyman website be in Spanish too?", "If you or your team speak Spanish, yes. Written Spanish pages linked to their English versions bring customers who would rather explain the job in Spanish, and Google shows each language to the right people."],
-          ["What happens to the request form after a hurricane?", "You switch on a notice that says how long you are booked and collect a waiting list. Urgent jobs with photos come to the top, so you can pick what to do first."],
+          ["How should the request form work after a hurricane?", "You switch on a notice that says how long you are booked and collect a waiting list. Urgent jobs with photos come to the top, so you can pick what to do first."],
           ["Will customers in Houston find me through ChatGPT, Gemini or Google AI Overviews?", "More often when the site gives them something to quote: jobs with prices, areas, languages and licenses as text. ChatGPT, Perplexity and Gemini repeat what they can read."],
           ["How much does a handyman website in Houston cost?", "700–1,400 € for a simple site, from 2,000 € for one with job pages, photo requests, drive-time zones, Spanish pages and local SEO setup. Design is included; after a short description of your business I give a fixed price."],
         ].map(([question, answer]) => ({ _key: k("q"), question, answer: [p(answer)] })),

@@ -118,7 +118,7 @@ export const itCompanyWebsiteDesignEn = {
         li("candidates — engineers deciding whether to apply"),
         p("The first screen speaks to the business buyer in one plain sentence. The menu then gives each group its own way in: services, technologies, case studies, team, careers."),
 
-        h2("Diagrams and architecture schemes instead of stock photos of people at laptops"),
+        h2("IT company website visuals: diagrams and architecture schemes"),
         p("Stock images of people pointing at screens, glowing circuit boards and handshakes sit on thousands of IT sites and explain nothing. A diagram does: how a monolith is split into services, how data moves from a legacy system to the cloud, what the client’s team does and what yours does. I draw them as SVG in the site’s colors, starting from the sketches your engineers make on a whiteboard:"),
         li("process diagrams — the stages of a migration, a support request, a team onboarding"),
         li("architecture schemes on case studies, simplified so a non-engineer can follow them"),

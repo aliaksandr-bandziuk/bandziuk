@@ -96,7 +96,7 @@ export const hvacSeoPl = {
       content: [
         p("Zajmuję się pozycjonowaniem stron firm klimatyzacyjnych i grzewczych, które montują i serwisują klimatyzację, pompy ciepła i rekuperację: strona, wizytówka Google i dane o wyszukiwaniach w Waszym regionie. Wynik liczę w zapytaniach o montaż i w umowach serwisowych, a nie w samym ruchu."),
 
-        h2("Pozycjonowanie firmy klimatyzacyjnej: montaż, serwis i awaria to trzy różne wyszukiwania"),
+        h2("Pozycjonowanie firmy klimatyzacyjnej: osobne podstrony montażu, serwisu i awarii"),
         p("Klienci firmy HVAC szukają w trzech sytuacjach i każda potrzebuje innej podstrony:"),
         li("montaż — „montaż klimatyzacji cena”, „klimatyzacja do mieszkania”, „pompa ciepła cena z montażem”, „rekuperacja w domu koszt”"),
         li("serwis — „serwis klimatyzacji”, „czyszczenie klimatyzacji”, „przegląd pompy ciepła”"),

@@ -133,7 +133,7 @@ export const tworzenieStronInternetowychTorunPl = {
 
         h2("Toruń, powiat toruński i Bydgoszcz osobno: jak zaplanować podstrony miejscowości"),
         p("Firmy, które dojeżdżają do klienta — instalatorzy, ekipy remontowe, firmy sprzątające — pracują często w Toruniu i w gminach wokół: w Lubiczu, Obrowie, Wielkiej Nieszawce czy w Ciechocinku. Podstrona dla miejscowości ma sens, gdy macie tam klientów i możecie napisać coś konkretnego: jakie usługi tam wykonujecie, jak szybko dojeżdżacie, jakie realizacje tam powstały. Strony różniące się tylko nazwą miejscowości nie działają, więc ich nie robię."),
-        h3("Klienci z Bydgoszczy to osobna podstrona, nie dopisek w tytule"),
+        h3("Klienci z Bydgoszczy na osobnej podstronie"),
         p("Toruń i Bydgoszcz mają w Google osobne wyniki wyszukiwania. Jeśli obsługujecie oba miasta, każde dostaje własną podstronę z treścią dla tamtejszych klientów, a nie jedną stronę z dwiema nazwami w nagłówku. Dotyczy to zwłaszcza firm, które mają klientów w obu miastach i w gminach między nimi, na przykład w Solcu Kujawskim, który leży między nimi: tam, gdzie macie realne zlecenia, warto to opisać konkretnie."),
 
         h2("Tworzenie stron internetowych Toruń: lokalne studio, agencja reklamowa czy jeden wykonawca"),

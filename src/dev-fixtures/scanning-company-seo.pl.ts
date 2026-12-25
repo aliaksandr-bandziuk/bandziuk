@@ -19,7 +19,7 @@ export const scanningCompanySeoPl = {
   slug: "pozycjonowanie-strony-firmy-skanowania-3d",
   title: "SEO i pozycjonowanie strony firmy skanowania 3D i BIM",
   heading:
-    "SEO dla firmy skanowania 3D i BIM: jak rankować po efekcie, skoro samej technologii nikt nie szuka",
+    "SEO dla firmy skanowania 3D i BIM: zlecenia na inwentaryzacje i modele BIM",
   excerpt:
     "Zajmuję się SEO i pozycjonowaniem stron firm skanowania laserowego 3D i BIM. Buduję podstrony wokół tego, co klient dostaje — inwentaryzacja, model BIM, chmura punktów — bo samego skanowania prawie nikt nie szuka. Pozycjonowanie lokalne i AI SEO, żeby wymieniał was ChatGPT, Perplexity i Gemini. Tę pracę wykonałem na stronie firmy skanującej: ruch z wyszukiwarki wzrósł dwudziestodziewięciokrotnie. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
   seo: {
@@ -71,7 +71,7 @@ export const scanningCompanySeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("SEO firmy skanowania 3D zaczyna się od efektu, nie od skanera"),
+        h2("SEO firmy skanowania 3D zaczyna się od efektu pracy"),
         p("Zajmuję się SEO firm skanowania 3D i BIM. Praca zaczyna się od plików, które oddajecie klientowi, i każdemu robię własną podstronę. Potem strona jest znajdowana po efekcie, a nie po skanerze."),
         p("Wasz klient ma budynek i nie ma rysunków. Zaczyna się remont. Najemca chce dokładnych powierzchni. Zakład potrzebuje modelu przed modernizacją."),
         p("Nie wpisuje „skanowanie laserowe 3D”. Większość tych ludzi nigdy nie słyszała tego określenia."),
@@ -114,7 +114,7 @@ export const scanningCompanySeoPl = {
       _key: k("b"),
       layout: "guide",
       content: [
-        h2("Podstrony branżowe: jak docierać do klientów, którzy nie wiedzą, że skanowanie istnieje"),
+        h2("Podstrony branżowe: jak docierać do klientów, którym potrzebny jest efekt skanowania"),
         p("To ta część, która decyduje o wyniku, i to ją firmy skanujące najczęściej pomijają."),
         p("Zarządca zakładu z lat siedemdziesiątych, ubezpieczyciel dokumentujący szkodę, deweloper kupujący budynek bez dokumentacji — żadne z nich nie szuka skanowania. Każde szuka swojego problemu."),
         p("Podstrona na branżę, napisana jej językiem, to jedyny sposób, żeby usługa została w ogóle odkryta. Najpierw sytuacja, potem efekt, a dopiero na końcu to, co ma z tym wspólnego skaner."),

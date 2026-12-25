@@ -33,7 +33,7 @@ export const landSurveyorSeoEn = {
   slug: "seo-for-land-surveyors",
   title: "SEO for Land Surveyors and Surveying Companies",
   heading:
-    "SEO for land surveyors: getting found by the client whose lender, city or closing demanded a survey",
+    "SEO for land surveyors: orders for ALTA, boundary and topographic surveys",
   excerpt:
     "I do SEO for land surveying companies. A page per survey type and per county. Turnaround and price where the buyer can see them. Local SEO, and AI SEO so that ChatGPT, Perplexity and Gemini name you. Nobody wants a survey. Somebody was told to produce a document, and the firm that explains that document gets the call. Audit €250, ongoing €800 a month.",
   seo: {
@@ -161,7 +161,7 @@ export const landSurveyorSeoEn = {
         p("None of that is a price query. A page that answers it collects the reader long before they order. The alternative source is a forum thread full of confident strangers."),
         p("Say plainly where a survey settles the matter and where it does not. A surveyor establishes the line; a lawyer argues about it. That sentence costs nothing and wins the call."),
 
-        h3("Construction staking: repeat work from builders, not one-off orders from owners"),
+        h3("Construction staking: repeat work from builders"),
         p("Every other deliverable here is bought once. Staking is not. A builder who trusts a crew calls that crew on every project."),
         p("So the page is written for a contractor, not a homeowner. Scheduling around their sequence. How fast you re-stake after a change. Who pays for it. What you do on a site where work started before you arrived."),
 
@@ -204,7 +204,7 @@ export const landSurveyorSeoEn = {
           ["My crew is more accurate than the firm ranking above me. Why are they first?", "Because accuracy is invisible to a search engine. It reads text, and a competitor who wrote two plain paragraphs about what an ALTA survey includes answered a question you left unanswered. The gap closes with writing, not with better instruments."],
           ["Do I need a page for every county?", "No, and building four hundred of them from a template is actively harmful — they are thin pages and are treated as such. Write the counties where you have actually filed and can describe the recording office, the fees and the real turnaround. That is usually three to a dozen pages."],
           ["Should I publish prices when every parcel is different?", "Publish a range with its conditions, not a fixed figure. It commits you to nothing and filters the enquiries: the clients who cannot afford the work stop calling, and the ones who were going to compare four firms stop at the one that answered the question."],
-          ["What do I do with enquiries that are not my kind of work?", "Shape the pages so they arrive less often. Most unwanted enquiries come from a single services page that implies you do everything; once each deliverable has its own page describing who it is for, the mismatched calls fall away on their own."],
+          ["How should a land surveyor handle enquiries outside their services?", "Shape the pages so they arrive less often. Most unwanted enquiries come from a single services page that implies you do everything; once each deliverable has its own page describing who it is for, the mismatched calls fall away on their own."],
           ["How long before this shows up as enquiries?", "First movement at about six weeks, meaningful growth on a three to six month horizon. Staking and builder work can move faster, because a contractor who finds you once calls again without searching."],
           ["Can you guarantee a position?", "No, and nobody can — the ranking is decided by a system neither of us controls. What I can state is what will be changed, in what order, and what we measure at one month and at three."],
           ["Who writes the survey-type pages?", "I draft and you correct. The parts that make the page worth reading — what the local recording office is actually like, why a job runs long, what you refuse to sign — only exist inside the firm, and no amount of research from outside substitutes for them."],

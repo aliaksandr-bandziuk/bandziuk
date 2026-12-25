@@ -41,7 +41,7 @@ export const massageTherapySeoEn = {
   group: "massage-therapy-seo",
   slug: "seo-for-massage-therapists",
   title: "SEO for Massage Therapists and Therapeutic Practices",
-  heading: "SEO for a massage therapist: how to attract the clients you want and filter out the enquiries you do not",
+  heading: "SEO for massage therapists: more bookings from Google and AI search",
   excerpt:
     "No other trade has this problem: the word that describes your work also attracts enquiries a licensed practice refuses. The site text and the map profile are what filter them, and the same work brings the clients worth rebooking. Audit from €250.",
   seo: {
@@ -106,7 +106,7 @@ export const massageTherapySeoEn = {
           ". If your practice genuinely spans two of these, it needs two clearly separate sections rather than one page trying to be both.",
         ),
 
-        h2("The problem no other trade has: the word attracts the wrong enquiries"),
+        h2("Massage therapist SEO: filtering out the wrong enquiries"),
         p("Massage is the one service where the plain description of the work also draws enquiries that a licensed practice will not take. Every therapist knows this, most have a story about it, and almost nobody addresses it on the website — which is where it could actually be solved, because the text of a page decides who writes to you."),
         p("The work is not defensive, it is specific. A practice that names its modalities in professional terms, states its qualifications and registration, says that it works by appointment from a listed address, publishes rates per session length, and chooses the right category in its map profile reads unambiguously to both a client and a search engine. The practices that get the worst of this are usually the ones whose sites say the least — a page with a photograph, the word relaxation, and a phone number is ambiguous by omission."),
         li("modality names in professional form, not atmospheric language;"),
@@ -116,7 +116,7 @@ export const massageTherapySeoEn = {
         li("the correct primary category in the map profile, which is a surprisingly common misconfiguration;"),
         li("and, if you work mobile, say what mobile means in your practice — where, when and for whom."),
 
-        h3("Mobile and studio are two different searches, and a mobile practice needs more precision, not less"),
+        h3("Mobile and studio massage: separate pages with precise service areas"),
         p("Visiting clients at home is a legitimate and well-paid part of many practices, and it is also where ambiguity does the most damage. A mobile practice therefore benefits from being more explicit than a studio one: the area covered, the hours, what equipment is brought, what space is needed, what the client should expect on arrival, and the same qualification and registration details. Written that way, it ranks for a separate set of searches and reads as a professional service rather than an unspecified call-out."),
 
         h2("A massage practice between clinics and salons: what it may claim"),

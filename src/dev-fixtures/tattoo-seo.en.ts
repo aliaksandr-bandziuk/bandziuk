@@ -25,9 +25,9 @@ export const tattooSeoEn = {
   group: "tattoo-seo",
   slug: "seo-for-tattoo-artists",
   title: "SEO for Tattoo Artists and Studios",
-  heading: "SEO for tattoo artists and studios: how a client who searches by style and city finds you",
+  heading: "SEO for tattoo artists and studios: clients searching by style and city",
   excerpt:
-    "Clients do not search for a tattoo studio. They search for a style in a city, and for someone who can cover an old piece. Those searches are answered by a page about the artist and the style, not by one page listing the whole team. Audit from €250.",
+    "Clients do not search for a tattoo studio. They search for a style in a city, and for someone who can cover an old piece. Those searches are answered by a page for each artist and each style. Audit from €250.",
   seo: {
     metaTitle: "Tattoo SEO — audit from €250",
     metaDescription:
@@ -82,7 +82,7 @@ export const tattooSeoEn = {
         p("Almost nobody searches for a tattoo studio by category. They search for a style in a place — fine line in a particular city, blackwork, realism, lettering, a specific traditional school — or they search for a problem, which is usually an old piece they want covered. The searcher has already decided what they want on their skin and is looking for the hand that can do it."),
         p("The standard studio site answers none of that. It has a home page, an «our artists» page with six names and six Instagram links, a prices page saying «from», and a contact form. One page cannot rank for eight different styles, and six artists sharing one page means a client searching for the one who does fine line is shown a page that is mostly about five people who do not."),
 
-        h2("A page per artist and a page per style, because clients choose the hand, not the shop"),
+        h2("A page per tattoo artist and a page per style"),
         p("The unit of SEO in this trade is the artist and the style, not the studio. Each artist gets a page: the styles they actually work in, the pieces that show it, what they will and will not take on, how far out they are booked, and how to get on their list. Each style you want more of gets a page too, written so somebody who knows what they want can tell within a few seconds whether this is the right place."),
         li("name the styles the way clients name them, including the ones you find imprecise;"),
         li("say what each artist declines — it saves everyone the enquiry;"),
@@ -157,7 +157,7 @@ export const tattooSeoEn = {
         items: [
           ["How much does SEO for a tattoo studio cost?", "An audit is €250, one-off work €250–800 depending on scope, ongoing work €800 a month. What moves the number is how many artists and styles need pages, whether the Google profile is in order, and whether the site can take new pages at all."],
           ["Isn't Instagram enough for a tattoo studio?", "It is the portfolio and it is where regulars follow you, but it reaches people already looking at tattoos. Search reaches someone who decided last night that they want an old piece covered and has never heard of your shop. The two do different jobs, and the studio that only has the feed is invisible to the second person."],
-          ["Why does each artist need a page? They all have Instagram.", "Because a client searches for a style, and your artists work in different ones. A single page with six names cannot rank for any of those searches, and an Instagram profile sends the client to a platform that decides what they see next. An artist page is the only surface you control that answers the search directly."],
+          ["Each tattoo artist has Instagram: does each still need a page on the studio site?", "Because a client searches for a style, and your artists work in different ones. A single page with six names cannot rank for any of those searches, and an Instagram profile sends the client to a platform that decides what they see next. An artist page is the only surface you control that answers the search directly."],
           ["Should I put prices on the site?", "A minimum charge and an hourly or day rate, yes. It reduces the number of enquiries and improves them, it is what clients compare before writing, and it gives search engines and AI assistants a figure to quote instead of one a directory invented."],
           ["Can you get me ranked for cover-ups?", "Usually, because almost nobody writes that page properly — which is odd, since it brings the most decided client in the trade. What I cannot do is promise a position; what I can do is write the page that answers what the client cannot judge alone and put it where it gets found."],
           ["Do reviews matter for the ranking?", "For the map results they matter a great deal, together with the photographs and whether your hours are right. A studio with sixty reviews and no replies usually does worse than one with thirty and a human voice in the answers."],

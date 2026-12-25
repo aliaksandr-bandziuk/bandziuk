@@ -27,7 +27,7 @@ export const handymanSeoEn = {
   group: "handyman-seo",
   slug: "seo-for-handyman-services",
   title: "SEO for a Handyman Business",
-  heading: "SEO for a handyman business: how to attract the jobs worth driving to instead of more small ones",
+  heading: "SEO for handyman businesses: bigger jobs worth the drive in your area",
   excerpt:
     "A handyman rarely needs more enquiries. He needs fewer, larger, closer ones. «Handyman near me» is the biggest search in the trade and the least profitable to win, and most sites are built to win exactly that. Audit from €250.",
   seo: {
@@ -93,11 +93,11 @@ export const handymanSeoEn = {
         li("show finished work for that specific job, not a general gallery;"),
         li("and leave out the jobs you take only to fill a gap — those pages bring more of them."),
 
-        h3("Selling a half-day instead of a single task, which doubles the job value"),
+        h3("Selling a half-day of handyman work to double the job value"),
         p("The most useful page a handyman can add is not about a job at all; it is about a block of time. Most households have a list — the door that sticks, two pictures to hang, a dripping tap, a curtain pole, a shelf — and they put off calling anyone because no single item feels worth a call-out. A page that sells a half-day or a full day, explains how many items typically fit into it, and tells them to send a photographed list converts that hesitation directly."),
         p("It also fixes the economics. One drive, one set-up, four hours billed, and a customer who now has a tradesman they will call twice a year. This is the single change I would make first on most handyman sites, and it requires no ranking improvement at all to pay for itself."),
 
-        h3("State the radius, the minimum charge and what you are not licensed to do"),
+        h3("State the radius, the minimum charge and the work you are licensed for"),
         p("Three sentences remove most of the wasted phone calls. A radius in kilometres or a list of named districts, rather than a town plus «and surrounding areas». A call-out minimum and an hourly rate, so nobody rings about a job a third of the size. And a plain statement of the boundary — which gas, electrical or structural work you do not take on, and what you do take on, since in most markets that line is set by licensing rather than by preference."),
         p("The last of those does more than filter. A tradesman who writes down what he will not touch reads as someone who knows the rules, which is exactly the impression the customer with a larger budget is looking for. The opposite — a site promising that no job is too small or too large — reads as someone who will attempt either."),
 
@@ -160,7 +160,7 @@ export const handymanSeoEn = {
           ["How much does SEO for a handyman business cost?", "An audit is €250, one-off work €250–800 depending on scope, ongoing work €800 a month. For a one-van business the one-off work plus a properly built Google profile is usually the right size; a retainer makes sense once there are several vans or several districts to cover."],
           ["Can you get me ranked for «handyman near me»?", "I would rather not aim at it, and I will say why before you pay me anything. It is the largest search in the trade and it delivers the smallest jobs at the longest distances. The same effort spent on named jobs brings fewer calls that are worth more each."],
           ["Should I publish prices?", "A call-out minimum and an hourly or half-day rate, yes. It is the fastest way to stop fielding calls about jobs that cannot pay for the drive, and it gives search engines and AI assistants a figure to quote instead of one a directory invented."],
-          ["What is the single change you would make first?", "A page that sells a half-day rather than a task, with an invitation to send a photographed list. Most households have five small jobs and call nobody because no single one feels worth it. That page turns five hesitations into one booking, and it works before any ranking changes."],
+          ["Which single change would you make first on a handyman website?", "A page that sells a half-day rather than a task, with an invitation to send a photographed list. Most households have five small jobs and call nobody because no single one feels worth it. That page turns five hesitations into one booking, and it works before any ranking changes."],
           ["Do I need a page for every job I do?", "For every job you want more of. Ten pages for the work that pays, not thirty covering everything you are capable of — pages for jobs you take reluctantly bring more of those jobs."],
           ["How do I get landlord and letting-agent work?", "A page written for them rather than for homeowners: response times, invoicing, key handling, schedule of rates, changeover work between tenancies. It is a different reader with a different list of worries, and one landlord with eight flats is worth more than forty one-off calls."],
           ["Do reviews matter more than the website?", "For this trade, often yes. Most customers decide in the map results, where reviews, photographs of finished work and correctly listed services do the work. The website then has to answer the price and radius questions without a phone call."],

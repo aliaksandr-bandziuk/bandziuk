@@ -149,7 +149,7 @@ export const seoConsultantEn = {
           " page. An example from my portfolio is an auto repair shop in Warsaw, where service pages, Google Maps and the mobile layout were fixed together.",
         ),
 
-        h2("WordPress SEO consultant: fixing SEO problems in the theme, not with more plugins"),
+        h2("WordPress SEO consultant: fixing SEO problems in the theme code"),
         p("Many ranking problems on WordPress sites come from the theme and plugins: duplicate archive pages, heavy page builders, wrong canonical tags, sitemaps full of thin URLs. As a WordPress SEO consultant I fix them where they start — in the theme, in plugin settings, in server rules — instead of adding another plugin on top."),
         p(
           "ScanM2, a 3D laser scanning and BIM company, had no leads for two years on a no-code site. After a rebuild on WordPress that kept its design, organic traffic grew 29 times and enquiries now arrive every week. I also build on Next.js, React and Sanity, so custom and headless sites are familiar ground. If the site itself needs rebuilding, see ",

@@ -40,7 +40,7 @@ export const pharmacySeoEn = {
   group: "pharmacy-seo",
   slug: "seo-for-pharmacies",
   title: "SEO for Pharmacies Within Advertising Restrictions",
-  heading: "SEO for a pharmacy: how to be found in markets where advertising a pharmacy is restricted or banned",
+  heading: "SEO for pharmacies: local visibility where pharmacy advertising is restricted",
   excerpt:
     "Most of what agencies sell to pharmacies is illegal in some markets. In Poland the total ban on pharmacy advertising ended on 3 December 2026, replaced by eight prohibitions and fines of up to a million złoty per pharmacy. The work is being found within those rules — and it is substantial. Audit from €250.",
   seo: {
@@ -115,7 +115,7 @@ export const pharmacySeoEn = {
         h3("Germany: SEO for Apotheken within the Heilmittelwerbegesetz"),
         p("German pharmacy owners search for this service as “SEO Apotheken”, and in Germany a pharmacy may advertise. The limits come from the Heilmittelwerbegesetz (HWG), which governs how medicines and health claims may be presented, and from the professional rules of the regional chamber of pharmacists. In practice, service pages and seasonal information are allowed, and every claim about a product or its effect is checked before it is published."),
 
-        h2("Being findable rather than advertised: what stays legal and still works"),
+        h2("Pharmacy SEO within advertising rules: what is allowed and works"),
         p("Strip out everything promotional and a surprising amount is left, because the searches that bring somebody to a pharmacy are not persuadable. Nobody is talked into needing a dispensary. They need one now, near where they are standing, that is open, and the pharmacy that answers those three things first gets the visit."),
         li("the location, written as an address a search engine and a map can both read, with the entrance described;"),
         li("the opening hours, accurate, including the days and weeks you are closed;"),
@@ -206,7 +206,7 @@ export const pharmacySeoEn = {
           ["What changed with the new Polish pharmacy advertising law?", "Since 3 December 2026 the total ban is gone. Advertising a pharmacy means encouraging people to use its offer, and it is allowed unless it breaks one of eight prohibitions: benefits for a purchase, comparisons, targeting minors, endorsements by well-known people or medical professionals, a pharmacist's image used against professional rules, health fears, misleading content, and mixing with unrelated products. The penalty ceiling rose from fifty thousand złoty to a million, imposed separately for each pharmacy covered by a breach. The act is the amendment of 22 October 2026, Journal of Laws 2026, item 1518."],
           ["Can we write a blog about health topics?", "In many markets yes, and it is often the most useful thing a pharmacy can publish. Two cautions: content built around prescription medicines runs into the European ban on advertising them to the public regardless of your own regime, and in a market where advertising the pharmacy's activity is prohibited, content that functions as promotion for the pharmacy can be treated as advertising whatever it is labelled."],
           ["Do reviews and the Google profile matter?", "The profile matters enormously, because it is where the location and hours live and where the «open now» search is answered. Asking for reviews is fine as long as nothing is offered in return: reviews for a discount break Google's rules, and in Poland a benefit tied to a purchase is one of the eight prohibitions for pharmacy advertising."],
-          ["What is the first thing you would fix?", "The hours, in every place they appear, including the duty roster. It sounds trivial and it is the highest-value change on most pharmacy sites: it is permitted everywhere, it answers the largest search in the sector, and when it is wrong somebody drives to a closed door."],
+          ["Which fix comes first for a pharmacy website?", "The hours, in every place they appear, including the duty roster. It sounds trivial and it is the highest-value change on most pharmacy sites: it is permitted everywhere, it answers the largest search in the sector, and when it is wrong somebody drives to a closed door."],
           ["How long before it shows?", "First movement after about a month and a half, growth on a three to six month horizon. For a pharmacy the map results usually move faster than that once the data is correct and consistent, because the fix is a data problem rather than a content one."],
           ["Will patients find the pharmacy through ChatGPT?", "Increasingly, when there is something to quote: services, stock and opening hours named in text with prices, each pharmacist with a specialisation and registration, hours and languages. ChatGPT, Perplexity and Gemini repeat what they can read, so a price list kept as an image leaves the pharmacy out of the answer."],
           ["Will you tell me if there is nothing you can legally do?", "Yes, and I would rather do it in the first email than after an invoice. If your market's rules leave only the permitted information and your site already has it right, the work is an audit and the technical state, not a retainer."],

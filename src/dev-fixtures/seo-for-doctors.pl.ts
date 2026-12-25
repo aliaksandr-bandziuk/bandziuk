@@ -109,7 +109,7 @@ export const seoForDoctorsPl = {
           ".",
         ),
 
-        h2("Lekarz przyjmujący w kilku miejscach: jedna strona zamiast trzech rozbieżnych profili"),
+        h2("Lekarz przyjmujący w kilku miejscach: jedna spójna strona"),
         p("W Polsce lekarz specjalista często przyjmuje w przychodni na NFZ, w prywatnym gabinecie i w centrum medycznym jednocześnie. Każde z tych miejsc publikuje o nim coś innego: inny tytuł, inne godziny, inne zdjęcie, czasem stary telefon. Pacjent, który wpisuje nazwisko, widzi trzy wersje tej samej osoby i nie wie, gdzie się zapisać."),
         p("Własna strona lekarza — nawet trzy czy cztery podstrony — porządkuje to w jednym miejscu:"),
         li("wszystkie miejsca przyjęć z dniami, rodzajem wizyty (NFZ czy prywatnie) i linkiem do zapisu w każdym z nich"),

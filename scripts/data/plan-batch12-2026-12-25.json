@@ -1,0 +1,2557 @@
+[
+ {
+  "doc": "078241d2-78f2-4f3c-a919-022e1de7b2da",
+  "op": "rename",
+  "key": "h0000oa",
+  "frm": "Кому подходит SEO-продвижение сайта недвижимости, а кому нет",
+  "to": "Кому подходит SEO-продвижение сайта недвижимости"
+ },
+ {
+  "doc": "1c9c94f6-3eb3-4f2a-8e8e-7e7ce88ce196",
+  "op": "rename",
+  "key": "h0006gb",
+  "frm": "Czego nie robię przy pozycjonowaniu strony adwokata i radcy prawnego",
+  "to": "Pozycjonowanie strony adwokata i radcy prawnego w granicach zasad etyki"
+ },
+ {
+  "doc": "24354662-e684-4a9c-ad37-3e196d3b40c4",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0006fa\"].title",
+  "frm": "Портфолио: производительность измеренная, а не обещанная",
+  "to": "Портфолио: скорость сайтов, замеренная до и после работ"
+ },
+ {
+  "doc": "26f33bcc-eaa6-4cbc-96a1-9135cf55431f",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00067x\"].title",
+  "frm": "Portfolio: measured performance, not promised performance",
+  "to": "Portfolio: website speed results measured before and after"
+ },
+ {
+  "doc": "2fedad09-513a-438c-950a-8562d0a89b8f",
+  "op": "rename",
+  "key": "h0006zs",
+  "frm": "Личный сайт адвоката: имя и специализация вместо справки на сайте коллегии",
+  "to": "Личный сайт адвоката: имя и специализация на вашем домене"
+ },
+ {
+  "doc": "3774c0a1-8857-4149-be24-9a357af4be00",
+  "op": "rename",
+  "key": "a9d291b3f3f8",
+  "frm": "Что остаётся у вас, когда работа закончена: код, домен, доступы",
+  "to": "Код, домен и доступы остаются у вас после окончания работы"
+ },
+ {
+  "doc": "3774c0a1-8857-4149-be24-9a357af4be00",
+  "op": "rename",
+  "key": "95aa80ea565c",
+  "frm": "Почему видимость в ИИ-поиске требует отдельной работы",
+  "to": "Видимость в ИИ-поиске как отдельная работа: ChatGPT, Perplexity, Gemini"
+ },
+ {
+  "doc": "405bd22d-5aee-45a3-8f9b-108821d9006a",
+  "op": "rename",
+  "key": "h0006vq",
+  "frm": "Photographs of your own rooms instead of stock images",
+  "to": "Photographs of your own salon rooms and team on the website"
+ },
+ {
+  "doc": "405bd22d-5aee-45a3-8f9b-108821d9006a",
+  "op": "rename",
+  "key": "h0006wq",
+  "frm": "Analytics from the first day, not added later",
+  "to": "Analytics set up from the first day of the website"
+ },
+ {
+  "doc": "4238514d-8c66-4766-8b78-71675a466b7a",
+  "op": "rename",
+  "key": "h0003lv",
+  "frm": "Отдельная страница на каждый ремонт вместо списка услуг",
+  "to": "Отдельная страница на каждый вид ремонта автомобиля"
+ },
+ {
+  "doc": "4238514d-8c66-4766-8b78-71675a466b7a",
+  "op": "rename",
+  "key": "h0003mo",
+  "frm": "Кому SEO-продвижение сайта автосервиса подходит, а кому нет",
+  "to": "Кому подходит SEO-продвижение сайта автосервиса"
+ },
+ {
+  "doc": "4de72361-ec2a-469d-8b56-813ddbf3adca",
+  "op": "rename",
+  "key": "fe10ca0d9f8a",
+  "frm": "What building a website costs and what running SEO costs",
+  "to": "Website development and SEO costs: build price and monthly price"
+ },
+ {
+  "doc": "4de72361-ec2a-469d-8b56-813ddbf3adca",
+  "op": "rename",
+  "key": "2378a6ce6e16",
+  "frm": "What stays with you when the work ends: code, domain, logins",
+  "to": "Code, domain and logins stay with you when the work ends"
+ },
+ {
+  "doc": "4de72361-ec2a-469d-8b56-813ddbf3adca",
+  "op": "rename",
+  "key": "79f21026849f",
+  "frm": "Why visibility in AI search takes separate work",
+  "to": "AI search visibility as separate work: ChatGPT, Perplexity, Gemini"
+ },
+ {
+  "doc": "55f6003b-f543-4591-8bea-d1a327144c73",
+  "op": "rename",
+  "key": "h0003i0",
+  "frm": "Osobna podstrona na każdą naprawę zamiast listy usług",
+  "to": "Osobna podstrona na każdą naprawę samochodu"
+ },
+ {
+  "doc": "5869ba72-348b-498e-b419-861e52ccb6ef",
+  "op": "rename",
+  "key": "h00000k",
+  "frm": "A page for every treatment instead of one services list",
+  "to": "A separate page for every beauty treatment"
+ },
+ {
+  "doc": "5869ba72-348b-498e-b419-861e52ccb6ef",
+  "op": "rename",
+  "key": "h00000y",
+  "frm": "Prices and durations on the site, not in a photographed price list",
+  "to": "Prices and durations as text on the salon website"
+ },
+ {
+  "doc": "5ddf5532-8ec3-4bb8-a031-6fd3967aefc3",
+  "op": "rename",
+  "key": "f4a1f2b18083",
+  "frm": "Strona połączona z CRM, płatnościami i powiadomieniami: jeden przepływ zamiast ręcznej pracy",
+  "to": "Strona połączona z CRM, płatnościami i powiadomieniami: zamówienia bez ręcznej pracy"
+ },
+ {
+  "doc": "61a47860-d61d-499c-8606-1831231b222e",
+  "op": "rename",
+  "key": "h0003pd",
+  "frm": "A page for every repair rather than a single services section",
+  "to": "A separate page for every car repair"
+ },
+ {
+  "doc": "61a47860-d61d-499c-8606-1831231b222e",
+  "op": "rename",
+  "key": "h0003po",
+  "frm": "Prices on the site: a range instead of «call us»",
+  "to": "Repair price ranges published on the garage website"
+ },
+ {
+  "doc": "61a47860-d61d-499c-8606-1831231b222e",
+  "op": "rename",
+  "key": "h0003q2",
+  "frm": "Photographs of your bays instead of stock images",
+  "to": "Photographs of your own workshop and mechanics"
+ },
+ {
+  "doc": "631d883e-6f87-4346-9c6d-48b596c2daa7",
+  "op": "rename",
+  "key": "ffae7737db5f",
+  "frm": "Co zostaje u Ciebie, gdy współpraca się kończy: kod, domena, dostępy",
+  "to": "Kod, domena i dostępy zostają u Ciebie po zakończeniu współpracy"
+ },
+ {
+  "doc": "631d883e-6f87-4346-9c6d-48b596c2daa7",
+  "op": "rename",
+  "key": "226b01b39d2d",
+  "frm": "Dlaczego widoczność w wyszukiwarkach AI wymaga osobnej pracy",
+  "to": "Widoczność w wyszukiwarkach AI jako osobna praca: ChatGPT, Perplexity, Gemini"
+ },
+ {
+  "doc": "6d8ed7b1-9fac-49b9-b25f-632f52e94ae3",
+  "op": "rename",
+  "key": "h000052",
+  "frm": "Podstrona pod każdy zabieg zamiast jednej listy usług",
+  "to": "Osobna podstrona pod każdy zabieg kosmetyczny"
+ },
+ {
+  "doc": "6d8ed7b1-9fac-49b9-b25f-632f52e94ae3",
+  "op": "rename",
+  "key": "h00005g",
+  "frm": "Ceny i czas trwania na stronie, a nie na zdjęciu cennika",
+  "to": "Ceny i czas trwania zabiegów tekstem na stronie salonu"
+ },
+ {
+  "doc": "6d8ed7b1-9fac-49b9-b25f-632f52e94ae3",
+  "op": "rename",
+  "key": "h00007l",
+  "frm": "Czego asystent potrzebuje znaleźć na stronie",
+  "to": "Informacje na stronie salonu, które czytają ChatGPT i Gemini"
+ },
+ {
+  "doc": "79ec90f6-dd97-4c3d-8378-83a4512cc676",
+  "op": "rename",
+  "key": "h00009y",
+  "frm": "Страница под каждую процедуру вместо одного списка услуг",
+  "to": "Отдельная страница под каждую процедуру салона"
+ },
+ {
+  "doc": "79ec90f6-dd97-4c3d-8378-83a4512cc676",
+  "op": "rename",
+  "key": "h0000ac",
+  "frm": "Цены и длительность на сайте, а не на скриншоте прайса",
+  "to": "Цены и длительность процедур текстом на сайте салона"
+ },
+ {
+  "doc": "79ec90f6-dd97-4c3d-8378-83a4512cc676",
+  "op": "rename",
+  "key": "h0000c1",
+  "frm": "Кому подходит SEO-продвижение салона красоты, а кому нет",
+  "to": "Кому подходит SEO-продвижение сайта салона красоты"
+ },
+ {
+  "doc": "923390d3-cf00-427c-bef1-2fdf903a7808",
+  "op": "rename",
+  "key": "h0003e5",
+  "frm": "A page for every repair instead of one services list",
+  "to": "A separate page for every repair service"
+ },
+ {
+  "doc": "a095405f-8a0a-4f89-ba80-8e287923e2a8",
+  "op": "rename",
+  "key": "h000700",
+  "frm": "Zdjęcia Waszych gabinetów zamiast zdjęć stockowych",
+  "to": "Zdjęcia Waszych gabinetów i zespołu na stronie"
+ },
+ {
+  "doc": "a095405f-8a0a-4f89-ba80-8e287923e2a8",
+  "op": "rename",
+  "key": "h000710",
+  "frm": "Analityka od pierwszego dnia, a nie potem",
+  "to": "Analityka na stronie od pierwszego dnia"
+ },
+ {
+  "doc": "a2b00f93-6d28-4b36-b2c9-e5c01867b5b4",
+  "op": "rename",
+  "key": "h00069g",
+  "frm": "Czego wymaga każda strona w branży beauty, niezależnie od formatu",
+  "to": "Elementy, które musi mieć każda strona w branży beauty"
+ },
+ {
+  "doc": "a381d7a3-302c-4dc0-9362-2bc2e05790c7",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"6cb94ed64f25\"].title",
+  "frm": "Кому подходят мои услуги по продвижению и созданию сайтов, а кому нет",
+  "to": "Кому подходят мои услуги по продвижению и созданию сайтов"
+ },
+ {
+  "doc": "ab99b964-1aa8-4ad8-a8a3-7fb0863cf549",
+  "op": "rename",
+  "key": "ffb9410bfb9b",
+  "frm": "A website connected to CRM, payments and notifications: one flow instead of manual work",
+  "to": "A website connected to CRM, payments and notifications: orders without manual work"
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "rename",
+  "key": "h00051b",
+  "frm": "Кипр — это четыре разных рынка, и сайт делается под один из них",
+  "to": "Создание сайта на Кипре под ваш рынок: туристы, местные или зарубежные клиенты"
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "rename",
+  "key": "h00051j",
+  "frm": "Сайт для местных клиентов держится на греческом языке и карточке на картах, а не на дизайне",
+  "to": "Сайт для местных клиентов на Кипре: греческая версия и карточка в Google Картах"
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "rename",
+  "key": "h00051y",
+  "frm": "WhatsApp как основной канал связи на Кипре: кнопка вместо формы",
+  "to": "WhatsApp как основной канал связи на Кипре: кнопка на каждой странице"
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "rename",
+  "key": "h00052g",
+  "frm": "Создание сайта на Кипре и что в него не входит: состав работы",
+  "to": "Создание сайта на Кипре: что входит в работу и что считается отдельно"
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "rename",
+  "key": "h00053i",
+  "frm": "Чтобы кипрскую компанию находили в ответах ИИ (GEO, AEO)",
+  "to": "Видимость кипрской компании в ответах ИИ: GEO и AEO"
+ },
+ {
+  "doc": "d0a6b052-1ea6-41ba-9e6f-4bb873946e29",
+  "op": "rename",
+  "key": "h0003wd",
+  "frm": "Страница под каждый ремонт, а не один раздел «услуги»",
+  "to": "Отдельная страница под каждый ремонт на сайте автосервиса"
+ },
+ {
+  "doc": "d0a6b052-1ea6-41ba-9e6f-4bb873946e29",
+  "op": "rename",
+  "key": "h0003wo",
+  "frm": "Цены на сайте: вилка вместо «по телефону»",
+  "to": "Цены на ремонт вилкой прямо на сайте"
+ },
+ {
+  "doc": "d0a6b052-1ea6-41ba-9e6f-4bb873946e29",
+  "op": "rename",
+  "key": "h0003x2",
+  "frm": "Фотографии цеха вместо стоковых картинок",
+  "to": "Фотографии вашего цеха и мастеров на сайте"
+ },
+ {
+  "doc": "d629bed8-f17a-47df-9ced-ba4c8236a463",
+  "op": "rename",
+  "key": "h000041",
+  "frm": "Being found by AI assistants, not only by Google (GEO, AEO)",
+  "to": "Visibility in AI assistants and Google for Cyprus companies (GEO, AEO)"
+ },
+ {
+  "doc": "ec128e15-9d97-47df-9aaa-d5b0db480966",
+  "op": "rename",
+  "key": "h00074a",
+  "frm": "Фотографии ваших кабинетов вместо стоковых картинок",
+  "to": "Фотографии ваших кабинетов и мастеров на сайте"
+ },
+ {
+  "doc": "ec128e15-9d97-47df-9aaa-d5b0db480966",
+  "op": "rename",
+  "key": "h00075a",
+  "frm": "Аналитика с первого дня, а не потом",
+  "to": "Аналитика на сайте с первого дня"
+ },
+ {
+  "doc": "f62631da-bb64-44fb-8a41-6f2ee35d13c5",
+  "op": "rename",
+  "key": "h0003sv",
+  "frm": "Podstrona pod każdą naprawę zamiast jednego działu „usługi”",
+  "to": "Osobna podstrona pod każdą naprawę w warsztacie"
+ },
+ {
+  "doc": "f62631da-bb64-44fb-8a41-6f2ee35d13c5",
+  "op": "rename",
+  "key": "h0003t6",
+  "frm": "Ceny na stronie: widełki zamiast „zadzwoń”",
+  "to": "Widełki cen napraw podane na stronie"
+ },
+ {
+  "doc": "f62631da-bb64-44fb-8a41-6f2ee35d13c5",
+  "op": "rename",
+  "key": "h0003tk",
+  "frm": "Zdjęcia hali zamiast zdjęć stockowych",
+  "to": "Zdjęcia Waszej hali i mechaników na stronie"
+ },
+ {
+  "doc": "fe3ab5a9-816f-4562-b412-602ef6bd1bb1",
+  "op": "rename",
+  "key": "74d536b45226",
+  "frm": "Сайт, связанный с CRM, оплатой и уведомлениями: один процесс вместо ручной работы",
+  "to": "Сайт, связанный с CRM, оплатой и уведомлениями: заказы без ручной работы"
+ },
+ {
+  "doc": "service-ai-brand-monitoring.pl",
+  "op": "rename",
+  "key": "bf9970eba512",
+  "frm": "Dla kogo to nie jest",
+  "to": "Monitoring marki w AI: kiedy zacząć, a kiedy najpierw zrobić audyt"
+ },
+ {
+  "doc": "service-ai-brand-monitoring.ru",
+  "op": "rename",
+  "key": "a773e1a774ad",
+  "frm": "Чего я не помещу в отчёт",
+  "to": "Что входит в отчёт мониторинга бренда в ИИ"
+ },
+ {
+  "doc": "service-ai-misinformation-correction",
+  "op": "rename",
+  "key": "b-1",
+  "frm": "Wrong information in ChatGPT is fixed at the source, not with the platform",
+  "to": "Wrong information in ChatGPT is fixed at the source websites it reads"
+ },
+ {
+  "doc": "service-ai-misinformation-correction",
+  "op": "rename",
+  "key": "da6b6281c522",
+  "frm": "Wrong company information in Gemini, Perplexity and Google AI Overviews, not only ChatGPT",
+  "to": "Wrong company information in Gemini, Perplexity and Google AI Overviews"
+ },
+ {
+  "doc": "service-ai-misinformation-correction.pl",
+  "op": "rename",
+  "key": "b-1",
+  "frm": "Błędne dane w ChatGPT poprawia się przy źródle, a nie u platformy",
+  "to": "Błędne dane w ChatGPT poprawia się na stronach, z których korzysta"
+ },
+ {
+  "doc": "service-ai-misinformation-correction.pl",
+  "op": "rename",
+  "key": "366183b9175e",
+  "frm": "Błędne informacje o firmie w Gemini, Perplexity i Google AI Overviews, nie tylko w ChatGPT",
+  "to": "Błędne informacje o firmie w Gemini, Perplexity i Google AI Overviews"
+ },
+ {
+  "doc": "service-ai-misinformation-correction.ru",
+  "op": "rename",
+  "key": "b-33",
+  "frm": "Неверные данные в ChatGPT исправляют у источника, а не через платформу",
+  "to": "Неверные данные в ChatGPT исправляют на сайтах-источниках"
+ },
+ {
+  "doc": "service-ai-misinformation-correction.ru",
+  "op": "rename",
+  "key": "0b03962d8b05",
+  "frm": "Неверные данные о компании в Gemini, Perplexity и обзорах Google с ИИ, а не только в ChatGPT",
+  "to": "Неверные данные о компании в Gemini, Perplexity и обзорах Google с ИИ"
+ },
+ {
+  "doc": "service-ai-visibility-audit",
+  "op": "rename",
+  "key": "3c64b88970f6",
+  "frm": "An AI visibility audit is a measurement, not a screenshot",
+  "to": "AI visibility audit: measured answers across ChatGPT, Perplexity and Gemini"
+ },
+ {
+  "doc": "service-ai-visibility-audit.pl",
+  "op": "rename",
+  "key": "5182f3b003d3",
+  "frm": "Audyt widoczności w AI jest pomiarem, a nie zrzutem ekranu",
+  "to": "Audyt widoczności w AI: zmierzone odpowiedzi ChatGPT, Perplexity i Gemini"
+ },
+ {
+  "doc": "service-ai-visibility-audit.ru",
+  "op": "rename",
+  "key": "42f49ae5f8f0",
+  "frm": "Аудит видимости в ИИ — это измерение, а не скриншот",
+  "to": "Аудит видимости в ИИ: замер ответов ChatGPT, Perplexity и Gemini"
+ },
+ {
+  "doc": "service-ai-visibility-audit.ru",
+  "op": "rename",
+  "key": "72ce835ed1bc",
+  "frm": "Чего аудит видимости в ИИ не может",
+  "to": "Границы аудита видимости в ИИ: что он показывает и сколько ждать изменений"
+ },
+ {
+  "doc": "service-international-seo",
+  "op": "rename",
+  "key": "4b7b8928401b",
+  "frm": "SEO for a single country: when you need a country page instead of this service",
+  "to": "SEO for a single country: when a country page is the better choice"
+ },
+ {
+  "doc": "service-international-seo.pl",
+  "op": "rename",
+  "key": "d1033349a40b",
+  "frm": "Pozycjonowanie w jednym kraju: kiedy potrzebujecie podstrony kraju zamiast tej usługi",
+  "to": "Pozycjonowanie w jednym kraju: kiedy lepsza jest podstrona kraju"
+ },
+ {
+  "doc": "service-international-seo.ru",
+  "op": "rename",
+  "key": "39636e3d52fc",
+  "frm": "Продвижение сайта в одной стране: когда нужна страница страны, а не эта услуга",
+  "to": "Продвижение сайта в одной стране: когда достаточно страницы страны"
+ },
+ {
+  "doc": "service-local-seo",
+  "op": "rename",
+  "key": "d4b088c68f98",
+  "frm": "Local search is decided above your website, not on it",
+  "to": "Local search results are decided on Google Maps and in your business profile"
+ },
+ {
+  "doc": "service-local-seo.pl",
+  "op": "rename",
+  "key": "3bac8f6152d9",
+  "frm": "Wyszukiwanie lokalne rozstrzyga się nad Waszą stroną, a nie na niej",
+  "to": "Wyniki lokalne rozstrzygają się w Mapach Google i wizytówce firmy"
+ },
+ {
+  "doc": "service-local-seo.ru",
+  "op": "rename",
+  "key": "5e2888c0c160",
+  "frm": "Локальный поиск решается выше вашего сайта, а не на нём",
+  "to": "Локальный поиск решается в Google Картах и карточке компании"
+ },
+ {
+  "doc": "singlepage-accounting-firm",
+  "op": "rename",
+  "key": "h000049",
+  "frm": "A page per client type, as pages rather than a list",
+  "to": "A separate page for each type of accounting client"
+ },
+ {
+  "doc": "singlepage-accounting-firm-seo",
+  "op": "rename",
+  "key": "h00001d",
+  "frm": "Publishing content before the busy season, not during it",
+  "to": "Accounting content published ahead of the busy tax season"
+ },
+ {
+  "doc": "singlepage-accounting-firm-seo",
+  "op": "rename",
+  "key": "h00001x",
+  "frm": "When the site has to be rebuilt instead of promoted",
+  "to": "When an accounting website needs a rebuild before SEO"
+ },
+ {
+  "doc": "singlepage-accounting-firm.pl",
+  "op": "rename",
+  "key": "h00007q",
+  "frm": "Podstrona na każdy typ klienta, a nie lista usług",
+  "to": "Osobna podstrona na każdy typ klienta biura rachunkowego"
+ },
+ {
+  "doc": "singlepage-accounting-firm.ru",
+  "op": "rename",
+  "key": "h0000bi",
+  "frm": "Страница на каждый тип клиента, а не список услуг",
+  "to": "Отдельная страница на каждый тип клиента бухгалтерской фирмы"
+ },
+ {
+  "doc": "singlepage-accounting-firm.ru",
+  "op": "rename",
+  "key": "h0000dc",
+  "frm": "Чтобы сайт бухгалтерской фирмы прочитали нейросети (GEO, AEO)",
+  "to": "Видимость бухгалтерской фирмы в нейросетях: GEO и AEO"
+ },
+ {
+  "doc": "singlepage-advocate-seo.ru",
+  "op": "rename",
+  "key": "h000091",
+  "frm": "Адвокатская этика и продвижение: информировать о практике, а не рекламировать",
+  "to": "Адвокатская этика и продвижение сайта: как информировать о практике"
+ },
+ {
+  "doc": "singlepage-ai-seo-services.pl",
+  "op": "rename",
+  "key": "h0001k0",
+  "frm": "Czym jest SEO AI, a czym nie jest",
+  "to": "SEO AI: widoczność w odpowiedziach ChatGPT, Perplexity i Gemini"
+ },
+ {
+  "doc": "singlepage-answer-engine-optimization.pl",
+  "op": "rename",
+  "key": "h00007n",
+  "frm": "Kiedy pozycjonowanie w AI nie jest tym, czego potrzebujecie",
+  "to": "Pozycjonowanie w AI czy poprawa błędnych danych: jak wybrać usługę"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b000008\"].title",
+  "frm": "Portfolio: service businesses whose website has to take the job, not describe it",
+  "to": "Portfolio: service business websites that take bookings and orders"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website",
+  "op": "rename",
+  "key": "h00000a",
+  "frm": "An appliance repair website is a dispatch desk, not a brochure",
+  "to": "An appliance repair website that works as a dispatch desk"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website",
+  "op": "rename",
+  "key": "h00001g",
+  "frm": "Service area on an appliance repair website: a list of towns, not a circle on a map",
+  "to": "Service area on an appliance repair website as a list of towns"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00004b\"].title",
+  "frm": "Portfolio: firmy usługowe, których strona ma przyjąć zlecenie, a nie je opisać",
+  "to": "Portfolio: strony firm usługowych, które przyjmują zlecenia"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.pl",
+  "op": "rename",
+  "key": "h00004d",
+  "frm": "Strona serwisu AGD to pulpit zgłoszeń, a nie broszura",
+  "to": "Strona serwisu AGD jako pulpit przyjmowania zgłoszeń"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.pl",
+  "op": "rename",
+  "key": "h00005t",
+  "frm": "Obszar dojazdu na stronie serwisu AGD: lista miast zamiast okręgu na mapie",
+  "to": "Obszar dojazdu na stronie serwisu AGD jako lista miast"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b000092\"].title",
+  "frm": "Портфолио: сервисные компании, чей сайт должен принимать заказ, а не описывать его",
+  "to": "Портфолио: сайты сервисных компаний, которые принимают заказы"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.ru",
+  "op": "rename",
+  "key": "h000094",
+  "frm": "Сайт сервиса бытовой техники — это пульт приёма заявок, а не буклет",
+  "to": "Сайт сервиса бытовой техники как пульт приёма заявок"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.ru",
+  "op": "rename",
+  "key": "h0000aa",
+  "frm": "Заявка сервиса бытовой техники приходит в мессенджер, а не через форму",
+  "to": "Заявки сервиса бытовой техники в WhatsApp и Telegram"
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.ru",
+  "op": "rename",
+  "key": "h0000ak",
+  "frm": "География выезда на сайте сервиса: список районов вместо круга на карте",
+  "to": "География выезда на сайте сервиса списком районов"
+ },
+ {
+  "doc": "singlepage-architecture-studio",
+  "op": "rename",
+  "key": "h0000zv",
+  "frm": "Project pages on an architecture website, not a gallery",
+  "to": "Project pages on an architecture website: one page per building"
+ },
+ {
+  "doc": "singlepage-architecture-studio.pl",
+  "op": "rename",
+  "key": "h00013h",
+  "frm": "Podstrony realizacji na stronie biura architektonicznego, a nie galeria",
+  "to": "Podstrony realizacji na stronie biura architektonicznego"
+ },
+ {
+  "doc": "singlepage-architecture-studio.ru",
+  "op": "rename",
+  "key": "h000170",
+  "frm": "Страницы проектов на сайте архитектурного бюро, а не галерея",
+  "to": "Страницы проектов на сайте архитектурного бюро"
+ },
+ {
+  "doc": "singlepage-architecture-website-design",
+  "op": "rename",
+  "key": "h0001td",
+  "frm": "Architecture website design that brings commissions, not only admiration",
+  "to": "Architecture website design that brings new commissions"
+ },
+ {
+  "doc": "singlepage-artist-seo",
+  "op": "rename",
+  "key": "h0001zz",
+  "frm": "Sold works should stay published instead of being deleted",
+  "to": "Sold artworks stay published on the artist's website"
+ },
+ {
+  "doc": "singlepage-artist-seo",
+  "op": "rename",
+  "key": "h00020p",
+  "frm": "Commissions and prints are two separate searches and two separate pages",
+  "to": "Commissions and prints: a separate page for each"
+ },
+ {
+  "doc": "singlepage-author-seo",
+  "op": "rename",
+  "key": "h0002gs",
+  "frm": "Three different things are called author SEO, and this is one of them",
+  "to": "Author SEO for books and author names in Google and AI search"
+ },
+ {
+  "doc": "singlepage-b2b-seo",
+  "op": "rename",
+  "key": "h0003zz",
+  "frm": "B2B SEO: search work measured in qualified leads, not traffic",
+  "to": "B2B SEO measured in qualified leads and enquiries"
+ },
+ {
+  "doc": "singlepage-b2b-seo.pl",
+  "op": "rename",
+  "key": "h0000c2",
+  "frm": "Pozycjonowanie B2B: wynik liczony w zapytaniach ofertowych, a nie w ruchu",
+  "to": "Pozycjonowanie B2B rozliczane w zapytaniach ofertowych"
+ },
+ {
+  "doc": "singlepage-b2b-seo.pl",
+  "op": "rename",
+  "key": "h0000dq",
+  "frm": "Karty produktów i katalog w SEO B2B: parametry tekstem, a nie w PDF",
+  "to": "Karty produktów i katalog w SEO B2B: parametry zapisane tekstem"
+ },
+ {
+  "doc": "singlepage-band-website-design",
+  "op": "rename",
+  "key": "h0005aa",
+  "frm": "Mailing list on a band website: owning your fan list instead of renting it",
+  "to": "Mailing list on a band website: a fan list you own"
+ },
+ {
+  "doc": "singlepage-band-website-design.pl",
+  "op": "rename",
+  "key": "h0005ew",
+  "frm": "Newsletter zespołu: własna lista fanów zamiast zasięgów na Instagramie",
+  "to": "Newsletter zespołu: własna lista fanów"
+ },
+ {
+  "doc": "singlepage-band-website-design.ru",
+  "op": "rename",
+  "key": "h0005j1",
+  "frm": "Рассылка и Telegram-канал группы: своя база слушателей вместо охватов",
+  "to": "Рассылка и Telegram-канал группы: своя база слушателей"
+ },
+ {
+  "doc": "singlepage-bank-seo.ru",
+  "op": "rename",
+  "key": "h0005tr",
+  "frm": "Чтобы продукты банка цитировали ИИ-ассистенты (GEO, AEO)",
+  "to": "Видимость банковских продуктов в ответах ИИ: GEO и AEO"
+ },
+ {
+  "doc": "singlepage-bank-website",
+  "op": "rename",
+  "key": "h0005vk",
+  "frm": "Product conditions belong in data, not in hand-typed pages",
+  "to": "Bank product conditions stored as data on the website"
+ },
+ {
+  "doc": "singlepage-bank-website.pl",
+  "op": "rename",
+  "key": "h0005yu",
+  "frm": "Warunki produktów trzymamy jako dane, a nie jako przepisany tekst",
+  "to": "Warunki produktów banku zapisane jako dane na stronie"
+ },
+ {
+  "doc": "singlepage-bank-website.ru",
+  "op": "rename",
+  "key": "h000624",
+  "frm": "Условия продуктов хранятся как данные, а не перепечатываются",
+  "to": "Условия банковских продуктов хранятся на сайте как данные"
+ },
+ {
+  "doc": "singlepage-business-card-website.ru",
+  "op": "rename",
+  "key": "h0007wj",
+  "frm": "Дизайн сайта-визитки: свой стиль вместо шаблона",
+  "to": "Дизайн сайта-визитки в фирменном стиле компании"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo",
+  "op": "rename",
+  "key": "h000827",
+  "frm": "Sample files instead of a gallery",
+  "to": "Sample CAD files on the drafting company website"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo.pl",
+  "op": "rename",
+  "key": "h000869",
+  "frm": "Przykładowe pliki zamiast galerii",
+  "to": "Przykładowe pliki CAD na stronie firmy"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo.ru",
+  "op": "rename",
+  "key": "h0008ab",
+  "frm": "Раскрутка сайта без привязки к городу: заказ приходит почтой, а не с улицы",
+  "to": "Раскрутка сайта CAD-компании без привязки к городу: заказы со всей страны"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo.ru",
+  "op": "rename",
+  "key": "h0008ah",
+  "frm": "Примеры файлов вместо галереи",
+  "to": "Примеры файлов CAD на сайте компании"
+ },
+ {
+  "doc": "singlepage-cafe-website",
+  "op": "rename",
+  "key": "h0000f3",
+  "frm": "A cafe menu on the website: written as text, not a photo of the board",
+  "to": "A cafe menu on the website as readable text"
+ },
+ {
+  "doc": "singlepage-cafe-website.pl",
+  "op": "rename",
+  "key": "h0000jy",
+  "frm": "Menu kawiarni na stronie: tekst zamiast zdjęcia tablicy i PDF-a",
+  "to": "Menu kawiarni na stronie zapisane tekstem"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.pl",
+  "op": "rename",
+  "key": "h00004j",
+  "frm": "Podstrony holtera i ABPM sprzedają się terminem, a nie opisem urządzenia",
+  "to": "Podstrony holtera i ABPM: najbliższy termin badania na pierwszym planie"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.ru",
+  "op": "rename",
+  "key": "h00008e",
+  "frm": "Страницы холтера и суточного давления продаются сроком, а не описанием прибора",
+  "to": "Страницы холтера и СМАД: ближайший срок исследования на первом месте"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.ru",
+  "op": "rename",
+  "key": "h00009z",
+  "frm": "Чтобы кардиологическую практику цитировали ИИ-ассистенты (GEO, AEO)",
+  "to": "Видимость кардиологической практики в ответах ИИ: GEO и AEO"
+ },
+ {
+  "doc": "singlepage-coaching-seo.pl",
+  "op": "rename",
+  "key": "h000046",
+  "frm": "Coaching online: strona coacha konkuruje w całej Polsce, a nie w mieście",
+  "to": "Coaching online: strona coacha zdobywa klientów w całej Polsce"
+ },
+ {
+  "doc": "singlepage-coaching-seo.ru",
+  "op": "rename",
+  "key": "h000083",
+  "frm": "Коучинг онлайн на русском: сайт коуча конкурирует во всём языке, а не в городе",
+  "to": "Коучинг онлайн на русском: клиенты из всех стран, где говорят по-русски"
+ },
+ {
+  "doc": "singlepage-construction-company-website.pl",
+  "op": "rename",
+  "key": "h0003zf",
+  "frm": "Czego potrzebuje strona firmy budowlanej: podstrony i funkcje",
+  "to": "Podstrony i funkcje strony firmy budowlanej"
+ },
+ {
+  "doc": "singlepage-daycare-seo",
+  "op": "rename",
+  "key": "h0005fo",
+  "frm": "Parents search an age band and a walking distance, not «daycare»",
+  "to": "Parents search daycare by age group and walking distance"
+ },
+ {
+  "doc": "singlepage-daycare-seo",
+  "op": "rename",
+  "key": "h0005ga",
+  "frm": "Waiting lists are an asset, not an apology",
+  "to": "A daycare waiting list as a sign of demand"
+ },
+ {
+  "doc": "singlepage-daycare-seo.pl",
+  "op": "rename",
+  "key": "h00003r",
+  "frm": "Pozycjonowanie strony żłobka i przedszkola: tu celem nie jest więcej ruchu",
+  "to": "Pozycjonowanie strony żłobka i przedszkola: zapełnione miejsca w grupach"
+ },
+ {
+  "doc": "singlepage-daycare-seo.pl",
+  "op": "rename",
+  "key": "h00003x",
+  "frm": "Rodzic szuka grupy wiekowej i odległości, a nie „przedszkola”",
+  "to": "Rodzic szuka przedszkola po grupie wiekowej i odległości od domu"
+ },
+ {
+  "doc": "singlepage-daycare-seo.pl",
+  "op": "rename",
+  "key": "h00004h",
+  "frm": "Lista oczekujących to atut, a nie przeprosiny",
+  "to": "Lista oczekujących żłobka jako dowód popytu"
+ },
+ {
+  "doc": "singlepage-daycare-seo.ru",
+  "op": "rename",
+  "key": "h000087",
+  "frm": "Лист ожидания детского сада — это актив, а не извинение",
+  "to": "Лист ожидания детского сада как доказательство спроса"
+ },
+ {
+  "doc": "singlepage-daycare-website-design.ru",
+  "op": "rename",
+  "key": "h0005ue",
+  "frm": "Фото детей на сайте детского сада: согласие родителей и что показывать вместо лиц",
+  "to": "Фото детей на сайте детского сада: согласие родителей и что показывать"
+ },
+ {
+  "doc": "singlepage-debt-collection-seo",
+  "op": "rename",
+  "key": "h0005yk",
+  "frm": "Business and consumer debt are two different pages with two different sets of rules",
+  "to": "Business and consumer debt collection: separate pages and rules"
+ },
+ {
+  "doc": "singlepage-dental-clinic-website.pl",
+  "op": "rename",
+  "key": "h0001q0",
+  "frm": "Informacja zamiast reklamy: zasady dla stron gabinetów stomatologicznych",
+  "to": "Strona gabinetu stomatologicznego w granicach zasad informacji o usługach"
+ },
+ {
+  "doc": "singlepage-dental-clinic-website.ru",
+  "op": "rename",
+  "key": "h00009u",
+  "frm": "Сайт для стоматологии: два разных пациента",
+  "to": "Сайт для стоматологии: страницы для срочного приёма и планового лечения"
+ },
+ {
+  "doc": "singlepage-dermatology-website-design.ru",
+  "op": "rename",
+  "key": "h0002q2",
+  "frm": "Фото кожи и анкеты пациентов: защищённый канал вместо формы на сайте дерматолога",
+  "to": "Фото кожи и анкеты пациентов: защищённый канал на сайте дерматолога"
+ },
+ {
+  "doc": "singlepage-driving-school-seo",
+  "op": "rename",
+  "key": "h0006jp",
+  "frm": "Intensive courses and weekly lessons are two different purchases",
+  "to": "Intensive driving courses and weekly lessons: separate pages"
+ },
+ {
+  "doc": "singlepage-drone-services-seo",
+  "op": "rename",
+  "key": "h00001o",
+  "frm": "Selling the deliverable instead of the footage",
+  "to": "Drone services sold as deliverables: reports, maps and models"
+ },
+ {
+  "doc": "singlepage-drone-services-seo.pl",
+  "op": "rename",
+  "key": "h00005s",
+  "frm": "Sprzedajemy wynik, a nie nagranie",
+  "to": "Sprzedajemy wynik pracy drona: raporty, ortofotomapy i modele"
+ },
+ {
+  "doc": "singlepage-drone-services-seo.ru",
+  "op": "rename",
+  "key": "h00009w",
+  "frm": "Продаём результат, а не видео",
+  "to": "Продаём результат съёмки с дрона: отчёты, ортофотопланы и модели"
+ },
+ {
+  "doc": "singlepage-drone-services-seo.ru",
+  "op": "rename",
+  "key": "h0000a4",
+  "frm": "Раскрутка сайта в локальном поиске: вас ищут по объекту, а не по городу",
+  "to": "Раскрутка сайта в локальном поиске: заказы по типу объекта"
+ },
+ {
+  "doc": "singlepage-ecommerce-seo",
+  "op": "rename",
+  "key": "7a89bd73bf00",
+  "frm": "Where ecommerce SEO earns: category pages, not the homepage",
+  "to": "Ecommerce SEO where it earns: category pages"
+ },
+ {
+  "doc": "singlepage-ecommerce-seo.ru",
+  "op": "rename",
+  "key": "a267d9d5fa72",
+  "frm": "SEO-продвижение интернет-магазина: зарабатывают категории, а не главная",
+  "to": "SEO-продвижение интернет-магазина: категории приносят продажи"
+ },
+ {
+  "doc": "singlepage-electrician-website-design.ru",
+  "op": "rename",
+  "key": "h0000az",
+  "frm": "Ваше лицо, машина и бригада вместо стоковых фото",
+  "to": "Ваше лицо, машина и бригада на фото сайта электрика"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0000pa\"].title",
+  "frm": "Portfolio: technical firms whose buyers read specifications, not slogans",
+  "to": "Portfolio: technical firms whose buyers read specifications"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo",
+  "op": "rename",
+  "key": "h0000pc",
+  "frm": "SEO for engineering firms starts with the discipline and the code, not the company name",
+  "to": "SEO for engineering firms starts with disciplines and codes"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo",
+  "op": "rename",
+  "key": "h0000ri",
+  "frm": "Project sheets instead of a gallery: loads, spans, standards and what you signed",
+  "to": "Engineering project sheets: loads, spans, standards and your role"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo.pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0000tk\"].title",
+  "frm": "Portfolio: firmy techniczne, których klient czyta specyfikacje, a nie hasła",
+  "to": "Portfolio: firmy techniczne, których klienci czytają specyfikacje"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo.pl",
+  "op": "rename",
+  "key": "h0000vs",
+  "frm": "Karty realizacji zamiast galerii: rozpiętości, układ konstrukcyjny, normy i wasza rola",
+  "to": "Karty realizacji biura projektowego: rozpiętości, układ konstrukcyjny, normy i Wasza rola"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0001wd\"].title",
+  "frm": "Портфолио: технические компании, чей заказчик читает характеристики, а не лозунги",
+  "to": "Портфолио: технические компании, чьи заказчики читают характеристики"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo.ru",
+  "op": "rename",
+  "key": "h0001wf",
+  "frm": "SEO для проектного бюро начинается с раздела и нормы, а не с названия компании",
+  "to": "SEO для проектного бюро начинается с разделов и норм"
+ },
+ {
+  "doc": "singlepage-engineering-firm-seo.ru",
+  "op": "rename",
+  "key": "h0001yl",
+  "frm": "Карточки объектов вместо галереи: пролёты, конструктивная схема, нормы и ваша роль",
+  "to": "Карточки объектов проектного бюро: пролёты, конструктивная схема, нормы и ваша роль"
+ },
+ {
+  "doc": "singlepage-financial-advisor-website-design.pl",
+  "op": "rename",
+  "key": "h00080j",
+  "frm": "Sylwetka doradcy finansowego: zdjęcia i historia zamiast stocku",
+  "to": "Sylwetka doradcy finansowego: własne zdjęcia i historia"
+ },
+ {
+  "doc": "singlepage-fitness-studio.pl",
+  "op": "rename",
+  "key": "h0008ee",
+  "frm": "Zdjęcia stref siłowni i wideo z zajęć zamiast zdjęć ze stocka",
+  "to": "Zdjęcia stref siłowni i wideo z zajęć na stronie studia fitness"
+ },
+ {
+  "doc": "singlepage-furniture-store-seo",
+  "op": "rename",
+  "key": "h0000hu",
+  "frm": "Furniture searches are dimensions and doorways rather than product names",
+  "to": "Furniture searches by dimensions, doorways and stock"
+ },
+ {
+  "doc": "singlepage-garage-door-seo",
+  "op": "rename",
+  "key": "h0000lh",
+  "frm": "Garage door SEO: repair, installation and openers are three different searches",
+  "to": "Garage door SEO: separate pages for repair, installation and openers"
+ },
+ {
+  "doc": "singlepage-germany-auto",
+  "op": "rename",
+  "key": "e17a6c846ca2",
+  "frm": "One channel is a business risk, not just a marketing one",
+  "to": "Relying on one sales channel is a business risk"
+ },
+ {
+  "doc": "singlepage-germany-auto.ru",
+  "op": "rename",
+  "key": "4228f33cb175",
+  "frm": "Один канал — это риск для бизнеса, а не только для маркетинга",
+  "to": "Один канал продаж — риск для всего бизнеса"
+ },
+ {
+  "doc": "singlepage-handyman-seo",
+  "op": "rename",
+  "key": "h0001rk",
+  "frm": "Selling a half-day instead of a single task, which doubles the job value",
+  "to": "Selling a half-day of handyman work to double the job value"
+ },
+ {
+  "doc": "singlepage-handyman-seo.pl",
+  "op": "rename",
+  "key": "h00003r",
+  "frm": "Pozycjonowanie firmy remontowej i złotej rączki: większe zlecenia zamiast więcej telefonów",
+  "to": "Pozycjonowanie firmy remontowej i złotej rączki: większe zlecenia"
+ },
+ {
+  "doc": "singlepage-handyman-seo.ru",
+  "op": "rename",
+  "key": "h00007k",
+  "frm": "Продвижение мастера на час: более крупные заказы вместо большего числа звонков",
+  "to": "Продвижение мастера на час: более крупные заказы"
+ },
+ {
+  "doc": "singlepage-handyman-website-design-houston",
+  "op": "rename",
+  "key": "h00001o",
+  "frm": "Houston handyman service area: drive-time zones instead of miles",
+  "to": "Houston handyman service area shown as drive-time zones"
+ },
+ {
+  "doc": "singlepage-hotel-seo",
+  "op": "rename",
+  "key": "h0002y2",
+  "frm": "Seasonality in hotel SEO: publishing before the high season, not during it",
+  "to": "Hotel SEO content published ahead of the high season"
+ },
+ {
+  "doc": "singlepage-hvac-seo.pl",
+  "op": "rename",
+  "key": "h00005j",
+  "frm": "Pozycjonowanie firmy klimatyzacyjnej: montaż, serwis i awaria to trzy różne wyszukiwania",
+  "to": "Pozycjonowanie firmy klimatyzacyjnej: osobne podstrony montażu, serwisu i awarii"
+ },
+ {
+  "doc": "singlepage-hvac-seo.ru",
+  "op": "rename",
+  "key": "h000096",
+  "frm": "Продвижение климатической компании: монтаж, сервис и поломка — три разных запроса",
+  "to": "Продвижение климатической компании: страницы монтажа, сервиса и ремонта поломок"
+ },
+ {
+  "doc": "singlepage-hvac-website-design",
+  "op": "rename",
+  "key": "h0003pn",
+  "frm": "Real technicians and trucks instead of stock photos on an HVAC website",
+  "to": "Real HVAC technicians and trucks in website photos"
+ },
+ {
+  "doc": "singlepage-hvac-website-design.pl",
+  "op": "rename",
+  "key": "h00007u",
+  "frm": "Prawdziwi technicy i auta zamiast zdjęć z banku",
+  "to": "Prawdziwi technicy i auta firmy na zdjęciach"
+ },
+ {
+  "doc": "singlepage-hvac-website-design.ru",
+  "op": "rename",
+  "key": "h0000bu",
+  "frm": "Ваши мастера и машины вместо стоковых фото",
+  "to": "Ваши мастера и машины на фото сайта"
+ },
+ {
+  "doc": "singlepage-it-company-website-design",
+  "op": "rename",
+  "key": "h00055p",
+  "frm": "Diagrams and architecture schemes instead of stock photos of people at laptops",
+  "to": "IT company website visuals: diagrams and architecture schemes"
+ },
+ {
+  "doc": "singlepage-jewelry-store-seo.ru",
+  "op": "rename",
+  "key": "h0003ue",
+  "frm": "Описания украшений на сайте ювелирного магазина: факты вместо красивых слов",
+  "to": "Описания украшений на сайте ювелирного магазина: металл, камни, размеры"
+ },
+ {
+  "doc": "singlepage-land-surveyor-seo",
+  "op": "rename",
+  "key": "h000032",
+  "frm": "Construction staking: repeat work from builders, not one-off orders from owners",
+  "to": "Construction staking: repeat work from builders"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0005p9\"].title",
+  "frm": "Portfolio: sites that take technical enquiries, not brochures",
+  "to": "Portfolio: websites that take technical enquiries"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website",
+  "op": "rename",
+  "key": "h0005pb",
+  "frm": "Website design for land surveyors starts with the enquiry form, not the home page",
+  "to": "Website design for land surveyors starts with the enquiry form"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website.pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0005sx\"].title",
+  "frm": "Portfolio: serwisy, które przyjmują zapytania techniczne, a nie opowiadają o firmie",
+  "to": "Portfolio: serwisy, które przyjmują zapytania techniczne"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0005wl\"].title",
+  "frm": "Портфолио: сайты, которые принимают технические заявки, а не рассказывают о компании",
+  "to": "Портфолио: сайты, которые принимают технические заявки"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website.ru",
+  "op": "rename",
+  "key": "h0005wn",
+  "frm": "Разработка сайта для геодезической компании начинается с формы, а не с главной",
+  "to": "Форма заявки на сайте геодезической компании: с неё начинается разработка"
+ },
+ {
+  "doc": "singlepage-land-surveyor-website.ru",
+  "op": "rename",
+  "key": "h0005y5",
+  "frm": "Скорость сайта и телефон: сайт открывают в поле, а не за столом",
+  "to": "Скорость сайта геодезической компании на телефоне в поле"
+ },
+ {
+  "doc": "singlepage-limassol-website-development.ru",
+  "op": "rename",
+  "key": "h0007mm",
+  "frm": "Чтобы компанию из Лимассола находили в ответах ИИ (GEO, AEO)",
+  "to": "Видимость компании из Лимассола в ответах ИИ: GEO и AEO"
+ },
+ {
+  "doc": "singlepage-logistics-company",
+  "op": "rename",
+  "key": "h0000jq",
+  "frm": "Logistics company website development: a site serving two markets that never meet",
+  "to": "Logistics company website development: separate paths for shippers and drivers"
+ },
+ {
+  "doc": "singlepage-logistics-company.pl",
+  "op": "rename",
+  "key": "h0000ms",
+  "frm": "Strona internetowa dla firmy transportowej: dwa rynki, które się nie spotykają",
+  "to": "Strona internetowa dla firmy transportowej: osobne ścieżki dla nadawców i kierowców"
+ },
+ {
+  "doc": "singlepage-logistics-company.ru",
+  "op": "rename",
+  "key": "h0000pu",
+  "frm": "Сайт для транспортной компании: два рынка, которые не пересекаются",
+  "to": "Сайт для транспортной компании: отдельные разделы для грузовладельцев и водителей"
+ },
+ {
+  "doc": "singlepage-manufacturing-seo",
+  "op": "rename",
+  "key": "h00001o",
+  "frm": "Equipment list as text, not a photo gallery",
+  "to": "Equipment list as text on a manufacturing website"
+ },
+ {
+  "doc": "singlepage-manufacturing-seo",
+  "op": "rename",
+  "key": "h00003d",
+  "frm": "Measuring SEO for manufacturing companies in RFQs, not traffic",
+  "to": "Measuring SEO for manufacturing companies in RFQs"
+ },
+ {
+  "doc": "singlepage-manufacturing-seo.ru",
+  "op": "rename",
+  "key": "h0000b4",
+  "frm": "Запросы «от производителя» и «изготовление на заказ»: покупатель ищет завод, а не перепродавца",
+  "to": "Запросы «от производителя» и «изготовление на заказ»: покупатель ищет завод"
+ },
+ {
+  "doc": "singlepage-manufacturing-website-design",
+  "op": "rename",
+  "key": "h0000he",
+  "frm": "Equipment list layout: a sortable table rather than a gallery",
+  "to": "Equipment list layout: a sortable table"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo",
+  "op": "rename",
+  "key": "h0000my",
+  "frm": "Mobile and studio are two different searches, and a mobile practice needs more precision, not less",
+  "to": "Mobile and studio massage: separate pages with precise service areas"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo.pl",
+  "op": "rename",
+  "key": "h00004w",
+  "frm": "Masaż z dojazdem do domu i gabinet: dwa różne wyszukiwania",
+  "to": "Masaż z dojazdem do domu i w gabinecie: osobne podstrony"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo.pl",
+  "op": "rename",
+  "key": "h00005e",
+  "frm": "Jeden masażysta, ograniczona liczba godzin: wyższa stawka zamiast większego ruchu",
+  "to": "Jeden masażysta, ograniczona liczba godzin: wyższa stawka za wizytę"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo.ru",
+  "op": "rename",
+  "key": "h00009h",
+  "frm": "Массаж на дому и в кабинете: два разных запроса",
+  "to": "Массаж на дому и в кабинете: отдельные страницы"
+ },
+ {
+  "doc": "singlepage-massage-therapy-seo.ru",
+  "op": "rename",
+  "key": "h0000a3",
+  "frm": "Один массажист, ограниченное число часов: выше цена вместо большего трафика",
+  "to": "Один массажист, ограниченное число часов: выше цена за сеанс"
+ },
+ {
+  "doc": "singlepage-med-spa-website-design.pl",
+  "op": "rename",
+  "key": "h0003es",
+  "frm": "Projekt graficzny strony kliniki medycyny estetycznej: spokojny styl zamiast efektów",
+  "to": "Projekt graficzny strony kliniki medycyny estetycznej: spokojny styl"
+ },
+ {
+  "doc": "singlepage-med-spa-website-design.ru",
+  "op": "rename",
+  "key": "h0003je",
+  "frm": "Дизайн сайта клиники эстетической медицины: спокойный стиль вместо эффектов",
+  "to": "Дизайн сайта клиники эстетической медицины в спокойном стиле"
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl",
+  "op": "rename",
+  "key": "b3c52d8397cf",
+  "frm": "Analiza fraz musi powstać po niemiecku, a nie z przekładu",
+  "to": "Analiza fraz dla kliniki od razu po niemiecku"
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl.en",
+  "op": "rename",
+  "key": "dc76a6159157",
+  "frm": "The query research has to be built in German, not translated",
+  "to": "Query research for the clinic built directly in German"
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl.en",
+  "op": "rename",
+  "key": "698f5b2a0658",
+  "frm": "Language versions have to be markets, not copies",
+  "to": "Language versions built for each market"
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl.ru",
+  "op": "rename",
+  "key": "6879ae305e36",
+  "frm": "Сбор запросов должен строиться на немецком, а не из перевода",
+  "to": "Сбор запросов для клиники сразу на немецком"
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl.ru",
+  "op": "rename",
+  "key": "0fa27ae37a7b",
+  "frm": "Языковые версии должны быть рынками, а не копиями",
+  "to": "Языковые версии сайта под каждый рынок"
+ },
+ {
+  "doc": "singlepage-montenegro",
+  "op": "rename",
+  "key": "27e6bdc9be32",
+  "frm": "Most websites in Montenegro were assembled, not built",
+  "to": "Website development in Montenegro: sites built properly from the start"
+ },
+ {
+  "doc": "singlepage-montenegro",
+  "op": "rename",
+  "key": "955cecdaabe9",
+  "frm": "The season decides the schedule, not the other way round",
+  "to": "Website schedule in Montenegro planned around the tourist season"
+ },
+ {
+  "doc": "singlepage-montenegro.ru",
+  "op": "rename",
+  "key": "7cb30906dbfa",
+  "frm": "График диктует сезон, а не наоборот",
+  "to": "График создания сайта в Черногории под туристический сезон"
+ },
+ {
+  "doc": "singlepage-mortgage-broker-website-design",
+  "op": "rename",
+  "key": "h0001ho",
+  "frm": "Secure document upload for mortgage borrowers: your portal, not email attachments",
+  "to": "Secure document upload for mortgage borrowers through your own portal"
+ },
+ {
+  "doc": "singlepage-mortgage-broker-website-design.pl",
+  "op": "rename",
+  "key": "h0001nq",
+  "frm": "Dokumenty do kredytu hipotecznego: bezpieczne przesyłanie zamiast maila i komunikatora",
+  "to": "Dokumenty do kredytu hipotecznego: bezpieczne przesyłanie przez stronę"
+ },
+ {
+  "doc": "singlepage-mortgage-broker-website-design.ru",
+  "op": "rename",
+  "key": "h0001t7",
+  "frm": "Документы клиента ипотечного брокера: защищённая загрузка вместо пересылки паспортов в мессенджере",
+  "to": "Документы клиента ипотечного брокера: защищённая загрузка через сайт"
+ },
+ {
+  "doc": "singlepage-mortgage-broker-website-design.ru",
+  "op": "rename",
+  "key": "h0001tv",
+  "frm": "Банки-партнёры и вознаграждение брокера на сайте: текстом, а не стеной логотипов",
+  "to": "Банки-партнёры и вознаграждение брокера на сайте текстом"
+ },
+ {
+  "doc": "singlepage-multilingual-website",
+  "op": "rename",
+  "key": "95efcddd37d7",
+  "frm": "Multilingual is a technical problem, not a linguistic one",
+  "to": "Multilingual website development as a technical task"
+ },
+ {
+  "doc": "singlepage-multilingual-website.ru",
+  "op": "rename",
+  "key": "d95b8c2b6e63",
+  "frm": "Мультиязычность — техническая задача, а не языковая",
+  "to": "Мультиязычный сайт как техническая задача"
+ },
+ {
+  "doc": "singlepage-musician-seo",
+  "op": "rename",
+  "key": "h0001xb",
+  "frm": "Pages for the work you are hired for, not for the music you make",
+  "to": "Pages for the events you are hired for: weddings, corporate, private parties"
+ },
+ {
+  "doc": "singlepage-musician-seo.pl",
+  "op": "rename",
+  "key": "h00003s",
+  "frm": "Zespół na wesele, DJ na wesele, impreza firmowa: podstrony okazji, a nie gatunku",
+  "to": "Zespół na wesele, DJ na wesele, impreza firmowa: podstrony okazji"
+ },
+ {
+  "doc": "singlepage-musician-seo.ru",
+  "op": "rename",
+  "key": "h00007g",
+  "frm": "Кавер-группа на свадьбу, диджей на корпоратив: страницы мероприятий, а не жанра",
+  "to": "Кавер-группа на свадьбу, диджей на корпоратив: страницы мероприятий"
+ },
+ {
+  "doc": "singlepage-nail-salon-seo",
+  "op": "rename",
+  "key": "h00020d",
+  "frm": "Hygiene and tools: the question clients ask each other instead of asking you",
+  "to": "Hygiene and tools: the question nail salon clients ask each other"
+ },
+ {
+  "doc": "singlepage-nail-salon-seo",
+  "op": "rename",
+  "key": "h00020j",
+  "frm": "The infill cycle makes rebooking schedulable rather than hopeful",
+  "to": "The infill cycle makes rebooking schedulable"
+ },
+ {
+  "doc": "singlepage-nextjs-development-services",
+  "op": "rename",
+  "key": "h000242",
+  "frm": "Headless CMS website with Next.js and Sanity: editors change content, not the layout",
+  "to": "Headless CMS website with Next.js and Sanity: editors change the content safely"
+ },
+ {
+  "doc": "singlepage-nextjs-development-services.pl",
+  "op": "rename",
+  "key": "h0002a0",
+  "frm": "Headless CMS Sanity: redakcja zmienia treści, a nie wygląd strony",
+  "to": "Headless CMS Sanity: redakcja zmienia treści bez ryzyka dla wyglądu"
+ },
+ {
+  "doc": "singlepage-nextjs-development-services.ru",
+  "op": "rename",
+  "key": "h0002fw",
+  "frm": "Headless CMS Sanity: редактор меняет тексты, а не вёрстку",
+  "to": "Headless CMS Sanity: редактор меняет тексты, вёрстка остаётся целой"
+ },
+ {
+  "doc": "singlepage-online-booking",
+  "op": "rename",
+  "key": "h0002dv",
+  "frm": "Booking that lives in your site, not a widget from another company",
+  "to": "Online booking built into your own website"
+ },
+ {
+  "doc": "singlepage-online-booking.pl",
+  "op": "rename",
+  "key": "h0002hu",
+  "frm": "Rezerwacja wbudowana w stronę, a nie widżet innej firmy",
+  "to": "Rezerwacja online wbudowana w Waszą stronę"
+ },
+ {
+  "doc": "singlepage-online-booking.ru",
+  "op": "rename",
+  "key": "h0002lt",
+  "frm": "Запись, встроенная в сайт, а не виджет чужой компании",
+  "to": "Онлайн-запись, встроенная в ваш сайт"
+ },
+ {
+  "doc": "singlepage-optometry-seo.pl",
+  "op": "rename",
+  "key": "h0001xg",
+  "frm": "Informacja zamiast reklamy: okulista, optometrysta i RODO na stronie salonu optycznego",
+  "to": "Strona salonu optycznego: okulista, optometrysta i RODO w granicach zasad"
+ },
+ {
+  "doc": "singlepage-orthodontist-website-design.ru",
+  "op": "rename",
+  "key": "h0001t3",
+  "frm": "Цены и рассрочка на сайте ортодонтической клиники: карточки вместо прайса в PDF",
+  "to": "Цены и рассрочка на сайте ортодонтической клиники: карточки на странице"
+ },
+ {
+  "doc": "singlepage-pediatrician-website",
+  "op": "rename",
+  "key": "h0003f3",
+  "frm": "Pages arranged by the child's age, not by medical specialty",
+  "to": "Pages arranged by the child's age on a pediatrician website"
+ },
+ {
+  "doc": "singlepage-pediatrician-website.pl",
+  "op": "rename",
+  "key": "h000280",
+  "frm": "Podstrony według wieku dziecka, a nie według specjalizacji",
+  "to": "Podstrony według wieku dziecka na stronie pediatry"
+ },
+ {
+  "doc": "singlepage-pediatrician-website.ru",
+  "op": "rename",
+  "key": "h0002ba",
+  "frm": "Страницы по возрасту ребёнка, а не по специализациям",
+  "to": "Страницы по возрасту ребёнка на сайте педиатра"
+ },
+ {
+  "doc": "singlepage-pest-control-seo.pl",
+  "op": "rename",
+  "key": "h00045h",
+  "frm": "Pozycjonowanie strony firmy DDD: dom, gastronomia i wspólnoty to trzy różne rynki",
+  "to": "Pozycjonowanie strony firmy DDD: osobne podstrony dla domów, gastronomii i wspólnot"
+ },
+ {
+  "doc": "singlepage-pest-control-website-design",
+  "op": "rename",
+  "key": "h0004h7",
+  "frm": "Technician and truck photos instead of hazmat stock images on a pest control website",
+  "to": "Technician and truck photos on a pest control website"
+ },
+ {
+  "doc": "singlepage-pest-control-website-design.pl",
+  "op": "rename",
+  "key": "h0004mf",
+  "frm": "Zdjęcia techników i samochodów zamiast stockowych kombinezonów na stronie firmy DDD",
+  "to": "Zdjęcia techników i samochodów na stronie firmy DDD"
+ },
+ {
+  "doc": "singlepage-pharmacy-seo",
+  "op": "rename",
+  "key": "h0004v9",
+  "frm": "Being findable rather than advertised: what stays legal and still works",
+  "to": "Pharmacy SEO within advertising rules: what is allowed and works"
+ },
+ {
+  "doc": "singlepage-phone-repair-seo.ru",
+  "op": "rename",
+  "key": "h0000sd",
+  "frm": "Заявка приходит в мессенджер, а не через форму",
+  "to": "Заявки сервиса ремонта в WhatsApp и Telegram"
+ },
+ {
+  "doc": "singlepage-phone-repair-website",
+  "op": "rename",
+  "key": "h00000a",
+  "frm": "A phone repair website is a shop window, not a booking system",
+  "to": "A phone repair website as a shop window for walk-in customers"
+ },
+ {
+  "doc": "singlepage-phone-repair-website",
+  "op": "rename",
+  "key": "h00001a",
+  "frm": "Directions that get him to the counter, not to the building",
+  "to": "Directions to your counter: floor, entrance and sign"
+ },
+ {
+  "doc": "singlepage-phone-repair-website.pl",
+  "op": "rename",
+  "key": "h000049",
+  "frm": "Strona serwisu GSM to witryna sklepowa, a nie system rezerwacji",
+  "to": "Strona serwisu GSM jako witryna dla klientów z ulicy"
+ },
+ {
+  "doc": "singlepage-phone-repair-website.pl",
+  "op": "rename",
+  "key": "h000057",
+  "frm": "Dojście do lady: piętro, wejście i szyld, a nie tylko adres",
+  "to": "Dojście do lady: piętro, wejście i szyld"
+ },
+ {
+  "doc": "singlepage-phone-repair-website.ru",
+  "op": "rename",
+  "key": "h00008q",
+  "frm": "Сайт сервиса ремонта телефонов — это витрина, а не система записи",
+  "to": "Сайт сервиса ремонта телефонов как витрина для клиентов с улицы"
+ },
+ {
+  "doc": "singlepage-phone-repair-website.ru",
+  "op": "rename",
+  "key": "h00009w",
+  "frm": "Дорога до стойки на сайте сервиса: этаж, вход и вывеска вместо адреса",
+  "to": "Дорога до стойки на сайте сервиса: этаж, вход и вывеска"
+ },
+ {
+  "doc": "singlepage-plumbing-website-design",
+  "op": "rename",
+  "key": "h0005gs",
+  "frm": "Photos of your vans and plumbers instead of stock images on a plumbing website",
+  "to": "Photos of your own vans and plumbers on a plumbing website"
+ },
+ {
+  "doc": "singlepage-plumbing-website-design.pl",
+  "op": "rename",
+  "key": "h00007y",
+  "frm": "Zdjęcia Twojego auta i ekipy zamiast zdjęć z banku",
+  "to": "Zdjęcia Twojego auta i ekipy na stronie hydraulika"
+ },
+ {
+  "doc": "singlepage-plumbing-website-design.ru",
+  "op": "rename",
+  "key": "h0000c8",
+  "frm": "Ваша машина и бригада вместо стоковых фото",
+  "to": "Ваша машина и бригада на фото сайта сантехника"
+ },
+ {
+  "doc": "singlepage-podiatrist-website",
+  "op": "rename",
+  "key": "h0005m1",
+  "frm": "Prices listed per procedure, not per consultation",
+  "to": "Podiatry prices listed per procedure"
+ },
+ {
+  "doc": "singlepage-podiatrist-website",
+  "op": "rename",
+  "key": "h0005mh",
+  "frm": "Custom orthoses explained as two appointments, not one product",
+  "to": "Custom orthoses explained as two appointments"
+ },
+ {
+  "doc": "singlepage-podiatrist-website.pl",
+  "op": "rename",
+  "key": "h00033b",
+  "frm": "Cennik podany za zabieg, a nie za wizytę",
+  "to": "Cennik podologa podany za zabieg"
+ },
+ {
+  "doc": "singlepage-podiatrist-website.pl",
+  "op": "rename",
+  "key": "h00033r",
+  "frm": "Wkładki ortopedyczne opisane jako dwie wizyty, a nie jeden produkt",
+  "to": "Wkładki ortopedyczne opisane jako dwie wizyty"
+ },
+ {
+  "doc": "singlepage-podiatrist-website.ru",
+  "op": "rename",
+  "key": "h00036j",
+  "frm": "Цены указаны за процедуру, а не за приём",
+  "to": "Цены подолога указаны за процедуру"
+ },
+ {
+  "doc": "singlepage-podiatrist-website.ru",
+  "op": "rename",
+  "key": "h00036z",
+  "frm": "Индивидуальные стельки описаны как два визита, а не как товар",
+  "to": "Индивидуальные стельки описаны как два визита"
+ },
+ {
+  "doc": "singlepage-portugal",
+  "op": "rename",
+  "key": "3c3b2478e887",
+  "frm": "Three audiences, not one",
+  "to": "Three audiences in Portugal: locals, foreign residents and visitors"
+ },
+ {
+  "doc": "singlepage-portugal.ru",
+  "op": "rename",
+  "key": "4695550e05a7",
+  "frm": "Три аудитории, а не одна",
+  "to": "Три аудитории в Португалии: местные, иностранные резиденты и туристы"
+ },
+ {
+  "doc": "singlepage-printing-3d-seo",
+  "op": "rename",
+  "key": "h00000a",
+  "frm": "SEO for 3D printing starts by filtering demand, not by attracting it",
+  "to": "SEO for 3D printing starts by filtering demand"
+ },
+ {
+  "doc": "singlepage-printing-3d-seo.pl",
+  "op": "rename",
+  "key": "h00004h",
+  "frm": "SEO drukarni 3D zaczyna się od filtrowania zapytań, a nie od ich zdobywania",
+  "to": "SEO drukarni 3D zaczyna się od filtrowania zapytań"
+ },
+ {
+  "doc": "singlepage-printing-3d-seo.ru",
+  "op": "rename",
+  "key": "h00008o",
+  "frm": "SEO сайта компании 3D-печати начинается с фильтрации заявок, а не с их добычи",
+  "to": "SEO сайта компании 3D-печати начинается с фильтрации заявок"
+ },
+ {
+  "doc": "singlepage-property-developer-website",
+  "op": "rename",
+  "key": "h000888",
+  "frm": "A developer website needs traffic before the launch, not after",
+  "to": "A developer website needs traffic before the sales launch"
+ },
+ {
+  "doc": "singlepage-property-developer-website.pl",
+  "op": "rename",
+  "key": "h0008d5",
+  "frm": "Strona dewelopera potrzebuje ruchu przed startem sprzedaży, a nie po nim",
+  "to": "Strona dewelopera potrzebuje ruchu przed startem sprzedaży"
+ },
+ {
+  "doc": "singlepage-property-developer-website.ru",
+  "op": "rename",
+  "key": "h0008hm",
+  "frm": "Сайту застройщика нужен трафик до старта продаж, а не после",
+  "to": "Сайту застройщика нужен трафик до старта продаж"
+ },
+ {
+  "doc": "singlepage-psychiatrist-website",
+  "op": "rename",
+  "key": "h0008ll",
+  "frm": "A page written for referring doctors, not for patients",
+  "to": "A page written for referring doctors"
+ },
+ {
+  "doc": "singlepage-psychiatrist-website.ru",
+  "op": "rename",
+  "key": "h0003gd",
+  "frm": "Страница, написанная для направляющих врачей, а не для пациента",
+  "to": "Страница для направляющих врачей"
+ },
+ {
+  "doc": "singlepage-realtor-website-design",
+  "op": "rename",
+  "key": "h00004e",
+  "frm": "Owning your realtor website and domain instead of renting a platform",
+  "to": "Owning your realtor website and domain"
+ },
+ {
+  "doc": "singlepage-realtor-website-design.ru",
+  "op": "rename",
+  "key": "h0000cz",
+  "frm": "Личный сайт риелтора: фото, видео и история вместо стоковых небоскрёбов",
+  "to": "Личный сайт риелтора: свои фото, видео и история"
+ },
+ {
+  "doc": "singlepage-recruitment-agency.pl",
+  "op": "rename",
+  "key": "h0001d8",
+  "frm": "Strona agencji pracy: dwie ścieżki zamiast kompromisu",
+  "to": "Strona agencji pracy: osobne ścieżki dla pracodawców i kandydatów"
+ },
+ {
+  "doc": "singlepage-recruitment-agency.ru",
+  "op": "rename",
+  "key": "h0001ga",
+  "frm": "Сайт рекрутингового агентства: два пути вместо компромисса",
+  "to": "Сайт рекрутингового агентства: отдельные пути для работодателей и кандидатов"
+ },
+ {
+  "doc": "singlepage-rehab-seo.pl",
+  "op": "rename",
+  "key": "h000067",
+  "frm": "Informacja zamiast reklamy: E-E-A-T i przepisy dla stron ośrodków leczenia",
+  "to": "Strona ośrodka leczenia w granicach przepisów: E-E-A-T i rzetelna informacja"
+ },
+ {
+  "doc": "singlepage-remodeling-seo",
+  "op": "rename",
+  "key": "h0000jb",
+  "frm": "Owning the search instead of buying the same enquiry four times",
+  "to": "Owning the search for your remodeling services"
+ },
+ {
+  "doc": "singlepage-restaurant",
+  "op": "rename",
+  "key": "h0001sl",
+  "frm": "Restaurant website menu: real pages, not a PDF",
+  "to": "Restaurant website menu as real pages"
+ },
+ {
+  "doc": "singlepage-restaurant",
+  "op": "rename",
+  "key": "h0001ta",
+  "frm": "Private dining and group bookings: their own page, not a line in the contact form",
+  "to": "Private dining and group bookings: a page of their own"
+ },
+ {
+  "doc": "singlepage-restaurant-website-design",
+  "op": "rename",
+  "key": "h00010u",
+  "frm": "Restaurant menu design: readable on a phone, not a PDF",
+  "to": "Restaurant menu design readable on a phone"
+ },
+ {
+  "doc": "singlepage-restaurant-website-design.ru",
+  "op": "rename",
+  "key": "h00015j",
+  "frm": "Меню на сайте ресторана: онлайн-меню вместо PDF",
+  "to": "Меню на сайте ресторана: онлайн-меню для телефона"
+ },
+ {
+  "doc": "singlepage-restaurant.pl",
+  "op": "rename",
+  "key": "h0001wf",
+  "frm": "Strona internetowa dla restauracji: menu jako podstrony, a nie PDF",
+  "to": "Strona internetowa dla restauracji: menu jako podstrony"
+ },
+ {
+  "doc": "singlepage-restaurant.pl",
+  "op": "rename",
+  "key": "h0001x4",
+  "frm": "Imprezy, kolacje firmowe i grupy: własna podstrona, a nie zdanie w kontakcie",
+  "to": "Imprezy, kolacje firmowe i grupy: własna podstrona"
+ },
+ {
+  "doc": "singlepage-restaurant.ru",
+  "op": "rename",
+  "key": "h00020e",
+  "frm": "Сайт для ресторана: меню — настоящие страницы, а не PDF",
+  "to": "Сайт для ресторана: меню отдельными страницами"
+ },
+ {
+  "doc": "singlepage-restaurant.ru",
+  "op": "rename",
+  "key": "h000213",
+  "frm": "Банкеты, корпоративы и группы: своя страница, а не строка в контактах",
+  "to": "Банкеты, корпоративы и группы: своя страница"
+ },
+ {
+  "doc": "singlepage-saas-seo",
+  "op": "rename",
+  "key": "h0004j0",
+  "frm": "SaaS content marketing that brings trials, not just visits",
+  "to": "SaaS content marketing that brings trials"
+ },
+ {
+  "doc": "singlepage-scanning-company-seo",
+  "op": "rename",
+  "key": "h000126",
+  "frm": "SEO for a 3D scanning company starts with the deliverable, not the scanner",
+  "to": "SEO for a 3D scanning company starts with the deliverable"
+ },
+ {
+  "doc": "singlepage-scanning-company-seo.ru",
+  "op": "rename",
+  "key": "h00030v",
+  "frm": "SEO компании 3D-сканирования начинается с результата, а не со сканера",
+  "to": "SEO компании 3D-сканирования начинается с результата работы"
+ },
+ {
+  "doc": "singlepage-seo-baltics",
+  "op": "rename",
+  "key": "cebd0a2eff81",
+  "frm": "SEO in Lithuania, Latvia and Estonia: three separate markets, not one Baltic region",
+  "to": "SEO in Lithuania, Latvia and Estonia: a separate plan for each market"
+ },
+ {
+  "doc": "singlepage-seo-baltics.pl",
+  "op": "rename",
+  "key": "5f78206929ac",
+  "frm": "Pozycjonowanie Litwa, Łotwa, Estonia: trzy osobne rynki zamiast jednego regionu",
+  "to": "Pozycjonowanie Litwa, Łotwa, Estonia: osobny plan dla każdego rynku"
+ },
+ {
+  "doc": "singlepage-seo-baltics.pl",
+  "op": "rename",
+  "key": "0547c5d07f42",
+  "frm": "Pozycjonowanie stron na Litwie, Łotwie i w Estonii po kolei, a nie naraz",
+  "to": "Pozycjonowanie stron na Litwie, Łotwie i w Estonii po kolei"
+ },
+ {
+  "doc": "singlepage-seo-baltics.ru",
+  "op": "rename",
+  "key": "c11c4b4324fa",
+  "frm": "Продвижение сайта в Литве, Латвии и Эстонии: три отдельных рынка, а не один регион",
+  "to": "Продвижение сайта в Литве, Латвии и Эстонии: отдельный план на каждый рынок"
+ },
+ {
+  "doc": "singlepage-seo-baltics.ru",
+  "op": "rename",
+  "key": "7b427fafb1c6",
+  "frm": "Продвижение сайта в странах Балтии по очереди, а не во всех сразу",
+  "to": "Продвижение сайта в странах Балтии по очереди"
+ },
+ {
+  "doc": "singlepage-seo-budowlana-warszawa.pl",
+  "op": "rename",
+  "key": "10ffd4790afc",
+  "frm": "Klient firmy remontowej sprawdza wiarygodność, a nie cenę",
+  "to": "Klient firmy remontowej najpierw sprawdza wiarygodność"
+ },
+ {
+  "doc": "singlepage-seo-budowlana-warszawa.ru",
+  "op": "rename",
+  "key": "810e470c6e88",
+  "frm": "Клиент ремонтной компании проверяет надёжность, а не цену",
+  "to": "Клиент ремонтной компании сначала проверяет надёжность"
+ },
+ {
+  "doc": "singlepage-seo-budowlana-warszawa.ru",
+  "op": "rename",
+  "key": "025f84bd9976",
+  "frm": "Клиент ищет свой объём, а не «строительные услуги»",
+  "to": "Клиент ищет свой объём работ: страницы под конкретные задачи"
+ },
+ {
+  "doc": "singlepage-seo-consultant",
+  "op": "rename",
+  "key": "h0002xm",
+  "frm": "WordPress SEO consultant: fixing SEO problems in the theme, not with more plugins",
+  "to": "WordPress SEO consultant: fixing SEO problems in the theme code"
+ },
+ {
+  "doc": "singlepage-seo-for-architects",
+  "op": "rename",
+  "key": "h0003qt",
+  "frm": "Measuring architect SEO in project inquiries, not visits",
+  "to": "Measuring architect SEO in project inquiries"
+ },
+ {
+  "doc": "singlepage-seo-for-dermatologists.pl",
+  "op": "rename",
+  "key": "h00023h",
+  "frm": "Lekarz dermatolog jako autor: informacja zamiast reklamy i wiarygodność strony (YMYL)",
+  "to": "Lekarz dermatolog jako autor: rzetelna informacja i wiarygodność strony (YMYL)"
+ },
+ {
+  "doc": "singlepage-seo-for-doctors.pl",
+  "op": "rename",
+  "key": "h00006d",
+  "frm": "Lekarz przyjmujący w kilku miejscach: jedna strona zamiast trzech rozbieżnych profili",
+  "to": "Lekarz przyjmujący w kilku miejscach: jedna spójna strona"
+ },
+ {
+  "doc": "singlepage-seo-for-electricians.pl",
+  "op": "rename",
+  "key": "h00005f",
+  "frm": "Pozycjonowanie strony elektryka: awaria, remont i nowa instalacja to trzy różne wyszukiwania",
+  "to": "Pozycjonowanie strony elektryka: osobne podstrony awarii, remontu i nowej instalacji"
+ },
+ {
+  "doc": "singlepage-seo-for-electricians.ru",
+  "op": "rename",
+  "key": "h00009c",
+  "frm": "Продвижение сайта электрика: авария, ремонт и новый объект — три разных запроса",
+  "to": "Продвижение сайта электрика: страницы аварий, ремонта и новых объектов"
+ },
+ {
+  "doc": "singlepage-seo-for-interior-designers",
+  "op": "rename",
+  "key": "h0005w4",
+  "frm": "Measuring interior designer SEO in project inquiries, not visits",
+  "to": "Measuring interior designer SEO in project inquiries"
+ },
+ {
+  "doc": "singlepage-seo-for-plumbers.pl",
+  "op": "rename",
+  "key": "h00005w",
+  "frm": "Pozycjonowanie strony hydraulika: awaria, usługa i remont to trzy różne wyszukiwania",
+  "to": "Pozycjonowanie strony hydraulika: osobne podstrony awarii, usług i remontów"
+ },
+ {
+  "doc": "singlepage-seo-for-plumbers.ru",
+  "op": "rename",
+  "key": "h0000a6",
+  "frm": "Продвижение сайта сантехника: авария, услуга и ремонт — три разных запроса",
+  "to": "Продвижение сайта сантехника по запросам об авариях, плановых услугах и ремонте"
+ },
+ {
+  "doc": "singlepage-seo-for-tour-operators.pl",
+  "op": "rename",
+  "key": "h0009cs",
+  "frm": "Raport z pozycjonowania strony biura podróży: rezerwacje i zapytania, nie tylko pozycje",
+  "to": "Raport z pozycjonowania strony biura podróży: rezerwacje i zapytania"
+ },
+ {
+  "doc": "singlepage-seo-italy.pl",
+  "op": "rename",
+  "key": "f1ec514e70a0",
+  "frm": "Kraj nie jest jednorodny, a przy usługach regionalnych to ma znaczenie",
+  "to": "Pozycjonowanie we Włoszech: północ, centrum i południe jako osobne regiony"
+ },
+ {
+  "doc": "singlepage-seo-kancelaria-warszawa.pl",
+  "op": "rename",
+  "key": "38629469a2ca",
+  "frm": "Pozycjonowanie kancelarii w Warszawie: dobry prawnik i prawnik, którego da się znaleźć, to dwie różne rzeczy",
+  "to": "Pozycjonowanie kancelarii w Warszawie: dobry prawnik, którego łatwo znaleźć"
+ },
+ {
+  "doc": "singlepage-seo-kancelaria-warszawa.pl",
+  "op": "rename",
+  "key": "8633d4d91ad2",
+  "frm": "W tej branży konkurencją jest brak stron, a nie inne strony",
+  "to": "Pozycjonowanie kancelarii w niszy, w której mało kto ma stronę"
+ },
+ {
+  "doc": "singlepage-seo-kancelaria-warszawa.pl",
+  "op": "rename",
+  "key": "2e126ee08555",
+  "frm": "Klient szuka swojej sprawy, a nie gałęzi prawa",
+  "to": "Klient kancelarii szuka swojej sprawy: podstrony pod konkretne sprawy"
+ },
+ {
+  "doc": "singlepage-seo-kancelaria-warszawa.ru",
+  "op": "rename",
+  "key": "bceec4a663d6",
+  "frm": "В этой отрасли конкурент — отсутствие сайтов, а не чужие сайты",
+  "to": "Продвижение юридической фирмы в нише, где мало у кого есть сайт"
+ },
+ {
+  "doc": "singlepage-seo-kancelaria-warszawa.ru",
+  "op": "rename",
+  "key": "6f58e3ca5a2a",
+  "frm": "Клиент ищет своё дело, а не отрасль права",
+  "to": "Клиент юриста ищет своё дело: страницы под конкретные дела"
+ },
+ {
+  "doc": "singlepage-seo-kancelaria-warszawa.ru",
+  "op": "rename",
+  "key": "823349db8d93",
+  "frm": "Профессиональные правила — рамка, а не препятствие",
+  "to": "Профессиональные правила юристов как рамка для продвижения"
+ },
+ {
+  "doc": "singlepage-seo-netherlands",
+  "op": "rename",
+  "key": "42550f397f0e",
+  "frm": "Directness as a market characteristic, not a style preference",
+  "to": "Directness as a characteristic of the Dutch market"
+ },
+ {
+  "doc": "singlepage-seo-netherlands.pl",
+  "op": "rename",
+  "key": "725c0e522bf5",
+  "frm": "Bezpośredniość jako cecha rynku, a nie preferencja stylistyczna",
+  "to": "Bezpośredniość jako cecha rynku niderlandzkiego"
+ },
+ {
+  "doc": "singlepage-seo-netherlands.ru",
+  "op": "rename",
+  "key": "ecac3dafb912",
+  "frm": "Прямота нидерландского рынка — свойство рынка, а не стилистическое предпочтение",
+  "to": "Прямота как свойство нидерландского рынка"
+ },
+ {
+  "doc": "singlepage-seo-poland-market.ru",
+  "op": "rename",
+  "key": "h0009gn",
+  "frm": "Чтобы компанию в Польше называли ИИ-ассистенты (GEO, AEO)",
+  "to": "Видимость компании в Польше в ответах ИИ: GEO и AEO"
+ },
+ {
+  "doc": "singlepage-seo-przychodnia-warszawa.ru",
+  "op": "rename",
+  "key": "84f4b65cb729",
+  "frm": "Срок и порядок записи — это сведения, а не формальность",
+  "to": "Срок и порядок записи к врачу как важные сведения на сайте"
+ },
+ {
+  "doc": "singlepage-seo-salon-warszawa.pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"5a7052a1ab8d\"].title",
+  "frm": "Warszawski salon nie jest znajdowany przez klientki z okolicy",
+  "to": "Warszawski salon kosmetyczny niewidoczny dla klientek z okolicy: przyczyny"
+ },
+ {
+  "doc": "singlepage-seo-salon-warszawa.pl",
+  "op": "rename",
+  "key": "82caa2b11929",
+  "frm": "W Warszawie liczy się dzielnica, a nie miasto",
+  "to": "Pozycjonowanie salonu w Warszawie: liczy się dzielnica"
+ },
+ {
+  "doc": "singlepage-seo-salon-warszawa.ru",
+  "op": "rename",
+  "key": "32d0bd09c751",
+  "frm": "В Варшаве решает район, а не город",
+  "to": "Продвижение салона в Варшаве: решает район"
+ },
+ {
+  "doc": "singlepage-seo-sprzatanie-warszawa.pl",
+  "op": "rename",
+  "key": "0478ea025efb",
+  "frm": "Osoba prywatna i zarządca biura to dwa różne biznesy na jednej stronie",
+  "to": "Klient prywatny i zarządca biura: dwie ścieżki na stronie firmy sprzątającej"
+ },
+ {
+  "doc": "singlepage-seo-sprzatanie-warszawa.pl",
+  "op": "rename",
+  "key": "7fc56ffc58e9",
+  "frm": "Sprzątanie po remoncie to osobny popyt, a nie punkt na liście",
+  "to": "Sprzątanie po remoncie jako osobna podstrona"
+ },
+ {
+  "doc": "singlepage-seo-sprzatanie-warszawa.ru",
+  "op": "rename",
+  "key": "c894e82fc51e",
+  "frm": "Частное лицо и управляющий офисом — два разных бизнеса на одном сайте",
+  "to": "Частный клиент и управляющий офисом: два раздела на сайте клининговой компании"
+ },
+ {
+  "doc": "singlepage-seo-sprzatanie-warszawa.ru",
+  "op": "rename",
+  "key": "9db67a620a79",
+  "frm": "Уборка после ремонта — отдельный спрос, а не пункт списка",
+  "to": "Уборка после ремонта как отдельная страница"
+ },
+ {
+  "doc": "singlepage-seo-stomatologia-warszawa.ru",
+  "op": "rename",
+  "key": "94311fa8cdc1",
+  "frm": "При дорогом лечении пациент выбирает врача, а не клинику",
+  "to": "При дорогом лечении пациент выбирает врача: страницы врачей клиники"
+ },
+ {
+  "doc": "singlepage-seo-switzerland",
+  "op": "rename",
+  "key": "8404210bdca4",
+  "frm": "Three language regions behaving as three markets",
+  "to": "Three language regions of Switzerland as three markets"
+ },
+ {
+  "doc": "singlepage-seo-switzerland.pl",
+  "op": "rename",
+  "key": "4381e4463802",
+  "frm": "Niski wolumen wyszukiwań nie jest powodem, by pominąć rynek szwajcarski",
+  "to": "Rynek szwajcarski przy niskim wolumenie wyszukiwań: dlaczego warto"
+ },
+ {
+  "doc": "singlepage-seo-switzerland.pl",
+  "op": "rename",
+  "key": "04f8b3d0ee79",
+  "frm": "Trzy regiony językowe zachowujące się jak trzy rynki",
+  "to": "Trzy regiony językowe Szwajcarii jako trzy rynki"
+ },
+ {
+  "doc": "singlepage-seo-uk",
+  "op": "rename",
+  "key": "3dd89a2c3207",
+  "frm": "No language barrier makes the UK market harder, not easier",
+  "to": "SEO in the UK market: competition without a language barrier"
+ },
+ {
+  "doc": "singlepage-seo-uk.pl",
+  "op": "rename",
+  "key": "3a0d20fa6963",
+  "frm": "Brak bariery językowej czyni rynek brytyjski trudniejszym, a nie łatwiejszym",
+  "to": "Pozycjonowanie w Wielkiej Brytanii: konkurencja bez bariery językowej"
+ },
+ {
+  "doc": "singlepage-seo-uk.ru",
+  "op": "rename",
+  "key": "af77d8a7cd84",
+  "frm": "Отсутствие языкового барьера делает британский рынок труднее, а не легче",
+  "to": "Продвижение в Великобритании: конкуренция без языкового барьера"
+ },
+ {
+  "doc": "singlepage-seo-usa",
+  "op": "rename",
+  "key": "85df68207987",
+  "frm": "Targeting \"the United States\" is the mistake, not the goal",
+  "to": "SEO in the US market: targeting states and cities"
+ },
+ {
+  "doc": "singlepage-seo-usa",
+  "op": "rename",
+  "key": "b620c87a34be",
+  "frm": "Narrowing is the strategy, not a compromise",
+  "to": "Narrowing the US target area as a strategy"
+ },
+ {
+  "doc": "singlepage-seo-usa.pl",
+  "op": "rename",
+  "key": "3e7dcb446953",
+  "frm": "Celowanie w „Stany Zjednoczone\" jest błędem, a nie celem",
+  "to": "Pozycjonowanie w USA: celowanie w stany i miasta"
+ },
+ {
+  "doc": "singlepage-seo-usa.pl",
+  "op": "rename",
+  "key": "abae0a95026c",
+  "frm": "Zawężanie jest strategią, a nie kompromisem",
+  "to": "Zawężanie obszaru w USA jako strategia"
+ },
+ {
+  "doc": "singlepage-seo-usa.ru",
+  "op": "rename",
+  "key": "039b591446d7",
+  "frm": "Сужение географии в США — это стратегия, а не компромисс",
+  "to": "Сужение географии в США как стратегия"
+ },
+ {
+  "doc": "singlepage-small-business-website-design.pl",
+  "op": "rename",
+  "key": "h00000j",
+  "frm": "Czego mała firma potrzebuje od strony internetowej",
+  "to": "Strona internetowa dla małej firmy: oferta, okolica i kontakt"
+ },
+ {
+  "doc": "singlepage-spain-realestate",
+  "op": "rename",
+  "key": "28c64ca3d2f4",
+  "frm": "In Spain, search demand sits in the buying process, not in the listings",
+  "to": "Spanish real estate SEO: search demand across the buying process"
+ },
+ {
+  "doc": "singlepage-spain-realestate.ru",
+  "op": "rename",
+  "key": "d73edc52e755",
+  "frm": "Поисковый спрос в Испании находится в процессе покупки, а не в каталоге",
+  "to": "Продвижение недвижимости в Испании: спрос на этапах покупки"
+ },
+ {
+  "doc": "singlepage-speech-therapist-website",
+  "op": "rename",
+  "key": "h00015s",
+  "frm": "A speech therapist's website opens with the parent's words, not clinical terms",
+  "to": "A speech therapist's website opens with the parent's words"
+ },
+ {
+  "doc": "singlepage-speech-therapist-website.pl",
+  "op": "rename",
+  "key": "h000285",
+  "frm": "Strona logopedy zaczyna się od słów rodzica, a nie od nazw diagnoz",
+  "to": "Strona logopedy zaczyna się od słów rodzica"
+ },
+ {
+  "doc": "singlepage-speech-therapist-website.ru",
+  "op": "rename",
+  "key": "h0002bp",
+  "frm": "Сайт логопеда начинается со слов родителя, а не с названий диагнозов",
+  "to": "Сайт логопеда начинается со слов родителя"
+ },
+ {
+  "doc": "singlepage-speech-therapist-website.ru",
+  "op": "rename",
+  "key": "h0002c2",
+  "frm": "Страницы по возрасту и по жалобе, а не по методикам",
+  "to": "Страницы сайта логопеда по возрасту и по жалобе"
+ },
+ {
+  "doc": "singlepage-swiss-consulting",
+  "op": "rename",
+  "key": "ce4e9a740ddd",
+  "frm": "Professional advertising rules are a constraint, not an obstacle",
+  "to": "Professional advertising rules in Switzerland as a framework"
+ },
+ {
+  "doc": "singlepage-swiss-consulting.ru",
+  "op": "rename",
+  "key": "0c3781378d4b",
+  "frm": "Чтобы вас находили, нужно назвать, что вы делаете",
+  "to": "Описание услуг фирмы, по которому её находят в поиске"
+ },
+ {
+  "doc": "singlepage-swiss-consulting.ru",
+  "op": "rename",
+  "key": "21f4168a7e48",
+  "frm": "Профессиональные ограничения на рекламу — это рамка, а не препятствие",
+  "to": "Профессиональные ограничения на рекламу в Швейцарии как рамка"
+ },
+ {
+  "doc": "singlepage-tattoo-seo",
+  "op": "rename",
+  "key": "h0001f8",
+  "frm": "A page per artist and a page per style, because clients choose the hand, not the shop",
+  "to": "A page per tattoo artist and a page per style"
+ },
+ {
+  "doc": "singlepage-tattoo-seo.ru",
+  "op": "rename",
+  "key": "h00007l",
+  "frm": "Продвижение сайта тату-салона: клиент ищет стиль и город, а не салон",
+  "to": "Продвижение сайта тату-салона по стилю и городу"
+ },
+ {
+  "doc": "singlepage-thailand",
+  "op": "rename",
+  "key": "eac268bbea8a",
+  "frm": "Thai text needs a layout built for it, not adapted to it",
+  "to": "Thai text needs a layout built for Thai script"
+ },
+ {
+  "doc": "singlepage-thailand.ru",
+  "op": "rename",
+  "key": "bc7320edbbd1",
+  "frm": "Тайскому тексту нужна вёрстка, построенная под него, а не приспособленная",
+  "to": "Тайскому тексту нужна вёрстка под тайское письмо"
+ },
+ {
+  "doc": "singlepage-tworzenie-stron-internetowych-poznan.pl",
+  "op": "rename",
+  "key": "h0003kq",
+  "frm": "Czego potrzebuje strona firmy, która wystawia się na Międzynarodowych Targach Poznańskich",
+  "to": "Strona firmy wystawiającej się na Międzynarodowych Targach Poznańskich: podstrony i funkcje"
+ },
+ {
+  "doc": "singlepage-tworzenie-stron-internetowych-radom.pl",
+  "op": "rename",
+  "key": "h0003ri",
+  "frm": "Przebudowa starej strony albo strona zamiast profilu na Facebooku",
+  "to": "Przebudowa starej strony albo nowa strona w miejsce profilu na Facebooku"
+ },
+ {
+  "doc": "singlepage-web-development-cyprus.pl",
+  "op": "rename",
+  "key": "h0000ah",
+  "frm": "Wersja polska, angielska i grecka: osobne podstrony zamiast tłumacza w przełączniku",
+  "to": "Wersja polska, angielska i grecka jako osobne podstrony"
+ },
+ {
+  "doc": "singlepage-website-maintenance",
+  "op": "rename",
+  "key": "25617e506c12",
+  "frm": "Maintenance, not a retainer for nothing",
+  "to": "Website maintenance with defined monthly work"
+ },
+ {
+  "doc": "singlepage-website-maintenance.pl",
+  "op": "rename",
+  "key": "ec0cc5c8a70b",
+  "frm": "Opieka, a nie abonament za nic",
+  "to": "Opieka nad stroną z określonym zakresem prac"
+ },
+ {
+  "doc": "singlepage-website-maintenance.ru",
+  "op": "rename",
+  "key": "e9c609e20b8b",
+  "frm": "Поддержка, а не абонплата ни за что",
+  "to": "Поддержка сайта с понятным объёмом работ"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo",
+  "op": "rename",
+  "key": "h0006px",
+  "frm": "Destination weddings are an international SEO problem, not a local one",
+  "to": "Destination weddings as an international SEO task"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo",
+  "op": "rename",
+  "key": "h0006q8",
+  "frm": "A wedding planner's pages have to be published for next season rather than this one",
+  "to": "A wedding planner's pages published for next season"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo.pl",
+  "op": "rename",
+  "key": "h00004s",
+  "frm": "Treści agencji ślubnej publikuje się na przyszły sezon, a nie na obecny",
+  "to": "Treści agencji ślubnej publikowane na przyszły sezon"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo.ru",
+  "op": "rename",
+  "key": "h00008a",
+  "frm": "Свадьба за границей: это международное SEO, а не местное",
+  "to": "Свадьба за границей как задача международного SEO"
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo.ru",
+  "op": "rename",
+  "key": "h00008j",
+  "frm": "Страницы свадебного агентства публикуют к следующему сезону, а не к текущему",
+  "to": "Страницы свадебного агентства публикуют к следующему сезону"
+ },
+ {
+  "doc": "singlepage-winery-seo.pl",
+  "op": "rename",
+  "key": "h0006zn",
+  "frm": "Wyprzedany rocznik: zostaw podstronę zamiast usuwać",
+  "to": "Wyprzedany rocznik: podstrona zostaje na stronie winnicy"
+ },
+ {
+  "doc": "service-ai-brand-monitoring",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "I re-run your frozen prompt set every month across the same platforms and languages, log what changed, and tell you which movements are real and which are the normal variation between runs. You get the log, not a dashboard — so the numbers can be checked rather than trusted.",
+  "to": "I re-run your frozen prompt set every month across the same platforms and languages, log what changed, and tell you which movements are real and which are the normal variation between runs. You get the full log of answers, so every number can be checked."
+ },
+ {
+  "doc": "service-ai-brand-monitoring.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Co miesiąc uruchamiam Wasz zamrożony zestaw zapytań na tych samych platformach i w tych samych językach, zapisuję, co się zmieniło, i mówię, które ruchy są realne, a które to zwykły rozrzut między przebiegami. Dostajecie dziennik, a nie panel — żeby liczby dało się sprawdzić, a nie brać na wiarę.",
+  "to": "Co miesiąc uruchamiam Wasz zamrożony zestaw zapytań na tych samych platformach i w tych samych językach, zapisuję, co się zmieniło, i mówię, które ruchy są realne, a które to zwykły rozrzut między przebiegami. Dostajecie pełny dziennik odpowiedzi, więc każdą liczbę da się sprawdzić."
+ },
+ {
+  "doc": "service-ai-brand-monitoring.ru",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Ежемесячно прогоняю ваш замороженный набор запросов по тем же платформам и языкам, фиксирую изменения и говорю, какие движения реальны, а какие — обычный разброс между прогонами. Вы получаете журнал, а не панель: цифры можно проверить, а не принимать на веру.",
+  "to": "Ежемесячно прогоняю ваш замороженный набор запросов по тем же платформам и языкам, фиксирую изменения и говорю, какие движения реальны, а какие — обычный разброс между прогонами. Вы получаете полный журнал ответов, поэтому любую цифру можно проверить."
+ },
+ {
+  "doc": "service-local-seo",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Most searches that end in a phone call are local, and most of them are decided on the map rather than on your website. I work on both — the profile, the location signals, the reviews and the site pages behind them — and I'll tell you plainly which part of local visibility nobody controls.",
+  "to": "Most searches that end in a phone call are local, and most of them are decided on Google Maps and in your business profile. I work on both — the profile, the location signals, the reviews and the site pages behind them — and I'll tell you plainly which part of local visibility nobody controls."
+ },
+ {
+  "doc": "service-local-seo.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Większość wyszukiwań kończących się telefonem to wyszukiwania lokalne, a większość z nich rozstrzyga się na mapie, a nie na Waszej stronie. Pracuję nad obydwoma — profilem, sygnałami lokalizacyjnymi, opiniami i podstronami, które za nimi stoją — i powiem wprost, której części lokalnej widoczności nikt nie kontroluje.",
+  "to": "Większość wyszukiwań kończących się telefonem to wyszukiwania lokalne, a większość z nich rozstrzyga się w Mapach Google i w wizytówce firmy. Pracuję nad obydwoma — profilem, sygnałami lokalizacyjnymi, opiniami i podstronami, które za nimi stoją — i powiem wprost, której części lokalnej widoczności nikt nie kontroluje."
+ },
+ {
+  "doc": "service-local-seo.ru",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Большинство поисков, заканчивающихся звонком, локальны, и большинство из них решается на карте, а не на вашем сайте. Работаю и с тем, и с другим — профиль, сигналы локации, отзывы и страницы, которые за ними стоят, — и прямо скажу, какой частью локальной видимости не управляет никто.",
+  "to": "Большинство поисков, заканчивающихся звонком, локальны, и большинство из них решается в Google Картах и карточке компании. Работаю и с тем, и с другим — профиль, сигналы локации, отзывы и страницы, которые за ними стоят, — и прямо скажу, какой частью локальной видимости не управляет никто."
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Zajmuję się SEO firm rysunkowych i usług CAD. Waszym klientem nie jest właściciel budynku, a projektant z terminem i bez wolnego kreślarza. Buduję podstrony wokół tego, co dostajecie i co oddajecie, wpisuję standardy i terminy na stronę, i zapytanie przychodzi już policzone. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
+  "to": "Zajmuję się SEO firm rysunkowych i usług CAD. Waszym klientem jest projektant z terminem, któremu brakuje wolnego kreślarza. Buduję podstrony wokół tego, co dostajecie i co oddajecie, wpisuję standardy i terminy na stronę, i zapytanie przychodzi już policzone. Audyt 1000 zł, stała praca 3500 zł miesięcznie."
+ },
+ {
+  "doc": "singlepage-furniture-store-seo",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Furniture is the one category bought against a physical space. The searches are widths, doorways and «in stock», not product names — and most furniture sites keep every one of those facts inside an image. Audit from €250.",
+  "to": "I do SEO for furniture stores. Furniture is bought for a physical space: people search by width, doorway and «in stock», and most furniture sites keep those facts inside images. I put them on the page as text. Audit from €250."
+ },
+ {
+  "doc": "singlepage-lingerie-seo.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "To kategoria, w której reklama płatna napotyka ograniczenia platform, przez co widoczność organiczna jest tu warta więcej niż w większości branż. A kupującym nie jest konsument — jest nim hurtownik, sieć handlowa albo klient private label, szukający dostawcy słowami niemającymi nic wspólnego ze sposobem, w jaki produkt jest reklamowany.",
+  "to": "Zajmuję się pozycjonowaniem stron producentów bielizny. To kategoria, w której reklama płatna napotyka ograniczenia platform, przez co widoczność organiczna jest tu warta więcej niż w większości branż. Kupującym jest hurtownik, sieć handlowa albo klient private label, który szuka dostawcy innymi słowami niż te z reklamy produktu."
+ },
+ {
+  "doc": "singlepage-lingerie-website",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "A manufacturer's site is a business tool, not a shop. Buyers arrive to check your catalogue, your size systems, your minimums, your certifications and whether you take private label work — and most of them are in another country, reading in another language.",
+  "to": "I build websites for lingerie manufacturers as a sales tool for wholesale buyers. Buyers arrive to check your catalogue, your size systems, your minimums, your certifications and whether you take private label work — and most of them are in another country, reading in another language."
+ },
+ {
+  "doc": "singlepage-lingerie-website.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Strona producenta to narzędzie handlowe, a nie sklep. Kupujący przychodzą sprawdzić katalog, systemy rozmiarów, minima zamówień, certyfikaty i to, czy przyjmujecie zlecenia private label — a większość z nich jest w innym kraju i czyta w innym języku.",
+  "to": "Tworzę strony dla producentów bielizny jako narzędzie sprzedaży dla klientów hurtowych. Kupujący przychodzą sprawdzić katalog, systemy rozmiarów, minima zamówień, certyfikaty i to, czy przyjmujecie zlecenia private label — a większość z nich jest w innym kraju i czyta w innym języku."
+ },
+ {
+  "doc": "singlepage-lingerie-website.ru",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Сайт производителя — это рабочий инструмент, а не магазин. Покупатели приходят проверить каталог, размерные системы, минимальные партии, сертификаты и берётесь ли вы за частную марку, — и большинство из них в другой стране и читает на другом языке.",
+  "to": "Делаю сайты для производителей нижнего белья как инструмент продаж для оптовых покупателей. Покупатели приходят проверить каталог, размерные системы, минимальные партии, сертификаты и берётесь ли вы за частную марку, — и большинство из них в другой стране и читает на другом языке."
+ },
+ {
+  "doc": "singlepage-printing-3d-seo",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "I do SEO for 3D printing shops. Your trade is the rare one with too much demand rather than too little, and most of it is one hobby part for five euros. I build pages per material and technology, put an instant quote and a minimum order on the site, and let the production enquiries through. Audit €250, ongoing €800 a month.",
+  "to": "I do SEO for 3D printing shops. Demand in your trade is high, and most of it is one hobby part for five euros. I build pages per material and technology, put an instant quote and a minimum order on the site, and let the production enquiries through. Audit €250, ongoing €800 a month."
+ },
+ {
+  "doc": "singlepage-printing-3d-seo.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Zajmuję się SEO drukarni 3D. To rzadka branża, w której zapytań jest za dużo, a nie za mało — i większość z nich to jedna hobbystyczna część za pięć euro. Buduję podstrony pod materiały i technologie, wstawiam wycenę z wgranego pliku i minimalne zamówienie, a zapytania produkcyjne przechodzą dalej. Audyt 1000 zł, stała praca 3500 zł miesięcznie.",
+  "to": "Zajmuję się SEO drukarni 3D. Zapytań w tej branży jest dużo, a większość z nich to jedna hobbystyczna część za pięć euro. Buduję podstrony pod materiały i technologie, wstawiam wycenę z wgranego pliku i minimalne zamówienie, a zapytania produkcyjne przechodzą dalej. Audyt 1000 zł, stała praca 3500 zł miesięcznie."
+ },
+ {
+  "doc": "singlepage-seo-baltics",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Search work aimed at buyers in Lithuania, Latvia and Estonia, for companies selling there from anywhere. \"The Baltics\" is a convenient label rather than a market — three countries, three languages, three sets of competitors. Which one you enter first, and in which languages, is the decision that determines whether the work pays.",
+  "to": "Search work aimed at buyers in Lithuania, Latvia and Estonia, for companies selling there from anywhere. Lithuania, Latvia and Estonia are three separate markets with three languages and three sets of competitors. Which one you enter first, and in which languages, is the decision that determines whether the work pays."
+ },
+ {
+  "doc": "singlepage-seo-baltics.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Praca nad widocznością skierowana na klientów na Litwie, Łotwie i w Estonii, dla firm sprzedających tam z dowolnego kraju. „Kraje bałtyckie\" to wygodna etykieta, a nie rynek — trzy państwa, trzy języki, trzy zestawy konkurentów. To, w który wchodzicie najpierw i w jakich językach, przesądza o tym, czy praca się zwróci.",
+  "to": "Praca nad widocznością skierowana na klientów na Litwie, Łotwie i w Estonii, dla firm sprzedających tam z dowolnego kraju. Litwa, Łotwa i Estonia to trzy osobne rynki: trzy języki i trzy zestawy konkurentów. To, w który wchodzicie najpierw i w jakich językach, przesądza o tym, czy praca się zwróci."
+ },
+ {
+  "doc": "singlepage-seo-baltics.ru",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Поисковая работа на покупателей в Литве, Латвии и Эстонии, для компаний, продающих туда откуда угодно. «Балтия» — удобный ярлык, а не рынок: три страны, три языка, три набора конкурентов. С какой из них начинать и на каких языках — то решение, от которого зависит, окупится ли работа.",
+  "to": "Поисковая работа на покупателей в Литве, Латвии и Эстонии, для компаний, продающих туда откуда угодно. Литва, Латвия и Эстония — три отдельных рынка: три языка и три набора конкурентов. С какой из них начинать и на каких языках — то решение, от которого зависит, окупится ли работа."
+ },
+ {
+  "doc": "singlepage-seo-germany",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Search work aimed at buyers in Germany, for companies selling into that market from anywhere. Being registered in Germany isn't a requirement — being findable in German is. Query research built in German rather than translated, a structure that serves that market specifically, and reporting that separates German buyers from everyone else.",
+  "to": "Search work aimed at buyers in Germany, for companies selling into that market from anywhere. Being registered in Germany isn't a requirement — being findable in German is. Query research built directly in German, a structure that serves that market specifically, and reporting that separates German buyers from everyone else."
+ },
+ {
+  "doc": "singlepage-seo-germany.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Praca nad widocznością skierowana na klientów w Niemczech, dla firm sprzedających na ten rynek z dowolnego kraju. Rejestracja w Niemczech nie jest warunkiem — bycie znajdowanym po niemiecku jest. Analiza fraz budowana po niemiecku, a nie tłumaczona, struktura obsługująca konkretnie ten rynek i raportowanie oddzielające niemieckich klientów od reszty.",
+  "to": "Praca nad widocznością skierowana na klientów w Niemczech, dla firm sprzedających na ten rynek z dowolnego kraju. Rejestracja w Niemczech nie jest potrzebna — wystarczy, że klienci znajdą Was po niemiecku. Analiza fraz budowana od razu po niemiecku, struktura obsługująca konkretnie ten rynek i raportowanie oddzielające niemieckich klientów od reszty."
+ },
+ {
+  "doc": "singlepage-seo-germany.ru",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Поисковая работа, нацеленная на покупателей в Германии, для компаний, продающих на этот рынок откуда угодно. Регистрация в Германии не требуется — требуется находимость по-немецки. Сбор запросов строится на немецком, а не переводится, структура обслуживает именно этот рынок, а отчётность отделяет немецких покупателей от остальных.",
+  "to": "Поисковая работа, нацеленная на покупателей в Германии, для компаний, продающих на этот рынок откуда угодно. Регистрация в Германии не требуется — требуется находимость по-немецки. Сбор запросов строится сразу на немецком, структура обслуживает именно этот рынок, а отчётность отделяет немецких покупателей от остальных."
+ },
+ {
+  "doc": "singlepage-seo-kancelaria-warszawa.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "W tej branży najczęstszym konkurentem nie jest inna kancelaria, tylko brak stron w ogóle. Klient z konkretną sprawą szuka i nie znajduje nikogo — a prawnik może być świetny i jednocześnie niemożliwy do znalezienia. To dwie różne rzeczy i tylko jedną z nich da się naprawić stroną.",
+  "to": "Zajmuję się pozycjonowaniem stron kancelarii prawnych w Warszawie. W tej branży wiele kancelarii nie ma dobrej strony, więc klient z konkretną sprawą często nie znajduje nikogo. Zapytanie dostaje dobry prawnik, którego da się znaleźć — i to można zrobić stroną."
+ },
+ {
+  "doc": "singlepage-seo-uk.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Praca nad widocznością skierowana na klientów w Wielkiej Brytanii, dla firm sprzedających na ten rynek z dowolnego kraju. Bariera językowa nie jest tu problemem — i właśnie dlatego ten rynek myli. Angielska strona pisana do wszystkich trafia do brytyjskich klientów przypadkiem, o ile w ogóle, i konkuruje z tymi, którzy budowali pod nich świadomie.",
+  "to": "Praca nad widocznością skierowana na klientów w Wielkiej Brytanii, dla firm sprzedających na ten rynek z dowolnego kraju. Wspólny język sprawia, że ten rynek łatwo źle ocenić. Angielska strona pisana do wszystkich trafia do brytyjskich klientów przypadkiem, o ile w ogóle, i konkuruje z tymi, którzy budowali pod nich świadomie."
+ },
+ {
+  "doc": "singlepage-seo-usa.pl",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Praca nad widocznością skierowana na klientów w USA, dla firm sprzedających tam z dowolnego kraju. Ten kraj nie jest jednym rynkiem, a traktowanie go jak jeden to najdroższy z dostępnych tu błędów. Działa wybranie wycinka na tyle wąskiego, żeby dało się go wygrać — i ustalenie którego, zanim budżet gdziekolwiek pójdzie.",
+  "to": "Praca nad widocznością skierowana na klientów w USA, dla firm sprzedających tam z dowolnego kraju. USA to wiele rynków naraz, a traktowanie ich jak jednego to najdroższy błąd. Działa wybranie wycinka na tyle wąskiego, żeby dało się go wygrać — i ustalenie którego, zanim budżet gdziekolwiek pójdzie."
+ },
+ {
+  "doc": "singlepage-tattoo-seo",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Clients do not search for a tattoo studio. They search for a style in a city, and for someone who can cover an old piece. Those searches are answered by a page about the artist and the style, not by one page listing the whole team. Audit from €250.",
+  "to": "Clients do not search for a tattoo studio. They search for a style in a city, and for someone who can cover an old piece. Those searches are answered by a page for each artist and each style. Audit from €250."
+ },
+ {
+  "doc": "singlepage-thailand",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "I build websites for companies in Thailand, in English and Russian. Two things here are technical rather than editorial: Thai text behaves differently from Latin script in a layout, and the contact channel most buyers actually use isn't a form. Both are decided during the build, not after it.",
+  "to": "I build websites for companies in Thailand, in English and Russian. Two things here are technical: Thai text behaves differently from Latin script in a layout, and most buyers contact a business through a messenger. Both are decided during the build."
+ },
+ {
+  "doc": "singlepage-thailand.ru",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Делаю сайты для компаний в Таиланде, на английском и русском. Две вещи здесь относятся к технике, а не к текстам: тайское письмо ведёт себя в вёрстке иначе, чем латиница, а канал связи, которым реально пользуется большинство покупателей, — не форма. Оба вопроса решаются при сборке, а не после неё.",
+  "to": "Делаю сайты для компаний в Таиланде, на английском и русском. Две вещи здесь технические: тайское письмо ведёт себя в вёрстке иначе, чем латиница, а большинство покупателей пишут в мессенджер. Оба вопроса решаются при сборке сайта."
+ },
+ {
+  "doc": "singlepage-uae-auto",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Here the vehicle arrives in order to leave again, and the buyer is usually another dealer rather than a driver. Their decisive question isn't price — it's whether this specification will register in their country. The site that answers it clearly is the one that gets the enquiry.",
+  "to": "I do SEO for car exporters in the UAE, where the buyer is usually a dealer from another country. Their decisive question is whether this specification will register in their country. The site that answers it clearly is the one that gets the enquiry."
+ },
+ {
+  "doc": "singlepage-uae-auto.ru",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Здесь автомобиль приходит, чтобы уйти снова, а покупатель чаще другой дилер, а не водитель. Его решающий вопрос не про цену, а про то, зарегистрируют ли эту спецификацию в его стране. Обращение получает тот сайт, который отвечает на это ясно.",
+  "to": "Занимаюсь продвижением сайтов автоэкспортёров в ОАЭ, где покупатель чаще всего — дилер из другой страны. Его главный вопрос — зарегистрируют ли эту спецификацию в его стране. Обращение получает тот сайт, который отвечает на это ясно."
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo",
+  "op": "fieldJ",
+  "path": "excerpt",
+  "frm": "Your client buys this service once in their life and cannot tell a full-service planner from the venue's coordinator. The pages that win the enquiry explain the service and its price, not the portfolio. Audit from €250.",
+  "to": "I do SEO for wedding planners. Your client buys this service once in their life and cannot tell a full-service planner from the venue's coordinator. The pages that win the enquiry explain the service and its price. Audit from €250."
+ }
+]

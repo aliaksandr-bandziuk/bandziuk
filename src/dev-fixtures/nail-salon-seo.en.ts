@@ -33,7 +33,7 @@ export const nailSalonSeoEn = {
   group: "nail-salon-seo",
   slug: "seo-for-nail-salons",
   title: "SEO for Nail Salons and Nail Technicians",
-  heading: "SEO for a nail salon: how to stay findable when the technique names change every season",
+  heading: "SEO for nail salons: bookings for the latest nail techniques in your city",
   excerpt:
     "No other beauty service renames itself as fast. A page built around last year's technique reads as dated to the client you want, and hours matter more here than content because this trade lives on walk-ins. Audit from €250.",
   seo: {
@@ -107,11 +107,11 @@ export const nailSalonSeoEn = {
         p("Hair and beauty appointments are planned. A large share of nail business is not: somebody is in town, has forty minutes, and searches for a salon that is open and can take them. That makes this trade unusually dependent on two things that are not content at all — opening hours that are correct everywhere they appear, and a plain statement of whether you take walk-ins and when."),
         p("A salon that says «walk-ins welcome, usually a short wait before four on weekdays» answers the search better than a page of beautiful photographs, and a salon whose published hours are wrong loses the client permanently, because they walked to the door. Before writing anything else on a nail salon I check the hours in every place they are published, and in most cases at least one of them is wrong."),
 
-        h3("Hygiene and tools: the question clients ask each other instead of asking you"),
+        h3("Hygiene and tools: the question nail salon clients ask each other"),
         p("Among clients who have stopped going somewhere, the reason is often hygiene rather than the result, and the worry is specific: what happens to the files between clients, whether the tools are sterilised and how, whether a drill is used and by whom, what happens if a nail is damaged. Almost nobody searching will ask a salon this directly, and almost no salon answers it on the website."),
         p("A page that describes the practice plainly — single-use items, how reusable tools are processed, who is trained and in what — converts the cautious client, who is also usually the one who comes back every three weeks for years. Describe the practice rather than making claims about health or safety outcomes: what you do is verifiable, what it prevents is not, and the careful client is reassured by the first and suspicious of the second."),
 
-        h3("The infill cycle makes rebooking schedulable rather than hopeful"),
+        h3("The infill cycle makes rebooking schedulable"),
         p("Gel and builder work needs attention every two to four weeks, which is the most predictable return cycle in the beauty trade. That changes what the website is for after the first visit: not persuasion, but making the next appointment the easiest thing in the client's week — the same technician shown by name, visible availability, a prepaid course of visits if you offer one, and a reminder timed to the technique rather than to a generic month."),
         p(
           "The map profile and local groundwork is on the ",
@@ -163,8 +163,8 @@ export const nailSalonSeoEn = {
         items: [
           ["How much does SEO for a nail salon cost?", "An audit is €250, one-off work €250–800 depending on scope, ongoing work €800 a month. This is one of the few trades where a monthly arrangement is genuinely justified rather than padding, because the technique vocabulary needs reviewing through the year — but only if the hours and the map profile are already right."],
           ["Is this different from SEO for a beauty salon?", "The structural work is the same and is covered on the beauty salon page: treatment pages, prices, the map profile, the booking path. What differs is that nail terminology changes every season, a large share of your clients walk in rather than book, hygiene is the unspoken deciding question, and the return visit comes on a two-to-four week cycle. Those four are what this page is about."],
-          ["Why would technique names matter that much?", "Because clients search and compare by them, and they move fast. A salon advertising a technique that peaked three years ago misses the searches and looks behind the times to exactly the client it wants. The fix is to review the list once or twice a year rather than writing it once."],
-          ["What is the first thing you would fix?", "The opening hours, in every place they appear. It sounds trivial and in this trade it is decisive, because a client who walked to a closed door does not come back. In most salons I look at, at least one published set of hours is wrong."],
+          ["How do current technique names help nail salon SEO?", "Because clients search and compare by them, and they move fast. A salon advertising a technique that peaked three years ago misses the searches and looks behind the times to exactly the client it wants. The fix is to review the list once or twice a year rather than writing it once."],
+          ["Which fix comes first for a nail salon website?", "The opening hours, in every place they appear. It sounds trivial and in this trade it is decisive, because a client who walked to a closed door does not come back. In most salons I look at, at least one published set of hours is wrong."],
           ["Should we write about hygiene? It feels defensive.", "It reads as confident rather than defensive, as long as it describes practice instead of making claims. Clients worry about this and ask each other rather than you, which means the salon that answers it in writing gets the cautious client — who is usually the one who then comes every three weeks for years."],
           ["Do we need a page for every technique?", "For the ones you want more of and the ones clients currently search for. Not for every variation on a price list. And retire the pages for things you no longer do, rather than leaving them to collect enquiries you have to turn down."],
           ["Is Instagram not where nail work gets seen?", "It is where your existing clients see it. Search reaches somebody standing two streets away who has never heard of you and wants to know if you are open. The two do different jobs, and the website is the one that answers the second."],

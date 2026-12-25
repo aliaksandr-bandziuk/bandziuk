@@ -114,7 +114,7 @@ export const beautyIndustryWebsitesPl = {
         p("To osobne podstrony dlatego, że to osobne zadania, a nie dlatego, że tak wygląda solidniej. Pytania, które klientka zadaje przed rezerwacją, w każdym formacie są inne, a strona odpowiadająca na nie te traci rezerwację, wyglądając przy tym porządnie."),
         p("Jeśli produkujecie kosmetyki, a nie wykonujecie zabiegi, to jeszcze inna praca: marka sprzedaje przez sklep i treści produktowe, a nie przez grafik i rezerwacje. Napiszcie, co robicie, a powiem, od czego zacząć."),
 
-        h2("Czego wymaga każda strona w branży beauty, niezależnie od formatu"),
+        h2("Elementy, które musi mieć każda strona w branży beauty"),
         li("podstrona pod każdy zabieg z ceną albo „od” i czasem trwania;"),
         li("rezerwacja trafiająca do systemu, którego pilnuje recepcja, a nie do drugiego;"),
         li("ludzie: kto wykonuje pracę, ze zdjęciem i bezpośrednią rezerwacją u niej;"),
@@ -199,7 +199,7 @@ export const beautyIndustryWebsitesPl = {
         _type: "accordionBlock",
         items: [
           ["Prowadzimy kilka rzeczy naraz — włosy, paznokcie i pielęgnację twarzy. Która podstrona jest nasza", "Podstrona salonu wielousługowego. Rozstrzyga nie sam zestaw zabiegów, a to, czy jedna klientka rezerwuje kilka z nich: jeśli tak, stronę niosą lista zabiegów i podstrony zespołu."],
-          ["Dlaczego to osobne podstrony, a nie jedna", "Bo pytania zadawane przed rezerwacją różnią się formatem. Klient studia tatuażu wybiera styl i artystę, klientka spa kupuje pakiet dla dwóch osób, pacjentka gabinetu kosmetologii sprawdza kwalifikacje i przeciwwskazania. Jedna podstrona odpowiadająca na wszystko nie odpowiada porządnie na nic."],
+          ["Po co osobne podstrony dla każdego formatu strony beauty?", "Bo pytania zadawane przed rezerwacją różnią się formatem. Klient studia tatuażu wybiera styl i artystę, klientka spa kupuje pakiet dla dwóch osób, pacjentka gabinetu kosmetologii sprawdza kwalifikacje i przeciwwskazania. Jedna podstrona odpowiadająca na wszystko nie odpowiada porządnie na nic."],
           ["Ile kosztuje strona dla branży beauty", "Strona na WordPressie 3000 zł, rozbudowana od 8500 zł. O cenie decydują liczba podstron zabiegów, integracja rezerwacji i liczba wersji językowych."],
           ["Czy rezerwacja połączy się z systemem, z którego już korzystamy", "Tak, i tak powinno być. Strona zapisująca do drugiego systemu, którego nikt nie pilnuje, tworzy podwójne rezerwacje, a to kosztuje więcej niż brak rezerwacji online w ogóle."],
           ["Jesteśmy gabinetem kosmetologii. Czy coś się różni", "Tak, i to istotnie. Reklama usług medycznych jest na części rynków ograniczona prawem, więc podstrony podają kwalifikacje, przeciwwskazania i rekonwalescencję zamiast obiecywać efekt. Podstrona gabinetu napisana jak podstrona salonu jest ryzykiem."],

@@ -111,7 +111,7 @@ export const restaurantWebsiteEn = {
       content: [
         p("I build restaurant websites for owners and managers: I design and develop the site myself, connect bookings and payments, and hand over an editor the team uses from the floor, at a price fixed before work starts. Almost every visit to a restaurant site answers one of three questions — what do they serve, are they open, can I get a table — and the site does its job when all three are answered on a phone in a few seconds."),
 
-        h2("Restaurant website menu: real pages, not a PDF"),
+        h2("Restaurant website menu as real pages"),
         p("The most-opened part of a restaurant site is usually delivered in the least usable form. A PDF menu has to be pinched and zoomed on a phone, search engines cannot read it, and it goes out of date the first time a dish changes, because editing a file after every change is enough friction that nobody does it. A menu written as pages fixes all three:"),
         li("dishes grouped the way guests read them, each with a short description, price and allergen or dietary notes"),
         li("a lunch menu, a set menu or a seasonal page that the kitchen switches on and off from the admin panel"),
@@ -129,7 +129,7 @@ export const restaurantWebsiteEn = {
           " page.",
         ),
 
-        h2("Private dining and group bookings: their own page, not a line in the contact form"),
+        h2("Private dining and group bookings: a page of their own"),
         p("Group dinners, birthdays, team events and closed evenings are often the most profitable nights of a month, and on most restaurant sites they are one sentence on the contact page. Given a page of their own, they become something people can plan around:"),
         li("the formats you offer: a private room, a closed restaurant, a set menu, a standing reception"),
         li("how many guests each format suits and how far ahead to ask"),

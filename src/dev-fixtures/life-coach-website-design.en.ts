@@ -127,7 +127,7 @@ export const lifeCoachWebsiteDesignEn = {
         p("In the US, anyone can call themselves a coach, so visitors look for other proof. The About page, written in the first person, covers your coach training and where you did it, an ICF credential if you hold one (ACC, PCC or MCC) or membership in another body, your earlier career when it fits the niche, and what a session with you is like. Where the credentialing body keeps a public directory, the site links to your listing."),
         p("The page also says where coaching stops and when you refer someone to a therapist or doctor. That sentence protects the client and you, and it reads as experience rather than caution."),
 
-        h2("Testimonials on life coach websites: permission and honest outcomes"),
+        h2("Testimonials on life coach websites: client permission and specific quotes"),
         p("Testimonials carry a lot of weight on coaching sites, and every one needs the client’s permission for the words, the name or initials and any photo. In the CMS each testimonial has a consent field and an approval date; without them it stays unpublished. Many coaching clients prefer anonymity, and “Engineering manager, Seattle” works well when the quote itself is specific."),
         p("Quotes describe what changed for that person, not what the reader is guaranteed. Lines like “double your income in 90 days” draw complaints and, in the US, attention from the FTC, which treats claims made in endorsements as claims made by you. Video testimonials load only when tapped, so they never slow the page."),
 

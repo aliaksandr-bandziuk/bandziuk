@@ -160,7 +160,7 @@ export const aeoServicesEn = {
         p("Before hiring anyone, me included, ask them to show the baseline they will record, which engines they will check, how they decide which page owns a question, and what they will report for the questions that did not move. Anyone who guarantees a place in AI Overviews is promising something no one controls."),
         p("I work as one specialist without an agency in between: a web developer and SEO consultant in Warsaw, working with businesses in Europe and worldwide in English, Polish and Russian, under a contract with invoices in euros."),
 
-        h2("When answer engine optimization is the right work for you"),
+        h2("Answer engine optimization or another service: how to choose"),
         li("Assistants describe your company incorrectly — old prices, services you dropped: that is ", link("correcting wrong information in AI answers", "/services/fix-ai-misinformation"), ", fixed at the source they read."),
         li("The site cannot be read without JavaScript, or its facts are not stated anywhere: ", link("preparing the website for AI search", "/services/ai-search-readiness"), " comes first."),
         li("You do not yet know what assistants say about you at all: an ", link("AI visibility audit", "/services/ai-visibility-audit"), " is the cheaper first step."),

@@ -123,7 +123,7 @@ export const seoForLawFirmsPl = {
         li("imiona i nazwiska prawników, tytuł zawodowy, izba, języki"),
         li("adres, godziny i sposób umówienia spotkania, także konsultacji online"),
         li("artykuły objaśniające przepisy i procedury, podpisane przez autora"),
-        h3("Pozycjonowanie strony adwokata i radcy prawnego w granicach zasad etyki"),
+        h3("Praktyki, których unikam przy pozycjonowaniu strony adwokata i radcy prawnego"),
         li("tytułów typu „najlepszy adwokat w mieście” i porównań z innymi kancelariami"),
         li("obietnic wygranej, gwarantowanych kwot czy terminów"),
         li("cen i rabatów podawanych jako zachęta do powierzenia sprawy"),

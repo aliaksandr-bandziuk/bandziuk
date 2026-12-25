@@ -126,7 +126,7 @@ export const cardiologistSeoPl = {
           ".",
         ),
 
-        h2("Kiedy spodziewać się efektów pozycjonowania i co obiecuję"),
+        h2("Efekty pozycjonowania strony kardiologa: pierwszy ruch i wzrost"),
         p("Pierwszy ruch widać zwykle po około półtora miesiąca, wzrost w horyzoncie trzech–sześciu miesięcy. Pozycji nie obiecuję, a w kardiologii nie wierzyłbym nikomu, kto obiecuje: zapytania o objawy nie są dostępne za żaden budżet, a zapytania o badania ruszają się szybciej niż każda prognoza, bo zależą od tego, ile praktyk w twoim mieście w ogóle publikuje cenę."),
       ],
     },
@@ -170,7 +170,7 @@ export const cardiologistSeoPl = {
         _type: "accordionBlock",
         items: [
           ["Ile kosztuje pozycjonowanie strony kardiologa?", "Audyt 1000 zł, prace jednorazowe 1000–3000 zł, prowadzenie 3500 zł miesięcznie. Rozsądnie zacząć od audytu: mówi, jakich podstron badań nie ma, gdzie powinny stać ceny i terminy i co traci wizytówka."],
-          ["Pozycjonowanie kardiologa: zapytania o badania czy o objawy?", "Bo trzymają je portale zdrowotne i sieci kliniczne, i jedna praktyka ich nie weźmie — a ten ruch słabo się konwertuje. Ktoś z zapytaniem „ból w klatce” szuka uspokojenia, ktoś z zapytaniem „echo serca cena Warszawa” szuka terminu."],
+          ["Pozycjonowanie kardiologa: zapytania o badania czy o objawy?", "O badania. Zapytania o objawy trzymają portale zdrowotne i sieci kliniczne, i jedna praktyka ich nie weźmie — a ten ruch słabo się konwertuje. Ktoś z zapytaniem „ból w klatce” szuka uspokojenia, ktoś z zapytaniem „echo serca cena Warszawa” szuka terminu."],
           ["Czy trzeba publikować ceny?", "W kardiologii cena i termin są samym zapytaniem, a uchwała NRL 29/11/VI wprost dopuszcza podanie cen w informacji na własnej stronie praktyki. Podstrona badania bez liczby przegrywa z tą, na której liczba stoi."],
           ["Od jakich podstron zacząć?", "Od osobnej podstrony na każde badanie, a pierwsze te, na które pacjent dostaje skierowanie: echo serca, holter i ABPM, próba wysiłkowa. Z ceną, czasem trwania, osobą wykonującą i terminem opisu."],
           ["Czy warto pisać o kolejce NFZ?", "Nie o kolejce, tylko o swoim najbliższym wolnym terminie i czasie wydania opisu. Pacjent sam zestawi to z tym, co usłyszał w poradni, i to zestawienie jest całym argumentem."],

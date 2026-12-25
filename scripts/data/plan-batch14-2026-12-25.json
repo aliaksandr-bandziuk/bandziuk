@@ -1,0 +1,457 @@
+[
+ {
+  "doc": "1c9c94f6-3eb3-4f2a-8e8e-7e7ce88ce196",
+  "op": "rename",
+  "key": "h0006gb",
+  "frm": "Pozycjonowanie strony adwokata i radcy prawnego w granicach zasad etyki",
+  "to": "Praktyki, których unikam przy pozycjonowaniu strony adwokata i radcy prawnego"
+ },
+ {
+  "doc": "service-ai-brand-monitoring.ru",
+  "op": "rename",
+  "key": "a773e1a774ad",
+  "frm": "Что входит в отчёт мониторинга бренда в ИИ",
+  "to": "Показатели, которые я исключаю из отчёта мониторинга бренда в ИИ"
+ },
+ {
+  "doc": "singlepage-cad-drafting-seo.ru",
+  "op": "rename",
+  "key": "h0008ab",
+  "frm": "Раскрутка сайта CAD-компании без привязки к городу: заказы со всей страны",
+  "to": "Раскрутка сайта CAD-компании без привязки к городу"
+ },
+ {
+  "doc": "singlepage-coaching-seo.ru",
+  "op": "rename",
+  "key": "h000083",
+  "frm": "Коучинг онлайн на русском: клиенты из всех стран, где говорят по-русски",
+  "to": "Коучинг онлайн на русском: клиенты из разных стран"
+ },
+ {
+  "doc": "singlepage-musician-seo",
+  "op": "rename",
+  "key": "h0001xb",
+  "frm": "Pages for the events you are hired for: weddings, corporate, private parties",
+  "to": "Pages for the events you are hired for: weddings, corporate events, club nights"
+ },
+ {
+  "doc": "singlepage-portugal",
+  "op": "rename",
+  "key": "3c3b2478e887",
+  "frm": "Three audiences in Portugal: locals, foreign residents and visitors",
+  "to": "Three audiences in Portugal: locals, English speakers and buyers abroad"
+ },
+ {
+  "doc": "singlepage-portugal.ru",
+  "op": "rename",
+  "key": "4695550e05a7",
+  "frm": "Три аудитории в Португалии: местные, иностранные резиденты и туристы",
+  "to": "Три аудитории в Португалии: местные, англоязычные и покупатели за рубежом"
+ },
+ {
+  "doc": "1c0a4ea3-2dd6-4081-a0a0-58ee87633f71",
+  "op": "rename",
+  "key": "h0000c7",
+  "frm": "Пределы GEO-оптимизации: что можно обещать",
+  "to": "Пределы GEO-оптимизации: результаты без гарантий"
+ },
+ {
+  "doc": "3a759a28-4135-4731-a318-cffee1b512f0",
+  "op": "rename",
+  "key": "h00007o",
+  "frm": "Granice optymalizacji GEO: co można obiecać",
+  "to": "Granice optymalizacji GEO: wyniki bez gwarancji"
+ },
+ {
+  "doc": "service-ai-brand-monitoring",
+  "op": "rename",
+  "key": "c24d082b991e",
+  "frm": "Who this service is for",
+  "to": "AI brand monitoring: when to start and when to audit first"
+ },
+ {
+  "doc": "service-ai-brand-monitoring.pl",
+  "op": "rename",
+  "key": "90eaa7e33a57",
+  "frm": "Wskaźniki w raporcie z monitoringu marki w AI",
+  "to": "Wskaźniki, które pomijam w raporcie z monitoringu marki w AI"
+ },
+ {
+  "doc": "service-ai-brand-monitoring.ru",
+  "op": "rename",
+  "key": "2f1516520508",
+  "frm": "Кому подходит эта услуга",
+  "to": "Мониторинг бренда в ИИ: когда начинать, а когда сначала сделать аудит"
+ },
+ {
+  "doc": "singlepage-answer-engine-optimization",
+  "op": "rename",
+  "key": "h00002n",
+  "frm": "When answer engine optimization is the right work for you",
+  "to": "Answer engine optimization or another service: how to choose"
+ },
+ {
+  "doc": "singlepage-answer-engine-optimization.ru",
+  "op": "rename",
+  "key": "h0000cj",
+  "frm": "Когда вам подходит AEO-оптимизация",
+  "to": "AEO-оптимизация или другая услуга: как выбрать"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo",
+  "op": "rename",
+  "key": "h000021",
+  "frm": "How long SEO results take and what I promise",
+  "to": "SEO timeline for a cardiology practice: first movement and growth"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.pl",
+  "op": "rename",
+  "key": "h00005w",
+  "frm": "Kiedy spodziewać się efektów pozycjonowania i co obiecuję",
+  "to": "Efekty pozycjonowania strony kardiologa: pierwszy ruch i wzrost"
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.ru",
+  "op": "rename",
+  "key": "h00009q",
+  "frm": "Когда ждать результата продвижения и что я обещаю",
+  "to": "Сроки продвижения сайта кардиолога: первое движение и рост"
+ },
+ {
+  "doc": "singlepage-georgia",
+  "op": "rename",
+  "key": "be661a50619a",
+  "frm": "Website work for Georgia: what is included",
+  "to": "Website work for Georgia: English and Russian content"
+ },
+ {
+  "doc": "singlepage-georgia.ru",
+  "op": "rename",
+  "key": "d30b2e1281f0",
+  "frm": "Разработка сайта для Грузии: что входит в работу",
+  "to": "Разработка сайта для Грузии: тексты на английском и русском"
+ },
+ {
+  "doc": "singlepage-germany-auto.ru",
+  "op": "rename",
+  "key": "6b7e77a6946b",
+  "frm": "Объяснение экспорта: контент, которого почти нет у конкурентов",
+  "to": "Объяснение экспорта: редкий контент, который нужен покупателю"
+ },
+ {
+  "doc": "singlepage-life-coach-website-design",
+  "op": "rename",
+  "key": "h00074x",
+  "frm": "Testimonials on life coach websites: permission and honest outcomes",
+  "to": "Testimonials on life coach websites: client permission and specific quotes"
+ },
+ {
+  "doc": "singlepage-local-seo-for-lawyers",
+  "op": "rename",
+  "key": "h0008ac",
+  "frm": "The firm name in the Google profile: exactly as registered",
+  "to": "The firm name in the Google profile: exactly as on your sign"
+ },
+ {
+  "doc": "singlepage-montenegro",
+  "op": "rename",
+  "key": "5d29cf3fefb7",
+  "frm": "Website work for Montenegro: what is included",
+  "to": "Website work for Montenegro: English and Russian content"
+ },
+ {
+  "doc": "singlepage-montenegro.ru",
+  "op": "rename",
+  "key": "bfcdfb4b998b",
+  "frm": "Создание сайтов в Черногории с нуля, на своём коде",
+  "to": "Создание сайтов в Черногории с продуманной структурой"
+ },
+ {
+  "doc": "singlepage-montenegro.ru",
+  "op": "rename",
+  "key": "b088751c304a",
+  "frm": "Разработка сайта для Черногории: что входит в работу",
+  "to": "Разработка сайта для Черногории: тексты на английском и русском"
+ },
+ {
+  "doc": "singlepage-portugal",
+  "op": "rename",
+  "key": "af7d1e41f08e",
+  "frm": "Website work for Portugal: what is included",
+  "to": "Website work for Portugal: English and Russian content"
+ },
+ {
+  "doc": "singlepage-portugal.ru",
+  "op": "rename",
+  "key": "959f1f5d117e",
+  "frm": "Разработка сайта для Португалии: что входит в работу",
+  "to": "Разработка сайта для Португалии: тексты на английском и русском"
+ },
+ {
+  "doc": "singlepage-seo-salon-warszawa.pl",
+  "op": "rename",
+  "key": "cefeee578e37",
+  "frm": "Klientki w Warszawie szukają po polsku, angielsku i rosyjsku",
+  "to": "Klientki w Warszawie szukają w kilku językach"
+ },
+ {
+  "doc": "singlepage-seo-salon-warszawa.ru",
+  "op": "rename",
+  "key": "e3fc15494908",
+  "frm": "Клиентки в Варшаве ищут на польском, английском и русском",
+  "to": "Клиентки в Варшаве ищут на нескольких языках"
+ },
+ {
+  "doc": "singlepage-seo-warsztat-warszawa.pl",
+  "op": "rename",
+  "key": "6ece1ff7f91d",
+  "frm": "Kierowcy w Warszawie szukają po polsku, angielsku i rosyjsku",
+  "to": "Kierowcy w Warszawie szukają w kilku językach"
+ },
+ {
+  "doc": "singlepage-seo-warsztat-warszawa.ru",
+  "op": "rename",
+  "key": "7f588ab95e2d",
+  "frm": "Водители в Варшаве ищут на польском, английском и русском",
+  "to": "Водители в Варшаве ищут на нескольких языках"
+ },
+ {
+  "doc": "singlepage-uae",
+  "op": "rename",
+  "key": "cdca2fb94b8f",
+  "frm": "Website work for the UAE: what is included",
+  "to": "Website work for the UAE: English and Russian content"
+ },
+ {
+  "doc": "singlepage-uae.ru",
+  "op": "rename",
+  "key": "c196a62fe4ad",
+  "frm": "Разработка сайта для ОАЭ: что входит в работу",
+  "to": "Разработка сайта для ОАЭ: тексты на английском и русском"
+ },
+ {
+  "doc": "4128719c-e187-4191-9120-eee3f5f9fa6f",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0006fo\"].faq.items[_key==\"q0006fs\"].answer[_key==\"p0006ft\"].children[_key==\"s0006fu\"].text",
+  "frm": "Потому что вопросы, которые клиент задаёт перед записью, в форматах разные. Клиент тату-студии выбирает стиль и мастера, клиент спа покупает пакет на двоих, клиент клиники косметологии проверяет квалификацию и противопоказания. Одна страница, отвечающая на всё, не отвечает толком ни на что.",
+  "to": "Вопросы, которые клиент задаёт перед записью, в форматах разные. Клиент тату-студии выбирает стиль и мастера, клиент спа покупает пакет на двоих, клиент клиники косметологии проверяет квалификацию и противопоказания. Одна страница, отвечающая на всё, не отвечает толком ни на что."
+ },
+ {
+  "doc": "a2b00f93-6d28-4b36-b2c9-e5c01867b5b4",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0006bv\"].faq.items[_key==\"q0006bz\"].answer[_key==\"p0006c0\"].children[_key==\"s0006c1\"].text",
+  "frm": "Bo pytania zadawane przed rezerwacją różnią się formatem. Klient studia tatuażu wybiera styl i artystę, klientka spa kupuje pakiet dla dwóch osób, pacjentka gabinetu kosmetologii sprawdza kwalifikacje i przeciwwskazania. Jedna podstrona odpowiadająca na wszystko nie odpowiada porządnie na nic.",
+  "to": "Pytania zadawane przed rezerwacją różnią się formatem. Klient studia tatuażu wybiera styl i artystę, klientka spa kupuje pakiet dla dwóch osób, pacjentka gabinetu kosmetologii sprawdza kwalifikacje i przeciwwskazania. Jedna podstrona odpowiadająca na wszystko nie odpowiada porządnie na nic."
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00053s\"].faq.items[_key==\"q00053z\"].answer[_key==\"p000540\"].children[_key==\"s000541\"].text",
+  "frm": "Потому что структура сайта у этих четырёх рынков разная, а дизайн вторичен. Туристический сайт продаёт сезон и бронь, сайт для местных держится на греческих страницах и карточке на картах, сайт для сообщества — на языке и контексте, а сайт кипрской компании для зарубежных клиентов вообще не начинается с острова.",
+  "to": "С рынка: структура сайта у этих четырёх рынков разная, а дизайн вторичен. Туристический сайт продаёт сезон и бронь, сайт для местных держится на греческих страницах и карточке на картах, сайт для сообщества — на языке и контексте, а сайт кипрской компании для зарубежных клиентов вообще не начинается с острова."
+ },
+ {
+  "doc": "c524242b-5bfe-41a3-ae41-9acd93f64559",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00053s\"].faq.items[_key==\"q00054b\"].answer[_key==\"p00054c\"].children[_key==\"s00054d\"].text",
+  "frm": "Потому что на острове пишут. Кнопка с готовым первым сообщением на каждой странице услуги приносит больше обращений, чем форма, а форма остаётся для тех, кто пишет с компьютера и прикладывает документы.",
+  "to": "Да, на острове пишут в мессенджер. Кнопка с готовым первым сообщением на каждой странице услуги приносит больше обращений, чем форма, а форма остаётся для тех, кто пишет с компьютера и прикладывает документы."
+ },
+ {
+  "doc": "dab61d1a-28d8-4a10-a2c4-de17399cdbe7",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00067o\"].faq.items[_key==\"q00067s\"].answer[_key==\"p00067t\"].children[_key==\"s00067u\"].text",
+  "frm": "Because the questions a client asks before booking differ by format. A tattoo client chooses a style and an artist; a spa client buys a package for two; an aesthetic clinic client is checking qualifications and contraindications. One page answering all of it answers none of it well.",
+  "to": "The questions a client asks before booking differ by format. A tattoo client chooses a style and an artist; a spa client buys a package for two; an aesthetic clinic client is checking qualifications and contraindications. One page answering all of it answers none of it well."
+ },
+ {
+  "doc": "service-ai-misinformation-correction",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"3b3995cfe45e\"].faq.items[_key==\"q-45\"].answer[_key==\"b-46\"].children[_key==\"s-47\"].text",
+  "frm": "Then it gets outweighed rather than removed: the correct version made more prominent and better sourced across everything you do control, until it is the version retrieval keeps finding.",
+  "to": "It gets outweighed rather than removed: the correct version made more prominent and better sourced across everything you do control, until it is the version retrieval keeps finding."
+ },
+ {
+  "doc": "service-ai-misinformation-correction",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"3b3995cfe45e\"].faq.items[_key==\"q-48\"].answer[_key==\"b-49\"].children[_key==\"s-50\"].text",
+  "frm": "Then this isn't the service. I correct wrong facts; I don't suppress accurate ones. If an assistant reports something accurate that you'd rather it didn't, that is a business problem rather than a technical one.",
+  "to": "That falls outside this service. I correct wrong facts; I don't suppress accurate ones. If an assistant reports something accurate that you'd rather it didn't, that is a business problem rather than a technical one."
+ },
+ {
+  "doc": "singlepage-accounting-firm",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b000063\"].faq.items[_key==\"q00006d\"].answer[_key==\"p00006e\"].children[_key==\"s00006f\"].text",
+  "frm": "Because that is how accounting is bought and how it is searched for. A page that names the visitor's own situation does not get compared on price with three identical pages; a page listing every service does.",
+  "to": "That is how accounting is bought and how it is searched for. A page that names the visitor's own situation does not get compared on price with three identical pages; a page listing every service does."
+ },
+ {
+  "doc": "singlepage-accounting-firm.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0000dl\"].faq.items[_key==\"q0000dv\"].answer[_key==\"p0000dw\"].children[_key==\"s0000dx\"].text",
+  "frm": "Потому что так эту услугу покупают и так её ищут. Страница, которая называет ситуацию посетителя, не попадает в сравнение по цене с тремя одинаковыми; страница со списком всех услуг — попадает.",
+  "to": "Так эту услугу покупают и так её ищут. Страница, которая называет ситуацию посетителя, не попадает в сравнение по цене с тремя одинаковыми; страница со списком всех услуг — попадает."
+ },
+ {
+  "doc": "singlepage-appliance-repair-website",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b000032\"].faq.items[_key==\"q00003f\"].answer[_key==\"p00003g\"].children[_key==\"s00003h\"].text",
+  "frm": "Because every extra field loses bookings invisibly: the customer does not complain, he calls a competitor. The appliance, the fault, a photo of the model plate and the address are the four things that let you arrive with the right part.",
+  "to": "Yes: every extra field loses bookings invisibly: the customer does not complain, he calls a competitor. The appliance, the fault, a photo of the model plate and the address are the four things that let you arrive with the right part."
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00007t\"].faq.items[_key==\"q000086\"].answer[_key==\"p000087\"].children[_key==\"s000088\"].text",
+  "frm": "Bo każde dodatkowe pole traci zgłoszenia niewidocznie: klient nie narzeka, tylko dzwoni do konkurencji. Urządzenie, usterka, zdjęcie tabliczki i adres to cztery rzeczy, które pozwalają przyjechać z właściwą częścią.",
+  "to": "Tak: każde dodatkowe pole traci zgłoszenia niewidocznie: klient nie narzeka, tylko dzwoni do konkurencji. Urządzenie, usterka, zdjęcie tabliczki i adres to cztery rzeczy, które pozwalają przyjechać z właściwą częścią."
+ },
+ {
+  "doc": "singlepage-appliance-repair-website.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0000c6\"].faq.items[_key==\"q0000cj\"].answer[_key==\"p0000ck\"].children[_key==\"s0000cl\"].text",
+  "frm": "Потому что каждое лишнее поле теряет заявки незаметно: заказчик не жалуется, он звонит конкуренту. Техника, поломка, фото шильдика и адрес — это те четыре вещи, которые позволяют приехать с нужной запчастью.",
+  "to": "Да: каждое лишнее поле теряет заявки незаметно: заказчик не жалуется, он звонит конкуренту. Техника, поломка, фото шильдика и адрес — это те четыре вещи, которые позволяют приехать с нужной запчастью."
+ },
+ {
+  "doc": "singlepage-cardiologist-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00002m\"].faq.items[_key==\"q00002q\"].answer[_key==\"p00002r\"].children[_key==\"s00002s\"].text",
+  "frm": "Because health publishers and hospital systems own them and a single practice will not take them — and because that traffic converts badly. Somebody searching «chest pain» wants reassurance; somebody searching «echocardiogram price Warsaw» wants an appointment.",
+  "to": "Test and city queries. Health publishers and hospital systems own the symptom queries, a single practice will not take them, and that traffic converts badly. Somebody searching «chest pain» wants reassurance; somebody searching «echocardiogram price Warsaw» wants an appointment."
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00006h\"].faq.items[_key==\"q00006l\"].answer[_key==\"p00006m\"].children[_key==\"s00006n\"].text",
+  "frm": "Bo trzymają je portale zdrowotne i sieci kliniczne, i jedna praktyka ich nie weźmie — a ten ruch słabo się konwertuje. Ktoś z zapytaniem „ból w klatce” szuka uspokojenia, ktoś z zapytaniem „echo serca cena Warszawa” szuka terminu.",
+  "to": "O badania. Zapytania o objawy trzymają portale zdrowotne i sieci kliniczne, i jedna praktyka ich nie weźmie — a ten ruch słabo się konwertuje. Ktoś z zapytaniem „ból w klatce” szuka uspokojenia, ktoś z zapytaniem „echo serca cena Warszawa” szuka terminu."
+ },
+ {
+  "doc": "singlepage-cardiologist-seo.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0000ab\"].faq.items[_key==\"q0000af\"].answer[_key==\"p0000ag\"].children[_key==\"s0000ah\"].text",
+  "frm": "Потому что их держат медицинские издания и клинические сети, и одна практика их не возьмёт, — и потому что этот трафик плохо конвертируется. Человек с запросом «боль в груди» ищет успокоение, человек с запросом «ЭхоКГ цена Варшава» ищет запись.",
+  "to": "На исследования. Симптомные запросы держат медицинские издания и клинические сети, одна практика их не возьмёт, и этот трафик плохо конвертируется. Человек с запросом «боль в груди» ищет успокоение, человек с запросом «ЭхоКГ цена Варшава» ищет запись."
+ },
+ {
+  "doc": "singlepage-courier-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0005ea\"].faq.items[_key==\"q0005eh\"].answer[_key==\"p0005ei\"].children[_key==\"s0005ej\"].text",
+  "frm": "Because for same-day work that is the whole question. «Booked before two, delivered this evening» wins the order; «fast and reliable» commits to nothing. Publishing it also stops the enquiries that arrive two hours after the van had to leave.",
+  "to": "For same-day work the cut-off time is the whole question. «Booked before two, delivered this evening» wins the order; «fast and reliable» commits to nothing. Publishing it also stops the enquiries that arrive two hours after the van had to leave."
+ },
+ {
+  "doc": "singlepage-driving-school-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0006kw\"].faq.items[_key==\"q0006l0\"].answer[_key==\"p0006l1\"].children[_key==\"s0006l2\"].text",
+  "frm": "Because it is the first thing a learner decides and a filter they will not cross. Automatic-only licences are a large and growing share, and a school with automatic cars that does not say so on a page of its own is invisible to every one of those searches.",
+  "to": "It is the first thing a learner decides and a filter they will not cross. Automatic-only licences are a large and growing share, and a school with automatic cars that does not say so on a page of its own is invisible to every one of those searches."
+ },
+ {
+  "doc": "singlepage-furniture-store-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0000k4\"].faq.items[_key==\"q0000k8\"].answer[_key==\"p0000k9\"].children[_key==\"s0000ka\"].text",
+  "frm": "Because they are the search. A customer who has measured an alcove types the measurement, and if your width lives inside a diagram image there is nothing for a search engine to match. Putting every dimension into the page text is usually the single highest-return change on a furniture site.",
+  "to": "Dimensions are the search. A customer who has measured an alcove types the measurement, and if your width lives inside a diagram image there is nothing for a search engine to match. Putting every dimension into the page text is usually the single highest-return change on a furniture site."
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"d9cada43fadf\"].faq.items[_key==\"05f2f82dea0c\"].answer[_key==\"0f9170d76978\"].children[_key==\"582ddd598e78\"].text",
+  "frm": "Bo to najczęstsza cicha przyczyna rezygnacji. Pacjent za granicą boi się nie zabiegu, tylko tego, co będzie, kiedy wróci do domu. Klinika, która to opisała, trafia na krótką listę.",
+  "to": "Brak takiej treści to najczęstsza cicha przyczyna rezygnacji. Pacjent za granicą boi się nie zabiegu, tylko tego, co będzie, kiedy wróci do domu. Klinika, która to opisała, trafia na krótką listę."
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl.en",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"ff79b8c366b1\"].faq.items[_key==\"71b241323d0b\"].answer[_key==\"f8f74fc6fbcd\"].children[_key==\"e0e7156627c1\"].text",
+  "frm": "Because it's the most common quiet reason for withdrawing. A patient travelling abroad fears not the procedure but what happens once they're home. The clinic that described it enters the shortlist.",
+  "to": "Missing aftercare content is the most common quiet reason for withdrawing. A patient travelling abroad fears not the procedure but what happens once they're home. The clinic that described it enters the shortlist."
+ },
+ {
+  "doc": "singlepage-medtourism-de-pl.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"716b89eb2d5d\"].faq.items[_key==\"2fc74658d671\"].answer[_key==\"4c75743b771f\"].children[_key==\"cbbeba987880\"].text",
+  "frm": "Потому что это самая частая тихая причина отказа. Пациент за границей боится не вмешательства, а того, что будет, когда он вернётся домой. Клиника, которая это описала, попадает в короткий список.",
+  "to": "Отсутствие такого контента — самая частая тихая причина отказа. Пациент за границей боится не вмешательства, а того, что будет, когда он вернётся домой. Клиника, которая это описала, попадает в короткий список."
+ },
+ {
+  "doc": "singlepage-musician-seo.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00009a\"].faq.items[_key==\"q00009k\"].answer[_key==\"p00009l\"].children[_key==\"s00009m\"].text",
+  "frm": "Потому что люди набирают названия песен и стили, а поисковик и ассистенты записи не слушают. Список песен текстом отвечает на эти запросы.",
+  "to": "Люди набирают названия песен и стили, а поисковик и ассистенты записи не слушают. Список песен текстом отвечает на эти запросы."
+ },
+ {
+  "doc": "singlepage-nail-salon-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00021c\"].faq.items[_key==\"q00021j\"].answer[_key==\"p00021k\"].children[_key==\"s00021l\"].text",
+  "frm": "Because clients search and compare by them, and they move fast. A salon advertising a technique that peaked three years ago misses the searches and looks behind the times to exactly the client it wants. The fix is to review the list once or twice a year rather than writing it once.",
+  "to": "Clients search and compare by them, and they move fast. A salon advertising a technique that peaked three years ago misses the searches and looks behind the times to exactly the client it wants. The fix is to review the list once or twice a year rather than writing it once."
+ },
+ {
+  "doc": "singlepage-phone-repair-website",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00002y\"].faq.items[_key==\"q00003e\"].answer[_key==\"p00003f\"].children[_key==\"s00003g\"].text",
+  "frm": "Then publish the twenty models you always have and a line saying anything else arrives by tomorrow. Precision matters less than the customer knowing he will not walk over for nothing.",
+  "to": "Publish the twenty models you always have and a line saying anything else arrives by tomorrow. Precision matters less than the customer knowing he will not walk over for nothing."
+ },
+ {
+  "doc": "singlepage-phone-repair-website.pl",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00007c\"].faq.items[_key==\"q00007v\"].answer[_key==\"p00007w\"].children[_key==\"s00007x\"].text",
+  "frm": "Wtedy publikujcie dwadzieścia modeli, które macie zawsze, i zdanie, że resztę zamawiacie na następny dzień. Mniej liczy się precyzja, więcej to, że klient nie przyjdzie na darmo.",
+  "to": "Publikujcie dwadzieścia modeli, które macie zawsze, i zdanie, że resztę zamawiacie na następny dzień. Mniej liczy się precyzja, więcej to, że klient nie przyjdzie na darmo."
+ },
+ {
+  "doc": "singlepage-security-company-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0002la\"].faq.items[_key==\"q0002ln\"].answer[_key==\"p0002lo\"].children[_key==\"s0002lp\"].text",
+  "frm": "Because your customer acquires the obligations and usually does not know it — signage, retention periods, who may view recordings. A page explaining what you handle and what they must do is useful, almost unique among competitors, and it signals a company that will not cut corners on the installation either. It is not legal advice, and it should say so.",
+  "to": "Your customer acquires the obligations and usually does not know it — signage, retention periods, who may view recordings. A page explaining what you handle and what they must do is useful, almost unique among competitors, and it signals a company that will not cut corners on the installation either. It is not legal advice, and it should say so."
+ },
+ {
+  "doc": "singlepage-security-company-seo.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b00009e\"].faq.items[_key==\"q00009r\"].answer[_key==\"p00009s\"].children[_key==\"s00009t\"].text",
+  "frm": "Потому что обязанности переходят на клиента, который о них обычно не знает: таблички, срок хранения, доступ к записям. Страница об этом полезна, редка у конкурентов и показывает компанию, которая не срезает углы. Это не юридическая консультация, и страница должна это говорить.",
+  "to": "Обязанности переходят на клиента, который о них обычно не знает: таблички, срок хранения, доступ к записям. Страница об этом полезна, редка у конкурентов и показывает компанию, которая не срезает углы. Это не юридическая консультация, и страница должна это говорить."
+ },
+ {
+  "doc": "singlepage-seo-for-tour-operators.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0001xr\"].faq.items[_key==\"q0001y1\"].answer[_key==\"p0001y2\"].children[_key==\"s0001y3\"].text",
+  "frm": "Потому что нажатие кнопки мессенджера по умолчанию никто не считает. Я настраиваю события на кнопки с привязкой к странице тура, и в отчёте видно, какие страницы приносят переписку.",
+  "to": "Нажатие кнопки мессенджера по умолчанию никто не считает. Я настраиваю события на кнопки с привязкой к странице тура, и в отчёте видно, какие страницы приносят переписку."
+ },
+ {
+  "doc": "singlepage-seo-sprzatanie-warszawa.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"01657d508190\"].faq.items[_key==\"9c596ce4f92b\"].answer[_key==\"fa39e1e38252\"].children[_key==\"a96222bd28a9\"].text",
+  "frm": "Потому что у неё отдельный спрос: срочный, выше оплачиваемый и со своими запросами. Упомянутая одним пунктом в списке услуг, она в выдаче не появляется вовсе.",
+  "to": "У неё отдельный спрос: срочный, выше оплачиваемый и со своими запросами. Упомянутая одним пунктом в списке услуг, она в выдаче не появляется вовсе."
+ },
+ {
+  "doc": "singlepage-tattoo-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0001h2\"].faq.items[_key==\"q0001h9\"].answer[_key==\"p0001ha\"].children[_key==\"s0001hb\"].text",
+  "frm": "Because a client searches for a style, and your artists work in different ones. A single page with six names cannot rank for any of those searches, and an Instagram profile sends the client to a platform that decides what they see next. An artist page is the only surface you control that answers the search directly.",
+  "to": "Yes: a client searches for a style, and your artists work in different ones. A single page with six names cannot rank for any of those searches, and an Instagram profile sends the client to a platform that decides what they see next. An artist page is the only surface you control that answers the search directly."
+ },
+ {
+  "doc": "singlepage-website-for-contractors.ru",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0005qf\"].faq.items[_key==\"q0005qs\"].answer[_key==\"p0005qt\"].children[_key==\"s0005qu\"].text",
+  "frm": "Можно, если вы работаете один и в одном районе. Когда видов ремонта и районов несколько, готовый шаблон не даёт страниц под каждый из них, калькулятора под ваши цены и возможности забрать сайт с собой.",
+  "to": "Готовый шаблон подойдёт, если вы работаете один и в одном районе. Когда видов ремонта и районов несколько, готовый шаблон не даёт страниц под каждый из них, калькулятора под ваши цены и возможности забрать сайт с собой."
+ },
+ {
+  "doc": "singlepage-wedding-planner-seo",
+  "op": "fieldJ",
+  "path": "contentBlocks[_key==\"b0006rh\"].faq.items[_key==\"q0006rl\"].answer[_key==\"p0006rm\"].children[_key==\"s0006rn\"].text",
+  "frm": "Because the couple cannot judge portfolios and does not know what they are buying. They do not know whether the venue coordinator covers what you cover, or what partial planning means. Whoever answers that in the search results gets the enquiry, and the gallery then closes it.",
+  "to": "The couple cannot judge portfolios and does not know what they are buying. They do not know whether the venue coordinator covers what you cover, or what partial planning means. Whoever answers that in the search results gets the enquiry, and the gallery then closes it."
+ }
+]

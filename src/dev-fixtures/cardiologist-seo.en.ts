@@ -128,7 +128,7 @@ export const cardiologistSeoEn = {
           " page.",
         ),
 
-        h2("How long SEO results take and what I promise"),
+        h2("SEO timeline for a cardiology practice: first movement and growth"),
         p("First movement usually shows at about a month and a half, growth over three to six months. I do not promise positions, and in cardiology I would distrust anyone who does: the symptom queries are not available at any budget, and the test queries move faster than anybody's forecast because they depend on how many practices in your city publish a price at all."),
       ],
     },
@@ -172,7 +172,7 @@ export const cardiologistSeoEn = {
         _type: "accordionBlock",
         items: [
           ["How much does SEO for a cardiologist cost?", "An audit is €250, one-off work €250–800, ongoing work €800 a month. The audit is the sensible first step: it says which test pages are missing, where prices and waiting times belong and what the map listing is losing."],
-          ["Cardiology SEO: test and city queries or symptom queries?", "Because health publishers and hospital systems own them and a single practice will not take them — and because that traffic converts badly. Somebody searching «chest pain» wants reassurance; somebody searching «echocardiogram price Warsaw» wants an appointment."],
+          ["Cardiology SEO: test and city queries or symptom queries?", "Test and city queries. Health publishers and hospital systems own the symptom queries, a single practice will not take them, and that traffic converts badly. Somebody searching «chest pain» wants reassurance; somebody searching «echocardiogram price Warsaw» wants an appointment."],
           ["Do we really have to publish prices?", "In cardiology the price and the wait are the query itself. A test page without a number loses to one that has it, even when the other practice is less distinguished. One maintained line per test is enough."],
           ["Which pages should we build first?", "One page per test, starting with the ones patients are sent for: echocardiography, Holter and ambulatory blood pressure monitoring, stress testing. Each with price, duration, who performs it and how fast the report comes."],
           ["Which details should a cardiologist's Google Maps listing include?", "Each test as a named service rather than the single word «cardiology», with prices where the platform allows, accurate hours, photographs of the real rooms, and replies to reviews. That is what makes «Holter near me» findable."],

@@ -95,7 +95,7 @@ export const musicianSeoEn = {
         li("mark up releases and dates so an assistant can read them;"),
         li("and claim the name in the directories that already outrank you."),
 
-        h2("Pages for the events you are hired for: weddings, corporate, private parties"),
+        h2("Pages for the events you are hired for: weddings, corporate events, club nights"),
         p("A booker does not search for your genre; they search for the occasion. A wedding in a particular city, a corporate event, a club night of a certain style, a session player on a certain instrument, a teacher for a certain level. Each of those is a page, and each page answers what that buyer needs to know before writing: what the set looks like, how long it runs, what the line-up and equipment are, what it costs or starts at, and how far you travel."),
         p("This is also where the local half belongs and where it should stop. A city page is worth having for a city you actually take work in and worth nothing for a city you would decline — the measured experience on this site is that a page for a place where the service is not really delivered settles in the fifties and stays there."),
         p(

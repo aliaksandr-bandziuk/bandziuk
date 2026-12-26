@@ -1,0 +1,59 @@
+[
+ {
+  "op": "insert",
+  "doc": "blog-seo-worth-it",
+  "where": "after",
+  "key": "9be21e2a2d66",
+  "blocks": [
+   [
+    "normal",
+    "You can run your own figures in the [SEO ROI calculator](/tools/seo-roi-calculator). What happens to the money spent on SEO, GEO and AEO after one, two and three years is shown with examples in [SEO, GEO and AEO ROI over 1, 2 and 3 years](/blog/seo-roi)."
+   ]
+  ]
+ },
+ {
+  "op": "replace",
+  "doc": "blog-seo-worth-it",
+  "key": "284f709b52a9",
+  "frm": "These channels are not either-or. SEO is the one that keeps working after the payment stops, which is why most businesses combine it with one of the others.",
+  "to": "These channels are not either-or. SEO and GEO keep bringing customers after the main work ends if the site gets a little support, which is why most businesses combine them with one of the others."
+ },
+ {
+  "op": "insert",
+  "doc": "blog-seo-worth-it.pl",
+  "where": "after",
+  "key": "6235d8239e9f",
+  "blocks": [
+   [
+    "normal",
+    "Na swoich liczbach policzysz to w [kalkulatorze ROI SEO](/pl/tools/seo-roi-calculator). Co dzieje się z pieniędzmi wydanymi na SEO, GEO i AEO po roku, dwóch i trzech latach, pokazuję na przykładach w tekście [opłacalność pozycjonowania](/pl/blog/oplacalnosc-pozycjonowania)."
+   ]
+  ]
+ },
+ {
+  "op": "replace",
+  "doc": "blog-seo-worth-it.pl",
+  "key": "aabfea469ba7",
+  "frm": "Te kanały się nie wykluczają. Pozycjonowanie to ten, który działa dalej po zakończeniu płatności, dlatego większość firm łączy je z którymś z pozostałych.",
+  "to": "Te kanały się nie wykluczają. SEO i GEO przyprowadzają klientów także po zakończeniu głównych prac, jeśli strona ma niewielką opiekę, dlatego większość firm łączy je z którymś z pozostałych."
+ },
+ {
+  "op": "insert",
+  "doc": "blog-seo-worth-it.ru",
+  "where": "after",
+  "key": "c3dacca0752d",
+  "blocks": [
+   [
+    "normal",
+    "Посчитать на своих цифрах можно в [калькуляторе окупаемости SEO](/ru/tools/seo-roi-calculator). Что происходит с вложениями в SEO, GEO и AEO за один, два и три года, показано на примерах в статье [окупаемость SEO, GEO и AEO](/ru/blog/okupaemost-seo)."
+   ]
+  ]
+ },
+ {
+  "op": "replace",
+  "doc": "blog-seo-worth-it.ru",
+  "key": "c4de5a488da3",
+  "frm": "Эти каналы не исключают друг друга. SEO — тот, что продолжает работать после того, как оплата закончилась, поэтому большинство компаний сочетают его с одним из остальных.",
+  "to": "Эти каналы не исключают друг друга. SEO и GEO приводят клиентов и после основной работы, если сайт немного поддерживать, поэтому большинство компаний сочетают их с одним из остальных."
+ }
+]

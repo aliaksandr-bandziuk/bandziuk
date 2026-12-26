@@ -85,6 +85,8 @@ Do obliczenia potrzebne są cztery liczby, które znasz lub możesz oszacować: 
 
 Jeśli audyt pokazuje, że zapytania o Twoje usługi realnie mogą po pierwszych miesiącach dać więcej zapytań od klientów niż próg zwrotu, pozycjonowanie się opłaca. Jeśli popyt jest za mały, nie opłaca się, niezależnie od jakości pracy. Ile kosztuje pozycjonowanie i co jest w cenie, opisuję w tekstach [ile kosztuje pozycjonowanie strony](/pl/blog/ile-kosztuje-pozycjonowanie-strony) i [na czym polega pozycjonowanie strony](/pl/blog/na-czym-polega-pozycjonowanie-strony).
 
+Na swoich liczbach policzysz to w [kalkulatorze ROI SEO](/pl/tools/seo-roi-calculator). Co dzieje się z pieniędzmi wydanymi na SEO, GEO i AEO po roku, dwóch i trzech latach, pokazuję na przykładach w tekście [opłacalność pozycjonowania](/pl/blog/oplacalnosc-pozycjonowania).
+
 ## Alternatywy dla pozycjonowania: reklamy, wizytówka Google, marketplace'y, polecenia
 
 - **Reklamy w Google** dają ruch od pierwszego dnia i znikają w dniu, w którym przestajesz płacić. Przydają się do sprawdzenia popytu przed SEO albo na sezonowe szczyty.
@@ -92,7 +94,7 @@ Jeśli audyt pokazuje, że zapytania o Twoje usługi realnie mogą po pierwszych
 - **Marketplace'y i katalogi**, jak Allegro czy ZnanyLekarz, dają klientów, którzy już tam porównują oferty; płacisz prowizją i oddajesz relację z klientem.
 - **Polecenia i media społecznościowe** działają przy usługach opartych na zaufaniu, ale osoby, które o Tobie usłyszą, zwykle sprawdzają stronę i opinie, zanim zadzwonią.
 
-Te kanały się nie wykluczają. Pozycjonowanie to ten, który działa dalej po zakończeniu płatności, dlatego większość firm łączy je z którymś z pozostałych.
+Te kanały się nie wykluczają. SEO i GEO przyprowadzają klientów także po zakończeniu głównych prac, jeśli strona ma niewielką opiekę, dlatego większość firm łączy je z którymś z pozostałych.
 
 ## Pytania o to, czy pozycjonowanie ma jeszcze sens
 

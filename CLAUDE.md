@@ -588,6 +588,10 @@ code itself.
   one should carry the term the section is about. Stated by the
   owner 2026-09-08 after a draft came back with 5 of 7 H2s carrying
   no target term.
+- Every article about SEO is also about the new kinds of search: GEO, AEO, AI
+  search, ChatGPT and Perplexity are named in the H1, headings, text, meta
+  description and FAQ, unless the owner says otherwise. Articles do not name or
+  link other companies (owner, 26.12.2026).
 
 ## 10. Entity identity graph (`src/lib/schema/identity.ts`)
 
@@ -1080,7 +1084,7 @@ added; `scripts/build-nav.cjs` owns the footer.
 
 - `MegaNav` (server) renders the whole menu from `header.megaMenu`: items of kind `mega` (columns with icons, links with an optional tag link such as «SEO» / «strony»), `cases` (projects + promo card), `list` (small dropdown) and `link`. One DOM for desktop (full-width panels under the fixed header, opened by CSS `:hover` / `:focus-within`) and for phones (<1024px: slide-in panel with 0fr→1fr accordions). `NavController` (client, no children) handles clicks, the burger, Escape and focus.
 - Footer (server) renders `footer.footerColumns` plus the brand block (`aboutText`, `phone`, `whatsappNumber`, `ctaLabel`); columns fold into accordions below 768px.
-- Header links are plain server-rendered `<a>` (`NavLink.tsx`), never `next/link`: that is a client component and would send every one of the ~190 links to the browser a second time. `NavController` catches the click on `a[data-nav-link]` and calls `router.push` (Ctrl/Shift/middle click stay with the browser), and prefetches on hover or focus. Only the language switcher and the contact button are client components there.
+- Header links are plain server-rendered `<a>` (`NavLink.tsx`), never `next/link`: that is a client component, so the browser hydrated ~190 links one by one and prefetched menu pages in the background. The links are still copied into the page data (RSC payload), as all server markup is; `<a>` does not change that. `NavController` catches the click on `a[data-nav-link]` and calls `router.push` (Ctrl/Shift/middle click stay with the browser), and prefetches on hover or focus. Only the language switcher and the contact button are client components there.
 - The seventh top item «Инструменты» / Narzędzia / Tools (26.12.2026) is a `list` built from `TOOLS` in `build-nav.cjs`; a tool appears there once it is in the sitemap. Russian sets the width limit: at 1024px about 45px are left between the logo and the menu, so an eighth item does not fit.
 - `scripts/build-nav.cjs` fills both in EN/PL/RU: every page is named by one slug, translated through translation.metadata and checked against the sitemap (`--base https://www.bandziuk.com` for pages the local sitemap cache has not seen yet). Links are stored as full paths with the language prefix. Everything stays editable in /admin.
 - A fold's direct child must carry no padding (it shows as a sliver while folded); put spacing on its last child instead.

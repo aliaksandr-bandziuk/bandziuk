@@ -85,6 +85,8 @@ The calculation needs four numbers you already know or can estimate: the average
 
 If the audit shows that the searches for your services can realistically bring more enquiries than the break-even number after the first months, SEO is worth paying for. If the demand is too small, it is not, however good the work is. How much SEO costs and what is in the price is covered in [how much SEO costs](/blog/how-much-seo-costs) and [what is included in SEO services](/blog/what-is-included-in-seo-services).
 
+You can run your own figures in the [SEO ROI calculator](/tools/seo-roi-calculator). What happens to the money spent on SEO, GEO and AEO after one, two and three years is shown with examples in [SEO, GEO and AEO ROI over 1, 2 and 3 years](/blog/seo-roi).
+
 ## Alternatives to SEO for a small business: ads, Business Profile, marketplaces, referrals
 
 - **Paid search ads** bring traffic from the first day and stop the day you stop paying. Useful for testing demand before SEO, or for seasonal peaks.
@@ -92,7 +94,7 @@ If the audit shows that the searches for your services can realistically bring m
 - **Marketplaces and directories** bring customers who already compare offers there; you pay with commission and give up the relationship.
 - **Referrals and social media** work for trust-based services, but people who hear about you usually check your site and your reviews before they call.
 
-These channels are not either-or. SEO is the one that keeps working after the payment stops, which is why most businesses combine it with one of the others.
+These channels are not either-or. SEO and GEO keep bringing customers after the main work ends if the site gets a little support, which is why most businesses combine them with one of the others.
 
 ## Questions about whether SEO is worth it
 

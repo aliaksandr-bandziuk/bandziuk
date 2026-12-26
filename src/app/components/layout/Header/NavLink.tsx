@@ -1,9 +1,10 @@
 // NavLink — a link of the header, rendered on the server as a plain <a>.
 //
-// next/link is a client component: every link would travel to the browser twice
-// and be hydrated on its own. Here NavController catches the click on
-// [data-nav-link] and opens the page without a reload, and loads it ahead when
-// the pointer or the focus is on the link. Without JavaScript it is an ordinary
+// next/link is a client component: each of the ~190 links would be hydrated on
+// its own and prefetched in the background. Here NavController catches the click
+// on [data-nav-link] and opens the page without a reload, and loads it ahead
+// when the pointer or the focus is on the link. The links are still copied into
+// the RSC payload, as all server markup is. Without JavaScript it is an ordinary
 // link. Links to other sites have no attribute and open as usual.
 
 import type React from "react";

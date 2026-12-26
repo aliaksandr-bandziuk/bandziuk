@@ -28,6 +28,7 @@ export const ROI_PAGE_COPY: Record<RoiLang, RoiPageCopy> = {
       paragraphs: [
         "Profit per order is the payment minus direct costs. Taxes, rent and your own time are not included. ROI shows how much profit the money brings on top of what you spent, in percent. A range goes into the calculation as one number, usually its middle, so the result is approximate.",
         "The timing depends on competition. If small local firms rank highest in Google, the first customers in the calculation come in month 3 and the full number from month 6. If firms from all over the country rank highest, it is month 3 and month 8. If big brands do, it is month 4 and month 11. A new website needs one more month, and a site from page two of the results climbs a month faster. This is an assumption: the exact timing depends on the website, the industry and the amount of work. The scale of new customers in the result starts at the number with which SEO pays off.",
+        "The calculation takes 12 months of SEO, GEO and AEO work at €800 a month. After that a small support fee remains, €150 a month, and the number of new customers stays level. If the work continues, customers usually become more, but that growth is not counted here.",
         "Enquiries from ChatGPT, Perplexity, Gemini and AI Overviews are counted together with search. The calculator does not promise a result and does not know how many people search for your services: we will discuss that on a free call.",
       ],
     },
@@ -54,6 +55,7 @@ export const ROI_PAGE_COPY: Record<RoiLang, RoiPageCopy> = {
       paragraphs: [
         "Zysk ze zlecenia to zapłata minus koszty bezpośrednie. Podatki, czynsz i Twój czas nie są wliczone. ROI pokazuje, ile procent zysku przynosi wydana kwota ponad to, co wydajesz. Zamiast przedziału do obliczeń trafia jedna liczba, zwykle jego środek, dlatego wynik jest przybliżony.",
         "Termin zależy od konkurencji. Jeśli najwyżej w Google są małe lokalne firmy, pierwsi klienci w obliczeniach pojawiają się w 3. miesiącu, a pełna liczba od 6. Jeśli firmy z całego kraju, w 3. i od 8. Jeśli duże marki, w 4. i od 11. Nowa strona potrzebuje jeszcze miesiąca, a strona z drugiej strony wyników rośnie o miesiąc szybciej. To założenie: dokładny termin zależy od strony, branży i zakresu prac. Skala nowych klientów w wyniku zaczyna się od liczby, przy której SEO się zwraca.",
+        "W obliczeniach praca nad SEO, GEO i AEO trwa 12 miesięcy po 3500 zł miesięcznie. Potem zostaje niewielka opieka za 600 zł miesięcznie, a liczba nowych klientów utrzymuje się na tym samym poziomie. Jeśli praca trwa dalej, klientów zwykle przybywa, ale tego wzrostu tu nie liczymy.",
         "Zapytania z ChatGPT, Perplexity, Gemini i AI Overviews liczymy razem z wyszukiwarką. Kalkulator nie obiecuje wyniku i nie wie, ile osób szuka Twoich usług: to omówimy podczas bezpłatnej rozmowy.",
       ],
     },
@@ -80,6 +82,7 @@ export const ROI_PAGE_COPY: Record<RoiLang, RoiPageCopy> = {
       paragraphs: [
         "Прибыль с заказа — это оплата минус прямые расходы. Налоги, аренда и ваше время в расчёт не входят. ROI показывает, сколько процентов прибыли приносят вложения сверх самих вложений. Вместо диапазона в расчёт идёт одно число, обычно его середина, поэтому результат примерный.",
         "Срок зависит от конкуренции. Если выше всех в Google небольшие местные компании, первые клиенты в расчёте приходят на 3-й месяц, а полное число с 6-го. Если компании со всей страны, на 3-й и с 8-го. Если крупные бренды, на 4-й и с 11-го. Новому сайту нужен ещё месяц, а сайт со второй страницы поиска поднимается на месяц быстрее. Это допущение: точный срок зависит от сайта, ниши и объёма работ. Шкала новых клиентов в результате начинается с числа, при котором SEO окупается.",
+        "В расчёте работа по SEO, GEO и AEO длится 12 месяцев по 800 € в месяц. Потом остаётся небольшая поддержка, 150 € в месяц, и число новых клиентов держится на том же уровне. Если работу продолжать, клиентов обычно становится больше, но этот рост здесь не посчитан.",
         "Заявки из ChatGPT, Perplexity, Gemini и обзоров Google считаются вместе с поиском. Калькулятор не обещает результат и не знает, сколько людей ищут ваши услуги: это обсудим на бесплатном созвоне.",
       ],
     },

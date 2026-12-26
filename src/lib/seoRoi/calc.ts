@@ -20,6 +20,9 @@ export type Business = {
   position: Position;
 };
 
+/** Monthly cost: `seo` for the first WORK_MONTHS, `support` after them. */
+export type Cost = { seo: number; support: number };
+
 export type Payback = {
   /** Cumulative result by month, line[0] = 0. */
   line: number[];
@@ -31,8 +34,12 @@ export type Payback = {
 
 /** How far the projection goes. Long enough for any number of customers on the scale. */
 export const HORIZON = 60;
+/** Months of the main work at the full monthly fee; after them only a small support fee is left. */
+export const WORK_MONTHS = 12;
 /** The scale starts at the number of customers that returns the money by this month. */
-const SLOWEST = 24;
+const SLOWEST = 18;
+/** ...and covers the full fee with this margin, so the first year never shows a zero. */
+const MARGIN = 1.15;
 const EPS = 1e-9;
 
 // Share of the full number of new customers, month by month. The pace depends on
@@ -63,8 +70,10 @@ export function paceMonths(ramp: number[]): { first: number; full: number } {
  * Month by month for `customers` new customers a month at full pace. Every
  * customer brings the profit of the first order at once and the repeat orders
  * of one year spread over the next 12 months. Later years are not counted.
+ * With support the number of new customers stays level; growth from continued
+ * work is not counted (owner, 26.12.2026).
  */
-export function payback(customers: number, b: Business, fee: number): Payback {
+export function payback(customers: number, b: Business, cost: Cost): Payback {
   const ramp = rampFor(b.rivals, b.position);
   const repeat = (b.profit * (Math.max(1, b.perYear) - 1)) / 12;
   const cohorts: number[] = [];
@@ -74,18 +83,23 @@ export function payback(customers: number, b: Business, fee: number): Payback {
     cohorts.push(customers * ramp[m]);
     let gain = cohorts[m] * b.profit;
     for (let i = Math.max(0, m - 12); i < m; i++) gain += cohorts[i] * repeat;
-    cash += gain - fee;
+    cash += gain - (m < WORK_MONTHS ? cost.seo : cost.support);
     line.push(cash);
   }
   let month = HORIZON;
-  for (let i = HORIZON; i >= 1 && line[i] >= -EPS * fee; i--) month = i;
+  for (let i = HORIZON; i >= 1 && line[i] >= -EPS * cost.seo; i--) month = i;
   return { line, month, low: -Math.min(...line) };
 }
 
-/** The smallest number of new customers a month with which the money is back by month 24. */
-export function minCustomers(b: Business, fee: number): number {
-  let g = Math.max(1, Math.floor(fee / (b.profit * Math.max(1, b.perYear))));
-  while (payback(g, b, fee).month > SLOWEST) g += Math.max(1, Math.round(g / 50));
+/** What SEO has cost after `months` months. */
+export function spent(cost: Cost, months: number): number {
+  return cost.seo * Math.min(months, WORK_MONTHS) + cost.support * Math.max(0, months - WORK_MONTHS);
+}
+
+/** The smallest number of new customers a month with which the money is back by month 18. */
+export function minCustomers(b: Business, cost: Cost): number {
+  let g = Math.max(1, Math.ceil((MARGIN * cost.seo) / (b.profit * Math.max(1, b.perYear)) - EPS));
+  while (payback(g, b, cost).month > SLOWEST) g += Math.max(1, Math.round(g / 50));
   return g;
 }
 

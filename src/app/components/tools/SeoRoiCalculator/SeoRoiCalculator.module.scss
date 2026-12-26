@@ -563,6 +563,8 @@ $error: #ff9d7d;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 6px 26px;
+  // three figures stay on one line on a desktop
+  max-width: none;
   margin-top: 20px;
   font-size: 15px;
   color: var(--text-secondary);
@@ -613,8 +615,7 @@ $error: #ff9d7d;
 @media screen and (min-width: 1024px) {
   .verdict .profit { min-height: 2.8em; }
   .verdict .condition { min-height: 6.2em; }
-  .timeline li:nth-child(3) span { min-height: 4.2em; }
-  .timeline li:nth-child(4) span { min-height: 2.8em; }
+  .timeline li:nth-child(n + 3) span { min-height: 4.2em; }
   .need h3 { min-height: 2.4em; }
   .need h3 + p { min-height: 3.2em; }
   // its title and two lines of text, plus the padding of the box
@@ -624,7 +625,7 @@ $error: #ff9d7d;
 @media screen and (min-width: 1281px) {
   .panel > .wait { min-height: 0; }
   .verdict .condition { min-height: 4.65em; }
-  .timeline li:nth-child(3) span { min-height: 2.8em; }
+  .timeline li:nth-child(n + 3) span { min-height: 2.8em; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { minCustomers, paceMonths, payback, payers, rampFor, type Business } from "@/lib/seoRoi/calc";
+import { minCustomers, paceMonths, payback, payers, rampFor, spent, WORK_MONTHS, type Business } from "@/lib/seoRoi/calc";
 import { useModal } from "@/app/context/ModalContext";
 import { loadModalDialog } from "@/app/components/modals/ModalFull/loadModalDialog";
 import { trackEvent } from "@/utils/analytics";
@@ -332,11 +332,12 @@ type ResultProps = {
 
 function RoiResult({ t, a, business, format, headingRef, onEdit, onCta }: ResultProps) {
   const { plain, money, rough, signed } = format;
-  const fee = t.prices.seo;
+  const { seo: fee, support } = t.prices;
+  const cost = { seo: fee, support };
 
   // The scale of new customers starts where SEO already pays for itself and
   // opens on the number the visitor said they can serve.
-  const min = useMemo(() => minCustomers(business, fee), [business.profit, business.perYear, business.rivals, business.position, fee]); // eslint-disable-line react-hooks/exhaustive-deps
+  const min = useMemo(() => minCustomers(business, cost), [business.profit, business.perYear, business.rivals, business.position, fee, support]); // eslint-disable-line react-hooks/exhaustive-deps
   const known = (o: Option | null) => (o && !o.unknown ? o : null);
   const cap = known(a.cap);
   const places = cap ? (cap.hi === Infinity ? 30 : cap.hi) : 0;
@@ -347,7 +348,7 @@ function RoiResult({ t, a, business, format, headingRef, onEdit, onCta }: Result
   const start = Math.max(Math.round(cap?.v ?? 0), Math.ceil(min * 1.5));
   const customers = Math.min(max, Math.max(min, chosen ?? start));
 
-  const plan = payback(customers, business, fee);
+  const plan = payback(customers, business, cost);
   const shown = plan.month <= 10 ? 12 : plan.month <= 20 ? 24 : 36;
   const perYear = business.profit * Math.max(1, business.perYear);
   const steady = customers * perYear;
@@ -410,8 +411,8 @@ function RoiResult({ t, a, business, format, headingRef, onEdit, onCta }: Result
             <span>{t.timeline.back(rough(plan.low))}</span>
           </li>
           <li>
-            <b>{t.timeline.later}</b>
-            <span>{t.timeline.after(signed(steady - fee))}</span>
+            <b>{plan.month > WORK_MONTHS ? t.timeline.later : t.timeline.year2}</b>
+            <span>{t.timeline.after(signed(steady - support), money(support), money(fee))}</span>
           </li>
         </ol>
 
@@ -455,8 +456,13 @@ function RoiResult({ t, a, business, format, headingRef, onEdit, onCta }: Result
             {t.total(shown)} <b>{signed(plan.line[shown])}</b>
           </span>
           <span>
-            {t.roi(shown)} <b>{plain(Math.round((plan.line[shown] / (fee * shown)) * 100))}%</b>
+            {t.roi(shown)} <b>{plain(Math.round((plan.line[shown] / spent(cost, shown)) * 100))}%</b>
           </span>
+          {shown < 36 && (
+            <span>
+              {t.total(36)} <b>{signed(plan.line[36])}</b>
+            </span>
+          )}
         </p>
       </div>
 
@@ -467,6 +473,7 @@ function RoiResult({ t, a, business, format, headingRef, onEdit, onCta }: Result
             profit: rough(business.profit),
             perYear: rough(perYear),
             fee: money(fee),
+            support: money(support),
             first: pace.first,
             full: pace.full,
             rivals: business.rivals,

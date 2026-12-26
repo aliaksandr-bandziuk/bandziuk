@@ -140,7 +140,7 @@ Jeśli chcesz działać na swoim rynku jeszcze trzy lata i dłużej, a ludzie sz
 
 Im później zaczniesz, tym później przyjdą ten drugi i trzeci rok. Miejsce w Google i w odpowiedziach AI zajmie w tym czasie ktoś inny.
 
-Policz to na swoich liczbach: [kalkulator ROI SEO](/pl/tools/seo-roi-calculator) zadaje 10 pytań i pokazuje, ilu klientów opłaca pozycjonowanie i kiedy pieniądze wracają. Wystarczą przybliżone odpowiedzi. W kalkulatorze miesięczna opłata trwa bez przerwy, dlatego termin może się różnić od przykładów powyżej.
+Policz to na swoich liczbach: [kalkulator ROI SEO](/pl/tools/seo-roi-calculator) zadaje 10 pytań i pokazuje, ilu klientów opłaca pozycjonowanie i kiedy pieniądze wracają. Wystarczą przybliżone odpowiedzi. Liczy tak samo jak przykłady powyżej: rok pracy, potem niewielka opieka.
 
 ## Pytania o opłacalność SEO, GEO i AEO
 

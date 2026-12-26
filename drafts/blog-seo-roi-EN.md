@@ -140,7 +140,7 @@ If you intend to stay in your market for three more years or longer, and people 
 
 The later you start, the later that second and third year come. Meanwhile someone else takes the place in Google and in AI answers.
 
-Run it on your own figures: the [SEO ROI calculator](/tools/seo-roi-calculator) asks 10 questions and shows how many customers pay for SEO and GEO and when the money is back. Rough answers are fine. In the calculator the monthly fee continues without a break, so its timing can differ from the examples above.
+Run it on your own figures: the [SEO ROI calculator](/tools/seo-roi-calculator) asks 10 questions and shows how many customers pay for SEO and GEO and when the money is back. Rough answers are fine. It counts the same way as the examples above: a year of work, then a small support fee.
 
 ## Questions about SEO, GEO and AEO ROI
 

@@ -1152,7 +1152,13 @@ Owner's rules for it (25.12.2026), do not undo them:
 
 - **It always names a payback month.** No "does not pay off", no one-year limit.
   The slider starts at the number of customers that returns the money by month
-  24, so every position has an answer.
+  18 and covers the full fee with a margin, so every position has an answer.
+- **12 months of work, then support** (26.12.2026): €800 / 3500 zł a month for
+  the first 12 months, then €150 / 600 zł. Clients pay nothing or €100-200 after
+  the main work. The number of customers stays level after year one; growth from
+  continued work is not counted, and the page says so. The visitor is never asked
+  how long to work. The same model as in the article `/blog/seo-roi`: change the
+  numbers in both places. The main line still divides by the full first-year fee.
 - **The payback month is never the main line** (26.12.2026): a month in large
   type reads as "wait half a year" and people leave. The main line is how few
   customers pay for SEO; the month is a point on the timeline under it.

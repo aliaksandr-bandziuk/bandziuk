@@ -15,15 +15,15 @@ export type RowKey = "now" | "conv" | "order" | "p" | "y" | "cap";
 type LabelHint = { label: string; hint: string };
 
 /** Figures the explanation under the result mentions. Money comes already formatted. */
-export type SummaryData = { profit: string; perYear: string; fee: string; first: number; full: number; rivals: Rivals; shift: "second" | "nosite" | null };
+export type SummaryData = { profit: string; perYear: string; fee: string; support: string; first: number; full: number; rivals: Rivals; shift: "second" | "nosite" | null };
 
 export type RoiCopy = {
   locale: string;
   currency: string;
   /** Puts the currency next to an already formatted number. */
   money: (v: string) => string;
-  /** Monthly SEO and a new website. Also written out in the texts below. */
-  prices: { seo: number; site: number };
+  /** Monthly SEO for the first 12 months, support after them, a new website. Also written out in the texts below. */
+  prices: { seo: number; support: number; site: number };
   box: string;
   steps: string[];
   stepTitles: string[];
@@ -58,12 +58,14 @@ export type RoiCopy = {
   profit: (customers: number, rest: number, net: string) => string;
   timeline: {
     month: (m: number) => string;
+    /** From month 13 only support is paid for; `later` replaces it when the payback comes after month 12. */
+    year2: string;
     later: string;
     fixes: string;
     site: string;
     first: string;
     back: (low: string) => string;
-    after: (net: string) => string;
+    after: (net: string, support: string, fee: string) => string;
   };
   slider: { label: string; value: (n: number) => string };
   /** enquiries is null and now is empty when the visitor did not know them. */
@@ -104,7 +106,7 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
     locale: "en-GB",
     currency: "€",
     money: (v) => `€${v}`,
-    prices: { seo: 800, site: 2000 },
+    prices: { seo: 800, support: 150, site: 2000 },
     box: "Calculator: 2 steps and the result",
     steps: ["Sales", "Customers and search", "Result"],
     stepTitles: ["Step 1 of 2. Your sales in the last 3 months", "Step 2 of 2. New customers, Google and ChatGPT"],
@@ -164,12 +166,13 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
           : `The other ${rest} of the ${g} are your profit: about ${net} a month.`,
     timeline: {
       month: (m) => `Month ${m}`,
+      year2: "From year 2",
       later: "After that",
       fixes: "Fixes to the website and Google Business Profile",
       site: "Website launch with SEO built in",
       first: "First customers from search",
       back: (low) => `Your money is back. Before that you are out of pocket by about ${low} at most`,
-      after: (net) => `About ${net} a month after the SEO fee`,
+      after: (net, s, f) => `About ${net} a month: support at ${s} replaces the ${f} fee`,
     },
     slider: {
       label: "New customers a month from search",
@@ -219,7 +222,7 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
     roi: (n) => `ROI over ${n} months`,
     whyTitle: "How the SEO payback month is calculated",
     summary: (d) =>
-      `One order brings you about ${d.profit} of profit, and one customer about ${d.perYear} a year. SEO costs ${d.fee} a month. ${
+      `One order brings you about ${d.profit} of profit, and one customer about ${d.perYear} a year. SEO costs ${d.fee} a month for the first 12 months, then support at ${d.support} a month remains. ${
         { small: "Competition is low", country: "Competition is medium", brands: "Competition is strong" }[d.rivals]
       }, so in the calculation the first customers come in month ${d.first} and the full number from month ${d.full}.${
         d.shift === "second" ? " Your site is already in search, which saves a month." : d.shift === "nosite" ? " A new website needs one more month." : ""
@@ -235,7 +238,7 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
     locale: "pl-PL",
     currency: "zł",
     money: (v) => `${v} zł`,
-    prices: { seo: 3500, site: 8500 },
+    prices: { seo: 3500, support: 600, site: 8500 },
     box: "Kalkulator: 2 kroki i wynik",
     steps: ["Sprzedaż", "Klienci i Google", "Wynik"],
     stepTitles: ["Krok 1 z 2. Twoja sprzedaż z ostatnich 3 miesięcy", "Krok 2 z 2. Nowi klienci, Google i ChatGPT"],
@@ -298,12 +301,13 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
           : `${plurPl(rest, "", "Pozostali", "Pozostałych")} ${rest} z ${g} ${plurPl(rest, "", "dają", "daje")} Ci zysk: około ${net} miesięcznie.`,
     timeline: {
       month: (m) => `${m}. miesiąc`,
+      year2: "Od 2. roku",
       later: "Potem",
       fixes: "Poprawki strony i wizytówki Google",
       site: "Start strony z SEO",
       first: "Pierwsi klienci z wyszukiwarki",
       back: (low) => `Koszty się zwróciły. Największy minus do tego czasu to około ${low}`,
-      after: (net) => `Około ${net} miesięcznie po opłaceniu SEO`,
+      after: (net, s, f) => `Około ${net} miesięcznie: zamiast ${f} zostaje opieka za ${s}`,
     },
     slider: {
       label: "Nowi klienci miesięcznie z wyszukiwarki",
@@ -353,7 +357,7 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
     roi: (n) => `ROI po ${n} miesiącach`,
     whyTitle: "Jak policzony jest termin zwrotu z SEO",
     summary: (d) =>
-      `Jedno zlecenie daje Ci około ${d.profit} zysku, a jeden klient około ${d.perYear} w rok. SEO kosztuje ${d.fee} miesięcznie. ${
+      `Jedno zlecenie daje Ci około ${d.profit} zysku, a jeden klient około ${d.perYear} w rok. SEO kosztuje ${d.fee} miesięcznie przez pierwsze 12 miesięcy, potem zostaje opieka za ${d.support} miesięcznie. ${
         { small: "Konkurencja jest niewielka", country: "Konkurencja jest średnia", brands: "Konkurencja jest silna" }[d.rivals]
       }, więc w obliczeniach pierwsi klienci pojawiają się w ${d.first}. miesiącu, a pełna liczba od ${d.full}.${
         d.shift === "second" ? " Strona już jest w wyszukiwarce, to oszczędza miesiąc." : d.shift === "nosite" ? " Nowa strona potrzebuje jeszcze jednego miesiąca." : ""
@@ -369,7 +373,7 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
     locale: "ru-RU",
     currency: "€",
     money: (v) => `${v} €`,
-    prices: { seo: 800, site: 2000 },
+    prices: { seo: 800, support: 150, site: 2000 },
     box: "Калькулятор: 2 шага и результат",
     steps: ["Продажи", "Клиенты и поиск", "Результат"],
     stepTitles: ["Шаг 1 из 2. Ваши продажи за последние 3 месяца", "Шаг 2 из 2. Новые клиенты, Google и ChatGPT"],
@@ -432,12 +436,13 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
           : `Остальные ${rest} из ${g} дают вам прибыль: около ${net} в месяц.`,
     timeline: {
       month: (m) => `${m}-й месяц`,
+      year2: "Со 2-го года",
       later: "Дальше",
       fixes: "Правки сайта и карточки в Google",
       site: "Запуск сайта с SEO",
       first: "Первые клиенты из поиска",
       back: (low) => `Вложения вернулись. До этого самый большой минус около ${low}`,
-      after: (net) => `Около ${net} в месяц после оплаты SEO`,
+      after: (net, s, f) => `Около ${net} в месяц: вместо ${f} остаётся поддержка за ${s}`,
     },
     slider: {
       label: "Новых клиентов в месяц из поиска",
@@ -492,7 +497,7 @@ export const ROI_COPY: Record<RoiLang, RoiCopy> = {
     roi: (n) => `ROI за ${n} ${plur(n, "месяц", "месяца", "месяцев")}`,
     whyTitle: "Как посчитан срок окупаемости SEO",
     summary: (d) =>
-      `Один заказ приносит вам около ${d.profit} прибыли, а один клиент около ${d.perYear} за год. SEO стоит ${d.fee} в месяц. ${
+      `Один заказ приносит вам около ${d.profit} прибыли, а один клиент около ${d.perYear} за год. SEO стоит ${d.fee} в месяц первые 12 месяцев, потом остаётся поддержка за ${d.support} в месяц. ${
         { small: "Конкуренция небольшая", country: "Конкуренция средняя", brands: "Конкуренция сильная" }[d.rivals]
       }, поэтому в расчёте первые клиенты приходят на ${d.first}‑й месяц, а полное число с ${d.full}‑го.${
         d.shift === "second" ? " Сайт уже есть в поиске, это экономит месяц." : d.shift === "nosite" ? " Новому сайту нужен ещё один месяц." : ""

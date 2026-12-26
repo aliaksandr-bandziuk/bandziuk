@@ -26,6 +26,7 @@ const langs = ["en", "pl", "ru"];
  */
 const CODE_PAGES: Array<{ path: string; priority: number; lastmod: string }> = [
   { path: "/tools/llms-txt-generator", priority: 0.8, lastmod: "2026-10-12T00:00:00Z" },
+  { path: "/tools/seo-roi-calculator", priority: 0.8, lastmod: "2026-12-25T00:00:00Z" },
 ];
 
 type AlternateLink = { hreflang: string; href: string };

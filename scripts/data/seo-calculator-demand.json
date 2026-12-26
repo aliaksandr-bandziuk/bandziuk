@@ -1,0 +1,122 @@
+{
+ "note": "SEO ROI / payback calculator in /tools, EN-PL-RU. Titles and H1 depend on the result.",
+ "queries": [],
+ "heads": {
+  "seo-roi": {
+   "en": [
+    "seo roi calculator",
+    "seo roi",
+    "roi of seo",
+    "roi for seo",
+    "seo calculator",
+    "seo cost calculator",
+    "seo pricing calculator",
+    "seo budget calculator",
+    "seo payback",
+    "seo return on investment",
+    "how to calculate seo roi",
+    "how to calculate roi for seo",
+    "is seo profitable",
+    "local seo roi calculator",
+    "organic traffic value calculator"
+   ],
+   "pl": [
+    "kalkulator roi seo",
+    "kalkulator seo roi",
+    "roi seo",
+    "kalkulator seo",
+    "kalkulator pozycjonowania",
+    "zwrot z inwestycji w seo",
+    "kalkulator kosztów pozycjonowania",
+    "kalkulator zwrotu z seo",
+    "kalkulator roi",
+    "opłacalność pozycjonowania"
+   ],
+   "ru": [
+    "калькулятор окупаемости seo",
+    "калькулятор roi seo",
+    "окупаемость seo",
+    "roi seo",
+    "калькулятор seo",
+    "калькулятор продвижения сайта",
+    "калькулятор стоимости продвижения сайта",
+    "калькулятор стоимости seo",
+    "рассчитать окупаемость seo",
+    "калькулятор romi"
+   ]
+  },
+  "worth-it": {
+   "en": [
+    "is seo worth it",
+    "is seo worth it for small business",
+    "is seo worth paying for",
+    "how long does seo take to work",
+    "geo roi",
+    "is geo worth it",
+    "generative engine optimization roi"
+   ],
+   "pl": [
+    "czy pozycjonowanie się opłaca",
+    "czy seo się opłaca",
+    "czy warto pozycjonować stronę",
+    "po jakim czasie widać efekty seo",
+    "czy pozycjonowanie ma sens",
+    "kiedy zwróci się seo"
+   ],
+   "ru": [
+    "окупается ли seo",
+    "стоит ли seo",
+    "стоит ли продвигать сайт",
+    "нужно ли seo",
+    "через сколько окупится seo",
+    "когда окупится seo"
+   ]
+  },
+  "website": {
+   "en": [
+    "website roi calculator",
+    "website cost calculator",
+    "website builder vs developer",
+    "is it worth hiring a web developer"
+   ],
+   "pl": [
+    "kalkulator strony internetowej",
+    "kalkulator kosztu strony internetowej",
+    "kreator stron czy programista"
+   ],
+   "ru": [
+    "калькулятор стоимости сайта",
+    "калькулятор окупаемости сайта",
+    "конструктор или разработчик"
+   ]
+  }
+ },
+ "suggest": {
+  "en": [
+   "seo roi",
+   "seo calculator"
+  ],
+  "pl": [
+   "roi seo",
+   "kalkulator seo"
+  ],
+  "ru": [
+   "окупаемость seo",
+   "калькулятор seo"
+  ]
+ },
+ "serp": {
+  "en": [
+   "seo roi calculator",
+   "is seo worth it for small business"
+  ],
+  "pl": [
+   "kalkulator roi seo",
+   "czy pozycjonowanie się opłaca"
+  ],
+  "ru": [
+   "калькулятор окупаемости seo",
+   "окупается ли seo"
+  ]
+ }
+}

@@ -52,7 +52,7 @@ const CLOSE: Record<string, string> = {
 };
 
 const ModalFullDialog = ({ lang, formDocument }: Props) => {
-  const { isModalOpen, closeModal } = useModal();
+  const { isModalOpen, prefill, attached, attachedNote, closeModal } = useModal();
   const contentRef = useRef<HTMLDivElement>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
 
@@ -134,7 +134,17 @@ const ModalFullDialog = ({ lang, formDocument }: Props) => {
               </div>
 
               <div className={styles.formInner}>
-                <FormFull form={formDocument} lang={lang} compact />
+                {/* The key starts the form anew when the dialog is opened with other content:
+                    Formik reads its initial values only once. */}
+                <FormFull
+                  key={`${prefill}|${attached}`}
+                  form={formDocument}
+                  lang={lang}
+                  compact
+                  initialMessage={prefill}
+                  attached={attached}
+                  attachedNote={attachedNote}
+                />
               </div>
 
               <button

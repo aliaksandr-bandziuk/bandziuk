@@ -1,0 +1,92 @@
+$sec: clamp(64px, 8vw, 112px);
+
+.page {
+  // The header is position:fixed, as on the other inner pages.
+  padding: 96px 0 $sec;
+
+  @media screen and (min-width: 768px) {
+    padding-top: 112px;
+  }
+}
+
+.crumbs :global(nav) {
+  justify-content: flex-start;
+  margin-bottom: 18px;
+}
+
+.intro {
+  display: grid;
+  gap: 18px 40px;
+  align-items: end;
+  margin-bottom: 30px;
+
+  @media screen and (min-width: 1024px) {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+}
+
+.title {
+  font-size: clamp(2rem, 1.2rem + 2.1vw, 3.125rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.lead {
+  color: var(--text-reading);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.h2 {
+  font-size: clamp(1.75rem, 1.2rem + 1.9vw, 2.625rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  max-width: 25ch;
+  text-wrap: balance;
+}
+
+.how {
+  margin-top: $sec;
+
+  > * { min-width: 0; }
+
+  @media screen and (min-width: 1024px) {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 40px;
+  }
+
+  p {
+    color: var(--text-reading);
+    font-size: 17px;
+    line-height: 1.65;
+    max-width: 66ch;
+    margin-top: 16px;
+
+    @media screen and (min-width: 1024px) {
+      &:first-child { margin-top: 0; }
+    }
+  }
+}
+
+.faq { margin-top: $sec; }
+
+.faqGrid {
+  display: grid;
+  gap: 12px;
+  margin-top: 32px;
+
+  @media screen and (min-width: 768px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  li {
+    background: var(--bg-surface);
+    border-radius: 18px;
+    padding: 26px;
+  }
+
+  h3 { font-size: 1.25rem; line-height: 1.25; margin-bottom: 10px; }
+  p { color: var(--text-reading); line-height: 1.6; }
+}

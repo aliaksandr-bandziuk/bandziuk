@@ -96,6 +96,7 @@ const TECH = [
   [t("Website maintenance", "Utrzymanie strony", "Поддержка сайта"), ["website-maintenance-services"]],
 ];
 const TOOLS = [
+  [t("SEO ROI calculator", "Kalkulator ROI SEO", "Калькулятор окупаемости SEO"), ["path:/tools/seo-roi-calculator"]],
   [t("AI visibility checker", "Sprawdź widoczność w AI", "Проверка видимости в ИИ"), ["path:/tools/ai-visibility-checker"]],
   [t("llms.txt generator", "Generator llms.txt", "Генератор llms.txt"), ["path:/tools/llms-txt-generator"]],
 ];

@@ -29,6 +29,12 @@ export interface ContactFormProps {
   offerButtonCustomText?: string;
   /** Tighter fields, gaps and button for the contact popup (ModalFull). */
   compact?: boolean;
+  /** Text already in the message field when the form opens. */
+  initialMessage?: string;
+  /** Text sent with the message whatever the visitor writes (the SEO ROI calculator's answers). */
+  attached?: string;
+  /** Shown under the message field when something is attached. */
+  attachedNote?: string;
 }
 
 const FormFull: FC<ContactFormProps> = ({
@@ -37,6 +43,9 @@ const FormFull: FC<ContactFormProps> = ({
   lang,
   offerButtonCustomText,
   compact = false,
+  initialMessage = "",
+  attached = "",
+  attachedNote = "",
 }) => {
   const uid = useId();
   const [message, setMessage] = useState<string | null>(null);
@@ -44,7 +53,7 @@ const FormFull: FC<ContactFormProps> = ({
     name: false,
     phone: false,
     email: false,
-    message: false,
+    message: initialMessage !== "",
   });
 
   const dataForm = form.form;
@@ -70,7 +79,8 @@ const FormFull: FC<ContactFormProps> = ({
       });
     });
 
-    const form = document.querySelector("form");
+    // This form, not the first one on the page (the calculator page has its own).
+    const form = document.getElementById(`${uid}-name`)?.closest("form");
     if (form) {
       observer.observe(form, {
         childList: true,
@@ -94,7 +104,7 @@ const FormFull: FC<ContactFormProps> = ({
     name: "",
     phone: "",
     email: "",
-    message: "",
+    message: initialMessage,
     agreedToPolicy: false,
   };
 
@@ -118,8 +128,11 @@ const FormFull: FC<ContactFormProps> = ({
     setSubmitting(true);
     try {
       const currentPage = window.location.href; // Получаем текущий URL
+      // The server takes at most 5000 characters of message.
+      const message = attached ? `${values.message.slice(0, 4800 - attached.length)}\n\n${attached}` : values.message;
       const response = await axios.post("/api/email", {
         ...values,
+        message,
         currentPage,
         ...guardFields(),
       });
@@ -302,6 +315,7 @@ const FormFull: FC<ContactFormProps> = ({
                 className={styles.error}
               />
             </div>
+            {attached && attachedNote && <p className={styles.attached}>{attachedNote}</p>}
 
             <div className={styles.customCheckbox}>
               <Field

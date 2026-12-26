@@ -179,3 +179,8 @@
 :global(main[data-page-type="service"]) + .contactsSection {
   margin-top: clamp(1rem, 0.5rem + 2vw, 2.5rem);
 }
+// Tool pages (2026-12-26): the bottom padding of the page is the whole gap,
+// the same as between its sections. With this margin on top it was twice as big.
+:global(main[data-page-type="tool"]) + .contactsSection {
+  margin-top: 0;
+}

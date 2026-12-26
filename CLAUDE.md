@@ -1135,3 +1135,58 @@ Local review of unpublished pages (since 2026-10-22; the old `/dev-preview/<fixt
 New `singlepage` documents are only reachable after a redeploy: `[...slug]` has `dynamicParams = false`, and its params come from the build. When no code changed, an empty commit does not build (Ignored Build Step in `vercel.json`): change the trigger file instead — `date > .redeploy && git add .redeploy && git commit -m "redeploy: new pages" && git push` — or use Redeploy in the Vercel dashboard.
 
 Landing fixtures (since 2026-10-23) also take `parentPath` (e.g. `["services"]`, `["oferty"]`, `["uslugi"]`) with `pageType: "service"` — the page is nested under that hub like the other service pages, and `create-landing.cjs` resolves the parent per language — and `heroVisual: "photo"` with `heroPhoto` (image + alt) to show a photo instead of the phone sketch on the right of the landing hero (desktop only; schema fields «Hero right side» / «Hero photo»). The AI SEO consultant pages use the owner's transparent-background portrait from the About page.
+
+## 19. SEO ROI calculator (`/tools/seo-roi-calculator`)
+
+Added 2026-12-25. Two steps of questions about the visitor's business, then the
+month SEO pays off, with a slider of new customers a month. Runs entirely in the
+browser, costs nothing.
+
+Owner's rules for it (25.12.2026), do not undo them:
+
+- **It always names a payback month.** No "does not pay off", no one-year limit.
+  The slider starts at the number of customers that returns the money by month
+  24, so every position has an answer.
+- **The payback month is never the main line** (26.12.2026): a month in large
+  type reads as "wait half a year" and people leave. The main line is how few
+  customers pay for SEO; the month is a point on the timeline under it.
+- **One service:** monthly SEO and GEO. No audit, one-off work, landing page or
+  setup package among the results.
+- **No question about the budget:** everyone picks the lowest sum.
+- **No paid data.** The owner will not pay per calculation, so no DataForSEO or
+  other paid API calls from this page.
+- Error texts are `position: absolute` in the place of the hint under the
+  question, so the form does not jump. One line at 320px.
+- The lists are our own (`SelectField.tsx`), not `<select>`: the same look in
+  every browser. Checked with mouse and keyboard in Chromium, Firefox 162 and
+  WebKitGTK 2.52, and so is the slider.
+
+How it is built:
+
+- Model: `src/lib/seoRoi/calc.ts`. The pace of new customers depends on who ranks
+  highest in Google (local firms, the whole country, big brands): first customers
+  in month 3-4, the full number from month 6, 8 or 11. Repeat orders are counted
+  for 12 months after the first one. The pace rests on the site's own figures and
+  published studies, but it is an assumption; the page says so. Sources: project
+  doc `claude/seo-calculator-research-2026-12-25.md`.
+- Answers are lists of ranges (`options.ts`); three questions also take an exact
+  number. There is no "none" answer. Do not ask for total revenue and total costs
+  in ranges: the profit is then a difference of two rough sums.
+- Widget copy: `src/app/components/tools/SeoRoiCalculator/copy.ts`; page texts
+  (meta, H1, FAQ): `pageCopy.ts`, kept out of the browser bundle. Prices are in
+  `copy.ts` (`prices`) **and** written out in its texts: change both.
+- The answers go with the enquiry apart from the message field:
+  `openModal(message, attached, note)` → `ModalContext` → `FormFull` adds
+  `attached` to the message on submit and shows `note` under the field. The
+  dialog remounts the form by `key` when opened with other content. Analytics
+  gets only the event names, never the figures.
+- Texts that follow the slider have a fixed height from 1024px up, in lines of
+  each text. Without it both columns jumped while the slider moved.
+- `<main data-page-type="tool">` removes the top margin of the contacts block
+  (`Contacts.module.scss`), so the gap before it equals the gaps between sections.
+- Lenis takes the mouse wheel on the whole site: anything that scrolls inside
+  itself (the open list) needs `data-lenis-prevent`.
+- Animations here use `animation-fill-mode: backwards` only. One that keeps
+  filling forwards makes its element a stacking context, and the open list of a
+  field is then painted under the fields below it.
+- The question next to a field is not a control: only the field opens the list.

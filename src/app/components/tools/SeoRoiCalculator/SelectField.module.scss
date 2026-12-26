@@ -1,0 +1,116 @@
+// The list belongs to the field: same colours, radius and type size, the same
+// in every browser. The error frame matches the inputs of the calculator.
+$ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+@keyframes open { from { opacity: 0; transform: translateY(-8px) scale(0.97); } }
+@keyframes openUp { from { opacity: 0; transform: translateY(8px) scale(0.97); } }
+
+.root { position: relative; }
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  height: 48px;
+  padding: 0 14px 0 16px;
+  border-radius: 14px;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font: 500 17px var(--font-body);
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.2s;
+
+  span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  svg {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    color: var(--text-tertiary);
+    transition: transform 0.2s;
+  }
+
+  &:hover { background: #202026; }
+  &:focus { outline: 2px solid var(--accent); }
+  &[aria-invalid="true"] { outline: 2px solid #ff8f6b; }
+}
+
+.unset { color: var(--text-secondary); font-weight: 400; }
+.open svg { transform: rotate(180deg); }
+
+.list {
+  position: absolute;
+  z-index: 20;
+  left: 0;
+  right: 0;
+  top: calc(100% + 8px);
+  max-height: 312px;
+  margin: 0;
+  padding: 6px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  list-style: none;
+  background: #1f1f25;
+  border-radius: 16px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.07);
+  outline: none;
+  // Unfolds from the field it belongs to.
+  transform-origin: top center;
+  animation: open 0.2s $ease backwards;
+
+  // Firefox, and Chrome from 121 on.
+  scrollbar-width: thin;
+  scrollbar-color: #4a4a53 transparent;
+
+  // Safari and older Chromium browsers.
+  @supports not (scrollbar-color: auto) {
+    &::-webkit-scrollbar { width: 8px; }
+    &::-webkit-scrollbar-track { background: transparent; }
+    &::-webkit-scrollbar-thumb { background: #4a4a53; border-radius: 8px; }
+  }
+}
+
+.up { top: auto; bottom: calc(100% + 8px); transform-origin: bottom center; animation-name: openUp; }
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 46px;
+  padding: 8px 12px;
+  border-radius: 11px;
+  color: var(--text-reading);
+  font-size: 16px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+
+  svg { flex: none; width: 18px; height: 18px; }
+}
+
+.active { background: #2d2d35; color: #fff; }
+.selected { color: var(--accent); font-weight: 500; }
+.special { color: var(--accent); }
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .button svg,
+  .option { transition: none; }
+  .list { animation: none; }
+}
+
+// Windows high-contrast mode drops the background colours.
+@media (forced-colors: active) {
+  .button { border: 1px solid; }
+  .active { outline: 2px solid; outline-offset: -2px; }
+}

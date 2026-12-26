@@ -2,7 +2,9 @@
 //
 // Every link of the menu is in the server HTML: crawlers and AI assistants that
 // do not run JavaScript see all of them, and none of them travels as a prop of a
-// client component. Opening is CSS on a pointer device (:hover, :focus-within);
+// client component. The links are plain <a> (NavLink), not next/link: that one is
+// a client component, so about 190 links were hydrated one by one and prefetched
+// in the background. Opening is CSS on a pointer device (:hover, :focus-within);
 // clicks, the burger, Escape and the mobile accordions are handled by
 // NavController, a small client script with no children that only toggles
 // data-open attributes on this markup.
@@ -13,10 +15,10 @@
 // own renders as a link plus a separate arrow button that opens its children.
 
 import type React from "react";
-import Link from "next/link";
 import styles from "./MegaNav.module.scss";
 import { MegaColumn, MegaItem, MegaLink } from "@/types/header";
 import { ModalButton } from "../../ui/Button/ModalButton";
+import NavLink from "./NavLink";
 
 type Props = {
   items: MegaItem[];
@@ -61,13 +63,13 @@ const Caret = () => (
 function LinkRow({ l }: { l: MegaLink }) {
   return (
     <li className={styles.row}>
-      <Link href={l.link} className={styles.rowLink} data-nav-close>
+      <NavLink href={l.link} className={styles.rowLink}>
         {l.label}
-      </Link>
+      </NavLink>
       {l.extraLabel && l.extraLink && (
-        <Link href={l.extraLink} className={styles.tag} data-nav-close>
+        <NavLink href={l.extraLink} className={styles.tag}>
           {l.extraLabel}
-        </Link>
+        </NavLink>
       )}
     </li>
   );
@@ -111,9 +113,9 @@ function PanelFoot({ item, buttonLabel }: { item: MegaItem; buttonLabel?: string
     <div className={styles.panelFoot}>
       <div className={styles.panelFootLinks}>
         {item.footerLinks?.map((l) => (
-          <Link key={l._key} href={l.link} className={styles.more} data-nav-close>
+          <NavLink key={l._key} href={l.link} className={styles.more}>
             {l.label} →
-          </Link>
+          </NavLink>
         ))}
         {item.footerNote && <span className={styles.note}>{item.footerNote}</span>}
       </div>
@@ -139,9 +141,9 @@ export default function MegaNav({ items, localeSlot, buttonLabel, phone, whatsap
               if (item.kind === "link" || !item.kind) {
                 return item.link ? (
                   <li key={item._key} className={styles.topItem}>
-                    <Link href={item.link} className={styles.topLink} data-nav-close>
+                    <NavLink href={item.link} className={styles.topLink}>
                       {item.label}
-                    </Link>
+                    </NavLink>
                   </li>
                 ) : null;
               }
@@ -152,9 +154,9 @@ export default function MegaNav({ items, localeSlot, buttonLabel, phone, whatsap
                     // A parent with its own page: the label is a link, the arrow
                     // next to it is a separate button that opens the children.
                     <>
-                      <Link href={item.link} className={styles.topLink} data-nav-close>
+                      <NavLink href={item.link} className={styles.topLink}>
                         {item.label}
-                      </Link>
+                      </NavLink>
                       <button
                         type="button"
                         className={styles.caretBtn}
@@ -187,20 +189,20 @@ export default function MegaNav({ items, localeSlot, buttonLabel, phone, whatsap
                           <ul className={styles.caseGrid}>
                             {item.cases?.map((c) => (
                               <li key={c._key}>
-                                <Link href={c.link} className={styles.case} data-nav-close>
+                                <NavLink href={c.link} className={styles.case}>
                                   <span className={styles.caseTitle}>{c.title}</span>
                                   {c.result && <span className={styles.caseResult}>{c.result}</span>}
-                                </Link>
+                                </NavLink>
                               </li>
                             ))}
                           </ul>
                           {item.promo?.link && (
-                            <Link href={item.promo.link} className={styles.promo} data-nav-close>
+                            <NavLink href={item.promo.link} className={styles.promo}>
                               {item.promo.kicker && <span className={styles.promoKicker}>{item.promo.kicker}</span>}
                               {item.promo.title && <span className={styles.promoTitle}>{item.promo.title}</span>}
                               {item.promo.text && <span className={styles.promoText}>{item.promo.text}</span>}
                               {item.promo.linkLabel && <span className={styles.more}>{item.promo.linkLabel} →</span>}
-                            </Link>
+                            </NavLink>
                           )}
                         </div>
                         <PanelFoot item={item} />

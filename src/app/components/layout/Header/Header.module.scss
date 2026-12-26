@@ -24,6 +24,7 @@
 }
 
 .companyData {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   gap: 30px;
@@ -39,6 +40,10 @@
     width: 150px;
     height: auto;
     object-fit: cover;
+  }
+
+  @media screen and (min-width: 1024px) and (max-width: 1180px) {
+    width: 130px;
   }
 }
 
@@ -58,6 +63,10 @@
 
   @media screen and (max-width: 1280px) {
     gap: 22px;
+  }
+
+  @media screen and (max-width: 1180px) {
+    gap: 14px;
   }
 
   @media screen and (max-width: 1023px) {
@@ -97,6 +106,10 @@
 
   button {
     height: 2.5rem;
+
+    @media screen and (min-width: 1024px) and (max-width: 1180px) {
+      padding-inline: 16px;
+    }
   }
 }
 

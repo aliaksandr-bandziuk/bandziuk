@@ -366,7 +366,7 @@ const TXT = {
   colSeo: t("SEO", "Pozycjonowanie", "SEO-продвижение"),
   colWeb: t("Website development", "Tworzenie stron", "Разработка сайтов"),
   colTech: t("Technology and support", "Technologie i wsparcie", "Технологии и поддержка"),
-  tools: t("Free tools", "Darmowe narzędzia", "Бесплатные инструменты"),
+  tools: t("Tools", "Narzędzia", "Инструменты"),
   colMarkets: t("Markets", "Rynki zagraniczne", "Страны и города"),
   colCities: t("", "Miasta", ""),
   cityTag: t("", "strony", ""),
@@ -499,7 +499,7 @@ function build(lang, r) {
     col(L(TXT.colAi), "ai", list(AI)),
     col(L(TXT.colSeo), "seo", list(SEO)),
     col(L(TXT.colWeb), "web", list(WEB)),
-    col(L(TXT.colTech), "tech", list(TECH), { subTitle: L(TXT.tools), subLinks: list(TOOLS) }),
+    col(L(TXT.colTech), "tech", list(TECH)),
     col(L(TXT.colMarkets), "globe", [...markets, ...(allMarkets ? [allMarkets] : [])]),
     lang === "pl" ? col(L(TXT.colCities), "pin", cities) : null,
   ].filter(Boolean);
@@ -533,6 +533,9 @@ function build(lang, r) {
 
   const strip = (rows) => rows.filter(([, href]) => href).map(([label, href]) => ({ _key: key(), _type: "megaLink", label, link: href }));
 
+  // Free tools (owner, 26.12.2026): an item of their own next to the portfolio.
+  const toolLinks = list(TOOLS);
+
   const megaMenu = [
     { _key: key(), _type: "megaItem", label: L(TXT.services), kind: "mega", columns: servicesCols,
       footerLinks: strip([[L(TXT.allServices), hub], [L(TXT.pricing), pricing]]), footerNote: L(TXT.priceNote) },
@@ -541,6 +544,7 @@ function build(lang, r) {
     { _key: key(), _type: "megaItem", label: L(TXT.portfolio), kind: "cases", cases,
       promo: study ? { kicker: L(TXT.studyKicker), title: L(TXT.studyTitle), text: L(TXT.studyText), linkLabel: L(TXT.studyLink), link: study } : undefined,
       footerLinks: strip([[L(TXT.allCases), portfolioHub]]) },
+    toolLinks.length && { _key: key(), _type: "megaItem", label: L(TXT.tools), kind: "list", columns: [col(L(TXT.tools), undefined, toolLinks)] },
     blogHub && { _key: key(), _type: "megaItem", label: L(TXT.blog), kind: "link", link: blogHub },
     pricing && { _key: key(), _type: "megaItem", label: L(TXT.pricing), kind: "link", link: pricing },
     { _key: key(), _type: "megaItem", label: L(TXT.about), kind: "list", columns: [col(L(TXT.about), undefined, [

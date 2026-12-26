@@ -3,13 +3,13 @@ import { Header as HeaderType, MegaItem } from "@/types/header";
 import Image from "next/image";
 import { urlFor } from "@/sanity/sanity.client";
 import styles from "./Header.module.scss";
-import Link from "next/link";
 import { Translation } from "@/types/homepage";
 import { ModalButton } from "../../ui/Button/ModalButton";
 import { defaultLocale } from "@/i18n.config";
 import LocaleSwitcher from "../../shared/LocaleSwitcher/LocaleSwitcher";
 import MegaNav from "./MegaNav";
 import NavController from "./NavController";
+import NavLink from "./NavLink";
 
 type Props = {
   translations?: Translation[];
@@ -44,7 +44,7 @@ const Header = async ({ translations, params }: Props) => {
           <div className={styles.companyData}>
             {/* English has no prefix, so `/${lang}` would make the most
                 clicked link on every English page a 308 to "/". */}
-            <Link
+            <NavLink
               className={styles.logoLink}
               href={params.lang === defaultLocale ? "/" : `/${params.lang}`}
             >
@@ -62,7 +62,7 @@ const Header = async ({ translations, params }: Props) => {
                 height={40}
                 className={`${styles.logoImageMobile} logoImageMobile`}
               />
-            </Link>
+            </NavLink>
           </div>
           <div className={styles.contacts}>
             <div className={styles.navWrapperParent}>

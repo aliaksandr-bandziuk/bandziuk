@@ -7,15 +7,19 @@
 //  [data-nav-trigger]  top item button → opens its [data-nav-item]
 //  [data-acc-trigger]  column title     → folds its [data-acc] (phones only)
 //  [data-nav-burger]   burger           → slides the mobile panel in and out
+//  [data-nav-link]     header link      → opens the page without a reload
 //  any link or button inside the menu   → closes the menu after the click
 //  Escape, a click outside              → close everything
 
 import { useEffect } from "react";
+import { useRouter } from "next/navigation";
 
 const MOBILE = "(max-width: 1023px)";
 const FOCUSABLE = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
 export default function NavController() {
+  const router = useRouter();
+
   useEffect(() => {
     const root = document.querySelector<HTMLElement>("[data-nav]");
     const burger = document.querySelector<HTMLButtonElement>("[data-nav-burger]");
@@ -38,8 +42,28 @@ export default function NavController() {
     };
     const menuOpen = () => !!root?.hasAttribute("data-menu-open");
 
+    // The path of a header link this script may open itself.
+    const pathOf = (target: EventTarget | null) =>
+      (target as HTMLElement | null)?.closest?.("a[data-nav-link]")?.getAttribute("href") ?? null;
+
+    // Loaded ahead once per page, when the visitor shows interest in the link.
+    const ahead = new Set<string>();
+    const onInterest = (e: Event) => {
+      const path = pathOf(e.target);
+      if (!path || ahead.has(path)) return;
+      ahead.add(path);
+      router.prefetch(path);
+    };
+
     const onClick = (e: MouseEvent) => {
       const t = e.target as HTMLElement;
+
+      // Ctrl, Shift, the middle button and so on stay with the browser.
+      const path = pathOf(t);
+      if (path && !e.defaultPrevented && e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+        e.preventDefault();
+        router.push(path);
+      }
 
       const trigger = t.closest("[data-nav-trigger]");
       if (trigger) {
@@ -124,15 +148,19 @@ export default function NavController() {
     document.addEventListener("click", onClick);
     document.addEventListener("keydown", onKey);
     root?.addEventListener("pointerover", onEnter);
+    document.addEventListener("pointerover", onInterest);
+    document.addEventListener("focusin", onInterest);
     mq.addEventListener("change", onMq);
     return () => {
       document.removeEventListener("click", onClick);
       document.removeEventListener("keydown", onKey);
       root?.removeEventListener("pointerover", onEnter);
+      document.removeEventListener("pointerover", onInterest);
+      document.removeEventListener("focusin", onInterest);
       mq.removeEventListener("change", onMq);
       document.documentElement.classList.remove("nav-locked");
     };
-  }, []);
+  }, [router]);
 
   return null;
 }

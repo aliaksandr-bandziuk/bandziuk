@@ -280,8 +280,14 @@ $desktop: 1024px;
     align-items: center;
     gap: 26px;
 
+    // Seven items (2026-12-26): in Russian they need every pixel here. Checked
+    // at 1024, 1100, 1180 and 1280 in three languages.
     @media screen and (max-width: 1280px) {
-      gap: 20px;
+      gap: 18px;
+    }
+
+    @media screen and (max-width: 1180px) {
+      gap: 12px;
     }
   }
 
@@ -309,7 +315,17 @@ $desktop: 1024px;
     gap: 6px;
     padding: 8px 0;
     font-size: 17px;
+    white-space: nowrap;
     position: relative;
+
+    @media screen and (max-width: 1280px) {
+      font-size: 16px;
+    }
+
+    @media screen and (max-width: 1180px) {
+      font-size: 15px;
+      gap: 4px;
+    }
 
     &::after {
       content: "";
